@@ -35,42 +35,42 @@
    "L48-1": {
     "questions": [
      {
-      "why": "The doctor repeatedly stresses that results need interpreting, counselling and double-checking. A is just the disease in the patient’s case; C isn’t covered."
+      "why": "The doctor repeatedly stresses that results need interpreting, counselling and double-checking. C is just the disease in the patient’s case; A isn’t covered."
      },
      {
-      "why": "She goes on to explain: « Beaucoup de porteurs de ce variant ne développeront jamais la maladie ». A is wrong: she says the variant « augmente effectivement le risque »; B isn’t mentioned."
+      "why": "She goes on to explain: « Beaucoup de porteurs de ce variant ne développeront jamais la maladie ». C is wrong: she says the variant « augmente effectivement le risque »; A isn’t mentioned."
      },
      {
       "why": "« elle avait reçu cette information par courriel, un vendredi soir, sans personne pour la lui expliquer ». B is wrong: she hadn’t been diagnosed with the disease; C belongs to L48-3."
      },
      {
-      "why": "« avant de faire un test, on prend le temps d’en parler… on annonce le résultat en consultation, jamais seulement par écrit ». A is the exact opposite; C contradicts « Certaines personnes préfèrent ne pas savoir, et c’est leur droit »."
+      "why": "« avant de faire un test, on prend le temps d’en parler… on annonce le résultat en consultation, jamais seulement par écrit ». C is the exact opposite; B contradicts « Certaines personnes préfèrent ne pas savoir, et c’est leur droit »."
      },
      {
       "why": "« Je l’entends, et je ne suis pas pour le paternalisme médical. Mais un droit d’accès suppose de pouvoir comprendre ce qu’on reçoit »: partial acceptance, with a condition. A contradicts “not in favour of paternalism”; B ignores the reservation after Mais."
      },
      null,
      {
-      "why": "« je conseille toujours de faire vérifier un résultat inquiétant avant de prendre la moindre décision », with a « laboratoire médical » mentioned earlier. Neither B nor C is her advice."
+      "why": "« je conseille toujours de faire vérifier un résultat inquiétant avant de prendre la moindre décision », with a « laboratoire médical » mentioned earlier. Neither A nor B is her advice."
      }
     ]
    },
    "L48-2": {
     "questions": [
      {
-      "why": "« des enquêteurs qui travaillent… avec les arbres généalogiques »: the whole column is about how police use genealogy DNA databases to solve cases, and the ethical issues. A is only background; B isn’t mentioned."
+      "why": "« des enquêteurs qui travaillent… avec les arbres généalogiques »: the whole column is about how police use genealogy DNA databases to solve cases, and the ethical issues. B is only background; A isn’t mentioned."
      },
      {
       "why": "« On ne trouve pas le suspect lui-même, mais un cousin… en reconstituant les arbres familiaux, on remonte jusqu’à lui ». B is wrong: « Cet ADN ne figure dans aucun fichier »; C isn’t mentioned."
      },
      {
-      "why": "« dans le consentement… voulaient retrouver des cousins, pas aider la police ». C is wrong: he says « Remarquablement bien »; A isn’t mentioned."
+      "why": "« dans le consentement… voulaient retrouver des cousins, pas aider la police ». B is wrong: he says « Remarquablement bien »; A isn’t mentioned."
      },
      {
-      "why": "Because relatives share part of their DNA, you can still be traced if a cousin consents, which shows the “collective nature” of genetic information. A and B distort the sentence."
+      "why": "Because relatives share part of their DNA, you can still be traced if a cousin consents, which shows the “collective nature” of genetic information. B and A distort the sentence."
      },
      {
-      "why": "« Pour l’instant, très peu, parce que la loi française est beaucoup plus restrictive ». C is the opposite: some victims’ families « réclament qu’on autorise ces techniques »."
+      "why": "« Pour l’instant, très peu, parce que la loi française est beaucoup plus restrictive ». A is the opposite: some victims’ families « réclament qu’on autorise ces techniques »."
      }
     ]
    },
@@ -80,10 +80,15 @@
       "why": "« un piratage avait touché les comptes de près de deux cent mille clients ». Neither A nor C is mentioned."
      },
      {
-      "why": "« n’ont pas eu accès aux séquences d’ADN brutes, mais aux noms, aux pourcentages d’origines et aux listes de parents ». B is explicitly denied; C is wrong: asking customers to change passwords is a remedial step."
+      "why": "« n’ont pas eu accès aux séquences d’ADN brutes, mais aux noms, aux pourcentages d’origines et aux listes de parents ». C is explicitly denied; B is wrong: asking customers to change passwords is a remedial step."
      },
      {
-      "why": "« les clients auraient dû être prévenus plus tôt : l’intrusion remonterait en effet à plusieurs semaines » (the past conditional expresses reproach; the conditional marks unconfirmed information). A and B aren’t what the association complains about."
+      "why": "« les clients auraient dû être prévenus plus tôt : l’intrusion remonterait en effet à plusieurs semaines » (the past conditional expresses reproach; the conditional marks unconfirmed information). A and C aren’t what the association complains about."
+     },
+     null,
+     null,
+     {
+      "why": "« Ce n’est pas un débat ; c’est une conférence suivie de témoignages » — the same five people spoke, all already convinced."
      }
     ]
    }

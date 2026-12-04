@@ -49,7 +49,7 @@
       "why": "« Mais peut-on vraiment s’y fier ? » — discussing whether online reviews can be trusted."
      },
      {
-      "why": "« Une bonne partie de ceux que nous avons examinés présentaient des signes suspects ». Neither A nor B is mentioned."
+      "why": "« Une bonne partie de ceux que nous avons examinés présentaient des signes suspects ». Neither B nor A is mentioned."
      },
      {
       "why": "« une série d’avis très négatifs… Les réservations ont chuté de presque un tiers »; these guests were people « que nous n’avions jamais vus » — fake reviews."
@@ -63,7 +63,7 @@
    "L22-2": {
     "questions": [
      {
-      "why": "« vous prêtez votre logement à une famille, et elle vous prête le sien », with no rent (A is wrong)."
+      "why": "« vous prêtez votre logement à une famille, et elle vous prête le sien », with no rent (B is wrong)."
      },
      {
       "why": "« la lettre que la propriétaire m’avait laissée… ses adresses préférées, le nom de sa boulangère, les horaires du marché ». The plans in B are what Karima later exchanged with other families."
@@ -78,7 +78,16 @@
    "L22-3": {
     "questions": [
      {
-      "why": "« sera interdit à la baignade jusqu’à la fin du mois d’août »; walking on the beach is still allowed (A is wrong), and dogs only need to be on a lead (C is wrong)."
+      "why": "« sera interdit à la baignade jusqu’à la fin du mois d’août »; walking on the beach is still allowed (B is wrong), and dogs only need to be on a lead (C is wrong)."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« Les habitants du quartier voisin, qui venaient depuis toujours à l’improviste, n’y arrivent plus » — hence a third of places kept for the day itself and a share for nearby communes."
+     },
+     {
+      "why": "« Le tourisme fait vivre la ville, dit-elle, et il la vide » — without summer half the shops would close; yet rents doubled and there is no doctor in winter."
      }
     ]
    }

@@ -45,7 +45,7 @@
      },
      null,
      {
-      "why": "« trois fois moins de réponses… avec un CV équivalent »; A contradicts « Personne ne dira ouvertement »."
+      "why": "« trois fois moins de réponses… avec un CV équivalent »; B contradicts « Personne ne dira ouvertement »."
      },
      null,
      null,
@@ -60,7 +60,7 @@
       "why": "« La réunionite »: meeting-itis, i.e. too many meetings."
      },
      {
-      "why": "« elle donne l’impression d’agir sans qu’on ait besoin de décider quoi que ce soit »; C contradicts « Les participants s’ennuient »."
+      "why": "« elle donne l’impression d’agir sans qu’on ait besoin de décider quoi que ce soit »; A contradicts « Les participants s’ennuient »."
      },
      {
       "why": "« rien ne limite le nombre d’invitations » — Elles ont aggravé le mal: with no room to book and no journey to make, nothing limits invitations. Note the negatives ne… ni… ni and nul ne…"
@@ -68,7 +68,7 @@
      null,
      null,
      {
-      "why": "« Aucune réunion sans ordre du jour envoyé à l’avance »; C is the opposite of « Pas plus de six participants »."
+      "why": "« Aucune réunion sans ordre du jour envoyé à l’avance »; B is the opposite of « Pas plus de six participants »."
      }
     ]
    },
@@ -76,7 +76,15 @@
     "questions": [
      null,
      {
-      "why": "« mon métier ne se fait pas à distance… comme si tout le monde y avait droit ». B is the third interviewee’s view."
+      "why": "« mon métier ne se fait pas à distance… comme si tout le monde y avait droit ». C is the third interviewee’s view."
+     },
+     null,
+     {
+      "why": "« Elle récompense le travail vu » — their output is in fact slightly higher."
+     },
+     null,
+     {
+      "why": "« C’est une raison de sortir de chez eux, et quelqu’un à qui dire bonjour » — they already have a connection at home."
      }
     ]
    }

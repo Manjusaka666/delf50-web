@@ -25,19 +25,19 @@
       "why": "The host opens with: « faut-il verser une aide financière à tous les jeunes de 18 à 25 ans qui n’ont pas de revenus ? ». B is only part of the background; C isn’t covered."
      },
      {
-      "why": "« les 18-25 ans sont aujourd’hui la tranche d’âge la plus touchée par la pauvreté… la plupart n’ont droit à aucun revenu minimum ». Neither A nor C is mentioned."
+      "why": "« les 18-25 ans sont aujourd’hui la tranche d’âge la plus touchée par la pauvreté… la plupart n’ont droit à aucun revenu minimum ». Neither C nor A is mentioned."
      },
      {
-      "why": "« une aide versée à tous coûterait très cher… il se peut qu’une partie des jeunes… n’en aient pas vraiment besoin » (il se peut que + subjunctive expresses a hypothesis). Neither A nor B is mentioned."
+      "why": "« une aide versée à tous coûterait très cher… il se peut qu’une partie des jeunes… n’en aient pas vraiment besoin » (il se peut que + subjunctive expresses a hypothesis). Neither B nor A is mentioned."
      },
      {
-      "why": "« Sur le coût, elle a raison, je le reconnais volontiers. Mais les aides ciblées ont un défaut… »: classic “concession + rebuttal”. B: he doesn’t question the data; C is the opposite of his conclusion."
+      "why": "« Sur le coût, elle a raison, je le reconnais volontiers. Mais les aides ciblées ont un défaut… »: classic “concession + rebuttal”. C: he doesn’t question the data; B is the opposite of his conclusion."
      },
      {
-      "why": "« la solution serait peut-être de simplifier les démarches… ces jeunes ont aussi besoin de logements abordables, d’accompagnement, de formations ». Neither A nor C is what she proposes."
+      "why": "« la solution serait peut-être de simplifier les démarches… ces jeunes ont aussi besoin de logements abordables, d’accompagnement, de formations ». Neither A nor B is what she proposes."
      },
      {
-      "why": "« Non, c’est une idée qui mérite d’être étudiée… à condition de ne pas lui demander plus qu’elle ne peut donner ». A is the host’s guess, which she rejects; B exaggerates."
+      "why": "« Non, c’est une idée qui mérite d’être étudiée… à condition de ne pas lui demander plus qu’elle ne peut donner ». C is the host’s guess, which she rejects; A exaggerates."
      },
      {
       "why": "« Une aide financière ne remplacera ni un logement ni un emploi » — ne… ni… ni…: a double negative coordination; Mais… c’est déjà beaucoup holds his ground after conceding."
@@ -47,10 +47,10 @@
    "L32-2": {
     "questions": [
      {
-      "why": "The core is « une quinzaine d’habitants… ouvrir un café associatif… des bénévoles qui tiennent le comptoir ». A: bread is only an extra service of the café; C: the school is mentioned only as the one place people used to meet."
+      "why": "The core is « une quinzaine d’habitants… ouvrir un café associatif… des bénévoles qui tiennent le comptoir ». C: bread is only an extra service of the café; A: the school is mentioned only as the one place people used to meet."
      },
      {
-      "why": "« On aurait pu croire que ce serait un lieu réservé aux anciens. Eh bien, pas du tout », followed by a list: retirees, young remote workers, mothers. C goes too far: retirees are there too (« bien sûr »)."
+      "why": "« On aurait pu croire que ce serait un lieu réservé aux anciens. Eh bien, pas du tout », followed by a list: retirees, young remote workers, mothers. B goes too far: retirees are there too (« bien sûr »)."
      },
      null,
      {
@@ -58,23 +58,26 @@
      },
      null,
      {
-      "why": "« Les bénévoles s’épuisent un peu, et les recettes suffisent tout juste à payer le chauffage ». Neither A nor B is mentioned."
+      "why": "« Les bénévoles s’épuisent un peu, et les recettes suffisent tout juste à payer le chauffage ». Neither C nor A is mentioned."
      },
      {
-      "why": "même si + imperfect + past conditional: “even if it closed tomorrow, we would have shown that…”, stressing what has already been achieved. A misreads the hypothetical; C takes silence literally as “quiet”."
+      "why": "même si + imperfect + past conditional: “even if it closed tomorrow, we would have shown that…”, stressing what has already been achieved. B misreads the hypothetical; A takes silence literally as “quiet”."
      }
     ]
    },
    "L32-3": {
     "questions": [
      {
-      "why": "« je suis revenue l’an dernier… avec des loyers à neuf cents euros, je n’ai pas vraiment le choix ». A contradicts the facts; C: she says « Ce n’est pas l’idéal », not that she refuses to leave."
+      "why": "« je suis revenue l’an dernier… avec des loyers à neuf cents euros, je n’ai pas vraiment le choix ». A contradicts the facts; B: she says « Ce n’est pas l’idéal », not that she refuses to leave."
      },
      {
       "why": "« Au début, c’était juste pour mes études »; sharing a flat with friends came later (« maintenant »)."
      },
      {
-      "why": "« ça me convient… Cela dit, si je trouvais un studio pas trop cher près de mon travail, je partirais demain »: cela dit introduces a concession. B has no basis; C contradicts the ending."
+      "why": "« ça me convient… Cela dit, si je trouvais un studio pas trop cher près de mon travail, je partirais demain »: cela dit introduces a concession. A has no basis; C contradicts the ending."
+     },
+     {
+      "why": "« Ce qui les retient, c’est le dossier » — a stable contract, pay three times the rent, a guarantor."
      }
     ]
    }

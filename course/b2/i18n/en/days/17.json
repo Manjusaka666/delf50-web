@@ -20,7 +20,7 @@
     "questions": [
      null,
      {
-      "why": "« C’est que l’on ne sache plus dire non » — The emphatic frame Ce qui… ce n’est pas que… C’est que… denies one worry to pinpoint the real one."
+      "why": "« C’est que l’on ne sache plus dire non » — The emphatic frame Ce qui… ce n’est pas que… A’est que… denies one worry to pinpoint the real one."
      },
      null,
      null,
@@ -37,7 +37,7 @@
       "why": "The opening: « faut-il le reconstruire à l’identique ou oser un geste contemporain ? ». Neither the cause of the fire nor architects’ training is discussed."
      },
      {
-      "why": "« Ce que les habitants ont perdu, ce n’est pas seulement un bâtiment, c’est un repère ». She also points out the bell tower wasn’t the original, ruling out C."
+      "why": "« Ce que les habitants ont perdu, ce n’est pas seulement un bâtiment, c’est un repère ». She also points out the bell tower wasn’t the original, ruling out B."
      },
      null,
      {
@@ -68,10 +68,11 @@
       "why": "« En cas de pluie, le concert aura lieu dans la salle des fêtes »; the museum is closed all weekend."
      },
      null,
-     null,
-     null,
      {
-      "why": "« n’appartient pas à la paroisse mais à la commune » — The funding: half from the commune, a quarter from the region, seventy thousand euros still missing; the instrument belongs to the commune and will also serve conservatoire pupils."
+      "why": "« Cela coûte bien plus cher que de supprimer une caisse » — inference: free entry feels like action taken, and so replaces the outreach that really works."
+     },
+     {
+      "why": "« Je regarde d’abord si le bâtiment peut resservir » — beauty and age are the criteria used “too often”."
      }
     ]
    }

@@ -24,19 +24,19 @@
    "L44-1": {
     "questions": [
      {
-      "why": "The host opens with « Faut-il faire payer plus cher le stationnement aux voitures les plus lourdes ? ». B isn’t mentioned; C is too broad: the measure only concerns parking charges, and residents aren’t affected."
+      "why": "The host opens with « Faut-il faire payer plus cher le stationnement aux voitures les plus lourdes ? ». C isn’t mentioned; B is too broad: the measure only concerns parking charges, and residents aren’t affected."
      },
      {
-      "why": "« Ces voitures prennent plus de place, abîment davantage la chaussée et… elles sont plus dangereuses pour les piétons et les cyclistes ». A isn’t mentioned; C: although it only targets visitors from outside, she doesn’t give that as a reason."
+      "why": "« Ces voitures prennent plus de place, abîment davantage la chaussée et… elles sont plus dangereuses pour les piétons et les cyclistes ». C isn’t mentioned; B: although it only targets visitors from outside, she doesn’t give that as a reason."
      },
      {
-      "why": "« Pensez aux familles nombreuses, aux artisans, aux personnes handicapées… cette mesure est une punition ». He explicitly denies A; B: he only says “weight doesn’t tell the whole story”, not that heavy cars pollute less."
+      "why": "« Pensez aux familles nombreuses, aux artisans, aux personnes handicapées… cette mesure est une punition ». He explicitly denies C; A: he only says “weight doesn’t tell the whole story”, not that heavy cars pollute less."
      },
      {
       "why": "« Nous avons étudié les véhicules concernés… ceux-là bénéficient d’ailleurs d’une exemption ». B and C are the opposite of her position."
      },
      {
-      "why": "« on n’a pas vraiment consulté les automobilistes… C’est surtout ça que je reproche à la mairie » (a cleft sentence). A: what he doubts is the aim of “raising revenue”, not overspending; C isn’t criticised."
+      "why": "« on n’a pas vraiment consulté les automobilistes… C’est surtout ça que je reproche à la mairie » (a cleft sentence). C: what he doubts is the aim of “raising revenue”, not overspending; A isn’t criticised."
      },
      {
       "why": "« je reconnais que la concertation aurait pu être meilleure ». A and B: she sticks to her views throughout."
@@ -46,16 +46,16 @@
    "L44-2": {
     "questions": [
      {
-      "why": "The host’s question and her answer are both about English loanwords at work (« Faire un call », « envoyer un mail »). B isn’t covered; C: she only mentions in passing that languages borrow from each other."
+      "why": "The host’s question and her answer are both about English loanwords at work (« Faire un call », « envoyer un mail »). A isn’t covered; B: she only mentions in passing that languages borrow from each other."
      },
      {
-      "why": "« c’est une question d’image : on a l’impression que l’anglais fait plus moderne, plus international ». A contradicts « quand un mot français existe »; C isn’t mentioned."
+      "why": "« c’est une question d’image : on a l’impression que l’anglais fait plus moderne, plus international ». B contradicts « quand un mot français existe »; C isn’t mentioned."
      },
      {
-      "why": "« ne comprend pas tout, mais n’ose pas le dire… à la longue, certains finissent par se taire et par se sentir à l’écart ». A and B are exaggerated or not mentioned."
+      "why": "« ne comprend pas tout, mais n’ose pas le dire… à la longue, certains finissent par se taire et par se sentir à l’écart ». C and A are exaggerated or not mentioned."
      },
      {
-      "why": "« apprenez les deux… il faut les comprendre. Mais à l’écrit… préférez le mot français ». A is too absolute; C is exactly the attitude she criticises."
+      "why": "« apprenez les deux… il faut les comprendre. Mais à l’écrit… préférez le mot français ». C is too absolute; B is exactly the attitude she criticises."
      },
      {
       "why": "« ils ont le sentiment que leur langue est menacée » — Force est de constater que… = one has to admit; the conclusion: attachment to a language depends on the feeling that it could be lost."
@@ -65,19 +65,13 @@
    "L44-3": {
     "questions": [
      {
-      "why": "« jusqu’à dimanche au moins ». Neither B nor C is mentioned."
+      "why": "« jusqu’à dimanche au moins ». Neither C nor A is mentioned."
      },
      {
-      "why": "« les écoles sont invitées à limiter les activités sportives en extérieur ». A isn’t mentioned; C is the opposite of the advice to air rooms only early in the morning or in the evening."
+      "why": "« les écoles sont invitées à limiter les activités sportives en extérieur ». B isn’t mentioned; A is the opposite of the advice to air rooms only early in the morning or in the evening."
      },
      {
-      "why": "« peuvent recevoir chaque matin, par SMS, le niveau de risque de leur commune en s’inscrivant »; chaque matin paraphrases chaque jour. Neither A nor B is mentioned."
-     },
-     null,
-     null,
-     null,
-     {
-      "why": "« de diversifier les nouvelles plantations » — il ne s’agit pas de… mais de…: not felling existing trees but diversifying new plantings, so that no species exceeds ten per cent."
+      "why": "« peuvent recevoir chaque matin, par SMS, le niveau de risque de leur commune en s’inscrivant »; chaque matin paraphrases chaque jour. Neither C nor B is mentioned."
      }
     ]
    }

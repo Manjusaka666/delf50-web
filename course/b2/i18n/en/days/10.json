@@ -13,11 +13,11 @@
      null,
      null,
      {
-      "why": "« Rien n’indique à ce stade qu’il en ait connu l’origine » — The conditional (aurait acheté) marks unconfirmed information."
+      "why": "« aurait acheté le panneau en 1985 sur un marché aux puces de Bruxelles » … « Rien n’indique à ce stade qu’il en ait connu l’origine » — the conditional marks unconfirmed information."
      },
      null,
      {
-      "why": "« celui qui acquiert un objet de bonne foi peut, sous certaines conditions, en devenir le propriétaire légitime » — aller de soi = to be a matter of course; de bonne foi = in good faith."
+      "why": "« celui qui acquiert un objet de bonne foi peut, sous certaines conditions, en devenir le propriétaire légitime » — a good-faith buyer may become the lawful owner."
      }
     ]
    },
@@ -25,13 +25,13 @@
     "questions": [
      null,
      {
-      "why": "« J’ai longtemps éprouvé une certaine honte à lire les faits divers » — malsain = unhealthy, morbid."
+      "why": "« J’ai longtemps éprouvé une certaine honte à lire les faits divers » — he felt ashamed."
      },
      {
-      "why": "« livrés à l’opinion avant tout jugement » — auraient dû / auraient pu: the past conditional expresses reproach — what should have been done."
+      "why": "« livrés à l’opinion avant tout jugement » (French in the passage: dû)"
      },
      {
-      "why": "« une majorité de la population est persuadée que la violence augmente » — insidieux = insidious, harmful in a hidden, gradual way."
+      "why": "« une majorité de la population est persuadée que la violence augmente »"
      }
     ]
    },
@@ -43,72 +43,48 @@
      null,
      null,
      {
-      "why": "« l’habitude que l’on prend d’être observé » — anodin = harmless, insignificant."
+      "why": "« l’habitude que l’on prend d’être observé »"
      }
     ]
    }
   },
   "listening": {
-   "L10-1": {
-    "questions": [
-     {
-      "why": "The programme looks back at two climbers stranded overnight, with those involved and the rescuers drawing lessons. B: no new rules are mentioned; C: there is no mention of a shortage of rescuers."
-     },
-     {
-      "why": "« Oui, mais un peu vite… On a pris l’avertissement à la légère ». A contradicts « Oui »; B: the forecast « annonçait des orages en fin de journée »."
-     },
-     {
-      "why": "« On a continué un moment en pensant le retrouver… on aurait dû rebrousser chemin tout de suite ». A: the rescuers praise them for the right reflex of calling for help; C isn’t mentioned."
-     },
-     {
-      "why": "« Ces deux jeunes ont eu le bon réflexe d’appeler et de rester sur place ». B and C are exactly what he points out, with si + plus-que-parfait, as things they should have done but didn’t."
-     },
-     {
-      "why": "« s’ils avaient emporté une lampe frontale et une couverture de survie, la nuit aurait été beaucoup moins pénible ». Neither A nor C is what he says."
-     },
-     {
-      "why": "« Notre rôle n’est pas de juger. Mais j’aimerais que ce genre d’histoire serve d’exemple ». A contradicts « Non, pas du tout »; B: he does point out « des erreurs simples »."
-     },
-     {
-      "why": "« on partira à l’aube, avec du matériel, et on fera demi-tour au premier doute » — ça ne s’improvise pas = it cannot be improvised; he states three concrete resolutions in the future tense."
-     }
-    ]
-   },
    "L10-2": {
     "questions": [
      {
-      "why": "« une vidéo qui montrerait un loup se promenant en pleine nuit dans le centre de Valrive ». B is a rumour from the comments; C is the conclusion after checking, not what users claimed."
-     },
-     {
-      "why": "« la vidéo a été tournée il y a trois ans… dans une autre ville, à l’étranger ». A is the opposite; C contradicts « aucune plainte n’a été déposée »."
-     },
-     {
-      "why": "« il coche toutes les cases : une image spectaculaire, un lieu qu’on connaît, et une petite peur ». A and B don’t match the recording."
-     },
-     {
-      "why": "« c’est justement le conditionnel qui donne l’impression qu’on reste prudent… alors qu’on diffuse une rumeur infondée ». A and C are the opposite of this criticism."
+      "why": "« une vidéo qui montrerait un loup se promenant en pleine nuit dans le centre de Valrive » — the cats are a rumour in comments; the dog is the fact-check result."
      },
      null,
      null,
+     null,
+     null,
      {
-      "why": "« en l’absence de preuve, affirmer l’une ou l’autre hypothèse reviendrait à faire exactement ce que je dénonce » — se garder de + infinitive = to refrain from; trancher = to settle the matter. The conditionals (aurait pu, se pourrait) mark what is unconfirmed."
+      "why": "« en l’absence de preuve, affirmer l’une ou l’autre hypothèse reviendrait à faire exactement ce que je dénonce » — asserting without proof would mean doing what he criticises."
      }
     ]
    },
    "L10-3": {
     "questions": [
      {
-      "why": "« il aurait été provoqué par un court-circuit, mais les causes exactes restent inconnues » — the conditional marks it as unconfirmed. Neither A nor C is mentioned."
+      "why": "« il aurait été provoqué par un court-circuit, mais les causes exactes restent inconnues » — the conditional marks it as unconfirmed. Neither B nor C is mentioned."
      },
      {
-      "why": "« D’après des témoins, il aurait voulu éviter un chevreuil ». B mixes up two news items; C isn’t mentioned."
+      "why": "« D’après des témoins, il aurait voulu éviter un chevreuil ». A mixes up two news items; B isn’t mentioned."
      },
      {
-      "why": "sous toute réserve = “subject to confirmation, without guarantee”, matching the many conditionals in the bulletin (aurait été provoqué, aurait voulu, seraient entrés). A and B are misunderstandings."
+      "why": "sous toute réserve = “subject to confirmation, without guarantee”, matching the many conditionals in the bulletin (aurait été provoqué, aurait voulu, seraient entrés). A and C are misunderstandings."
      },
-     null,
      {
-      "why": "« Le niveau rouge n’est pas exclu en cours de soirée » — n’est pas exclu = is not ruled out; red is the level above orange."
+      "why": "« nous recevons désormais tant d’alertes météo que nous ne les lisons plus » — the so-called « fatigue de l’alerte »; he does not question forecast accuracy or timing."
+     },
+     {
+      "why": "« Entre deux reproches, ils choisissent le moins grave, et on les comprend » — he blames the dilemma, not the forecasters."
+     },
+     {
+      "why": "« Il nous permet de parler de la peur, de la justice, de la famille, sans passer par des idées abstraites » — “because they sell” is the usual answer; he finds it true but insufficient."
+     },
+     {
+      "why": "« donnent le sentiment que la violence augmente, alors même que les statistiques baissent depuis vingt ans » — each report is true, yet the overall picture they add up to is false."
      }
     ]
    }

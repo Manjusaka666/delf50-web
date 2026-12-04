@@ -10,10 +10,10 @@
    "L45-1": {
     "questions": [
      {
-      "why": "The opening, « Comment réduire ce gaspillage ? », and the whole discussion covers the causes of waste, the measures taken and their effects. B and C are peripheral."
+      "why": "The opening, « Comment réduire ce gaspillage ? », and the whole discussion covers the causes of waste, the measures taken and their effects. A and C are peripheral."
      },
      {
-      "why": "« environ un tiers de ce qui était servi était jeté ». A: a lot of bread and vegetables were thrown away too; C: the host says « c’est énorme »."
+      "why": "« environ un tiers de ce qui était servi était jeté ». C: a lot of bread and vegetables were thrown away too; B: the host says « c’est énorme »."
      },
      {
       "why": "« le temps de repas était trop court : quand on a vingt minutes pour manger… ». A is about portion size and B about taste; neither is about time."
@@ -22,21 +22,21 @@
       "why": "« l’argent économisé nous a permis d’acheter davantage de produits locaux, ce qui… n’était pas prévu au départ ». Neither B nor C is mentioned."
      },
      {
-      "why": "« Certains cuisiniers ont eu l’impression qu’on critiquait leur travail ». A contradicts « résistances »; C: they later took charge of presenting the menus."
+      "why": "« Certains cuisiniers ont eu l’impression qu’on critiquait leur travail ». B contradicts « résistances »; A: they later took charge of presenting the menus."
      },
      null,
      {
-      "why": "« Commencer par mesurer. Tant qu’on ne pèse pas ce qu’on jette… ». Neither A nor B is mentioned; the menu committee involves students, not parents."
+      "why": "« Commencer par mesurer. Tant qu’on ne pèse pas ce qu’on jette… ». Neither C nor A is mentioned; the menu committee involves students, not parents."
      }
     ]
    },
    "L45-2": {
     "questions": [
      {
-      "why": "« un objet que l’on croyait disparu… le disque vinyle ! », followed by an analysis of why it’s back. B: streaming is still there; C isn’t covered."
+      "why": "« un objet que l’on croyait disparu… le disque vinyle ! », followed by an analysis of why it’s back. C: streaming is still there; A isn’t covered."
      },
      {
-      "why": "« c’est peut-être une réaction à cette abondance. Avec le streaming, la musique est partout ». Neither A nor C is mentioned."
+      "why": "« c’est peut-être une réaction à cette abondance. Avec le streaming, la musique est partout ». Neither B nor A is mentioned."
      },
      {
       "why": "« les petits labels attendent parfois dix mois pour obtenir leurs disques » — le revers de la médaille = the other side of the coin; big stars book up the few pressing plants."
@@ -44,20 +44,23 @@
      null,
      null,
      {
-      "why": "« une partie d’entre eux n’ont même pas de platine ! ». A and B have no basis."
+      "why": "« une partie d’entre eux n’ont même pas de platine ! ». C and B have no basis."
      },
      {
-      "why": "« Là, je serai plus prudent… la différence est loin d’être évidente ». B and C are both too absolute."
+      "why": "« Là, je serai plus prudent… la différence est loin d’être évidente ». A and C are both too absolute."
      }
     ]
    },
    "L45-3": {
     "questions": [
      {
-      "why": "« recherche cent cinquante bénévoles ». Neither A nor C is mentioned."
+      "why": "« recherche cent cinquante bénévoles ». Neither C nor A is mentioned."
      },
      {
-      "why": "« être disponible au minimum deux soirées » (and be at least 18). B is ruled out by « aucune expérience particulière »; C isn’t mentioned."
+      "why": "« être disponible au minimum deux soirées » (and be at least 18). B is ruled out by « aucune expérience particulière »; A isn’t mentioned."
+     },
+     {
+      "why": "« La scène est devenue le revenu principal » — streaming brings in very little."
      }
     ]
    }

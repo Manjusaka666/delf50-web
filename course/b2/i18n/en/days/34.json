@@ -25,22 +25,22 @@
    "L34-1": {
     "questions": [
      {
-      "why": "« la mairie veut rendre piétonne la rue principale du centre-ville ». A: the shopping centre is where Gérard Pons fears customers will go; C: there is no such plan."
+      "why": "« la mairie veut rendre piétonne la rue principale du centre-ville ». B: the shopping centre is where Gérard Pons fears customers will go; A: there is no such plan."
      },
      {
-      "why": "« Si on leur ferme la rue, ils iront au centre commercial… où le parking est gratuit ». B and C aren’t mentioned."
+      "why": "« Si on leur ferme la rue, ils iront au centre commercial… où le parking est gratuit ». B and A aren’t mentioned."
      },
      {
-      "why": "« elle repose sur une idée assez répandue et souvent fausse : celle selon laquelle les clients en voiture dépensent davantage ». Neither A nor B is what she says."
+      "why": "« elle repose sur une idée assez répandue et souvent fausse : celle selon laquelle les clients en voiture dépensent davantage ». Neither B nor C is what she says."
      },
      {
-      "why": "« ce n’est pas qu’on abandonne le projet, c’est qu’on prévoie un parking… et une navette gratuite, dans le but de ne perdre aucun client ». He explicitly rules out A."
+      "why": "« ce n’est pas qu’on abandonne le projet, c’est qu’on prévoie un parking… et une navette gratuite, dans le but de ne perdre aucun client ». He explicitly rules out B."
      },
      {
-      "why": "« la mairie a présenté le projet comme une décision déjà prise. Il faut une vraie concertation ». B and C aren’t mentioned."
+      "why": "« la mairie a présenté le projet comme une décision déjà prise. Il faut une vraie concertation ». C and A aren’t mentioned."
      },
      {
-      "why": "Camille Roy: « Sur la méthode, oui »; Gérard Pons: « si on nous écoute vraiment, je suis prêt à jouer le jeu »: a conditional rapprochement. Neither A nor B fits."
+      "why": "Camille Roy: « Sur la méthode, oui »; Gérard Pons: « si on nous écoute vraiment, je suis prêt à jouer le jeu »: a conditional rapprochement. Neither C nor A fits."
      },
      {
       "why": "« si on nous écoute vraiment, je suis prêt à jouer le jeu » — jouer le jeu = to play along; the condition is introduced by si."
@@ -50,16 +50,16 @@
    "L34-2": {
     "questions": [
      {
-      "why": "The host’s question, « Qu’est-ce qui fait qu’une lettre est efficace ? », leads into all the advice that follows. Neither B nor C is covered."
+      "why": "The host’s question, « Qu’est-ce qui fait qu’une lettre est efficace ? », leads into all the advice that follows. Neither A nor B is covered."
      },
      {
-      "why": "« tenir un petit carnet… de manière à pouvoir citer des exemples concrets » (de manière à + infinitive expresses purpose). A and C have no basis."
+      "why": "« tenir un petit carnet… de manière à pouvoir citer des exemples concrets » (de manière à + infinitive expresses purpose). A and B have no basis."
      },
      {
-      "why": "« une lettre agressive met le destinataire sur la défensive », while polite wording is « bien plus efficace qu’une menace ». A and B are the opposite."
+      "why": "« une lettre agressive met le destinataire sur la défensive », while polite wording is « bien plus efficace qu’une menace ». C and B are the opposite."
      },
      {
-      "why": "« ce document prouvera que vous avez tenté de régler le problème à l’amiable ». B: she says the first letter “needn’t be registered”, not that it’s required; C isn’t mentioned."
+      "why": "« ce document prouvera que vous avez tenté de régler le problème à l’amiable ». A: she says the first letter “needn’t be registered”, not that it’s required; C isn’t mentioned."
      },
      {
       "why": "« on ne laisse à l’autre aucune possibilité de céder sans perdre la face » — perdre la face = to lose face; Je ne dis pas qu’il ne faille jamais…: a subjunctive marking a qualified denial."
@@ -72,11 +72,14 @@
    },
    "L34-3": {
     "questions": [
+     null,
+     null,
      {
-      "why": "« afin de préserver la tranquillité publique pendant la saison estivale ». A and C contradict a measure that restricts opening hours."
+      "why": "« on a appris à regarder la rue comme une menace » — a delivery man and a teenager waiting for a friend were reported."
      },
+     null,
      {
-      "why": "« en cas de récidive, à une fermeture administrative temporaire ». B: a first offence already means a fine; C: “permanent” is an exaggeration."
+      "why": "« le magasin fixe son prix, et que je n’ai rien à dire. Au marché, je décide » — per hour she actually earns less at the market."
      }
     ]
    }

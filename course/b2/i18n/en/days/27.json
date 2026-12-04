@@ -42,36 +42,36 @@
    "L27-1": {
     "questions": [
      {
-      "why": "The mediator’s role is to « aider deux personnes en désaccord à trouver une solution à l’amiable ». B: no new rule is mentioned; C is wrong: « Je ne suis pas juge »."
+      "why": "The mediator’s role is to « aider deux personnes en désaccord à trouver une solution à l’amiable ». C: no new rule is mentioned; A is wrong: « Je ne suis pas juge »."
      },
      {
-      "why": "« Et c’est gratuit, ce que beaucoup de gens ignorent ». A isn’t mentioned; C doesn’t fit « je n’impose rien »."
+      "why": "« Et c’est gratuit, ce que beaucoup de gens ignorent ». B isn’t mentioned; A doesn’t fit « je n’impose rien »."
      },
      {
-      "why": "« D’abord, d’aller lui parler, tout simplement ». A and B are later steps."
+      "why": "« D’abord, d’aller lui parler, tout simplement ». C and B are later steps."
      },
      {
-      "why": "« C’est important, parce que ça laisse une trace écrite ». Neither B nor C is mentioned."
+      "why": "« C’est important, parce que ça laisse une trace écrite ». Neither A nor C is mentioned."
      },
      {
-      "why": "« même si vous obtenez satisfaction… Les relations, elles, ne seront guère meilleures ». A is the opposite of « coûte du temps »; C has no basis."
+      "why": "« même si vous obtenez satisfaction… Les relations, elles, ne seront guère meilleures ». B is the opposite of « coûte du temps »; C has no basis."
      },
      null,
      {
-      "why": "« Restez factuel. Indiquez des dates, des heures, et évitez les jugements sur la personne ». A and B go against this."
+      "why": "« Restez factuel. Indiquez des dates, des heures, et évitez les jugements sur la personne ». B and A go against this."
      }
     ]
    },
    "L27-2": {
     "questions": [
      {
-      "why": "It opens with « Sachez que vous pouvez être indemnisé » and goes on to the conditions for compensation. A and C aren’t covered."
+      "why": "It opens with « Sachez que vous pouvez être indemnisé » and goes on to the conditions for compensation. B and C aren’t covered."
      },
      {
       "why": "« Tous les abonnés mensuels ou annuels, dès lors qu’ils ont subi… au moins cinq retards de plus de quinze minutes ». A is wrong: occasional travellers are only compensated for cancellations; C leaves out monthly pass holders."
      },
      {
-      "why": "« dans les deux mois qui suivent les faits, sous peine d’être rejetée ». Neither A nor B is mentioned."
+      "why": "« dans les deux mois qui suivent les faits, sous peine d’être rejetée ». Neither C nor B is mentioned."
      },
      null,
      {
@@ -79,24 +79,19 @@
      },
      null,
      {
-      "why": "« ils ne traitent pas moins vite les messages agressifs, mais un message clair et poli leur fait gagner un temps précieux ». A is directly contradicted; C has no basis."
+      "why": "« ils ne traitent pas moins vite les messages agressifs, mais un message clair et poli leur fait gagner un temps précieux ». A is directly contradicted; B has no basis."
      }
     ]
    },
    "L27-3": {
     "questions": [
      {
-      "why": "« le service de signalement de la ville », for reporting road problems or asking about rubbish collection. B and C aren’t mentioned."
-     },
-     {
-      "why": "« nous vous invitons à remplir le formulaire disponible sur le site de la ville ». Pressing 1 is for reporting road problems."
-     },
-     {
-      "why": "« veuillez composer le numéro d’astreinte indiqué sur le site ». Neither A nor C is mentioned."
+      "why": "« C’est le langage administratif qui bloque, et la peur de l’erreur » — technique is “rarely” the issue; even young people at ease on social media get stuck."
      },
      null,
+     null,
      {
-      "why": "« votre consommation sera estimée d’après celle de l’année précédente » — Seriez-vous absent = Si vous étiez absent (a formal inverted conditional); À défaut = failing that."
+      "why": "« il détecte les fuites […] l’on est prévenu en deux jours » — “an excellent fault detector and a mediocre teacher of virtue”."
      }
     ]
    }

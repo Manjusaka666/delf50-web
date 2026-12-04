@@ -22,10 +22,10 @@
    "L43-1": {
     "questions": [
      {
-      "why": "The opening, « les trains de nuit font leur retour dans plusieurs pays européens », and the whole discussion covers the reasons for their return, their limits and their prospects. B and C are only background."
+      "why": "The opening, « les trains de nuit font leur retour dans plusieurs pays européens », and the whole discussion covers the reasons for their return, their limits and their prospects. A and B are only background."
      },
      {
-      "why": "« ils coûtaient cher et rapportaient peu… les compagnies aériennes à bas prix proposaient des billets imbattables ». A and C have no basis."
+      "why": "« ils coûtaient cher et rapportaient peu… les compagnies aériennes à bas prix proposaient des billets imbattables ». B and C have no basis."
      },
      {
       "why": "« La volonté politique, essentiellement. Plusieurs États ont décidé de subventionner ces liaisons ». A: he says prices « restent souvent élevés »; B: it’s state subsidies, not private investment."
@@ -38,17 +38,17 @@
      },
      null,
      {
-      "why": "« à condition qu’on le considère comme un vrai service public européen… Tant que chaque pays gérera ses lignes dans son coin, on n’ira pas très loin ». A is exactly the positioning he rejects; C isn’t mentioned."
+      "why": "« à condition qu’on le considère comme un vrai service public européen… Tant que chaque pays gérera ses lignes dans son coin, on n’ira pas très loin ». C is exactly the positioning he rejects; B isn’t mentioned."
      }
     ]
    },
    "L43-2": {
     "questions": [
      {
-      "why": "« Un peu des deux… si on élargit la définition de la lecture, le tableau change complètement ». A is too absolute; C: she only says the two shouldn’t be set against each other, not that one replaces the other."
+      "why": "« Un peu des deux… si on élargit la définition de la lecture, le tableau change complètement ». A is too absolute; B: she only says the two shouldn’t be set against each other, not that one replaces the other."
      },
      {
-      "why": "« le nombre de romans lus par plaisir, il baisse… surtout à partir du lycée ». B: she says teenagers « lisent énormément de bandes dessinées »; C isn’t mentioned."
+      "why": "« le nombre de romans lus par plaisir, il baisse… surtout à partir du lycée ». A: she says teenagers « lisent énormément de bandes dessinées »; C isn’t mentioned."
      },
      null,
      {
@@ -56,23 +56,28 @@
      },
      null,
      {
-      "why": "« la lecture d’un roman long exige une concentration particulière, et c’est cette capacité-là qui inquiète les enseignants ». Neither A nor B is mentioned."
+      "why": "« la lecture d’un roman long exige une concentration particulière, et c’est cette capacité-là qui inquiète les enseignants ». Neither A nor C is mentioned."
      },
      {
-      "why": "« c’est en partant de ses goûts qu’on amène un lecteur vers d’autres livres », and one must « ne pas mépriser ce qu’ils lisent déjà ». A and C go against this."
+      "why": "« c’est en partant de ses goûts qu’on amène un lecteur vers d’autres livres », and one must « ne pas mépriser ce qu’ils lisent déjà ». A and B go against this."
      }
     ]
    },
    "L43-3": {
     "questions": [
      {
-      "why": "« les tickets de bus en papier disparaîtront… remplacés par une application et des cartes rechargeables ». Neither A nor C is mentioned."
+      "why": "« les tickets de bus en papier disparaîtront… remplacés par une application et des cartes rechargeables ». Neither C nor B is mentioned."
      },
      {
-      "why": "« ma mère… elle n’a pas de smartphone… où les recharger ? ». B and C have no basis."
+      "why": "« ma mère… elle n’a pas de smartphone… où les recharger ? ». B and A have no basis."
      },
      {
       "why": "« à condition qu’on garde au moins un point de vente physique par quartier ». B: the fines issue comes from the third person interviewed, and it isn’t a condition."
+     },
+     null,
+     null,
+     {
+      "why": "« Ils imaginent que ce qu’on perd en ville est volé » — “too many possessions” was the columnist’s own first guess."
      }
     ]
    }

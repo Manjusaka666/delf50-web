@@ -43,7 +43,7 @@
       "why": "« je conteste l’argument… selon lequel il faudrait coder tôt pour trouver un emploi plus tard »; B is something she actually « reconnais volontiers »."
      },
      {
-      "why": "« décomposer le problème en étapes, anticiper, corriger ses erreurs… il fait des mathématiques et de la logique ». B is exactly the argument Nadia rebuts."
+      "why": "« décomposer le problème en étapes, anticiper, corriger ses erreurs… il fait des mathématiques et de la logique ». A is exactly the argument Nadia rebuts."
      },
      null,
      null,
@@ -59,7 +59,7 @@
       "why": "« renoncer à l’écriture manuscrite serait une erreur ». B is the opposite; C isn’t mentioned."
      },
      {
-      "why": "« on ne peut pas tout recopier : on est obligé de reformuler, de choisir l’essentiel »; B is the opposite."
+      "why": "« on ne peut pas tout recopier : on est obligé de reformuler, de choisir l’essentiel »; C is the opposite."
      },
      null,
      {
@@ -68,7 +68,23 @@
      null,
      null,
      {
-      "why": "« apprenons les deux, mais dans le bon ordre : le stylo d’abord, le clavier ensuite »; A is rejected with « Pas du tout ! »."
+      "why": "« apprenons les deux, mais dans le bon ordre : le stylo d’abord, le clavier ensuite »; B is rejected with « Pas du tout ! »."
+     }
+    ]
+   },
+   "L23-3": {
+    "questions": [
+     null,
+     null,
+     null,
+     {
+      "why": "« ils parlent de l’outil, jamais de ce qu’on en fait » — both discourses “share the same flaw”."
+     },
+     {
+      "why": "« on a acheté le matériel d’abord, et réfléchi ensuite. Je crains qu’on ne le range aujourd’hui de la même façon » — i.e. putting it away just as hastily."
+     },
+     {
+      "why": "« l’erreur est une faute qu’on sanctionne. Ici, elle était une étape normale, et même intéressante » — she does not believe the “jobs of tomorrow” argument."
      }
     ]
    }

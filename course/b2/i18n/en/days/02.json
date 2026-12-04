@@ -10,49 +10,62 @@
    "R02-1": {
     "questions": [
      {
-      "why": "« à négocier chaque année sur l’usage des outils numériques » — The six o’clock ban is precisely the foreign press’s misreading; the law sets no precise rule and no penalty."
-     },
-     null,
-     {
-      "why": "« La généralisation du télétravail a encore brouillé les repères » — brouiller les repères = to blur the boundaries."
-     },
-     null,
-     null,
-     {
-      "why": "« le volume des messages nocturnes y a chuté de 70 % » — probant = convincing, conclusive."
+      "why": "« Le texte oblige seulement les entreprises de plus de cinquante salariés à négocier chaque année » … « ne prévoit aucune sanction » — only a duty to negotiate; the e-mail ban was a foreign misreading, and there is no fine."
      },
      {
-      "why": "« on me retire la souplesse qui me permet de concilier les deux » — quitte à + infinitive = even if it means."
+      "why": "« Les chiffres ne sont guère encourageants. » … « les deux tiers déclarent consulter leur messagerie professionnelle le soir, et près de la moitié pendant leurs congés » — little has changed. Two thirds (not half) check mail in the evening, and almost half do so on holiday."
+     },
+     {
+      "why": "« La généralisation du télétravail a encore brouillé les repères : quand le bureau se trouve dans le salon, il devient difficile de dire où s’arrête la journée. » — the boundary has become blurred. (French in the passage: repères)"
+     },
+     {
+      "why": "« Il recommande de ne pas envoyer de messages après vingt heures. Notre directeur en envoie à vingt-trois. » — the boss breaks his own rule. The length is only a set-up for the joke; consultation is not mentioned."
+     },
+     {
+      "why": "« Tant que la disponibilité permanente est perçue comme une preuve d’engagement, et qu’elle pèse sur les promotions » — it is about expectations. The charter advises the opposite, and urgent information is not mentioned."
+     },
+     {
+      "why": "« Les résultats sont probants : le volume des messages nocturnes y a chuté de 70 %. » — convincing results; nothing about workarounds or overloaded mornings."
+     },
+     {
+      "why": "« la même technologie qui envahit la vie privée est aussi celle qui autorise à l’organiser librement » — he needs evening flexibility, so he opposes blocking; efficiency is not discussed."
+     },
+     {
+      "why": "« n’est pas forcément dépendant de son téléphone. Le plus souvent, il n’a simplement pas eu le temps de le faire dans la journée » — she rejects the addiction idea and blames workload, not poor personal organisation."
      }
     ]
    },
    "R02-2": {
     "questions": [
      {
-      "why": "« Que l’employeur garantisse des conditions décentes, un salaire juste et des relations correctes » — The author explicitly calls attention to seats, air and hours \"common sense\", so he does not reject well-being; what he rejects is turning happiness into a demand on employees. Autonomy appears in the text only as one of employees' requests, not as the thesis."
-     },
-     null,
-     null,
-     null,
-     null,
-     {
-      "why": "« il permet de ne rien changer tout en donnant l’impression d’agir » — servir d’écran = to act as a screen, a smokescreen."
+      "why": "« Que l’employeur garantisse des conditions décentes, un salaire juste et des relations correctes : c’est beaucoup, et c’est son affaire. Le bonheur, lui, est la mienne. » — caring for conditions is common sense; he objects to happiness as a demand. Autonomy is just one employee wish."
      },
      {
-      "why": "« C’est méconnaître la pression qu’exerce un collectif enthousiaste » — se signaler = to draw attention to oneself (here: to stand out as unsociable)."
+      "why": "« J’avoue avoir d’abord trouvé l’ensemble sympathique. Je voudrais expliquer pourquoi j’ai changé d’avis. » — he liked it at first and changed his mind later."
+     },
+     {
+      "why": "« je ne regrette nullement l’époque où l’on tenait pour normal de souffrir à son poste » — a pre-emptive clarification; he does not miss the past."
+     },
+     null,
+     {
+      "why": "« Qu’elle fît parfaitement son métier semblait secondaire » — she worked perfectly yet was blamed for not smiling."
+     },
+     {
+      "why": "« il permet de ne rien changer tout en donnant l’impression d’agir » — a smokescreen. B table football costs far less than reorganising, not more. (French in the passage: d’écran)"
+     },
+     {
+      "why": "« C’est méconnaître la pression qu’exerce un collectif enthousiaste, surtout sur les plus jeunes et les plus précaires. » — refusing makes you stand out; dismissal for refusing is not claimed."
+     },
+     {
+      "why": "« une famille dont on peut être licencié n’en est pas une » — the point is dismissal. Taking over one’s life is a separate criticism, not the reason given."
      }
     ]
    },
    "R02-3": {
     "questions": [
      null,
-     null,
-     null,
-     null,
-     null,
-     null,
      {
-      "why": "« il y a sept postes pour dix personnes » — ne pas être dupe = not to be taken in."
+      "why": "« présenté comme une modernisation. Personne n’a été dupe : il s’agissait de louer un étage de moins » — nobody was fooled: it was a cost cut. (French in the passage: être)"
      }
     ]
    }
@@ -61,53 +74,63 @@
    "L02-1": {
     "questions": [
      {
-      "why": "The presenter opens: « nous parlons de fatigue au travail », and the interview covers the signs of burnout and how to prevent it. Neither A nor C is discussed."
+      "why": "« nous parlons de fatigue au travail » … « On entend beaucoup parler d’épuisement professionnel. » — burnout and prevention; the law is only mentioned in passing."
      },
      {
-      "why": "The recording says: « ce qui me frappe surtout, c’est que les gens viennent de plus en plus tard ». B: back pain is just one example; C isn’t said in the recording."
+      "why": "« les gens viennent de plus en plus tard. Souvent, ils attendent que leur corps les oblige à s’arrêter » — back pain is one example; ignoring advice is not mentioned."
      },
      {
-      "why": "The recording says: « Il y a beaucoup de culpabilité. Les salariés ont peur qu’on les juge moins compétents ». Neither A nor B is mentioned."
+      "why": "« Il y a beaucoup de culpabilité. Les salariés ont peur qu’on les juge moins compétents. » — guilt and fear of judgement; not ignorance or fear of sanctions."
      },
      {
-      "why": "The recording says: « ce sentiment de ne plus arriver à décrocher, même le week-end… il vérifie ses mails en pleine nuit ». B and C aren’t mentioned."
+      "why": "« ce sentiment de ne plus arriver à décrocher, même le week-end. Quand quelqu’un me dit qu’il vérifie ses mails en pleine nuit, ça m’inquiète. » — a sign of being unable to switch off; no serious illness or employer demand is mentioned."
      },
      {
-      "why": "The recording says: « je ne veux pas qu’on caricature : beaucoup de managers sont eux-mêmes débordés ». A contradicts this; C contradicts « Évidemment » (employers obviously bear responsibility)."
+      "why": "« La loi exige que l’employeur protège la santé de ses salariés » … « je ne veux pas qu’on caricature : beaucoup de managers sont eux-mêmes débordés » — employers have legal duties, but she refuses to caricature managers."
      },
      {
-      "why": "The recording says: « Il a fallu que la directrice reconnaisse elle-même qu’elle était parfois dépassée pour que la parole se libère ». A and B aren’t in the recording."
+      "why": "« Il a fallu que la directrice reconnaisse elle-même qu’elle était parfois dépassée pour que la parole se libère. » — anonymous meetings and outside facilitators are not mentioned."
      },
      {
-      "why": "« ce n’est pas un aveu de faiblesse : c’est une manière de durer » — aveu de faiblesse = an admission of weakness; she recasts asking for help as a way of lasting."
+      "why": "« qui faisait pourtant les mêmes horaires qu’il y a dix ans » … « Je ne suis pas fatiguée de travailler, je suis fatiguée de mal travailler. » — same hours; what changed is paperwork instead of care."
+     },
+     {
+      "why": "« ce n’est pas un aveu de faiblesse : c’est une manière de durer » — asking for help is a way to last, not weakness."
      }
     ]
    },
    "L02-2": {
     "questions": [
      {
-      "why": "The recording says: « ces grands espaces ouverts où personne n’a plus de place attitrée ». A and B aren’t covered."
+      "why": "« ces grands espaces ouverts où personne n’a plus de place attitrée » — remote work and staggered hours are not discussed."
      },
      {
-      "why": "The recording says: « Les entreprises veulent que les équipes se croisent davantage… cela permet aussi d’économiser des mètres carrés ». B is the opposite — employees weren’t consulted; C isn’t mentioned."
+      "why": "« Les entreprises veulent que les équipes se croisent davantage » … « cela permet aussi d’économiser des mètres carrés » — staff were not asked, and no regulation is mentioned."
      },
      {
-      "why": "Karim regrets having nowhere to put his children’s photos, and the presenter sums up: « ces petits repères comptent énormément dans le sentiment d’appartenance ». C is what Martine says; A isn’t mentioned."
+      "why": "« ces petits repères comptent énormément dans le sentiment d’appartenance » — arriving early is Martine’s case; home working is not mentioned."
      },
-     null,
      {
-      "why": "« les conversations de vive voix y ont diminué » — alors que… étaient censés: meant to increase exchanges, they did the opposite — people message each other and put on headphones."
+      "why": "« six sur dix déclarent qu’ils se concentrent moins bien » — conversations actually decreased, and later arrival is not reported."
      },
-     null,
      {
-      "why": "The recording says: « Je ne pense pas que ce soit la solution. En revanche, il est essentiel que les salariés soient consultés… et qu’on leur laisse des espaces calmes ». A doesn’t fit her rejection of going back to individual offices; B isn’t mentioned."
+      "why": "« alors que ces espaces étaient censés multiplier les échanges, les conversations de vive voix y ont diminué » — people message and wear headphones instead of talking."
+     },
+     {
+      "why": "« la direction a demandé aux équipes de redessiner elles-mêmes les plateaux » — no return to individual offices, no remote work."
+     },
+     {
+      "why": "« sur une année, cela représente près d’une semaine de travail perdue à s’installer. On est loin des économies promises. » — the sum shows the promised savings are largely illusory."
+     },
+     {
+      "why": "« je ne pense pas que ce soit la solution. En revanche, il est essentiel que les salariés soient consultés … et qu’on leur laisse des espaces calmes » — no return to individual offices; seniority is not mentioned."
      }
     ]
    },
    "L02-3": {
     "questions": [
      {
-      "why": "The recording says: « va tester la semaine de quatre jours pour ses quatre-vingts agents ». A contradicts « les horaires d’ouverture au public ne changeront pas »; C mixes up the numbers."
+      "why": "The recording says: « va tester la semaine de quatre jours pour ses quatre-vingts agents ». B contradicts « les horaires d’ouverture au public ne changeront pas »; C mixes up the numbers."
      },
      {
       "why": "The recording says: « Le maire souhaite que l’expérience dure au moins un an ». B is wrong: « le temps de travail total restera le même »; C isn’t mentioned."
@@ -115,11 +138,17 @@
      {
       "why": "The recording says: « doutent qu’elle soit réalisable sans embauches supplémentaires ». A contradicts « saluent l’initiative »; B is something the town hall denied, not the union’s reservation."
      },
-     null,
-     null,
-     null,
      {
-      "why": "« aucune offre d’emploi ne sera proposée ce soir-là » — Il ne s’agit pas d’un salon de recrutement: the aim is to take stock of one’s skills and learn about funded training."
+      "why": "« on concentre trente-cinq heures sur quatre jours » — hours are unchanged, only compressed; pay cuts and dropping tasks are not mentioned."
+     },
+     {
+      "why": "« ces bilans sont rédigés par des entreprises volontaires, qui avaient tout intérêt à réussir » — his point: success among volunteers does not prove the measure would work if imposed on everyone."
+     },
+     {
+      "why": "« elles fuient un travail qui a perdu son sens » — he says explicitly that they are not fleeing work itself; fear of redundancy is not mentioned."
+     },
+     {
+      "why": "« elles transportent dans leur nouveau métier ce qu’elles savaient faire dans l’ancien » — he calls wiping everything out a mistake, and says one must accept earning less for two or three years."
      }
     ]
    }

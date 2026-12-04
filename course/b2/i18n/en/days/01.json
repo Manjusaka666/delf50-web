@@ -10,56 +10,72 @@
    "R01-1": {
     "questions": [
      {
-      "why": "« le retour est plus éprouvant que le départ » — The article is about returning being harder than leaving, not about reasons or benefits of going abroad."
+      "why": "« le retour est plus éprouvant que le départ » … « un constat qui surprend toujours les intéressés » — the whole article is about a return that people underestimate. The children are a detail; companies fail at the return, not the departure."
      },
      {
-      "why": "« lui semblait une formalité » — une formalité = a mere formality, something effortless."
+      "why": "« Revenir à Lyon, sa ville natale, lui semblait une formalité. » — a formality means something easy. She neither dreaded it nor expected a better job. (French in the passage: formalité)"
      },
      {
-      "why": "« Celui qui revient croit retrouver un monde familier » — Those who leave are prepared; those who return expect everything to be as before and are caught off guard."
+      "why": "« Celui qui revient croit retrouver un monde familier. Or ce monde a changé sans lui » — the returnee expects nothing to have changed. Employer preparation is not compared, and the indulgence concerns the one who leaves."
      },
      {
-      "why": "« a dû demander à son père de se porter garant pour son logement » — se porter garant = to stand as guarantor."
+      "why": "« sans fiche de paie française ni avis d’imposition récent » … « qui gagnait pourtant très confortablement sa vie » — the problem is missing French paperwork, not money; her age only explains why she felt humiliated."
      },
-     null,
-     null,
      {
-      "why": "« celui d’une vie plus intense » — un deuil = mourning, the grief of a loss."
+      "why": "« elle ne sait plus quoi faire de vous ici » … « personne ne s’intéresse à ce que vous avez appris » — firms lose interest once employees are back. The post removed is the one promised at home, and responsibilities abroad are not criticised."
+     },
+     {
+      "why": "« Dès que je commençais une phrase par \"À Singapour…\", je voyais les regards se détourner » — her friends were clearly bored. The text speaks of friends, not colleagues, and she misses that period rather than wanting to forget it."
+     },
+     {
+      "why": "« celui d’une vie plus intense, où chaque jour apportait sa part de nouveauté » — what is mourned is a more stimulating life, not people left behind or guilt towards family."
+     },
+     {
+      "why": "« On dépense des fortunes pour envoyer les gens à l’étranger, et presque rien pour les faire revenir. C’est pourtant à ce moment-là qu’on les perd. » — the least is spent on the stage where staff are lost. Missions are not said to fail, and the third option reverses departure and return."
      }
     ]
    },
    "R01-2": {
     "questions": [
      {
-      "why": "« interroger cette évidence » — The author does not deny the value of travel; he questions the consensus that it is a must."
+      "why": "« Je voudrais, sans nier ce que le voyage peut apporter, interroger cette évidence. » … « Je ne plaide pas pour l’immobilité. » — he questions the obligation without rejecting travel; funding is not his main demand."
      },
      {
-      "why": "« écarter d’emblée les candidatures « trop hexagonales » » — l’Hexagone = mainland France; hexagonal means confined to France."
+      "why": "« écarter d’emblée les candidatures « trop hexagonales » » — l’Hexagone means mainland France: the CV shows no experience abroad; it is not about language or small towns."
      },
      {
-      "why": "« ceux qui partent ne ressemblent pas à ceux qui restent » — A classic selection bias: one cannot tell whether success comes from the stay or from background and grades."
+      "why": "« ceux qui partent ne ressemblent pas à ceux qui restent. Ils viennent en moyenne de familles plus aisées » — a selection bias. Sample size is not mentioned, and he admits they find jobs a little faster."
      },
-     null,
      {
-      "why": "« on transforme donc un avantage de naissance en mérite personnel » — habiller en vertu = to dress up as a virtue."
+      "why": "« la mobilité a un coût, que les bourses ne couvrent jamais entièrement » … « ne peut pas se permettre de perdre son emploi » — the example shows mobility requires means. Grants are said to be insufficient, not biased; grades are not discussed."
      },
-     null,
      {
-      "why": "« La distance ne se mesure pas en kilomètres » — l’altérité = otherness, people and worlds unlike one’s own."
+      "why": "« on transforme donc un avantage de naissance en mérite personnel » — an advantage of birth is dressed up as personal merit. The other two options reverse the idea."
+     },
+     {
+      "why": "« Sans doute, quand il est autre chose qu’un déplacement. » … « rentrent sans avoir échangé dix phrases avec un Catalan » — a concession with a condition: only real contact counts. He does not reject it outright, and says many students fail to meet it."
+     },
+     {
+      "why": "« en savaient plus long sur l’altérité que bien des globe-trotteurs. La distance ne se mesure pas en kilomètres. » — understanding others does not require travel. He asks for equal recognition, not replacement, and does not compare success."
+     },
+     {
+      "why": "« la capacité à s’adapter, à douter de ses habitudes, à comprendre quelqu’un qui ne pense pas comme soi » — the question tests the ability to question oneself, not the number of countries visited or firm convictions."
      }
     ]
    },
    "R01-3": {
     "questions": [
      null,
-     null,
-     null,
      {
-      "why": "« j’y aurais perdu de l’argent » — She did the sums: after rent and childcare, a 30% higher salary would have left her worse off."
+      "why": "« un salaire que je n’aurais jamais obtenu chez moi » — inference: staying home would not have given him this career."
      },
      null,
      {
-      "why": "« je n’accepte pas le discours qui présente ceux qui restent comme des gens sans ambition » — Solveig also defends staying, but the refusal to look down on those who stay is voiced by Maxence."
+      "why": "« Une fois déduits le loyer et la garde, j’y aurais perdu de l’argent » — a 30 % higher salary would have left her worse off."
+     },
+     null,
+     {
+      "why": "« Si tous les jeunes diplômés s’en vont, qui fera vivre ces territoires ? Partir a été une chance pour moi et une perte pour ma ville » — only Maxence speaks of the loss for the region."
      }
     ]
    }
@@ -68,61 +84,66 @@
    "L01-1": {
     "questions": [
      {
-      "why": "The presenter opens by introducing him: an engineer in Grenoble seven years ago, now running a solar cooperative in Senegal; the programme title « Trajectoires » also shows it is about life paths. A and C are only details from the interview."
+      "why": "« Il y a six… non, sept ans, il était ingénieur … Aujourd’hui, il dirige une petite coopérative d’énergie solaire près de Thiès » — a life story; solar technology and schools are details."
      },
      {
-      "why": "The recording says: « J’avais travaillé huit ans… et j’étais épuisé. Un ami… m’a proposé de venir l’aider pendant trois mois ». A isn’t mentioned; B: only later did he regret not learning Wolof sooner."
+      "why": "« J’avais travaillé huit ans sans vraiment lever la tête, et j’étais épuisé. Un ami … m’a proposé de venir l’aider pendant trois mois » — no dismissal is mentioned; Wolof is a later regret."
      },
      {
-      "why": "The recording says: « les élèves révisaient à la lampe torche. C’est là que j’ai compris que mon métier pouvait avoir un sens très concret ». Neither B nor C appears in the recording."
+      "why": "« C’est là que j’ai compris que mon métier pouvait avoir un sens très concret. » — he saw his engineering skills could be of real use; nothing about becoming a teacher."
      },
      {
-      "why": "The recording says: « Il a fallu que j’apprenne à écouter, à accepter que les décisions se prennent collectivement ». A is exactly the initial idea he admits was “completely wrong”; C was his former working environment."
+      "why": "« je pensais que j’allais apporter des solutions toutes faites. Je m’étais complètement trompé. » — he was overconfident, not shy or attached to comfort."
      },
      {
-      "why": "The recording says: « elle est venue me voir, elle a rencontré l’équipe, et à partir de là, elle a cessé de poser la question ». Neither B nor C is mentioned."
+      "why": "« elle est venue me voir, elle a rencontré l’équipe, et à partir de là, elle a cessé de poser la question » — the visit reassured her; no report or promise is mentioned."
      },
      {
-      "why": "The recording says: « Je regrette de ne pas avoir appris le wolof plus tôt ». He doesn’t regret A or B; on the contrary, he encourages listeners not to wait until they are 100% sure before acting."
+      "why": "« Je regrette de ne pas avoir appris le wolof plus tôt. » — he encourages people not to wait, so he regrets neither leaving nor accepting quickly."
      },
      {
-      "why": "« ne pas attendre d’être sûr à cent pour cent » — His answer to the last question: do not wait to be a hundred per cent sure; had he waited to be “ready”, he would still be at his screen in Grenoble."
+      "why": "« Le jour où je partirai, et ce jour viendra, il faut que la coopérative continue sans moi. » — sustainability is the reason. His joke about mistakes is self-irony, and villagers never rejected him."
+     },
+     {
+      "why": "« ne pas attendre d’être sûr à cent pour cent » — had he waited to be ready, he would still be in Grenoble. The leave and the language are his experience, not his advice."
      }
     ]
    },
    "L01-2": {
     "questions": [
      {
-      "why": "The introduction says: « a quitté Paris il y a deux ans pour s’installer à Aurillac », and later we learn she is a graphic designer. B and C are details or topics not covered."
+      "why": "« Élodie Garnier, qui a quitté Paris il y a deux ans pour s’installer à Aurillac » … « Je suis graphiste. » — a freelance designer, not a company founder; a personal interview, not a survey."
      },
      {
-      "why": "The recording says: « je me suis rendu compte que je n’étais pas sortie de chez moi depuis quatre jours. Ça m’a fait peur. ». A is wrong: she kept her Paris clients; C: the recording doesn’t mention her grandmother dying."
+      "why": "« je me suis rendu compte que je n’étais pas sortie de chez moi depuis quatre jours. Ça m’a fait peur. » — she kept her Paris clients, and no death is mentioned."
      },
      {
-      "why": "The recording says: « J’y allais tous les étés quand j’étais petite, donc ce n’était pas complètement l’inconnu ». A isn’t mentioned; B: local businesses only contacted her later."
+      "why": "« J’y allais tous les étés quand j’étais petite, donc ce n’était pas complètement l’inconnu. » — cheap rent was a consequence, and local firms contacted her later."
      },
      {
-      "why": "The recording says: « Le premier hiver a été long. Je ne connaissais personne de mon âge, et sans voiture, on est vite isolé ». B contradicts « ce n’était pas idyllique »; C has no basis."
-     },
-     null,
-     {
-      "why": "« j’ai proposé de refaire gratuitement l’affiche de la fête du village » — The lesson she draws: on n’est pas accueilli parce qu’on arrive, mais parce qu’on apporte quelque chose."
+      "why": "« cette lenteur m’agaçait ; je croyais perdre mon temps. J’ai mis des mois à comprendre que c’était moi qui allais trop vite. » — she realised she was the one rushing; it is not resignation, and she no longer sees it as wasted time."
      },
      {
-      "why": "« je vis à peu près aussi bien qu’avant, pas mieux » — Moins qu’on ne l’imagine: rent divided by three, but income down a quarter and a car to pay for."
+      "why": "« avec un sourire qui n’était pas toujours bienveillant » … « on a cessé de me considérer comme une touriste de passage » — the nickname implied distrust of an outsider, not admiration or mere habit."
      },
      {
-      "why": "The recording says: « j’avais un lien avec la région et un métier que je pouvais exercer n’importe où. Sans ça… ». A is the exact opposite of « il ne faut pas partir pour fuir quelque chose »; C: she only took her driving test after arriving."
+      "why": "« on n’est pas accueilli parce qu’on arrive, mais parce qu’on apporte quelque chose » — the free poster changed everything; length of stay or family roots are not her point."
+     },
+     {
+      "why": "« je vis à peu près aussi bien qu’avant, pas mieux » — rent fell by two thirds, but income dropped by a quarter and a car was added: roughly even."
+     },
+     {
+      "why": "« j’avais un lien avec la région et un métier que je pouvais exercer n’importe où. Sans ça, je ne suis pas sûre que j’aurais tenu. » — she warns against leaving to flee, and got her licence only after arriving."
      }
     ]
    },
    "L01-3": {
     "questions": [
      {
-      "why": "The recording says: « de nous raconter un voyage qui les a changés ». Neither A nor C is the journalist’s question."
+      "why": "The recording says: « de nous raconter un voyage qui les a changés ». Neither B nor C is the journalist’s question."
      },
      {
-      "why": "The recording says: « J’ai appris à me débrouiller, et surtout à demander de l’aide ». C contradicts « J’étais partie seule »; B isn’t mentioned."
+      "why": "The recording says: « J’ai appris à me débrouiller, et surtout à demander de l’aide ». C contradicts « J’étais partie seule »; A isn’t mentioned."
      },
      {
       "why": "The recording says: « j’ai déménagé de Genève à Zurich pour mon travail, et j’ai dû apprendre l’allemand ». A contradicts « ce n’est pas un voyage lointain »; B: Geneva is where he started from."
@@ -130,11 +151,17 @@
      {
       "why": "After missing the flight (the mishap), two days of car-sharing turned out to be « c’était le meilleur moment des vacances ». Neither A nor C is mentioned."
      },
-     null,
-     null,
-     null,
      {
-      "why": "« Aucun hébergement n’est prévu à Modane » — Those who continue wait for the regional train at six heures quinze next morning; those who give up get a full refund until midnight."
+      "why": "« c’est donc, pour l’instant, un privilège plus qu’une solution » — the sentence before gives the reason: it takes long holidays or a job done remotely; cost and rail coverage are not discussed."
+     },
+     {
+      "why": "« on cesse de collectionner les destinations pour s’intéresser à un lieu » — he doubts the economic benefit to villages (rien ne prouve…), and air traffic is not mentioned."
+     },
+     {
+      "why": "« Ils voient un pays, mais ils ne le vivent pas » — pupils stay in a group and in touch with friends all day; she says short stays are in fact the only affordable formula for many families."
+     },
+     {
+      "why": "« Un séjour court et exigeant vaut mieux qu’un long séjour passé entre compatriotes » — « Surtout pas ! » shows she does not want to drop them; she proposes host families, a small survey and less phone use."
      }
     ]
    }

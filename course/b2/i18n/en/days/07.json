@@ -12,27 +12,33 @@
      null,
      null,
      {
-      "why": "« les adolescents fragiles sont peut-être simplement ceux qui se réfugient le plus derrière un écran » — Correlation is not causation: perhaps vulnerable teenagers are simply the ones who retreat behind screens."
+      "why": "« les adolescents fragiles sont peut-être simplement ceux qui se réfugient le plus derrière un écran » — correlation is not causation; the internal documents have in fact been revealed."
      },
-     null,
-     null,
      {
-      "why": "« qui certifie que la personne est majeure sans révéler son identité au réseau social » — quoique + subjunctive = although (formal)."
+      "why": "« elle oblige chaque utilisateur, adulte compris, à confier un document officiel à des entreprises dont la réputation en matière de vie privée n’est pas irréprochable » — imprecision concerns the photo method."
+     },
+     {
+      "why": "« sa marge d’erreur, de l’ordre de deux ans, la rend peu utile justement autour du seuil » — a two-year error is useless right at the age threshold. (figures: 13, 16)"
+     },
+     {
+      "why": "« qui certifie que la personne est majeure sans révéler son identité au réseau social. C’est la voie que privilégient les autorités françaises » — a trusted third party."
      }
     ]
    },
    "R07-2": {
     "questions": [
      {
-      "why": "« Je ne le crois pas tout à fait » — pas tout à fait = not entirely: he neither fully accepts nor fully dismisses the fears."
+      "why": "« Faut-il ranger ces craintes au rayon des paniques sans lendemain ? Je ne le crois pas tout à fait. » — partly justified, although past fears proved wrong. (French in the passage: à)"
+     },
+     null,
+     {
+      "why": "« Les nouveaux outils, eux, prennent en charge ce qui passait pour le cœur de l’activité intellectuelle » — the second option describes the calculator."
      },
      null,
      null,
      null,
-     null,
-     null,
      {
-      "why": "« On ne peut déléguer sans risque que ce que l’on saurait faire soi-même » — chevronné = seasoned; faute d’avoir eu à peiner = for want of ever having had to struggle."
+      "why": "« On ne peut déléguer sans risque que ce que l’on saurait faire soi-même. » — experienced translators are not at risk. (French in the passage: chevronné)"
      }
     ]
    }
@@ -41,44 +47,28 @@
    "L07-1": {
     "questions": [
      {
-      "why": "The guest opens with « Bien que ce principe paraisse évident, il est très difficile à appliquer », and the whole interview is about how hard it is to apply. B: no penalties are mentioned; C: parents are just one example of flexibility."
+      "why": "« Bien que ce principe paraisse évident, il est très difficile à appliquer. » — no sanctions are mentioned; parents are just one example."
      },
      {
-      "why": "« en dehors de ses horaires de travail, un salarié n’est pas obligé de lire ses messages professionnels ni d’y répondre ». A and C turn a “right” into a “ban/obligation”, which doesn’t match the recording."
-     },
-     {
-      "why": "« Certaines… la messagerie est coupée après vingt heures… D’autres se limitent à une charte, c’est-à-dire à un texte de bonnes intentions ». A: company size isn’t compared; B isn’t the difference he mentions."
-     },
-     {
-      "why": "« Alors que la règle protège tout le monde, c’est l’exemple donné par les managers qui change tout ». B is precisely the part contrasted by alors que and judged insufficient; C isn’t mentioned."
-     },
-     {
-      "why": "« il ne s’agit pas d’interdire toute flexibilité… Il n’empêche que cette liberté doit rester un choix, pas une obligation déguisée ». A contradicts “not banning”; C contradicts “should be a choice”."
-     },
-     null,
-     {
-      "why": "« aborder la question collectivement plutôt que seul face à son chef ». A isn’t mentioned; B reverses the logic of « Ce n’est pas un manque d’engagement »."
+      "why": "« en dehors de ses horaires de travail, un salarié n’est pas obligé de lire ses messages professionnels ni d’y répondre » — a right, not a ban or a duty."
      }
     ]
    },
    "L07-2": {
     "questions": [
+     null,
      {
-      "why": "Her conclusion: « Même si le numérique est l’avenir, garder la possibilité de payer en billets, c’est garder une liberté de choix ». A and C are the opposite of her position."
-     },
-     {
-      "why": "« pour les commerçants, il y a moins de risques de vol ». B and C are exactly the reasons she gives in favour of cash: with cards « on a tendance à dépenser davantage », and electronic payment « laisse une trace »."
-     },
-     {
-      "why": "« quand on paie en billets, on voit l’argent partir ». A and B aren’t in the recording."
-     },
-     {
-      "why": "« Les clients qui avaient des billets ont pu faire leurs courses ; les autres sont repartis les mains vides ». A: the recording says « pendant plusieurs heures », not all day; C contradicts “the terminals were down”."
+      "why": "« pour les commerçants, il y a moins de risques de vol » — the other two are her arguments for cash."
      },
      null,
      null,
      {
-      "why": "« elle fait aujourd’hui marche arrière » — faire marche arrière = to backtrack; the reason is fear of a general outage or a cyberattack."
+      "why": "« un commerçant ne peut pas les refuser, sauf si le client n’a pas l’appoint ou si la somme dépasse mille euros » — 150 euros is the fine."
+     },
+     null,
+     null,
+     {
+      "why": "« que l’on citait en exemple pour avoir presque abandonné les espèces, elle fait aujourd’hui marche arrière » — a former model is backtracking. (French in the passage: arrière)"
      }
     ]
    },
@@ -93,11 +83,17 @@
      {
       "why": "« j’avais l’impression de vivre sur une autre planète. Pourtant, je sais très bien que je passe trop de temps dessus ». A and B both contradict « trop de temps »."
      },
-     null,
-     null,
-     null,
      {
-      "why": "« Si vous dépendez d’un tel appareil, signalez-vous à la mairie » — Alarms and medical devices linked to the box stop working during the cut, hence the free backup unit."
+      "why": "« Les escrocs ne comptent pas sur la naïveté : ils comptent sur l’urgence » — victims include IT specialists, so ignorance is not the point."
+     },
+     {
+      "why": "« Tant qu’on répétera que seuls les imprudents se font piéger, elles continueront à se taire » — shame keeps victims from reporting, which benefits the fraudsters."
+     },
+     {
+      "why": "« La fibre a donc apporté des habitants. Elle n’a pas, à elle seule, recréé une vie de village » — newcomers arrived (a reversal after thirty years), but they work behind closed doors and shop online."
+     },
+     {
+      "why": "« pour eux, on a fermé le guichet de la mairie au motif que « tout se fait désormais sur internet » » — for older residents who are not online, this is a loss, not progress."
      }
     ]
    }

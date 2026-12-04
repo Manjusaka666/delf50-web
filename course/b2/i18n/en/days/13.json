@@ -11,14 +11,14 @@
     "questions": [
      null,
      {
-      "why": "« l'« encre » est constituée de cellules vivantes » — à ceci près que = except that."
+      "why": "« l'« encre » (French in the passage: constituée, à, près)"
      },
      null,
      null,
      null,
      null,
      {
-      "why": "« elles sont accusées de susciter de faux espoirs » — se garder de = to refrain from; note the passives sont jugées, sont accusées."
+      "why": "« elles sont accusées de susciter de faux espoirs » (French in the passage: accusées, jugées)"
      }
     ]
    },
@@ -28,10 +28,10 @@
      null,
      null,
      {
-      "why": "« les précautions sont retranchées et l’enthousiasme est ajouté » — The passive stresses the process rather than who is responsible: sont retranchées, est ajouté, a été trompé."
+      "why": "« À chaque étape, les précautions sont retranchées et l’enthousiasme est ajouté. » — distortion through successive small steps."
      },
      {
-      "why": "« L’argument se défend » — fussent-elles prématurées = même si elles sont prématurées, even if premature (a literary concessive)."
+      "why": "« L’argument se défend » — fussent-elles prématurées = même si elles sont prématurées (imperfect subjunctive, a literary concession)."
      }
     ]
    }
@@ -40,56 +40,28 @@
    "L13-1": {
     "questions": [
      {
-      "why": "« un logiciel d’aide au diagnostic est utilisé depuis deux ans », and the whole interview discusses its role, advantages and limits. B is a colleague’s worry she doesn’t share; C isn’t mentioned."
-     },
-     {
-      "why": "« Les radios… sont d’abord analysées par le logiciel, qui signale les zones suspectes. Ensuite, chaque image est examinée par un radiologue, qui garde le dernier mot. » A and C contradict “the doctor keeps the final say”."
-     },
-     {
-      "why": "« Les examens urgents sont repérés plus vite… Le logiciel, lui, ne se fatigue pas. » A isn’t mentioned; B: she says the software makes mistakes too."
-     },
-     {
-      "why": "« Le logiciel se trompe… si un cas est très rare, il peut tout simplement ne pas le reconnaître. » B: no law is mentioned; C: most patients don’t know."
-     },
-     {
-      "why": "« les images sont rendues anonymes avant d’être traitées, et elles ne quittent pas l’hôpital ». A is the opposite of the recording; C: she answers very clearly."
-     },
-     {
-      "why": "« Le métier va changer… moins de temps sur les cas simples et plus de temps sur les cas compliqués, et aussi avec les patients ». A: she is « Pas vraiment » worried; B contradicts « va changer »."
-     }
-    ]
-   },
-   "L13-2": {
-    "questions": [
-     {
-      "why": "« on parle aujourd’hui d’un phénomène bien connu des chercheurs : la déformation des résultats scientifiques ». A is the example of distortion; C isn’t the point."
-     },
-     {
-      "why": "« les souris avaient disparu, et la substance était devenue une tablette de chocolat ». B isn’t mentioned; C: the memory aspect was kept and exaggerated."
-     },
-     {
-      "why": "« l’étude elle-même n’a pas été lue… ce communiqué est résumé, puis le résumé est résumé à son tour ». A and C aren’t said in the recording."
-     },
-     {
-      "why": "« Trois : vérifier si les résultats ont été confirmés par d’autres équipes. » A is too absolute; B is precisely where the problem comes from."
-     },
-     null,
-     null,
-     {
-      "why": "« seules les études dont les résultats sont positifs ont des chances d’être reprises » — biais = bias; if one team in ten finds an effect, that is the only one talked about."
+      "why": "« Aujourd’hui, l’intelligence artificielle à l’hôpital. » — she does not believe the profession will vanish."
      }
     ]
    },
    "L13-3": {
     "questions": [
      {
-      "why": "« la première piste cyclable chauffante… des câbles alimentés par des panneaux solaires ». Neither B nor C is mentioned."
+      "why": "« la première piste cyclable chauffante… des câbles alimentés par des panneaux solaires ». Neither A nor C is mentioned."
      },
      {
-      "why": "« Ses performances seront évaluées pendant deux hivers avant qu’une éventuelle extension ne soit décidée. » A: 500 metres is its current length, and extending it hasn’t been decided; C isn’t mentioned."
+      "why": "« Ses performances seront évaluées pendant deux hivers avant qu’une éventuelle extension ne soit décidée. » C: 500 metres is its current length, and extending it hasn’t been decided; B isn’t mentioned."
      },
      {
-      "why": "« Les usagers sont invités à donner leur avis sur une plateforme en ligne ». A: the region pays for it; B isn’t mentioned."
+      "why": "« Les usagers sont invités à donner leur avis sur une plateforme en ligne ». C: the region pays for it; A isn’t mentioned."
+     },
+     null,
+     null,
+     {
+      "why": "« C’est notre goût de la nouveauté, qui fait financer l’inauguration et jamais l’entretien » — he says explicitly that the technology itself is not to blame."
+     },
+     {
+      "why": "« l’innovation la plus utile de ma commune a été de repeindre les passages piétons […] Il n’y a eu ni ruban ni discours » — an ironic contrast with the three ribbon-cuttings at the start."
      }
     ]
    }

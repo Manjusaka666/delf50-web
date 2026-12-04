@@ -31,13 +31,13 @@
    "L21-1": {
     "questions": [
      {
-      "why": "The whole interview is about the question « Présentez-vous » and how to tell your career story. A: the focus is the candidate, not the recruiter; C: it is about telling your story aloud, not writing a CV."
+      "why": "The whole interview is about the question « Présentez-vous » and how to tell your career story. C: the focus is the candidate, not the recruiter; A: it is about telling your story aloud, not writing a CV."
      },
      {
       "why": "« Ils récitent leur CV, poste après poste, sans fil conducteur. » A and B aren’t mentioned."
      },
      {
-      "why": "« partir de la fin, c’est-à-dire du poste visé… on sélectionne les expériences qui y mènent ». C is the opposite of « ce n’est pas un inventaire »."
+      "why": "« partir de la fin, c’est-à-dire du poste visé… on sélectionne les expériences qui y mènent ». B is the opposite of « ce n’est pas un inventaire »."
      },
      {
       "why": "« montrent qu’une étape en a préparé une autre ». B and C aren’t what she says."
@@ -50,7 +50,7 @@
       "why": "slasheur = someone whose two jobs are joined by a slash, such as « graphiste slash professeur de yoga »."
      },
      {
-      "why": "« elle a négocié un temps partiel avec son employeur », and « Je n’ai pas quitté mon premier métier », so A is wrong; C: she only teaches classes and doesn’t say she opened a school."
+      "why": "« elle a négocié un temps partiel avec son employeur », and « Je n’ai pas quitté mon premier métier », so C is wrong; B: she only teaches classes and doesn’t say she opened a school."
      },
      null,
      {
@@ -58,10 +58,10 @@
      },
      null,
      {
-      "why": "« Une partie des slasheurs cumulent les activités par nécessité, faute d’un salaire suffisant ». B and C aren’t mentioned."
+      "why": "« Une partie des slasheurs cumulent les activités par nécessité, faute d’un salaire suffisant ». A and B aren’t mentioned."
      },
      {
-      "why": "« n’ayant pas anticipé cette charge administrative, se découragent ». A contradicts “it took nearly a year to find a balance”; B also involves legal status and contribution systems."
+      "why": "« n’ayant pas anticipé cette charge administrative, se découragent ». C contradicts “it took nearly a year to find a balance”; A also involves legal status and contribution systems."
      }
     ]
    },
@@ -72,6 +72,19 @@
      },
      {
       "why": "« Nouveauté cette année : des « témoins » ayant eux-mêmes changé de métier animeront une table ronde ». Free entry and the opening hours aren’t presented as new."
+     },
+     null,
+     {
+      "why": "« la formation va d’abord à ceux qui sont déjà formés » — managers train twice as often as workers; large firms three times as often as small ones."
+     },
+     {
+      "why": "« Donner un droit ne suffit pas : encore faut-il que chacun soit en mesure de s’en saisir » — where an adviser helps, the gaps are halved."
+     },
+     {
+      "why": "« C’est demander à des gens qui savent faire de prouver qu’ils savent en parler » — dozens of pages in “school vocabulary”."
+     },
+     {
+      "why": "« On n’a pas baissé le niveau d’exigence ; on a cessé d’exiger autre chose que le métier » — the standard is unchanged; what is no longer tested is what lies outside the trade."
      }
     ]
    }

@@ -37,32 +37,32 @@
       "why": "It opens with « Phénomène réel ou effet de mode ? », then covers the scale, the types of newcomers, how they are received, public services and advice. B and C are only points mentioned in passing."
      },
      {
-      "why": "« les petites villes et les bourgs situés à une heure ou deux d’une métropole gagnent des habitants, tandis que les zones les plus isolées continuent… à en perdre ». A contradicts « pas eu de départ massif »; B is the opposite."
+      "why": "« les petites villes et les bourgs situés à une heure ou deux d’une métropole gagnent des habitants, tandis que les zones les plus isolées continuent… à en perdre ». A contradicts « pas eu de départ massif »; C is the opposite."
      },
      {
-      "why": "« une catégorie dont on parle moins : des jeunes qui se lancent dans l’agriculture ou l’artisanat sans être issus du milieu ». A and C are the more common groups he lists first."
+      "why": "« une catégorie dont on parle moins : des jeunes qui se lancent dans l’agriculture ou l’artisanat sans être issus du milieu ». C and B are the more common groups he lists first."
      },
      {
-      "why": "« une image idéalisée de la campagne » (crowing cocks, tractors, church bells) and « fait grimper les prix de l’immobilier, au détriment des jeunes du coin ». B contradicts « Les maires sont souvent ravis »; C isn’t mentioned."
+      "why": "« une image idéalisée de la campagne » (crowing cocks, tractors, church bells) and « fait grimper les prix de l’immobilier, au détriment des jeunes du coin ». C contradicts « Les maires sont souvent ravis »; A isn’t mentioned."
      },
      {
-      "why": "« Sans eux, beaucoup de nouveaux habitants repartent au bout de quelques années »; eux refers to internet, doctors, schools and transport. A and B aren’t the factors he stresses in answering this question."
+      "why": "« Sans eux, beaucoup de nouveaux habitants repartent au bout de quelques années »; eux refers to internet, doctors, schools and transport. B and C aren’t the factors he stresses in answering this question."
      }
     ]
    },
    "L49-2": {
     "questions": [
      {
-      "why": "« qui a créé une chorale de quatre-vingts élèves… les élèves volontaires me rejoignent ». A contradicts “no selection”; C: the choir is voluntary."
+      "why": "« qui a créé une chorale de quatre-vingts élèves… les élèves volontaires me rejoignent ». C contradicts “no selection”; B: the choir is voluntary."
      },
      {
-      "why": "« Personne ne passe d’audition : la seule règle, c’est de venir régulièrement », and he explicitly denies it is « réservée aux bons musiciens ». A is the opposite; B isn’t mentioned."
+      "why": "« Personne ne passe d’audition : la seule règle, c’est de venir régulièrement », and he explicitly denies it is « réservée aux bons musiciens ». C is the opposite; A isn’t mentioned."
      },
      {
-      "why": "« Certains élèves en difficulté en classe se révèlent dans la chorale : ils prennent de l’assurance ». Neither B nor C is mentioned."
+      "why": "« Certains élèves en difficulté en classe se révèlent dans la chorale : ils prennent de l’assurance ». Neither A nor C is mentioned."
      },
      {
-      "why": "« Au début, quelques-uns s’inquiétaient… Depuis, ce sont souvent eux qui me demandent d’organiser plus de concerts ». A and C contradict this."
+      "why": "« Au début, quelques-uns s’inquiétaient… Depuis, ce sont souvent eux qui me demandent d’organiser plus de concerts ». B and A contradict this."
      },
      null,
      null,
@@ -74,10 +74,14 @@
    "L49-3": {
     "questions": [
      {
-      "why": "« Les collégiens ne bougent pas assez », and all the figures that follow are about too little exercise. A isn’t mentioned; B: screens are only one cause, and eyesight isn’t discussed."
+      "why": "« Les collégiens ne bougent pas assez », and all the figures that follow are about too little exercise. B isn’t mentioned; A: screens are only one cause, and eyesight isn’t discussed."
      },
      {
-      "why": "« La fédération recommande aux familles de privilégier la marche ou le vélo pour aller au collège ». Neither A nor C is the advice in the report."
+      "why": "« La fédération recommande aux familles de privilégier la marche ou le vélo pour aller au collège ». Neither C nor B is the advice in the report."
+     },
+     null,
+     {
+      "why": "« ont fermé la rue de l’école aux voitures, un quart d’heure matin et soir » — “not through advice”."
      }
     ]
    }

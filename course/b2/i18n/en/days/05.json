@@ -9,33 +9,51 @@
   "reading": {
    "R05-1": {
     "questions": [
-     null,
      {
-      "why": "« autrefois exceptionnels, deviendront la norme » — l’insouciance = carefree lack of concern."
-     },
-     null,
-     null,
-     null,
-     {
-      "why": "« la seule vraie solution : cultiver autrement » — gourmand (en eau) = water-hungry."
+      "why": "« la question n’est plus seulement de l’économiser, mais de savoir qui y a droit en priorité » — the article is about sharing a scarce resource; it neither claims reserves are sufficient nor calls for ending irrigation."
      },
      {
-      "why": "« au sein d’une même commission pour fixer, chaque année, le volume que chacun peut prélever » — houleux = stormy, heated."
+      "why": "« ces épisodes, autrefois exceptionnels, deviendront la norme » — flows may fall 10–40 %, not half; ninety departments refers to the last drought only."
+     },
+     {
+      "why": "« cette consommation se concentre sur les trois mois d’été, au moment précis où les nappes sont au plus bas » — the 60 % concerns water consumed, not drinking water; yearly growth is not mentioned."
+     },
+     {
+      "why": "« stocker quand l’eau abonde pour ne pas prélever quand elle manque » — electricity and drinking water are unrelated to the reservoirs."
+     },
+     {
+      "why": "« ces ouvrages, financés à 70 % par de l’argent public, profitent à une minorité d’exploitations » — the second option reverses who pays; no sale of water is mentioned."
+     },
+     {
+      "why": "« la seule vraie solution : cultiver autrement » … « le maïs … pourrait céder la place à des cultures moins gourmandes » — evaporation is an argument against reservoirs, not for better ones."
+     },
+     {
+      "why": "« agriculteurs, élus, pêcheurs et associations se réunissent … pour fixer, chaque année, le volume que chacun peut prélever » — the state does not decide alone, and farmers still irrigate."
+     },
+     {
+      "why": "« Il n’existe pas de solution technique à un problème de partage » … « il faudra bien décider ensemble de ce à quoi elle doit servir » — she rejects technical fixes and calls for joint decisions, not despair."
      }
     ]
    },
    "R05-2": {
     "questions": [
      {
-      "why": "« Ce que je conteste, c’est qu’on s’arrête là » — The author rejects both the idea that small gestures are enough and those who mock everyday environmentalists (je me sépare de ceux qui raillent…)."
+      "why": "« Faut-il pour autant jeter sa gourde ? Certainement pas » … « Ce que je conteste, c’est qu’on s’arrête là. » — he rejects both the idea that small gestures suffice and the mockery of them."
+     },
+     {
+      "why": "« Son empreinte carbone diminuerait d’environ un quart » … « l’objectif … suppose une baisse de 80 % » — a hypothetical; a quarter is far from 80 %."
+     },
+     {
+      "why": "« la manière dont on produit l’électricité, dont on isole les bâtiments, dont on organise les transports » — diet and waste are exactly what individuals can change."
      },
      null,
      {
-      "why": "« la manière dont on produit l’électricité, dont on isole les bâtiments » — n’avoir aucune prise sur = to have no control over."
+      "why": "« Ce n’est pas un hasard si la notion … a été popularisée … par la campagne publicitaire d’une grande compagnie pétrolière » — the hint points to vested interests; he does not call the notion scientifically false."
      },
      null,
+     null,
      {
-      "why": "« Ce n’est pas un hasard » — Ce n’est pas un hasard si… hints that interests lie behind it."
+      "why": "« C’est de voter, de s’informer, de s’associer, bref de peser sur les décisions qui engagent tout le monde. » — the “pipes” stand for collective choices, not plumbing."
      }
     ]
    }
@@ -44,65 +62,73 @@
    "L05-1": {
     "questions": [
      {
-      "why": "The presenter starts with insects on windscreens, « Pour comprendre pourquoi », and the interview covers the causes of insect decline and what to do about it. B and C are only elements of the topic."
+      "why": "« Pour comprendre pourquoi » … « les populations d’insectes ont fortement diminué en quelques décennies » — the windscreen is only an opening anecdote."
      },
      {
-      "why": "The recording says: « C’est une observation anecdotique, mais elle va dans le même sens que de nombreuses études scientifiques ». A goes too far in denying it; C: he says explicitly it is only an “anecdotal observation”."
+      "why": "« C’est une observation anecdotique, mais elle va dans le même sens que de nombreuses études scientifiques » — not a legend, but not proof on its own."
      },
      {
-      "why": "The recording says: « les insectes ont perdu les endroits où ils se nourrissaient et se reproduisaient ». The recording doesn’t establish the causal links in A or B."
+      "why": "« les insectes ont perdu les endroits où ils se nourrissaient et se reproduisaient » — no link with pesticides or predators is made."
      },
      {
-      "why": "The recording says: « ils touchent aussi des espèces utiles, comme les pollinisateurs ». Neither B nor C is what he says."
+      "why": "« ils touchent aussi des espèces utiles, comme les pollinisateurs » — he says nothing about inefficiency or cost."
      },
      {
-      "why": "The recording says: « s’orientent la nuit grâce à la lune. Attirés par les lampadaires, ils tournent autour jusqu’à l’épuisement, ou ils deviennent des proies faciles ». A and C aren’t mentioned."
+      "why": "« Il aggrave tout le reste. » — it worsens the other causes; he says the first cause is habitat loss."
+     },
+     null,
+     {
+      "why": "« Grâce à eux, nous disposons de données qu’aucun laboratoire ne pourrait collecter seul. » — citizen science, not a comparison of gardens or a complaint about funding."
      },
      {
-      "why": "« Il aggrave tout le reste » — aggraver = to make worse; climate is not the sole cause but amplifies the others."
-     },
-     {
-      "why": "The recording says: « on observe parfois le retour de certaines espèces en deux ou trois ans seulement. Et chacun peut agir ». A contradicts « c’est la bonne nouvelle »; B contradicts « chacun peut agir »."
+      "why": "« on observe parfois le retour de certaines espèces en deux ou trois ans seulement. Et chacun peut agir » — good news, and everyone can act."
      }
     ]
    },
    "L05-2": {
     "questions": [
      {
-      "why": "The recording says: « certaines plages reculent parfois de plusieurs mètres par an. Pourquoi ? ». A: the recording talks about winter storms; C isn’t mentioned."
+      "why": "« certaines plages reculent parfois de plusieurs mètres par an. Pourquoi ? » — the storms are winter ones; waste is not mentioned."
      },
+     null,
      {
-      "why": "The recording says: « Les barrages construits sur les fleuves retiennent une partie du sable ». B and C aren’t mentioned."
-     },
-     {
-      "why": "« l’érosion n’est pas considérée comme une catastrophe naturelle » — Unlike a flood, erosion is prévisible, so it is not compensated as a natural disaster."
+      "why": "« l’érosion n’est pas considérée comme une catastrophe naturelle : contrairement à une inondation, elle est prévisible » — contracts or refusal to leave are not mentioned."
      },
      null,
      null,
      {
-      "why": "The recording says: « elles déplacent souvent l’érosion un peu plus loin ». A and B aren’t said in the recording."
+      "why": "« la dune s’est reconstituée en trois hivers. Autrement dit, la nature peut réparer une partie des dégâts, à condition qu’on lui laisse la place. » — it took ten years to convince people, and the shopkeepers’ fears are not confirmed."
      },
      {
-      "why": "The recording says: « puisqu’il s’agit parfois de maisons où des familles vivent depuis des générations ». B and C have no basis."
+      "why": "« elles déplacent souvent l’érosion un peu plus loin » — cost and destruction are not mentioned."
+     },
+     {
+      "why": "« il s’agit parfois de maisons où des familles vivent depuis des générations » — no legal ban or faster erosion is mentioned."
      }
     ]
    },
    "L05-3": {
     "questions": [
      {
-      "why": "The recording says: « la combinaison de trois facteurs : de fortes chaleurs, un ensoleillement intense et l’absence de vent ». A and C aren’t mentioned."
+      "why": "The recording says: « la combinaison de trois facteurs : de fortes chaleurs, un ensoleillement intense et l’absence de vent ». B and A aren’t mentioned."
      },
      {
-      "why": "The recording says: « a abaissé de 20 km/h la vitesse maximale autorisée ». B and C aren’t mentioned."
+      "why": "The recording says: « a abaissé de 20 km/h la vitesse maximale autorisée ». C and A aren’t mentioned."
      },
      {
-      "why": "The recording says: « sont invitées à éviter les efforts physiques en plein air ». A is exaggerated; B is the opposite — public transport is free."
+      "why": "The recording says: « sont invitées à éviter les efforts physiques en plein air ». B is exaggerated; C is the opposite — public transport is free."
      },
-     null,
-     null,
-     null,
      {
-      "why": "« grâce à elle, deux aiglons ont pu prendre leur envol » — contrarier = to annoy; the park first grants the visitors' displeasure, then persuades with last year’s result."
+      "why": "« ce ne sont pas tant les pics que la pollution ordinaire, celle qu’on respire tous les jours » — ne… pas tant… que… = not so much… as…"
+     },
+     {
+      "why": "« Elles sont moins visibles, plus coûteuses, et leurs effets se mesurent en années. C’est sans doute pour cela qu’on les repousse » — by contrast, emergency measures such as speed limits are visible, hence preferred."
+     },
+     {
+      "why": "« Je comprends cette colère, je l’ai partagée. Et pourtant » — he once objected too, but after « Et pourtant » he argues for booking."
+     },
+     {
+      "why": "« Ce qui me gênerait, c’est que la réservation devienne payante […] c’est que chacun puisse y aller » — he accepts limits but not a fee; booking a hut is only his comparison."
      }
     ]
    }

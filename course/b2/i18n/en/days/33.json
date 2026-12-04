@@ -25,7 +25,7 @@
    "L33-1": {
     "questions": [
      {
-      "why": "The host opens with: « interdire les réseaux sociaux aux moins de quinze ans. Bonne idée ou fausse solution ? ». A confuses it with “banning phones at school”; C is proposed by no one."
+      "why": "The host opens with: « interdire les réseaux sociaux aux moins de quinze ans. Bonne idée ou fausse solution ? ». B confuses it with “banning phones at school”; A is proposed by no one."
      },
      {
       "why": "« des conflits qui ont commencé en ligne… ils continuent le soir, la nuit, le week-end ». B and C aren’t mentioned."
@@ -37,20 +37,20 @@
       "why": "« on ne renonce pas à une règle simplement parce qu’elle sera parfois contournée. L’alcool est interdit aux mineurs, et pourtant certains en boivent »: it rebuts the “easy to get round” argument."
      },
      {
-      "why": "« Elle a raison, la loi peut aider les parents, je l’admets ». B is exactly the logic he criticises (« ne devient pas inoffensif le jour des quinze ans »); C: he is actually calling for more media education."
+      "why": "« Elle a raison, la loi peut aider les parents, je l’admets ». A is exactly the logic he criticises (« ne devient pas inoffensif le jour des quinze ans »); B: he is actually calling for more media education."
      },
      {
-      "why": "« qu’on impose aux plateformes des règles strictes pour tous les mineurs, et qu’on développe l’éducation aux médias à l’école ». Neither A nor C is what he proposes."
+      "why": "« qu’on impose aux plateformes des règles strictes pour tous les mineurs, et qu’on développe l’éducation aux médias à l’école ». Neither B nor A is what he proposes."
      }
     ]
    },
    "L33-2": {
     "questions": [
      {
-      "why": "« les courriels ne sont plus distribués entre vingt heures et sept heures du matin ». B goes too far; C: it’s an internal company measure, not a law."
+      "why": "« les courriels ne sont plus distribués entre vingt heures et sept heures du matin ». A goes too far; B: it’s an internal company measure, not a law."
      },
      {
-      "why": "« beaucoup se sentaient obligés de répondre immédiatement, de peur de passer pour peu motivés ». A and C aren’t mentioned."
+      "why": "« beaucoup se sentaient obligés de répondre immédiatement, de peur de passer pour peu motivés ». B and C aren’t mentioned."
      },
      {
       "why": "« avaient l’impression d’être infantilisés… des parents qui préfèrent partir tôt… et terminer leur travail le soir »: they lost the freedom to organise their own time. A is the opposite of how it works (emails are still delivered in the morning)."
@@ -61,24 +61,25 @@
      },
      null,
      {
-      "why": "Sick leave fell “slightly”, but « il est difficile d’affirmer que c’est uniquement grâce à cette mesure », and « la technique ne règle pas tout ». A ignores the reservation; C contradicts the data."
+      "why": "Sick leave fell “slightly”, but « il est difficile d’affirmer que c’est uniquement grâce à cette mesure », and « la technique ne règle pas tout ». C ignores the reservation; A contradicts the data."
      }
     ]
    },
    "L33-3": {
     "questions": [
      {
-      "why": "The opening questions, « Vous êtes mal à l’aise avec Internet ? Vous avez du mal à faire vos démarches en ligne… ? », make the target audience clear. B is mentioned only at the end, as potential volunteers."
+      "why": "The opening questions, « Vous êtes mal à l’aise avec Internet ? Vous avez du mal à faire vos démarches en ligne… ? », make the target audience clear. A is mentioned only at the end, as potential volunteers."
      },
      {
-      "why": "« en petits groupes de six personnes au maximum » and « Inutile d’avoir un ordinateur : du matériel sera prêté sur place ». A is the opposite; C: there are only Tuesday and Thursday sessions (plus Saturdays by appointment)."
+      "why": "« en petits groupes de six personnes au maximum » and « Inutile d’avoir un ordinateur : du matériel sera prêté sur place ». A is the opposite; B: there are only Tuesday and Thursday sessions (plus Saturdays by appointment)."
      },
      {
-      "why": "« pourquoi ne pas devenir bénévole ? L’équipe recherche des volontaires ». A: the workshops are free; B isn’t said."
+      "why": "« pourquoi ne pas devenir bénévole ? L’équipe recherche des volontaires ». C: the workshops are free; B isn’t said."
      },
      null,
+     null,
      {
-      "why": "« y compris les dispositifs d’alarme et de téléassistance qui y sont reliés » — à défaut = failing which; the number is kept (Vous conserverez votre numéro)."
+      "why": "« parce que la batterie tenait moins longtemps, ou qu’une mise à jour les avait ralentis » — almost all still work."
      }
     ]
    }

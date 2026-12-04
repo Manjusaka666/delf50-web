@@ -31,30 +31,30 @@
    "L28-1": {
     "questions": [
      {
-      "why": "The interview covers the future of French in Africa, street usage, literature and education. B isn’t covered; C is only mentioned in passing."
+      "why": "The interview covers the future of French in Africa, street usage, literature and education. A isn’t covered; B is only mentioned in passing."
      },
      {
-      "why": "« Il ne suffit pas qu’une population augmente… Tout dépendra de la scolarisation ». A is exactly the “shortcut” (raccourci) she warns against; C has no basis."
+      "why": "« Il ne suffit pas qu’une population augmente… Tout dépendra de la scolarisation ». C is exactly the “shortcut” (raccourci) she warns against; B has no basis."
      },
      {
       "why": "« Certains y voient un appauvrissement. Moi, j’y vois plutôt une compétence ». A is others’ view, which she reports; B contradicts what follows (these young people can speak standard French at school)."
      },
      {
-      "why": "« C’est exactement ce que font les jeunes Parisiens… quand ils changent de registre. Chacun dispose de plusieurs façons de parler ». B and C aren’t her point."
+      "why": "« C’est exactement ce que font les jeunes Parisiens… quand ils changent de registre. Chacun dispose de plusieurs façons de parler ». A and C aren’t her point."
      },
      {
       "why": "« Ils montrent qu’on peut être un écrivain de langue française à part entière sans imiter Paris ». A is the opposite; C contradicts « lus bien au-delà de l’Afrique »."
      },
      null,
      {
-      "why": "« cesser de considérer les langues africaines comme des obstacles… Ce n’est pas une concurrence, c’est une complémentarité ». A distorts it into “replacing”; B is the opposite of what she argues."
+      "why": "« cesser de considérer les langues africaines comme des obstacles… Ce n’est pas une concurrence, c’est une complémentarité ». C distorts it into “replacing”; A is the opposite of what she argues."
      }
     ]
    },
    "L28-2": {
     "questions": [
      {
-      "why": "The column presents regional words: Belgian drache, Swiss natel, and Quebec’s magasiner / dépanneur. A is only the angle of approach; C isn’t covered."
+      "why": "The column presents regional words: Belgian drache, Swiss natel, and Quebec’s magasiner / dépanneur. C is only the angle of approach; A isn’t covered."
      },
      {
       "why": "« vous filez au dépanneur, la petite épicerie du coin ». A is the usual meaning of dépanneur in France, used here as a distractor."
@@ -68,14 +68,14 @@
       "why": "« en Suisse romande, le « dîner » désigne le repas de midi » — in France dîner is the evening meal, hence the misunderstandings."
      },
      {
-      "why": "« Il semblerait que les Français empruntent plus volontiers à l’anglais qu’à leurs voisins francophones »; il semblerait que is a cautious modalising expression. B and C aren’t mentioned."
+      "why": "« Il semblerait que les Français empruntent plus volontiers à l’anglais qu’à leurs voisins francophones »; il semblerait que is a cautious modalising expression. A and C aren’t mentioned."
      }
     ]
    },
    "L28-3": {
     "questions": [
      {
-      "why": "« ouvert à tous à partir de quinze ans ». A and C are wrong restrictions."
+      "why": "« ouvert à tous à partir de quinze ans ». B and A are wrong restrictions."
      },
      null,
      {
@@ -83,9 +83,8 @@
      },
      null,
      null,
-     null,
      {
-      "why": "« seront prioritaires pour le voyage retour » — En contrepartie = in return; host families are unpaid and cover meals and lodging."
+      "why": "« Le français a toujours emprunté […] et l’on prédisait déjà sa disparition » — hence the listener is “wrong to worry”."
      }
     ]
    }

@@ -13,22 +13,22 @@
      null,
      null,
      {
-      "why": "« qui ne sont publiés que dans leurs grandes lignes » — l’opacité = lack of transparency."
+      "why": "« qui ne sont publiés que dans leurs grandes lignes » (French in the passage: l’opacité)"
      },
      null,
      null,
      {
-      "why": "« se tromper fait partie du chemin » — de peur que… ne + subjunctive = for fear that."
+      "why": "« Mais se tromper fait partie du chemin. » — the Nordic gap year is an example, not a proposal to impose."
      }
     ]
    },
    "R08-2": {
     "questions": [
      {
-      "why": "« Il mérite qu’on tienne la promesse qu’il contient » — The author explicitly refuses abolition (Je n’irai pas jusque-là) and also refuses making the exam harder."
+      "why": "« Je n’irai pas jusque-là. » … « en veillant à ce que le diplôme corresponde réellement à des acquis » — he rejects both abolition and a harder exam."
      },
      {
-      "why": "« ils comparent 10 % d’une génération à 80 % » — oublier commodément = to conveniently forget (ironic)."
+      "why": "« ils comparent 10 % d’une génération à 80 % » (French in the passage: commodément)"
      }
     ]
    },
@@ -41,7 +41,7 @@
      null,
      null,
      {
-      "why": "« Répéter n’est pas apprendre » — sans appel = beyond dispute."
+      "why": "« Répéter n’est pas apprendre »"
      }
     ]
    }
@@ -49,63 +49,48 @@
   "listening": {
    "L08-1": {
     "questions": [
+     null,
+     null,
      {
-      "why": "The whole interview discusses how to improve choices of studies and careers: exploring early, having a contact person, allowing mistakes, parents listening. Neither B nor C is mentioned."
-     },
-     {
-      "why": "« beaucoup n’ont jamais mis les pieds dans une entreprise. Ils connaissent à peine une dizaine de métiers ». A isn’t mentioned; C is the opposite of what follows — parents actually tend to impose their own dreams on their children."
-     },
-     {
-      "why": "« dès douze ou treize ans, les élèves rencontrent régulièrement des professionnels… Pas une fois par an lors d’un forum ». A is exactly what she considers insufficient; B isn’t something she proposes."
-     },
-     {
-      "why": "« un référent chargé de construire un réseau avec les entreprises… un vrai levier pour les élèves dont les familles n’ont pas de relations professionnelles ». A and C aren’t in the recording."
-     },
-     {
-      "why": "« c’est d’écouter… l’aider à se projeter dans l’avenir sans lui imposer un chemin ». A is exactly the “projection” she warns against; B: she considers the family’s role « important »."
-     },
-     {
-      "why": "« des passerelles, pour qu’un élève qui s’est trompé de filière puisse changer de voie sans tout recommencer ». Neither B nor C matches the recording."
+      "why": "« dès douze ou treize ans, les élèves rencontrent régulièrement des professionnels » … « Pas une fois par an lors d’un forum » — a yearly forum is precisely what she finds insufficient."
      }
     ]
    },
    "L08-2": {
     "questions": [
+     null,
+     null,
      {
-      "why": "« Au départ, c’était pour que les enfants bougent davantage ». A isn’t mentioned; C is the opposite — some parents had doubts at first."
-     },
-     {
-      "why": "« Le but, c’est de susciter la curiosité : un enfant qui a touché l’écorce d’un chêne retient bien mieux… ». Neither A nor B is the purpose she states."
-     },
-     {
-      "why": "« de peur que leurs enfants ne tombent malades. Mais en deux ans, nous n’avons pas eu plus d’absences qu’avant ». B: marks aren’t mentioned; C: the town hall only lent a shelter, and families provide the gear."
+      "why": "« de peur que leurs enfants ne tombent malades. Mais en deux ans, nous n’avons pas eu plus d’absences qu’avant. » — the town only lent a shelter; families provided the gear."
      },
      null,
      {
-      "why": "« D’autres redoutaient, à juste titre, la question de la responsabilité » — à juste titre = rightly: she grants that this worry is legitimate, hence the protocol drawn up with the town hall."
-     },
-     null,
-     {
-      "why": "« Ils sont plus calmes, et plus solidaires aussi ». A and C contradict the recording or aren’t mentioned."
+      "why": "« D’autres redoutaient, à juste titre, la question de la responsabilité » — rightly; the “long break” view is one she does not share. (French in the passage: à)"
      }
     ]
    },
    "L08-3": {
     "questions": [
      {
-      "why": "« pour les élèves du CP à la troisième », i.e. from the first year of primary school to the last year of lower secondary. Neither B nor C fits."
+      "why": "« pour les élèves du CP à la troisième », i.e. from the first year of primary school to the last year of lower secondary. Neither C nor B fits."
      },
      {
       "why": "« Les groupes étant limités à quinze enfants, l’inscription est obligatoire ». A contradicts « gratuits »; C isn’t mentioned."
      },
      {
-      "why": "« les personnes qui souhaitent devenir bénévoles sont, elles aussi, invitées à se faire connaître ». B: the deadline is 31 October, and 6 November is when the sessions start; A isn’t mentioned."
+      "why": "« les personnes qui souhaitent devenir bénévoles sont, elles aussi, invitées à se faire connaître ». A: the deadline is 31 October, and 6 November is when the sessions start; B isn’t mentioned."
      },
-     null,
-     null,
-     null,
      {
-      "why": "« une réunion d’information obligatoire se tiendra le douze décembre » — Aucune condition d’âge ni de diplôme: no age or diploma requirement; the only obligation is the information meeting."
+      "why": "« les devoirs ne profitent pas à tous de la même manière » — pupils with a room, quiet and an available parent benefit; others repeat their mistakes."
+     },
+     {
+      "why": "« les familles qui le peuvent paieront des cours particuliers, et l’écart se creusera encore » — hence her proposal: personal work done at school with a trained adult."
+     },
+     {
+      "why": "« le plus dur a été de s’autoriser à venir » — the answers the journalist expected (fatigue, exams, memory) are precisely not hers."
+     },
+     {
+      "why": "« à condition qu’ils se débrouillent comme s’ils avaient vingt ans » — the library closes at 7 pm and the office at 4: evening classes exist, but services have not followed. (figures: 19, 16)"
      }
     ]
    }

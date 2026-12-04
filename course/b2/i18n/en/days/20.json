@@ -36,7 +36,7 @@
      },
      null,
      {
-      "why": "« une bonne partie d’entre eux marchaient ou prenaient leur vélo auparavant »; he says explicitly « Je ne conteste pas ces chiffres », ruling out A."
+      "why": "« une bonne partie d’entre eux marchaient ou prenaient leur vélo auparavant »; he says explicitly « Je ne conteste pas ces chiffres », ruling out B."
      },
      null,
      null,
@@ -68,10 +68,16 @@
     "questions": [
      null,
      {
-      "why": "« le trajet durera environ une heure dix, soit vingt-cinq minutes de plus qu’en train »; the 25 minutes is the extra time compared with the train."
+      "why": "« on réduit donc le nombre de trains ; les horaires deviennent impraticables, et la fréquentation baisse encore » — a vicious circle: in the end the figures “prove” closure right."
      },
      {
-      "why": "« les vélos ne sont pas acceptés dans les cars »; train tickets remain valid on all the replacement services."
+      "why": "« ils ont repris le volant jusqu’au parking, parce que c’est plus commode » — they used to take the bus from their village."
+     },
+     {
+      "why": "« l’automobiliste veut conduire le plus longtemps possible » — he proposes car parks twenty kilometres out, near country stations."
+     },
+     {
+      "why": "« On présente toujours les bus de nuit comme un service pour les fêtards » — what she notices are the nurse, the kitchen staff, the cleaner."
      }
     ]
    }

@@ -38,10 +38,10 @@
    "L25-1": {
     "questions": [
      {
-      "why": "The presenter opens by asking « faut-il permettre de voter par internet ? », and the two guests debate the pros and cons of online voting. A is just one of Claire Dufour’s arguments; C is only a detail used for contrast."
+      "why": "The presenter opens by asking « faut-il permettre de voter par internet ? », and the two guests debate the pros and cons of online voting. C is just one of Claire Dufour’s arguments; B is only a detail used for contrast."
      },
      {
-      "why": "« n’importe qui pourrait voter depuis son canapé, en deux minutes » (n’importe qui = anyone). She doesn’t propose B or C."
+      "why": "« n’importe qui pourrait voter depuis son canapé, en deux minutes » (n’importe qui = anyone). She doesn’t propose B or A."
      },
      {
       "why": "« aucun citoyen ordinaire ne peut vérifier que sa voix a bien été comptée : il faut faire confiance à quelques techniciens », contrasting with the polling station where « chacun peut assister au dépouillement ». Neither A nor B is mentioned."
@@ -50,11 +50,11 @@
       "why": "« une expérimentation, limitée à quelques communes volontaires, lors d’une élection locale ». A contradicts « ne proposons donc pas de tout changer d’un coup »; C is existing practice, not a new proposal."
      },
      {
-      "why": "« Chez soi, quiconque se trouve dans la pièce peut faire pression » (quiconque = whoever), i.e. voting at home can’t guarantee a secret ballot. B and C aren’t mentioned."
+      "why": "« Chez soi, quiconque se trouve dans la pièce peut faire pression » (quiconque = whoever), i.e. voting at home can’t guarantee a secret ballot. A and C aren’t mentioned."
      },
      null,
      {
-      "why": "« qu’on ne nous présente pas le vote en ligne comme la solution miracle contre l’abstention ». A is the opposite; B contradicts « c’est aux citoyens et à leurs représentants de délibérer »."
+      "why": "« qu’on ne nous présente pas le vote en ligne comme la solution miracle contre l’abstention ». C is the opposite; B contradicts « c’est aux citoyens et à leurs représentants de délibérer »."
      }
     ]
    },
@@ -62,7 +62,7 @@
     "questions": [
      null,
      {
-      "why": "« La plupart n’ont aucun problème avec la langue française, mais avec le vocabulaire administratif »; B is explicitly ruled out."
+      "why": "« La plupart n’ont aucun problème avec la langue française, mais avec le vocabulaire administratif »; A is explicitly ruled out."
      },
      null,
      null,
@@ -77,13 +77,10 @@
      null,
      null,
      {
-      "why": "« tous prévoient davantage d’arbres et de places pour les vélos »; B is wrong: only « certains » reduce some parking spaces."
+      "why": "« Près d’un jeune sur deux est mal inscrit […] il reste enregistré chez ses parents » — correcting this one factor halves the gap."
      },
-     null,
-     null,
-     null,
      {
-      "why": "« plusieurs de leurs propositions ont été reprises telles quelles » — telles quelles = as they stood; some adult councillors had feared it would be a mere exercise."
+      "why": "« beaucoup se détournent des partis, et c’est une vraie question. Mais avant de disserter sur leur désenchantement » — a concession, then back to the practical obstacle."
      }
     ]
    }

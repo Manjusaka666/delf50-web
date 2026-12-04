@@ -39,19 +39,19 @@
    "L30-1": {
     "questions": [
      {
-      "why": "At the market, the reporter asks passers-by « comment ils s’informent ». A and C are only background."
+      "why": "At the market, the reporter asks passers-by « comment ils s’informent ». B and C are only background."
      },
      {
-      "why": "« on ne peut pas trafiquer une voix aussi facilement qu’une photo… enfin, je crois » (je crois shows she isn’t entirely sure). B and C aren’t mentioned."
+      "why": "« on ne peut pas trafiquer une voix aussi facilement qu’une photo… enfin, je crois » (je crois shows she isn’t entirely sure). A and B aren’t mentioned."
      },
      {
-      "why": "« quand une nouvelle me paraît bizarre, je vérifie ailleurs ». A and B aren’t mentioned."
+      "why": "« quand une nouvelle me paraît bizarre, je vérifie ailleurs ». A and C aren’t mentioned."
      },
      {
-      "why": "« Les grandes nouvelles internationales, on les entend déjà partout ». Neither A nor C has any basis."
+      "why": "« Les grandes nouvelles internationales, on les entend déjà partout ». Neither B nor C has any basis."
      },
      {
-      "why": "« Même si je sais que ce n’est pas très responsable, je me sens mieux »: même si introduces a concession (she knows it isn’t very responsible); the main clause gives her feeling. A is the opposite; B: she only says « Il paraît que beaucoup de gens font comme moi », without urging others to do it."
+      "why": "« Même si je sais que ce n’est pas très responsable, je me sens mieux »: même si introduces a concession (she knows it isn’t very responsible); the main clause gives her feeling. B is the opposite; C: she only says « Il paraît que beaucoup de gens font comme moi », without urging others to do it."
      },
      {
       "why": "« quelqu’un me le dit » — She admits it is “not very responsible” (Même si je sais que ce n’est pas très responsable) but feels better."
@@ -64,13 +64,13 @@
    "L30-2": {
     "questions": [
      {
-      "why": "« je voudrais défendre un droit menacé : celui de ne pas avoir d’avis ». A is exactly what she criticises; C over-extends it."
+      "why": "« je voudrais défendre un droit menacé : celui de ne pas avoir d’avis ». A is exactly what she criticises; B over-extends it."
      },
      {
-      "why": "« Il faut lire, écouter des points de vue différents, laisser passer un peu de temps ». B and C aren’t mentioned."
+      "why": "« Il faut lire, écouter des points de vue différents, laisser passer un peu de temps ». A and C aren’t mentioned."
      },
      {
-      "why": "« Bien sûr, je ne dis pas qu’il faut rester indifférent à tout. Mais… »: Bien sûr… Mais is a typical concessive structure. B and C aren’t mentioned."
+      "why": "« Bien sûr, je ne dis pas qu’il faut rester indifférent à tout. Mais… »: Bien sûr… Mais is a typical concessive structure. A and C aren’t mentioned."
      },
      null,
      {
@@ -78,20 +78,23 @@
      },
      null,
      {
-      "why": "« Ce n’est pas de la lâcheté. C’est, à mon sens, la forme la plus honnête de l’esprit critique ». A is directly rejected; B isn’t mentioned."
+      "why": "« Ce n’est pas de la lâcheté. C’est, à mon sens, la forme la plus honnête de l’esprit critique ». C is directly rejected; A isn’t mentioned."
      }
     ]
    },
    "L30-3": {
     "questions": [
      {
-      "why": "« je trouve ça très bien… je pourrai aller voir ma fille plus souvent »; she says « Je n’ai pas de voiture », so B is wrong."
+      "why": "« je trouve ça très bien… je pourrai aller voir ma fille plus souvent »; she says « Je n’ai pas de voiture », so A is wrong."
      },
      {
-      "why": "« Ce sont nos impôts qui vont payer. Je ne suis pas sûr que ce soit la priorité, alors que certains quartiers n’ont même pas de bus après 20 heures » (je ne suis pas sûr que + subjunctive). A and B aren’t mentioned."
+      "why": "« Ce sont nos impôts qui vont payer. Je ne suis pas sûr que ce soit la priorité, alors que certains quartiers n’ont même pas de bus après 20 heures » (je ne suis pas sûr que + subjunctive). B and A aren’t mentioned."
      },
      {
       "why": "« C’est une bonne idée, même si ça ne suffira pas… Mais bon, c’est un début »: in favour, with reservations."
+     },
+     {
+      "why": "« Sur un écran, on répond à une phrase, pas à une personne » — in a room, “it is hard to insult someone who is looking at you”."
      }
     ]
    }

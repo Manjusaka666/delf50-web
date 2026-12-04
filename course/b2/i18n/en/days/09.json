@@ -16,30 +16,30 @@
      null,
      null,
      {
-      "why": "« j’aurais choisi un autre métier » — farouchement = fiercely."
+      "why": "« une telle contrainte détournerait les étudiants de la médecine générale » … « j’aurais choisi un autre métier » — the constraint would put students off general practice."
      },
      {
-      "why": "« les patients, eux, resteraient inscrits chez nous » — au cas où + conditional = in case."
+      "why": "« les patients, eux, resteraient inscrits chez nous » (French in the passage: où)"
      }
     ]
    },
    "R09-2": {
     "questions": [
      {
-      "why": "« Comment expliquer qu’une idée sur laquelle tout le monde s’accorde soit si peu suivie d’effet ? » — un vœu pieux = wishful thinking, a pious hope."
+      "why": "« Comment expliquer qu’une idée sur laquelle tout le monde s’accorde soit si peu suivie d’effet ? » (French in the passage: vœu)"
      },
      null,
      null,
      null,
      {
-      "why": "« le dispositif n’a finalement été adopté qu’à titre facultatif » — acharné = relentless."
+      "why": "« le dispositif n’a finalement été adopté qu’à titre facultatif » (French in the passage: acharné)"
      }
     ]
    },
    "R09-3": {
     "questions": [
      {
-      "why": "« les parents hésitants se braquent » — se braquer = to dig one’s heels in."
+      "why": "« les parents hésitants se braquent »"
      }
     ]
    }
@@ -47,64 +47,35 @@
   "listening": {
    "L09-1": {
     "questions": [
-     {
-      "why": "It opens with « Et si… votre médecin vous prescrivait de la marche plutôt que des médicaments ? », and the whole interview is about exercise on prescription. Neither B nor C is the topic."
-     },
-     {
-      "why": "« je rédige une ordonnance qui précise le type d’activité… le patient est orienté vers un éducateur sportif formé, qui adapte les exercices ». A ignores the specific content of the prescription; C: it is a coach, not a doctor, who supervises."
-     },
-     {
-      "why": "« si les gens bougeaient… on réduirait nettement les risques de maladies cardiovasculaires, de diabète, et même de dépression ». Neither A nor B is mentioned."
-     },
-     {
-      "why": "« Une ordonnance, en revanche, a un poids symbolique. Et puis l’accompagnement change tout ». Neither B nor C is mentioned."
-     },
-     {
-      "why": "« c’est le principal frein. Les séances encadrées ne sont pas toujours remboursées ». A isn’t mentioned; C is the opposite of “group activities are motivating”."
-     },
-     {
-      "why": "« on creuse encore les inégalités de santé » — creuser les inégalités = to deepen inequalities; hence his call for access regardless of income."
-     },
-     {
-      "why": "« ce serait l’idéal : prescrire du sport à titre préventif, avant que les problèmes n’apparaissent ». A and B are over-inferences."
-     }
-    ]
-   },
-   "L09-2": {
-    "questions": [
-     {
-      "why": "« nous dormons en moyenne six heures quarante… alors que la plupart des spécialistes recommandent entre sept et neuf heures ». A is the opposite; C contradicts « chez les adolescents, c’est encore pire »."
-     },
-     {
-      "why": "« quand le manque de sommeil devient chronique, on accumule ce qu’on appelle une dette de sommeil ». B and C misunderstand the concept."
-     },
-     {
-      "why": "« En partie seulement. Dormir jusqu’à midi le dimanche dérègle votre horloge interne ». A contradicts “only partly”; B is too absolute."
-     },
-     {
-      "why": "« l’horloge interne se décale de deux heures environ » — il n’y est pour rien = it is not his fault; add screens in the bedroom and two hours are lost each night."
-     },
+     null,
+     null,
+     null,
      null,
      null,
      {
-      "why": "« levez-vous plutôt que de tourner dans votre lit ». A is the opposite of the advice to switch off screens an hour before bed; C isn’t mentioned."
+      "why": "« on creuse encore les inégalités de santé » (French in the passage: inégalités)"
      }
     ]
    },
    "L09-3": {
     "questions": [
      {
-      "why": "« En raison de l’épidémie de grippe, le service des urgences connaît actuellement une très forte affluence ». Neither A nor B is mentioned."
+      "why": "« Ce qui bloque un service, ce sont les personnes âgées, fragiles, qui attendent un lit pendant vingt heures » — minor cases are treated quickly and leave; they are not the problem."
      },
      {
-      "why": "« Si vos symptômes sont légers… contactez d’abord votre médecin traitant ou une maison de santé ». A only applies to serious cases; C: the notice doesn’t advise against seeking care."
+      "why": "« c’est traiter le symptôme. Tant que la médecine de ville manquera de bras, ils reviendront » — the root cause is the shortage of family doctors."
      },
      {
-      "why": "« Au cas où vous ne parviendriez pas à joindre un médecin, appelez le numéro de permanence des soins ». C is a serious case in which you should go straight to A&E; B isn’t mentioned."
+      "why": "« Entre l’intention et le geste, il y a tout ce que les campagnes oublient : des collectes organisées aux heures de bureau » — nine in ten are willing, so generosity is not the issue."
      },
-     null,
      {
-      "why": "« contrairement à une idée répandue, ne pas venir à jeun » — à jeun = on an empty stomach; contrary to common belief, one should eat before giving blood."
+      "why": "« Ce serait moins émouvant qu’une affiche. Ce serait sans doute plus efficace » — an ironic contrast: rather than another appeal to civic duty, open in the evening."
+     },
+     {
+      "why": "« chez les plus de soixante-cinq ans, la vaccination a progressé pour la première fois depuis dix ans » — she used to be against it; the figures convinced her. (French in the passage: étais, opposée)"
+     },
+     {
+      "why": "« La vaccination chez le médecin était aussi l’occasion de parler d’autre chose […] Cette conversation-là disparaît » — hence her wish that pharmacists report systematically to the doctor."
      }
     ]
    }

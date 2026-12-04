@@ -10,41 +10,41 @@
    "L47-1": {
     "questions": [
      {
-      "why": "The host opens with « faut-il encore montrer des animaux sauvages sous les chapiteaux ? », and the whole debate is about whether to ban it. Neither A nor B is covered."
+      "why": "The host opens with « faut-il encore montrer des animaux sauvages sous les chapiteaux ? », and the whole debate is about whether to ban it. Neither C nor A is covered."
      },
      {
       "why": "« un cirque itinérant ne peut pas offrir à un animal sauvage des conditions de vie dignes », with examples such as cramped cages and stereotypical behaviour. B and C aren’t mentioned."
      },
      {
-      "why": "« Ce qui me gêne, c’est qu’on mette tout le monde dans le même sac » (lumping everyone together): he admits some circuses mistreat animals but says his own are well cared for. A and C aren’t what he complains about."
+      "why": "« Ce qui me gêne, c’est qu’on mette tout le monde dans le même sac » (lumping everyone together): he admits some circuses mistreat animals but says his own are well cared for. A and B aren’t what he complains about."
      },
      {
-      "why": "« Des refuges spécialisés existent déjà… nous demandons une transition sur plusieurs années », and she says « j’entends l’argument » (ruling out A). B is exactly what Messin points out is unworkable."
+      "why": "« Des refuges spécialisés existent déjà… nous demandons une transition sur plusieurs années », and she says « j’entends l’argument » (ruling out C). B is exactly what Messin points out is unworkable."
      },
      {
-      "why": "« Sans lui, certains petits cirques devront fermer ». Neither B nor C is mentioned."
+      "why": "« Sans lui, certains petits cirques devront fermer ». Neither A nor C is mentioned."
      },
      {
-      "why": "Messin says « Si on nous accompagne, je suis prêt à tenter l’aventure », and Bertin replies « Nous sommes plus proches qu’on ne le croit ». A contradicts both sides’ concessions; C: she only argues for a gradual transition."
+      "why": "Messin says « Si on nous accompagne, je suis prêt à tenter l’aventure », and Bertin replies « Nous sommes plus proches qu’on ne le croit ». B contradicts both sides’ concessions; C: she only argues for a gradual transition."
      }
     ]
    },
    "L47-2": {
     "questions": [
      {
-      "why": "The whole interview is about how he reduces waste: a shorter menu, using whole ingredients, portion sizes and take-away boxes. Neither A nor C is covered."
+      "why": "The whole interview is about how he reduces waste: a shorter menu, using whole ingredients, portion sizes and take-away boxes. Neither B nor A is covered."
      },
      {
-      "why": "He admits “absolute zero” is impossible but immediately gives figures showing a big reduction (« moins d’un petit seau par semaine »). It isn’t a failure (A), and he does answer the question (B)."
+      "why": "He admits “absolute zero” is impossible but immediately gives figures showing a big reduction (« moins d’un petit seau par semaine »). It isn’t a failure (C), and he does answer the question (B)."
      },
      {
-      "why": "« Moins de références, c’est moins de produits qui dorment au frigo ». B isn’t mentioned; C is the opposite: he says prep needs « plus de main-d’œuvre »."
+      "why": "« Moins de références, c’est moins de produits qui dorment au frigo ». A isn’t mentioned; C is the opposite: he says prep needs « plus de main-d’œuvre »."
      },
      {
-      "why": "« nos coûts d’approvisionnement ont baissé d’environ quinze pour cent. En revanche, il faut plus de main-d’œuvre ». A contradicts « rentable »; C contradicts the 15% figure."
+      "why": "« nos coûts d’approvisionnement ont baissé d’environ quinze pour cent. En revanche, il faut plus de main-d’œuvre ». B contradicts « rentable »; C contradicts the 15% figure."
      },
      {
-      "why": "« regarder ce qui reste dans le frigo avant d’ouvrir un livre de recettes » and « Faire une liste avant les courses ». A and B are the opposite."
+      "why": "« regarder ce qui reste dans le frigo avant d’ouvrir un livre de recettes » and « Faire une liste avant les courses ». C and A are the opposite."
      },
      {
       "why": "« c’était, à ses yeux, renier son métier » — renier son métier = to betray one’s craft; those who stayed came to see it as un défi."
@@ -57,10 +57,16 @@
       "why": "« la consigne fait son retour… vingt centimes de plus, remboursés lorsqu’on les rapportera vides ». Neither A nor C is mentioned."
      },
      {
-      "why": "« Il faut garder les bouteilles chez soi, avoir de la place… Quand on vit dans un studio, ce n’est pas évident ». B and C aren’t mentioned."
+      "why": "« Il faut garder les bouteilles chez soi, avoir de la place… Quand on vit dans un studio, ce n’est pas évident ». C and B aren’t mentioned."
      },
      {
-      "why": "« Vingt centimes de plus par bouteille, pour une famille qui en achète beaucoup, ça finit par compter ». A is the third interviewee’s concern; B isn’t mentioned."
+      "why": "« Vingt centimes de plus par bouteille, pour une famille qui en achète beaucoup, ça finit par compter ». C is the third interviewee’s concern; A isn’t mentioned."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« C’est la mesure de ce que nous ne voulons pas voir » — students, pensioners, a mother who waits for the street to be empty."
      }
     ]
    }

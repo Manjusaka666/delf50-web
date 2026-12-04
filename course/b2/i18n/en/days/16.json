@@ -47,16 +47,16 @@
       "why": "The presenter opens with « déjeuner devant son ordinateur », and the doctor then discusses the effects and gives advice. Working hours and dieting aren’t the topic."
      },
      {
-      "why": "« Il enregistre mal ce que l’on avale […] une heure plus tard, on a de nouveau faim ». It doesn’t say people eat more slowly (A) or digest better (C)."
+      "why": "« Il enregistre mal ce que l’on avale […] une heure plus tard, on a de nouveau faim ». It doesn’t say people eat more slowly (C) or digest better (B)."
      },
      {
       "why": "« certains ont même l’impression qu’en quittant leur bureau à midi, ils seraient mal vus ». Neither the distance to the canteen nor saving money is mentioned."
      },
      {
-      "why": "« la sensation de satiété met une vingtaine de minutes à s’installer »: slowing down lets the feeling of fullness arrive in time. B is a separate piece of advice about eating with colleagues."
+      "why": "« la sensation de satiété met une vingtaine de minutes à s’installer »: slowing down lets the feeling of fullness arrive in time. C is a separate piece of advice about eating with colleagues."
      },
      {
-      "why": "« couper la messagerie interne pendant quarante-cinq minutes à l’heure du déjeuner ». “midi et deux” refers to the slot in which other companies ban meetings, not to a longer lunch break (C)."
+      "why": "« couper la messagerie interne pendant quarante-cinq minutes à l’heure du déjeuner ». “midi et deux” refers to the slot in which other companies ban meetings, not to a longer lunch break (A)."
      },
      {
       "why": "« la plupart disaient se sentir moins fatigués en fin de journée » — Au début… sceptiques / Six mois plus tard…: the change of attitude."
@@ -75,12 +75,12 @@
       "why": "« J’ai comparé une quinzaine de produits en lisant les étiquettes » (a gérondif expressing manner)."
      },
      {
-      "why": "« aussi grasses et aussi salées que les chips de pommes de terre », the opposite of A; production costs aren’t mentioned."
+      "why": "« aussi grasses et aussi salées que les chips de pommes de terre », the opposite of B; production costs aren’t mentioned."
      },
      null,
      null,
      {
-      "why": "« cet affichage reste facultatif » — A further point: the grade only compares foods within a category — a B-rated pizza is not healthier than a C-rated olive oil."
+      "why": "« cet affichage reste facultatif » — C further point: the grade only compares foods within a category — a A-rated pizza is not healthier than a B-rated olive oil."
      },
      {
       "why": "vendeur as an adjective = catchy, good for sales. The speaker means the nutritional value is about the same; only the name sells better."
@@ -97,7 +97,10 @@
      null,
      null,
      {
-      "why": "« C’est donc moins le comportement des consommateurs que celui des fabricants qui a changé » — moins… que… = not so much… as…; but sugar was often replaced by sweeteners whose long-term effects are still debated."
+      "why": "« Le sucre a souvent été remplacé par des édulcorants, dont on connaît mal les effets à long terme » — sales fell by only three per cent; recipes did change."
+     },
+     {
+      "why": "« que l’argent récolté serve à rendre les fruits et les légumes moins chers » — otherwise it punishes low-income families without helping them."
      }
     ]
    }

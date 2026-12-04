@@ -12,30 +12,30 @@
      null,
      null,
      {
-      "why": "« elle avait changé trois fois d’avis au fil des auditions » — Reported speech: a expliqué qu’elle avait changé (pluperfect) = she said “I changed my mind three times”."
+      "why": "« elle avait changé trois fois d’avis au fil des auditions » — reported speech in the pluperfect."
      },
      null,
      {
-      "why": "« n’ayant de comptes à rendre à personne » — ne sauraient = cannot (formal); se substituer à = to take the place of."
+      "why": "« n’ayant de comptes à rendre à personne » (French in the passage: à)"
      },
      null,
      {
-      "why": "« une minorité seulement avait été adoptée sans modification » — laisser un goût amer = to leave a bitter taste."
+      "why": "« une minorité seulement avait été adoptée sans modification, et beaucoup de participants avaient dit s’être sentis trahis » — a disappointing outcome. (French in the passage: goût)"
      }
     ]
    },
    "R12-2": {
     "questions": [
      {
-      "why": "« Je demande plutôt qu’on les lise comme on lit une étiquette » — The author explicitly does not question the pollsters' honesty (je ne mets pas en cause l’honnêteté des professionnels) and rejects a ban."
+      "why": "« Je demande plutôt qu’on les lise comme on lit une étiquette » (French in the passage: l’honnêteté)"
      },
      null,
      {
-      "why": "« Elle en produit un sur-le-champ, pour ne pas paraître ignorante » — sur-le-champ = on the spot."
+      "why": "« Elle en produit un sur-le-champ, pour ne pas paraître ignorante, et l’oubliera une heure plus tard. » — opinions made up on the spot."
      },
      null,
      {
-      "why": "« celui qui paie l’enquête est rarement désintéressé » — plébisciter = to approve overwhelmingly."
+      "why": "« celui qui paie l’enquête est rarement désintéressé » (French in the passage: plébisciter)"
      }
     ]
    }
@@ -43,66 +43,38 @@
   "listening": {
    "L12-1": {
     "questions": [
-     {
-      "why": "« ils ont remis leurs propositions au maire », followed by a discussion of whether they will be implemented. Neither B nor C is covered."
-     },
-     {
-      "why": "« Il a déclaré qu’il avait lu toutes les propositions et qu’il en retiendrait au moins dix. » A exaggerates; C contradicts « il avait lu toutes les propositions »."
-     },
-     {
-      "why": "« au début, elle ne se sentait pas capable… elle avait beaucoup appris grâce aux experts invités ». A is the opposite of “thanks to the experts”; B isn’t mentioned."
-     },
-     {
-      "why": "« il attendrait de voir les décisions concrètes avant de se réjouir », and he asks what came of the last consultation — a cautious attitude. Neither B nor C fits."
-     },
-     {
-      "why": "« Le problème, c’est la suite… ils n’en ont gardé qu’une petite partie. » A: he says the deliberation stage is “often very successful”; C isn’t mentioned."
-     },
-     {
-      "why": "« on leur a demandé leur avis pour la forme » — pour la forme = for form’s sake; having worked unpaid for six months, they expect results."
-     },
-     {
-      "why": "« il faudrait que les élus expliquent publiquement, proposition par proposition, ce qu’ils retiennent et pourquoi ils écartent le reste ». Neither A nor B is proposed."
-     }
-    ]
-   },
-   "L12-2": {
-    "questions": [
-     {
-      "why": "« Un micro-trottoir, ce n’est pas un sondage… méfiez-vous. » A: free transport is just the topic of the vox pop; C: there is no national poll."
-     },
-     {
-      "why": "« elle m’a demandé qui paierait » — an indirect question with qui + conditional. Neither B nor C is mentioned."
-     },
-     {
-      "why": "« le présentateur a conclu que les habitants étaient massivement favorables… à partir de… six personnes ! » A: no contradiction is mentioned; C: no fabrication is mentioned."
-     },
-     {
-      "why": "« Ça donne de la couleur, de la vie, des voix. Mais ça ne dit rien de ce que pense l’ensemble de la population. » A is explicitly rejected; B isn’t mentioned."
-     },
+     null,
+     null,
+     null,
      null,
      null,
      {
-      "why": "« les habitants étaient partagés » — Six passers-by became “public demand” within twenty-four hours, while the serious study showed four in ten in favour and three undecided."
+      "why": "« Les participants ont l’impression qu’on leur a demandé leur avis pour la forme. » — a mere formality."
      }
     ]
    },
    "L12-3": {
     "questions": [
      {
-      "why": "« 61 % se sont prononcés en faveur du projet ». B is the opposite; C: the recording doesn’t say turnout was too low."
+      "why": "« 61 % se sont prononcés en faveur du projet ». B is the opposite; A: the recording doesn’t say turnout was too low."
      },
      {
-      "why": "« les livraisons resteraient autorisées le matin, avant 10 heures ». A: work starts in the spring; C isn’t mentioned."
+      "why": "« les livraisons resteraient autorisées le matin, avant 10 heures ». A: work starts in the spring; B isn’t mentioned."
      },
      {
-      "why": "« si leurs clients venus en voiture continueront à fréquenter leurs boutiques ». A isn’t mentioned; B: they intend to ask for a meeting and haven’t been refused."
+      "why": "« si leurs clients venus en voiture continueront à fréquenter leurs boutiques ». B isn’t mentioned; C: they intend to ask for a meeting and haven’t been refused."
      },
-     null,
-     null,
-     null,
      {
-      "why": "« L’adjoint aux transports a reconnu que l’échantillon était modeste » — tout en + participe présent marks a concession: he grants the sample is small while holding that the trend is clear."
+      "why": "« ce sont presque toujours les mêmes : des diplômés, des propriétaires, des gens déjà actifs dans les associations » — fewer than one resident in ten votes."
+     },
+     {
+      "why": "« elles réservent une part du budget à chaque quartier et envoient des agents aider les habitants à monter leur projet » — otherwise public money goes to “those who know how to ask”."
+     },
+     {
+      "why": "« les mesures ne montrent presque aucune différence » — on safety the debate is closed; on pollution caution is needed."
+     },
+     {
+      "why": "« ils affaiblissent leur cause en promettant un air plus pur. Une bonne mesure n’a pas besoin de mauvais arguments » — he agrees on the whole; his criticism concerns the argument only."
      }
     ]
    }

@@ -43,19 +43,19 @@
       "why": "« nous allons parler d’un métier peu connu… secrétaire de rédaction », focusing on how headlines and leads are written. B is just an example; C isn’t covered."
      },
      {
-      "why": "« je suis un peu le dernier filet de sécurité avant l’impression ». A and C don’t come up."
+      "why": "« je suis un peu le dernier filet de sécurité avant l’impression ». C and A don’t come up."
      },
      {
       "why": "« il doit répondre aux questions essentielles : qui, quoi, où, quand ». A and B don’t fit."
      },
      {
-      "why": "« On gagne de la place, et l’information saute aux yeux. » B isn’t a grammatical requirement; C (“hiding the agent”) is a side effect, not the purpose."
+      "why": "« On gagne de la place, et l’information saute aux yeux. » C isn’t a grammatical requirement; B (“hiding the agent”) is a side effect, not the purpose."
      },
      {
-      "why": "« il efface celui qui agit… qui a décidé ? Pourquoi ? On ne sait pas. » A contradicts “short”; C isn’t mentioned."
+      "why": "« il efface celui qui agit… qui a décidé ? Pourquoi ? On ne sait pas. » B contradicts “short”; A isn’t mentioned."
      },
      {
-      "why": "« la règle est claire : le titre doit correspondre exactement au contenu de l’article ». A is exactly the temptation she resists; B isn’t mentioned."
+      "why": "« la règle est claire : le titre doit correspondre exactement au contenu de l’article ». A is exactly the temptation she resists; C isn’t mentioned."
      },
      {
       "why": "« Ne vous arrêtez jamais au titre » — Read at least the standfirst (le chapeau); reality is nearly always plus nuancée than the headline."
@@ -68,13 +68,13 @@
       "why": "« À la une de la plupart des quotidiens régionaux ce matin : la hausse du prix des transports scolaires. » A and C are other news items."
      },
      {
-      "why": "« cette hausse intervient après deux années de gel des prix ». A and B don’t match the recording."
+      "why": "« cette hausse intervient après deux années de gel des prix ». B and A don’t match the recording."
      },
      {
-      "why": "« Les familles rurales en première ligne », with an interview with a rural mother. B is the angle of the paper in the east; C isn’t mentioned."
+      "why": "« Les familles rurales en première ligne », with an interview with a rural mother. A is the angle of the paper in the east; C isn’t mentioned."
      },
      {
-      "why": "« avec ce titre plein de nostalgie ». Neither A nor C fits."
+      "why": "« avec ce titre plein de nostalgie ». Neither C nor B fits."
      },
      null,
      null,
@@ -93,6 +93,15 @@
      },
      {
       "why": "« Les négociations doivent reprendre demain matin. » A and B haven’t been decided yet."
+     },
+     {
+      "why": "« À dire ce que personne d’autre ne dira » — the closed bridge, the village doctor retiring, the handball team going up."
+     },
+     {
+      "why": "« Notre vraie fragilité, c’est l’argent […] Ce n’est pas le public qui nous quitte ; ce sont les moyens de le servir » — counting listeners is, he says, the wrong battle."
+     },
+     {
+      "why": "« un article commence par une question, pas par une réponse » — at first pupils want to give their opinion on everything."
      }
     ]
    }

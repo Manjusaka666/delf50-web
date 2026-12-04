@@ -14,23 +14,23 @@
      null,
      null,
      {
-      "why": "« On montre du doigt le plus mauvais élève pour faire oublier le reste de la classe » — ne… guère plus vertueuses = hardly any more virtuous."
+      "why": "« On montre du doigt le plus mauvais élève pour faire oublier le reste de la classe » — the law spares European chains that are hardly better."
      }
     ]
    },
    "R06-2": {
     "questions": [
      {
-      "why": "« ceux qui prêchent le dépouillement ont rarement connu le manque » — The author does not reject restraint itself (Évidemment non); he criticises who the message is aimed at."
+      "why": "« ceux qui prêchent le dépouillement ont rarement connu le manque » … « Est-ce à dire qu’il faille continuer à tout acheter ? Évidemment non » — he criticises who the message targets, not sobriety itself."
      },
      null,
      {
-      "why": "« ces trois objets coûtent plus cher que les trente » — épuré = pared-down, uncluttered."
+      "why": "« ces trois objets coûtent plus cher que les trente » (French in the passage: épuré)"
      },
      null,
      null,
      {
-      "why": "« les classes aisées s’empressent de le déclarer vulgaire et de se distinguer autrement » — se distinguer = to set oneself apart (social distinction)."
+      "why": "« les classes aisées s’empressent de le déclarer vulgaire et de se distinguer autrement » — distinction; the third option reverses the direction."
      }
     ]
    }
@@ -38,54 +38,36 @@
   "listening": {
    "L06-1": {
     "questions": [
+     null,
+     null,
      {
-      "why": "The whole interview is about the hidden consequences of « la livraison gratuite », and it ends: « Le coût est simplement caché ». B: returns are only one aspect, and no “new rule” is mentioned; C: the websites’ finances aren’t discussed."
+      "why": "« on commande plus souvent, et en plus petites quantités » — grouping orders is her later proposal, not current behaviour."
      },
      {
-      "why": "« il se répercute ailleurs, en général sur le prix des produits. Si bien que… tout le monde paie la livraison, y compris ceux qui viennent chercher leur commande en magasin ». A contradicts « tout le monde »; C confuses this with the later point about pressure on couriers."
-     },
-     {
-      "why": "« on commande plus souvent, et en plus petites quantités ». A is in fact the improvement she suggests later, not the current situation; B isn’t mentioned."
-     },
-     {
-      "why": "« d’autres coûtent si peu cher à produire qu’il est plus rentable… de les écouler en lots à bas prix que de les vérifier un par un ». B: no law is mentioned; in C, toujours is too absolute — the recording only says « Certains sont abîmés »."
-     },
-     {
-      "why": "« des indépendants payés au colis. Plus ils livrent vite, plus ils gagnent », which leads to problems with working conditions and road safety. A is the opposite of the recording; C isn’t mentioned."
-     },
-     {
-      "why": "« afficher clairement le coût réel de la livraison, ou encourager le regroupement des commandes ». A is something she explicitly rejects (« Pas forcément de manière brutale »); B isn’t one of her suggestions."
-     },
-     {
-      "why": "« Le coût est simplement caché, et c’est souvent quelqu’un d’autre qui le paie » — The conclusion: the cost is merely hidden — borne by all customers, by couriers or by the environment."
+      "why": "« d’autres coûtent si peu cher à produire qu’il est plus rentable pour l’entreprise de les écouler en lots à bas prix que de les vérifier un par un » — only some are damaged; no law is mentioned."
      }
     ]
    },
    "L06-2": {
     "questions": [
-     {
-      "why": "« on s’abonne. Et c’est tellement facile qu’on finit par ne plus savoir combien on dépense » — the topic is subscriptions piling up until you lose track. A and C are only examples from the list, not the topic."
-     },
-     {
-      "why": "« pris séparément, aucun montant ne paraît inquiétant », yet added together they come to more than 80 euros a month. Neither A nor B is mentioned."
-     },
-     {
-      "why": "« près d’un tiers des personnes interrogées reconnaissent payer au moins un service qu’elles n’utilisent plus ». C confuses this with the figure of “7 subscriptions on average”."
-     },
-     {
-      "why": "« les entreprises rendent souvent la résiliation plus compliquée que l’inscription ». Neither A nor C comes up in the programme."
-     },
+     null,
+     null,
+     null,
+     null,
      null,
      null,
      {
-      "why": "« dix-neuf d’entre eux cachaient toujours ce bouton tout en bas de la page » — Encore faudrait-il que + subjunctive: the law exists, but it still has to be enforced; checks are rare, so cheating pays."
+      "why": "« dix-neuf d’entre eux cachaient toujours ce bouton tout en bas de la page, ou réclamaient un appel téléphonique » — the law is still widely evaded."
+     },
+     {
+      "why": "« Personne n’aime perdre quelque chose. Alors on hésite, on remet à plus tard… » — it exploits loss aversion."
      }
     ]
    },
    "L06-3": {
     "questions": [
      {
-      "why": "« l’expérimentation “Oui Pub” est prolongée d’un an ». A is too absolute: residents who want ads can still receive them; C isn’t mentioned."
+      "why": "« l’expérimentation “Oui Pub” est prolongée d’un an ». C is too absolute: residents who want ads can still receive them; A isn’t mentioned."
      },
      {
       "why": "« seuls 12 % des foyers ont fait cette démarche, si bien que la quantité de papier distribuée a baissé de près de 80 % ». C contradicts « Les commerçants… sont partagés »."
@@ -93,11 +75,17 @@
      {
       "why": "« Certains disent avoir perdu des clients ; d’autres ont reporté leur budget… au point de ne plus vouloir revenir en arrière ». A doesn’t fit “divided opinions”; B: the review in June is the town hall’s plan, not the shopkeepers’ attitude."
      },
-     null,
-     null,
-     null,
      {
-      "why": "« sans aucune démarche » — démarche = formality; the five-euro reduction appears automatically on the next bill."
+      "why": "« Ce sont donc les industriels, plus que les clients, que l’étiquette a fait bouger » — the effect on shoppers is only slight; prices are not mentioned."
+     },
+     {
+      "why": "« elle ne dit pas qu’une pizza classée B est meilleure pour la santé qu’une huile d’olive classée C » — the score only compares products within the same family."
+     },
+     {
+      "why": "« pour une question banale […] le robot fait très bien l’affaire » … « Il commence quand votre situation ne rentre dans aucune case » — her judgement is differentiated, not a blanket rejection."
+     },
+     {
+      "why": "« Les autres abandonnent, et renoncent parfois à un remboursement auquel ils avaient droit. L’entreprise y gagne deux fois » — inference: once on staff costs (ten times dearer), once on refunds never paid."
      }
     ]
    }
