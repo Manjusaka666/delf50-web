@@ -11,20 +11,28 @@
    "L36-3": {
     "questions": [
      {
-      "why": "« se dit satisfait : aucun projet n’a pris de retard, et les absences pour maladie ont nettement reculé ». B contradicts « aucun projet n’a pris de retard »; A contradicts « satisfait »."
+      "why": "« aucun projet n’a pris de retard, et les absences pour maladie ont nettement reculé » — the unions are « prudent », and turnover is not mentioned."
      },
      {
-      "why": "« c’est surtout la confiance accordée aux équipes qui a changé l’ambiance, bien plus que les horaires eux-mêmes » (a cleft sentence). Neither A nor C is mentioned."
+      "why": "« c’est surtout la confiance accordée aux équipes qui a changé l’ambiance, bien plus que les horaires eux-mêmes » — the disconnection right is only being added now."
      },
      {
-      "why": "« sans décompte des heures, le risque serait de travailler davantage sans être mieux payé » (the conditional expresses a hypothetical risk). Neither B nor C is mentioned."
+      "why": "« certains reconnaissent avoir du mal à s’arrêter le soir » — projects were not late and sick leave fell."
      },
      {
-      "why": "« Je soigne des postes, pas des personnes » — the check-up is “the visible part, and the least useful”."
+      "why": "« Je soigne des postes, pas des personnes » — she calls the check-up « la moins utile » part."
      },
-     null,
      {
-      "why": "« surtout, le directeur lui-même, qui a vendu sa voiture de fonction » — after that nobody feared looking less serious."
+      "why": "« Quand je dis qu’une équipe est épuisée parce qu’on a supprimé deux postes, beaucoup moins » — advice on seats and screens is « toujours » followed."
+     },
+     {
+      "why": "« Tout ce qu’ils me confient est couvert par le secret. Tant qu’ils l’ignoreront, ils se tairont » — they think she works for the boss."
+     },
+     {
+      "why": "« Du jour où il est arrivé en imperméable, plus personne n’a craint de paraître moins sérieux » — the bonus did not change everything (« ce n’est pas elle »), and early-morning paths are unlit."
+     },
+     {
+      "why": "« La prime récompense donc surtout ceux qui pouvaient déjà pédaler : des cadres logés près du centre » — early-shift workers and those living far away cannot benefit."
      }
     ]
    }

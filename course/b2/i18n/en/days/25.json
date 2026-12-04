@@ -10,13 +10,29 @@
   "listening": {
    "L25-3": {
     "questions": [
-     null,
-     null,
      {
-      "why": "« Près d’un jeune sur deux est mal inscrit […] il reste enregistré chez ses parents » — correcting this one factor halves the gap."
+      "why": "« Quand on réunit les habitants alors que les plans sont terminés, on ne les consulte pas, on les informe » — timing (« le moment ») is what matters, not numbers or the architect’s presence."
      },
      {
-      "why": "« beaucoup se détournent des partis, et c’est une vraie question. Mais avant de disserter sur leur désenchantement » — a concession, then back to the practical obstacle."
+      "why": "« on apprend des choses qu’aucun architecte ne peut deviner » — knowledge that comes from daily use; she does not blame architects, and these are not unrealistic demands."
+     },
+     {
+      "why": "« les habitants acceptent très bien un refus, pourvu qu’on leur en donne les raisons » — she says neither that officials must follow the majority nor that meetings should be confidential."
+     },
+     {
+      "why": "« il reste enregistré chez ses parents, à trois cents kilomètres » — online voting is one of the usual remedies, not a cause."
+     },
+     {
+      "why": "« beaucoup se détournent des partis, et c’est une vraie question. Mais avant de disserter sur leur désenchantement » — he grants it but wants the registration problem fixed first."
+     },
+     {
+      "why": "« C’est moins passionnant qu’un débat sur la crise de la démocratie. C’est aussi nettement plus facile à résoudre » — he wryly contrasts grand debates with a simple practical fix."
+     },
+     {
+      "why": "« Elle a changé d’avis le jour où la mairie a réellement installé les fontaines à eau qu’ils avaient demandées » — the researcher confirms that ignored proposals breed distrust."
+     },
+     {
+      "why": "« Les élus de ce conseil sont presque tous de bons élèves, issus de familles déjà engagées » — hence the campaign in vocational schools; debates are in fact serious."
      }
     ]
    }

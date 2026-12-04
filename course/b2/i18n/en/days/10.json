@@ -66,25 +66,28 @@
    "L10-3": {
     "questions": [
      {
-      "why": "« il aurait été provoqué par un court-circuit, mais les causes exactes restent inconnues » — the conditional marks it as unconfirmed. Neither B nor C is mentioned."
+      "why": "« il aurait été provoqué par un court-circuit, mais les causes exactes restent inconnues » — the short circuit is only a hypothesis; « Aucun blessé », and the warehouse is « entièrement détruit »."
      },
      {
-      "why": "« D’après des témoins, il aurait voulu éviter un chevreuil ». A mixes up two news items; B isn’t mentioned."
+      "why": "« une trentaine de salariés devraient être placés en chômage technique » — residents were only told to shut their windows, and the smoke was merely visible from the motorway."
      },
      {
-      "why": "sous toute réserve = “subject to confirmation, without guarantee”, matching the many conditionals in the bulletin (aurait été provoqué, aurait voulu, seraient entrés). C and A are misunderstandings."
+      "why": "« il aurait été provoqué » … « il aurait voulu éviter un chevreuil » … « les cambrioleurs seraient entrés par le toit » — the conditional marks unconfirmed information, as does « sous toute réserve »; the three events are unrelated."
      },
      {
-      "why": "« nous recevons désormais tant d’alertes météo que nous ne les lisons plus » — the so-called « fatigue de l’alerte »; he does not question forecast accuracy or timing."
+      "why": "« nous recevons désormais tant d’alertes météo que nous ne les lisons plus » — « la fatigue de l’alerte »; forecasting difficulty and delays are not mentioned."
      },
      {
-      "why": "« Entre deux reproches, ils choisissent le moins grave, et on les comprend » — he blames the dilemma, not the forecasters."
+      "why": "« Entre deux reproches, ils choisissent le moins grave, et on les comprend » — he understands their dilemma; he says « La technique le permet », so tools are not in doubt."
      },
      {
-      "why": "« Il nous permet de parler de la peur, de la justice, de la famille, sans passer par des idées abstraites » — “because they sell” is the usual answer; he finds it true but insufficient."
+      "why": "« La solution n’est sans doute pas de crier moins fort, mais de viser plus juste : alerter une vallée plutôt qu’un département entier » — he explicitly rejects simply warning less."
      },
      {
-      "why": "« donnent le sentiment que la violence augmente, alors même que les statistiques baissent depuis vingt ans » — each report is true, yet the overall picture they add up to is false."
+      "why": "« Il nous permet de parler de la peur, de la justice, de la famille, sans passer par des idées abstraites » — “they sell” is the usual answer; he adds why we read them; cost and readers’ age are not mentioned."
+     },
+     {
+      "why": "« dix crimes racontés en une semaine donnent le sentiment que la violence augmente, alors même que les statistiques baissent depuis vingt ans » — each story is true, yet the overall picture is false."
      }
     ]
    }

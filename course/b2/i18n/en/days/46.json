@@ -1,25 +1,34 @@
 {
- "canDo": "Can read two articles on the same topic (an analysis + an opinion piece), draw out the problem they share, and write a synthèse of about 220 words organised by theme rather than by document, with no personal opinion.",
+ "canDo": "Can read two articles on the same topic (an analysis + an opinion piece), draw out the problem they share, and write an argued article of 250+ words that uses both and defends a personal position; optional C1 extension: a synthèse of about 220 words with no personal opinion.",
  "review": "Review nominalisation (day 15), reporting verbs and indirect speech (day 12), and contrast and concession (day 7), and preview C1’s elegant concessive structures: si… que + subjunctive, quand bien même, toujours est-il que.",
  "input": "Read: the informative article « Grandes écoles : la diversité sociale en panne », the opinion piece « Le mérite existe-t-il ? » and the three-voice forum « Faut-il supprimer les notes au profit de compétences ? » — questions first, then the text, finding the evidence for each answer; listen: « Isolement et solitude : deux réalités à ne pas confondre » and « Aux Tilleuls, chacun chez soi, mais pas tout seul » twice each, then three short recordings once each.",
- "output": "Write: W46-1, a synthèse of the two articles, 250+ words, with a title, a problem statement and two or three parts, no copied sentences and no personal opinion; speak: S46-1, a 6-minute monologue citing at least two of today’s documents; in the S46-2 debate, answer the examiner with elegant concessive structures.",
- "checkpoint": "Every paragraph of the synthèse refers to both documents; not a single sentence copied from the originals and no “je pense”; reading and listening accuracy ≥ 80%.",
+ "output": "Write: W46-1, an argued article of 250+ words with a title, drawing on today’s two readings and proposing one concrete measure; optional C1 extension: a synthèse of the two articles in about 220 words; speak: S46-1, a 6-minute monologue citing at least two of today’s documents; in the S46-2 debate, answer the examiner with elegant concessive structures.",
+ "checkpoint": "The article takes a clear position, uses both readings without copying their sentences, and includes one concession that is answered; reading and listening accuracy ≥ 80%.",
  "challenge": "Today’s challenge: find two news items on RFI’s « Journal en français facile » or TV5MONDE dealing with the same social issue (loneliness, housing, ageing, etc.), write 4 comparative sentences using today’s connectors (alors que, tous deux, de même), then record a 1-minute oral mini-synthèse.",
  "items": {
   "listening": {
    "L46-3": {
     "questions": [
      {
-      "why": "« recevront chaque semaine l’appel d’un bénévole formé et… une visite à domicile ». Neither A nor B is mentioned, and the deputy mayor makes clear it doesn’t replace social services."
+      "why": "« l’objectif n’est pas de remplacer les services sociaux, mais de détecter plus tôt les situations de fragilité » — volunteers are not paid."
      },
-     null,
      {
-      "why": "« détecter plus tôt les situations de fragilité ». C isn’t said; A is the opposite of « l’objectif n’est pas de remplacer les services sociaux »."
+      "why": "« Les bénévoles suivront une demi-journée de formation » … « et seront accompagnés par une psychologue » — home visits happen only if the elderly person wishes."
      },
-     null,
-     null,
      {
-      "why": "« c’est elle, désormais, qui s’inquiète quand il a un examen » — he had signed up “to do a good deed”."
+      "why": "« Ils ont des centaines de contacts, ils échangent des messages toute la journée, et ils me disent : je n’ai personne à qui parler » — exams are not mentioned."
+     },
+     {
+      "why": "« Ils n’ont pas créé la solitude ; ils la rendent plus cruelle » — blaming them « Ce serait trop facile »."
+     },
+     {
+      "why": "« Il faut recréer des occasions où l’on est obligé de se croiser » — the cause is leaving home and the loss of places that forced encounters."
+     },
+     {
+      "why": "« Il a changé de vocabulaire. Germaine lui raconte ce qu’aucun de ses livres ne contient » — “a good deed” was his initial view."
+     },
+     {
+      "why": "« C’est un lien, dit-elle ; ce n’est pas un service public » — calls replace neither home care, doctors nor family."
      }
     ]
    }

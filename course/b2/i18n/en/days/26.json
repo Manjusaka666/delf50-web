@@ -20,18 +20,28 @@
    "L26-3": {
     "questions": [
      {
-      "why": "« Ce qui est difficile, c’est qu’un arbre soit encore vivant dix ans plus tard » — in some schemes half the saplings die by the second summer."
-     },
-     null,
-     {
-      "why": "« L’expérience est moins pénible que je ne le craignais » — her ordinary bin has halved."
-     },
-     null,
-     {
-      "why": "« En plein hiver, par grand froid, oui » — feeding all year round does “a disservice”."
+      "why": "« Ce qui est difficile, c’est qu’un arbre soit encore vivant dix ans plus tard » — half the saplings die by the second summer; species and cost are not mentioned."
      },
      {
-      "why": "« on ne les voit pas venir à la fenêtre » — improving the garden feeds ten times more birds, but they do not come to the window."
+      "why": "« Un platane de soixante ans rafraîchit une rue autant que cent jeunes arbres » — so protect mature trees first; heat resistance is not mentioned."
+     },
+     {
+      "why": "« et une perte pour les habitants pendant deux générations » — three-for-one looks good in figures, but residents wait decades."
+     },
+     {
+      "why": "« L’expérience est moins pénible que je ne le craignais » — her ordinary waste « a diminué de moitié »."
+     },
+     {
+      "why": "« elle a oublié qu’un geste nouveau demande quelqu’un pour l’expliquer, puis pour vérifier que cela fonctionne » — hiring « ambassadeurs du tri » is what successful towns do, and she approves."
+     },
+     {
+      "why": "« des bacs mal utilisés finissent à l’incinérateur avec le reste, et la dépense, alors, n’aura servi à rien » — jobs and compost income are not mentioned."
+     },
+     {
+      "why": "« En plein hiver, par grand froid, oui » — feeding all year is « un mauvais service »: disease spreads and only bold species benefit."
+     },
+     {
+      "why": "« on ne les voit pas venir à la fenêtre » — improving the garden helps more than feeding, but brings no visible reward."
      }
     ]
    }

@@ -52,23 +52,28 @@
    "L11-3": {
     "questions": [
      {
-      "why": "« Le forum… se tiendra le samedi 14 novembre », with the time, place and practical points — an event notice. C and B are the wrong genres."
+      "why": "« les ateliers de simulation d’entretien sont limités à vingt participants » — places are limited; the forum is free (« Entrée libre et gratuite »), and employers pre-selecting candidates is not mentioned."
      },
      {
-      "why": "« s’inscrire en ligne avant que toutes les places ne soient prises, et au plus tard le 10 novembre ». B and C aren’t required."
+      "why": "« Des navettes gratuites relieront la gare routière à la salle des fêtes » … « pour permettre aux parents de rencontrer les employeurs en toute tranquillité » — services to make attending easier; the forum targets all job seekers, not just families, and entry needs no booking."
      },
      {
-      "why": "« Dès que vous serez arrivé, passez à l’accueil pour retirer votre badge et le plan du forum. » A contradicts « Entrée libre et gratuite »; C: CVs are for the employers, not handed in at the entrance."
-     },
-     null,
-     {
-      "why": "« les recruteurs y perdent un peu de leur pouvoir » — identical questions and work samples leave less room for “flair”."
+      "why": "« Il mesure surtout l’aisance à l’oral et la ressemblance avec le recruteur » — the hour-long length (« d’une heure ») is a description, not the criticism; experienced candidates are not mentioned."
      },
      {
-      "why": "« Elles affichent des chartes sur le droit au repos et félicitent, en réunion, celui qui « est resté joignable » » — the “double discours”."
+      "why": "« Parce que chacun est persuadé d’avoir du flair » — the other reason is that rejecting someone unseen feels inhuman; candidates’ preferences and cost are not mentioned."
      },
      {
-      "why": "« Rien ne s’est effondré. C’est la leçon la plus vexante de mes vacances » — inference: we use holidays to prove we are indispensable, and it turns out we are not."
+      "why": "« les recruteurs y perdent un peu de leur pouvoir » — identical questions and work samples limit subjective judgement; numbers of candidates and cost are not mentioned."
+     },
+     {
+      "why": "« Elles affichent des chartes sur le droit au repos et félicitent, en réunion, celui qui « est resté joignable » » — salaries and an e-mail ban are not mentioned."
+     },
+     {
+      "why": "« Je ne jette la pierre à personne ; j’ai moi-même consulté ma messagerie en haut d’une montagne » — with self-irony she admits the same habit, neither condemning nor admiring him."
+     },
+     {
+      "why": "« Rien ne s’est effondré » — everything carried on without her, so she is not indispensable; she neither compares herself with her colleague nor missed key decisions."
      }
     ]
    }

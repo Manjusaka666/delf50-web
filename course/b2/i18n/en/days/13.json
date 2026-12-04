@@ -47,21 +47,28 @@
    "L13-3": {
     "questions": [
      {
-      "why": "« la première piste cyclable chauffante… des câbles alimentés par des panneaux solaires ». Neither C nor A is mentioned."
+      "why": "« Ses performances seront évaluées pendant deux hivers avant qu’une éventuelle extension ne soit décidée » — no extension is decided; bridges and slopes are only priorities « si l’expérience est concluante »."
      },
      {
-      "why": "« Ses performances seront évaluées pendant deux hivers avant qu’une éventuelle extension ne soit décidée. » C: 500 metres is its current length, and extending it hasn’t been decided; B isn’t mentioned."
+      "why": "« Le coût d’installation, environ deux cents euros par mètre, reste toutefois élevé : une piste classique coûte dix fois moins cher » — the town says running costs are « très faible »; usage is not mentioned."
      },
      {
-      "why": "« Les usagers sont invités à donner leur avis sur une plateforme en ligne ». C: the region pays for it; A isn’t mentioned."
-     },
-     null,
-     null,
-     {
-      "why": "« C’est notre goût de la nouveauté, qui fait financer l’inauguration et jamais l’entretien » — he says explicitly that the technology itself is not to blame."
+      "why": "« D’autres villes européennes ont déjà testé des solutions comparables, avec des résultats variables » — mixed results, so success is not guaranteed; nothing says it is profitable or widespread."
      },
      {
-      "why": "« l’innovation la plus utile de ma commune a été de repeindre les passages piétons […] Il n’y a eu ni ruban ni discours » — an ironic contrast with the three ribbon-cuttings at the start."
+      "why": "« sur un très grand nombre, les erreurs se compensent » — she admits single records are unreliable but does not say each is checked or that only experienced amateurs count."
+     },
+     {
+      "why": "« Ceux qui comptent les oiseaux pendant trois ans se mettent à planter des haies, à renoncer aux pesticides » — they become « les meilleurs défenseurs de ce qu’ils observent »; no boredom or scientific career is mentioned."
+     },
+     {
+      "why": "« Ce n’est pas la technique que je mets en cause ; il faut bien essayer pour savoir. C’est notre goût de la nouveauté, qui fait financer l’inauguration et jamais l’entretien » — he explicitly does not blame the technology and supports trying."
+     },
+     {
+      "why": "« Trois inventions ingénieuses, trois inaugurations avec ruban et discours » — the repetition and the closing « Il n’y a eu ni ruban ni discours » mock the ceremony with weary irony, not anger or enthusiasm."
+     },
+     {
+      "why": "« l’innovation la plus utile de ma commune a été de repeindre les passages piétons et d’allonger de dix secondes le feu devant l’école » — the simplest change was the most useful; budgets and absent officials are not mentioned."
      }
     ]
    }

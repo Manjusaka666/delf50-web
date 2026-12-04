@@ -11,16 +11,28 @@
    "L29-3": {
     "questions": [
      {
-      "why": "« pourrait cesser d’émettre »: the conditional of pouvoir expresses possibility, not certainty. B is too definite; C is only background."
+      "why": "« elle a seulement indiqué qu’une réunion du conseil d’administration se tiendrait lundi prochain » — the subsidy and the closure are in the conditional (« aurait décidé », « pourrait cesser »), unconfirmed."
      },
-     null,
      {
-      "why": "aurait décidé and auraient lancé are the news conditional, signalling “unconfirmed”; sous toutes réserves = subject to confirmation. C has no basis; B isn’t why the conditional is used."
+      "why": "« plusieurs communes seraient prêtes à augmenter leur participation, sans pouvoir remplacer entièrement la subvention perdue » — willing to help, but not enough to fill the gap."
      },
-     null,
-     null,
      {
-      "why": "« ils se mettent aussi à douter des vraies » — they learned to distrust, not whom to trust."
+      "why": "« elle est la seule station à couvrir l’actualité des villages de la haute vallée » — it has only four employees, and nothing says it is the oldest station."
+     },
+     {
+      "why": "« Il existe des émissions remarquables qu’aucune radio n’aurait acceptées : trop longues, trop pointues » — podcasts precisely lack an editor; listeners’ age is not mentioned."
+     },
+     {
+      "why": "« Personne ne relit » … « Seul devant son micro, on affirme ce qu’on veut » — length is a strength, and dangerous advice comes in a « voix chaleureuse »."
+     },
+     {
+      "why": "« on finit par lui faire confiance comme à un ami » — a familiar voice lowers one’s guard; listeners do not tire of it."
+     },
+     {
+      "why": "« Mais ils se mettent aussi à douter des vraies » — they do spot fake news better (« repèrent mieux »)."
+     },
+     {
+      "why": "« Plutôt que de montrer comment on fabrique un mensonge, montrer comment on établit un fait » — doubt is not abandoned: « Apprendre le doute, oui, mais après »."
      }
     ]
    }

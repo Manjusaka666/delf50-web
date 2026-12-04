@@ -11,18 +11,25 @@
    "L48-3": {
     "questions": [
      {
-      "why": "« un piratage avait touché les comptes de près de deux cent mille clients ». Neither B nor C is mentioned."
+      "why": "« les clients auraient dû être prévenus plus tôt : l’intrusion remonterait en effet à plusieurs semaines » — the firm says raw DNA sequences were not taken."
      },
      {
-      "why": "« n’ont pas eu accès aux séquences d’ADN brutes, mais aux noms, aux pourcentages d’origines et aux listes de parents ». C is explicitly denied; B is wrong: asking customers to change passwords is a remedial step."
+      "why": "« contrairement à un mot de passe, un patrimoine génétique ne se change pas » — a new password cannot undo a genetic leak."
      },
      {
-      "why": "« les clients auraient dû être prévenus plus tôt : l’intrusion remonterait en effet à plusieurs semaines » (the past conditional expresses reproach; the conditional marks unconfirmed information). A and C aren’t what the association complains about."
+      "why": "« les données dérobées auraient déjà été proposées à la vente » — the conditional marks it as unconfirmed."
      },
-     null,
-     null,
      {
-      "why": "« Ce n’est pas un débat ; c’est une conférence suivie de témoignages » — the same five people spoke, all already convinced."
+      "why": "« Personne n’est là pour l’annoncer, personne pour accompagner. Un courriel, un samedi matin » — the origins results are like horoscopes, but « ce n’est pas le plus grave »."
+     },
+     {
+      "why": "« votre ADN n’est pas qu’à vous : il parle aussi de vos parents, de vos cousins, de vos enfants » — it is by nature « une information de famille »."
+     },
+     {
+      "why": "« Ce n’est pas un débat ; c’est une conférence suivie de témoignages » — experts spoke for an hour, and three hundred people came."
+     },
+     {
+      "why": "« qui commencent par apprendre, interrogent des experts en désaccord, puis rédigent ensemble un avis » — « l’on n’y fait pas salle comble », and « Cela coûte du temps »."
      }
     ]
    }

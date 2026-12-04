@@ -41,19 +41,29 @@
    },
    "L17-3": {
     "questions": [
-     null,
      {
-      "why": "« la réservation est donc obligatoire sur le site de la mairie »; the visit is free, and children under 12 aren’t admitted."
+      "why": "« Les visites, d’une durée d’une heure, sont gratuites mais limitées à vingt personnes ; la réservation est donc obligatoire » — children under twelve are not admitted and booking is required."
      },
      {
-      "why": "« En cas de pluie, le concert aura lieu dans la salle des fêtes »; the museum is closed all weekend."
-     },
-     null,
-     {
-      "why": "« Cela coûte bien plus cher que de supprimer une caisse » — inference: free entry feels like action taken, and so replaces the outreach that really works."
+      "why": "« le musée municipal restera fermé tout le week-end » — the old manuscripts are at the médiathèque, and booking is for the prison."
      },
      {
-      "why": "« Je regarde d’abord si le bâtiment peut resservir » — beauty and age are the criteria used “too often”."
+      "why": "« ce sont les habitués qui viennent plus souvent » — the share of workers and young people without diplomas « ne bouge presque pas », and overall attendance rises."
+     },
+     {
+      "why": "« Ce n’est pas le prix du billet qui les retenait ; c’est le sentiment que ces lieux ne sont pas faits pour eux » — he explicitly rules out price; distance is not mentioned."
+     },
+     {
+      "why": "« Cela coûte bien plus cher que de supprimer une caisse » — outreach and mediators work but cost more; free entry lets people feel they have done enough."
+     },
+     {
+      "why": "« La question est douloureuse, mais il faut la poser » … « On ne les sauvera pas toutes » — he accepts that choices must be made; he does not leave the decision to churchgoers."
+     },
+     {
+      "why": "« Je regarde d’abord si le bâtiment peut resservir » — he criticises choosing on beauty or age (« comme on le fait trop souvent »); budget is not his first criterion."
+     },
+     {
+      "why": "« ce sont souvent les mêmes qui refusent tout changement d’usage et qui n’y entrent jamais » — funding and selling are not mentioned."
      }
     ]
    }

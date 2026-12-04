@@ -10,24 +10,29 @@
   "listening": {
    "L19-3": {
     "questions": [
-     null,
      {
-      "why": "« pourrait durer jusqu’à dimanche ; il se peut même qu’il se prolonge […] mais cela reste à confirmer »: both the conditional and il se peut que express uncertainty."
+      "why": "« il se peut même qu’il se prolonge en début de semaine prochaine, mais cela reste à confirmer » — the end is uncertain, and the alert only starts « demain midi »."
      },
      {
-      "why": "« l’arrosage des jardins est interdit entre huit heures et vingt heures »; sport is only “advised against” in the hottest hours, not banned outright."
+      "why": "« il est peu probable qu’elles descendent sous les 22 degrés la nuit » — nights will stay warm; the alert is orange, and no red alert is mentioned."
      },
      {
-      "why": "« L’usage domestique, c’est à peine un quart de l’eau prélevée en été » — most water goes to irrigating a few thirsty crops."
+      "why": "« Un numéro gratuit, ouvert de neuf heures à dix-neuf heures, permet d’obtenir des conseils ou de signaler une personne isolée » — the pools and the watering ban concern everyone."
      },
      {
-      "why": "« nous ne parlons de l’eau que lorsqu’elle manque, en août, dans l’urgence, c’est-à-dire au pire moment pour décider » — the transition, she says, takes ten years to prepare."
+      "why": "« L’usage domestique, c’est à peine un quart de l’eau prélevée en été » — most goes to irrigation; she calls the measures « légitimes » and says nothing of controls or wealthy households."
      },
      {
-      "why": "« cette inquiétude ne modifie presque rien à leurs habitudes » — eight in ten say they are worried, so disbelief is not the issue."
+      "why": "« Surtout pas, et c’est là que le débat dérape » … « on peut l’aider à passer à des cultures moins assoiffées, garantir ses revenus pendant la transition » — she refuses to blame farmers and favours a supported transition."
      },
      {
-      "why": "« Vous entendrez ici moins d’alertes, et davantage d’histoires qui finissent bien » — because example, not fear, makes people act."
+      "why": "« nous ne parlons de l’eau que lorsqu’elle manque, en août, dans l’urgence, c’est-à-dire au pire moment pour décider quoi que ce soit » — a transition needs ten years; experts and figures are not her complaint."
+     },
+     {
+      "why": "« huit Français sur dix se disent inquiets pour le climat, et cette inquiétude ne modifie presque rien à leurs habitudes » — he says « Ce n’est pas de l’hypocrisie »; people know, but feel powerless."
+     },
+     {
+      "why": "« non pas la peur, mais l’exemple. On isole sa maison quand le voisin l’a fait et s’en trouve bien » — hence fewer alerts and more success stories; he once thought information was enough and admits he was wrong."
      }
     ]
    }

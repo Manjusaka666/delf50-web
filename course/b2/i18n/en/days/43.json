@@ -11,18 +11,28 @@
    "L43-3": {
     "questions": [
      {
-      "why": "« les tickets de bus en papier disparaîtront… remplacés par une application et des cartes rechargeables ». Neither C nor B is mentioned."
+      "why": "« elle n’a pas de smartphone. On nous dit qu’il y aura des cartes, mais où les recharger ? » — prices are not mentioned, and the driver expects less waiting."
      },
      {
-      "why": "« ma mère… elle n’a pas de smartphone… où les recharger ? ». A and C have no basis."
+      "why": "« plus de monnaie à rendre, moins d’attente aux arrêts. Mais je sais déjà que je devrai expliquer le nouveau système » — fines are the third passenger’s worry."
      },
      {
-      "why": "« à condition qu’on garde au moins un point de vente physique par quartier ». B: the fines issue comes from the third person interviewed, and it isn’t a condition."
+      "why": "« à condition qu’on garde au moins un point de vente physique par quartier » — free cards and postponement are not mentioned."
      },
-     null,
-     null,
      {
-      "why": "« Ils imaginent que ce qu’on perd en ville est volé » — “too many possessions” was the columnist’s own first guess."
+      "why": "« On pouvait l’acheter pour quelqu’un, le donner à un enfant, le payer en pièces, voyager sans laisser de trace » — price and forgery are not mentioned."
+     },
+     {
+      "why": "« à condition qu’on puisse les charger ailleurs que sur une application » — free cards and trains are not mentioned."
+     },
+     {
+      "why": "« on supprime l’ancien système avant d’avoir vérifié que le nouveau convient à tous » — he says « Je ne suis pas hostile au progrès »."
+     },
+     {
+      "why": "« Ils imaginent que ce qu’on perd en ville est volé » — “we own too much” was the columnist’s first guess; his explanation is « plus juste »."
+     },
+     {
+      "why": "« neuf objets sur dix lui sont rapportés par des voyageurs, pas par des agents » — so people are more honest than they think."
      }
     ]
    }

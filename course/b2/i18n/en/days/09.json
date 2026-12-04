@@ -60,22 +60,25 @@
    "L09-3": {
     "questions": [
      {
-      "why": "« Ce qui bloque un service, ce sont les personnes âgées, fragiles, qui attendent un lit pendant vingt heures » — minor cases are treated quickly and leave; they are not the problem."
+      "why": "« Ce qui bloque un service, ce sont les personnes âgées, fragiles, qui attendent un lit pendant vingt heures sur un brancard » — minor cases are treated quickly (« on les soigne vite et ils repartent »); a shortage of emergency doctors is not mentioned."
      },
      {
-      "why": "« c’est traiter le symptôme. Tant que la médecine de ville manquera de bras, ils reviendront » — the root cause is the shortage of family doctors."
+      "why": "« Parce qu’ils n’ont trouvé personne d’autre » — family doctors take no new patients and appointments take three weeks; epidemics are when people are asked to stay home, not the reason."
      },
      {
-      "why": "« Entre l’intention et le geste, il y a tout ce que les campagnes oublient : des collectes organisées aux heures de bureau » — nine in ten are willing, so generosity is not the issue."
+      "why": "« Tant que la médecine de ville manquera de bras, ils reviendront » — the real cause is the shortage of community doctors; such appeals are cosmetic, and she says neither that they worked nor that they are dangerous."
      },
      {
-      "why": "« Ce serait moins émouvant qu’une affiche. Ce serait sans doute plus efficace » — an ironic contrast: rather than another appeal to civic duty, open in the evening."
+      "why": "« des collectes organisées aux heures de bureau, des centres fermés le samedi, une heure d’attente » — she says people are no less generous (« neuf sur dix » are willing); fear of the needle is not mentioned."
      },
      {
-      "why": "« chez les plus de soixante-cinq ans, la vaccination a progressé pour la première fois depuis dix ans » — she used to be against it; the figures convinced her. (French in the passage: étais, opposée)"
+      "why": "« ce sont ceux où donner est facile. Aux Pays-Bas, on est convoqué par message, près de chez soi, à l’heure choisie » — the example shows that easy organisation works better than emotion or guilt."
      },
      {
-      "why": "« La vaccination chez le médecin était aussi l’occasion de parler d’autre chose […] Cette conversation-là disparaît » — hence her wish that pharmacists report systematically to the doctor."
+      "why": "« chez les plus de soixante-cinq ans, la vaccination a progressé pour la première fois depuis dix ans » — figures changed her mind; workload and patients’ requests are not mentioned."
+     },
+     {
+      "why": "« La vaccination chez le médecin était aussi l’occasion de parler d’autre chose » … « Cette conversation-là disparaît » — she misses the chance to talk about blood pressure or mood; injection errors and income are not mentioned."
      }
     ]
    }

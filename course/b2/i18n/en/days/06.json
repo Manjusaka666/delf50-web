@@ -67,25 +67,28 @@
    "L06-3": {
     "questions": [
      {
-      "why": "« l’expérimentation “Oui Pub” est prolongée d’un an ». A is too absolute: residents who want ads can still receive them; C isn’t mentioned."
+      "why": "« seuls 12 % des foyers ont fait cette démarche, si bien que la quantité de papier distribuée a baissé de près de 80 % » — only a few households asked for leaflets; nothing says the sticker is unknown, and paper fell by nearly 80%, not 12%."
      },
      {
-      "why": "« seuls 12 % des foyers ont fait cette démarche, si bien que la quantité de papier distribuée a baissé de près de 80 % ». B contradicts « Les commerçants… sont partagés »."
+      "why": "« Les commerçants, eux, sont partagés » … « une entreprise locale de distribution a supprimé une dizaine de postes » — some shops lost customers, others are satisfied, the distributor cut jobs; distributors did not benefit."
      },
      {
-      "why": "« Certains disent avoir perdu des clients ; d’autres ont reporté leur budget… au point de ne plus vouloir revenir en arrière ». B doesn’t fit “divided opinions”; A: the review in June is the town hall’s plan, not the shopkeepers’ attitude."
+      "why": "« D’autres villes de la région suivent l’expérience de près avant de se décider » — the one-year extension is decided and cleaner streets are already visible."
      },
      {
-      "why": "« Ce sont donc les industriels, plus que les clients, que l’étiquette a fait bouger » — the effect on shoppers is only slight; prices are not mentioned."
+      "why": "« Ce sont donc les industriels, plus que les clients, que l’étiquette a fait bouger » — the effect on shoppers is only slight (« un peu »); prices are not mentioned."
      },
      {
-      "why": "« elle ne dit pas qu’une pizza classée B est meilleure pour la santé qu’une huile d’olive classée C » — the score only compares products within the same family."
+      "why": "« La note compare des produits d’une même famille ; elle ne dit pas qu’une pizza classée B est meilleure pour la santé qu’une huile d’olive classée C » — yet shoppers compare across categories; who grades and price are not discussed."
      },
      {
-      "why": "« pour une question banale […] le robot fait très bien l’affaire » … « Il commence quand votre situation ne rentre dans aucune case » — her judgement is differentiated, not a blanket rejection."
+      "why": "« pour une question banale, suivre un colis, changer une adresse, le robot fait très bien l’affaire » … « Il commence quand votre situation ne rentre dans aucune case » — she does not say robots beat staff overall, and losing customers is not the consequence she names."
      },
      {
-      "why": "« Les autres abandonnent, et renoncent parfois à un remboursement auquel ils avaient droit. L’entreprise y gagne deux fois » — inference: once on staff costs (ten times dearer), once on refunds never paid."
+      "why": "« un appel traité par une personne coûte dix fois plus cher » … « renoncent parfois à un remboursement auquel ils avaient droit » — the first saving is staff costs, the second the refunds never paid."
+     },
+     {
+      "why": "« Je ne crois pas que ce soit calculé, mais personne n’a vraiment intérêt à y remédier » — she explicitly denies it is deliberate; elderly customers are not specifically mentioned."
      }
     ]
    }

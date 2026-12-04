@@ -10,18 +10,29 @@
   "listening": {
    "L20-3": {
     "questions": [
-     null,
      {
-      "why": "« on réduit donc le nombre de trains ; les horaires deviennent impraticables, et la fréquentation baisse encore » — a vicious circle: in the end the figures “prove” closure right."
+      "why": "« L’argument est solide. Mais dans le wagon, on nous en oppose un autre » — the reporter first grants the region’s point, then gives passengers’ objections."
      },
      {
-      "why": "« ils ont repris le volant jusqu’au parking, parce que c’est plus commode » — they used to take the bus from their village."
+      "why": "« la moitié des habitués avaient alors acheté une voiture, et n’étaient jamais revenus » — after six months’ closure half the regulars never came back; punctuality is not mentioned."
      },
      {
-      "why": "« l’automobiliste veut conduire le plus longtemps possible » — he proposes car parks twenty kilometres out, near country stations."
+      "why": "« On les juge peu fréquentées, on réduit donc le nombre de trains ; les horaires deviennent impraticables, et la fréquentation baisse encore » — a vicious circle; train cost is a fact, not the paradox, and the schoolgirl does not want the coach."
      },
      {
-      "why": "« On présente toujours les bus de nuit comme un service pour les fêtards » — what she notices are the nurse, the kitchen staff, the cleaner."
+      "why": "« une partie de leurs utilisateurs prenaient auparavant le bus depuis leur village : ils ont repris le volant » — the centre has « moins de bruit », and surrounding areas see more cars."
+     },
+     {
+      "why": "« Mais les communes alentour voient passer davantage de voitures qu’avant » — the centre gains while surrounding towns take more traffic."
+     },
+     {
+      "why": "« l’automobiliste veut conduire le plus longtemps possible » — car parks twenty kilometres out mean leaving the car earlier; cost and central parking spaces are not mentioned."
+     },
+     {
+      "why": "« On présente toujours les bus de nuit comme un service pour les fêtards » — she notices night workers; about twenty people are waiting, so buses are not empty."
+     },
+     {
+      "why": "« C’est demander à une aide-soignante de marcher une heure après douze heures de garde » — a concrete image of what cutting the line costs; pay and taxis are not her demands."
      }
     ]
    }
