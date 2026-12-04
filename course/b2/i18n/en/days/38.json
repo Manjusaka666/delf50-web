@@ -6,76 +6,18 @@
  "checkpoint": "Reading and listening accuracy ≥80%; each part of the monologue within 30 seconds of its target time; all 4 debate replies start with a rephrasing (« Si je vous comprends bien… »), with at least 3 complex comparatives and 4 uses of the pronouns y/en/le, and no mechanical repetition of nouns.",
  "challenge": "Today’s challenge: find a cultural report about a film, exhibition or music festival on TV5MONDE or RFI; first recap it in 30 seconds (« Autrement dit… »), then spend 1 minute comparing it with a cultural event in your own city, using « plus…, plus… » and « en » at least once each.",
  "items": {
-  "reading": {
-   "R38-1": {
-    "questions": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     {
-      "why": "« n’en constituent plus qu’un cinquième » — ne pas être étranger à = to have something to do with (an understated cause)."
-     }
-    ]
-   }
-  },
+  "reading": {},
   "listening": {
-   "L38-1": {
-    "questions": [
-     {
-      "why": "The host introduces Valérie Lambert as running the village’s only cinema, and the whole conversation is about how it runs, its audience, its programming and its projects. C and A are just examples from the interview."
-     },
-     {
-      "why": "« Le cinéma fonctionne grâce à une trentaine de bénévoles. Sans eux, je n’y arriverais pas ». C and B aren’t mentioned."
-     },
-     {
-      "why": "« ils viennent rarement seuls. Pour eux, aller au cinéma, c’est une sortie ». B contradicts « rarement seuls »; A isn’t mentioned."
-     },
-     {
-      "why": "« Il faut des films grand public pour remplir la salle, sinon on ne tiendrait pas ». B contradicts « je tiens aussi à montrer des films d’auteur »; A isn’t mentioned."
-     },
-     {
-      "why": "« je ne la vois pas comme une menace mortelle… plus les gens passent de temps seuls devant leur écran, plus ils ont besoin de lieux où se retrouver ». She rejects A; C: she admits she “of course feels it”."
-     },
-     null,
-     {
-      "why": "y refers back to « le cinéma en salle »: children who have seen a film at the cinema usually come back. C and B get the referent of y wrong."
-     }
-    ]
-   },
-   "L38-2": {
-    "questions": [
-     {
-      "why": "The host asks « est-ce que c’est vraiment de la culture ? », and the whole commentary discusses whether video games count as culture. B is only an analogy; C isn’t mentioned."
-     },
-     {
-      "why": "« j’ai souvent droit au même regard un peu inquiet, comme si j’avouais une mauvaise habitude ». A and C don’t fit."
-     },
-     {
-      "why": "« La différence, c’est que le joueur n’est pas spectateur : il agit, il fait des choix ». A: she says game music « n’ont rien à envier au cinéma », i.e. it is comparable, not different; B isn’t mentioned."
-     },
-     {
-      "why": "« Évidemment, je ne le nie pas… Le problème, ce n’est pas le média, c’est l’usage qu’on en fait ». C is the opposite of « je ne le nie pas »; A: she only advises « jouez moins, mais jouez mieux »."
-     },
-     null,
-     null,
-     {
-      "why": "« De s’asseoir à côté de leur enfant, manette en main » — pas plus qu’on ne jugerait… = any more than one would judge…; soit… soit… = either… or…"
-     }
-    ]
-   },
    "L38-3": {
     "questions": [
      {
-      "why": "« Nouveauté cette année : le prix du public sera décerné par les spectateurs eux-mêmes ». The ad doesn’t present A or B as new."
+      "why": "« Nouveauté cette année : le prix du public sera décerné par les spectateurs eux-mêmes ». The ad doesn’t present A or C as new."
      },
      {
       "why": "« il est gratuit pour les moins de dix-huit ans ». €4 is the price of a single screening, and €20 is the adult festival pass."
      },
      {
-      "why": "« les séances du week-end affichent souvent complet : pensez à réserver vos places à l’avance ». Neither B nor A is mentioned."
+      "why": "« les séances du week-end affichent souvent complet : pensez à réserver vos places à l’avance ». Neither A nor C is mentioned."
      }
     ]
    }

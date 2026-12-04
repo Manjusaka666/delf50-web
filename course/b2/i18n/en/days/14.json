@@ -10,55 +10,43 @@
    "R14-2": {
     "questions": [
      {
-      "why": "« On ne peut pas les appeler de l’indifférence »"
+      "why": "« On ne peut pas les appeler de l’indifférence. » … « Il y a donc bien un problème. » — not indifference, yet abstention is a real problem."
      },
      null,
      {
-      "why": "« cet écart ne se résorbe plus avec l’âge aussi vite qu’autrefois » (French in the passage: résorber)"
+      "why": "« Ce qui a changé, c’est que cet écart ne se résorbe plus avec l’âge aussi vite qu’autrefois. » — se résorber: the gap closes more slowly with age."
      },
      null,
      null,
      {
-      "why": "« Une manifestation, si massive soit-elle, ne vote pas une loi »"
+      "why": "« Une manifestation, si massive soit-elle, ne vote pas une loi. » — however big, a march passes no law."
+     }
+    ]
+   },
+   "R14-1": {
+    "questions": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Ma génération n’a pas cessé d’aimer les enfants » … « Elle a cessé de considérer qu’en avoir allait de soi. » — climate is only one of several reasons."
      }
     ]
    }
   },
   "listening": {
-   "L14-1": {
-    "questions": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     {
-      "why": "« c’est une réponse formidable à la solitude »"
-     }
-    ]
-   },
-   "L14-2": {
-    "questions": [
-     null,
-     null,
-     null,
-     null,
-     {
-      "why": "« Le vocabulaire y est pour quelque chose » (French in the passage: être)"
-     }
-    ]
-   },
    "L14-3": {
     "questions": [
      {
-      "why": "« il faut dire que j’habite le même immeuble depuis trente ans ». Neither C nor A is mentioned."
+      "why": "« il faut dire que j’habite le même immeuble depuis trente ans ». Neither B nor C is mentioned."
      },
      {
       "why": "« bien que je dise bonjour à tout le monde… personne ne m’a encore invité ». C isn’t mentioned; B: he only imagines moving to a village, he doesn’t say he comes from one."
      },
      {
-      "why": "« je connais surtout ceux qui ont des enfants, puisque nos enfants vont à la même école ». Neither C nor B is mentioned."
+      "why": "« je connais surtout ceux qui ont des enfants, puisque nos enfants vont à la même école ». Neither A nor B is mentioned."
      },
      null,
      {

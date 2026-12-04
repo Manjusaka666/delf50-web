@@ -6,72 +6,8 @@
  "checkpoint": "Reading + listening accuracy ≥80%; at least 6 different indefinites with correct agreement in the forum reply (la plupart des jeunes pensent, chacun a, toute personne, tous les citoyens); in the debate, call out the other side’s overgeneralisation at least once (« Tous ? Certains, peut-être… »).",
  "challenge": "Today’s challenge: find a news item on TV5MONDE or RFI’s « Journal en français facile » about elections, civic participation or community life, pick out a sweeping statement and rewrite it more precisely with la plupart, certains, quiconque and chacun; then record 1 minute of audio on how residents of your town could take part in public decisions.",
  "items": {
-  "reading": {
-   "R25-1": {
-    "questions": [
-     null,
-     {
-      "why": "« n’importe quel habitant âgé d’au moins seize ans » — n’importe quel = any (indefinite adjective)."
-     },
-     null,
-     null,
-     {
-      "why": "« ce ne sont pas n’importe lesquels » — la plupart = most (takes a plural verb)."
-     },
-     null,
-     {
-      "why": "« aucun ne touche aux choix qui engagent vraiment l’avenir » — tel + noun = such and such a."
-     }
-    ]
-   },
-   "R25-2": {
-    "questions": [
-     null,
-     null,
-     {
-      "why": "« ces défauts ne disparaissent pas avec l’âge » — Quiconque / Nul: indefinite pronouns, formal register."
-     }
-    ]
-   }
-  },
+  "reading": {},
   "listening": {
-   "L25-1": {
-    "questions": [
-     {
-      "why": "The presenter opens by asking « faut-il permettre de voter par internet ? », and the two guests debate the pros and cons of online voting. C is just one of Claire Dufour’s arguments; B is only a detail used for contrast."
-     },
-     {
-      "why": "« n’importe qui pourrait voter depuis son canapé, en deux minutes » (n’importe qui = anyone). She doesn’t propose B or A."
-     },
-     {
-      "why": "« aucun citoyen ordinaire ne peut vérifier que sa voix a bien été comptée : il faut faire confiance à quelques techniciens », contrasting with the polling station where « chacun peut assister au dépouillement ». Neither A nor B is mentioned."
-     },
-     {
-      "why": "« une expérimentation, limitée à quelques communes volontaires, lors d’une élection locale ». A contradicts « ne proposons donc pas de tout changer d’un coup »; C is existing practice, not a new proposal."
-     },
-     {
-      "why": "« Chez soi, quiconque se trouve dans la pièce peut faire pression » (quiconque = whoever), i.e. voting at home can’t guarantee a secret ballot. A and C aren’t mentioned."
-     },
-     null,
-     {
-      "why": "« qu’on ne nous présente pas le vote en ligne comme la solution miracle contre l’abstention ». C is the opposite; B contradicts « c’est aux citoyens et à leurs représentants de délibérer »."
-     }
-    ]
-   },
-   "L25-2": {
-    "questions": [
-     null,
-     {
-      "why": "« La plupart n’ont aucun problème avec la langue française, mais avec le vocabulaire administratif »; A is explicitly ruled out."
-     },
-     null,
-     null,
-     null,
-     {
-      "why": "« Je ne décide jamais à la place de quelqu’un » — Aider, ce n’est pas se substituer: helping is not taking someone’s place; delicate cases go to a lawyer who holds a free surgery."
-     }
-    ]
-   },
    "L25-3": {
     "questions": [
      null,

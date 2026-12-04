@@ -7,74 +7,16 @@
  "challenge": "Today’s challenge: find a news item on RFI’s « Journal en français facile » or TV5MONDE about environmental action or a climate initiative, and write 3 sentences of opinion with inciter à, dissuader de and s’engager à, or record a 1-minute spoken response.",
  "items": {
   "reading": {
-   "R26-1": {
-    "questions": [
-     null,
-     {
-      "why": "« à renoncer aux carrières auxquelles leur formation les destinait » — renoncer à / destiner à: note the prepositions the verbs take."
-     }
-    ]
-   },
    "R26-2": {
     "questions": [
      null,
      {
-      "why": "« des gestes que l’histoire a souvent fini par honorer » — se garder de + infinitive = to be careful not to."
-     },
-     null,
-     null,
-     null,
-     {
-      "why": "« n’est responsable ni des émissions mondiales ni des décisions du gouvernement » — s’aliéner quelqu’un = to turn someone against you."
+      "why": "« des gestes que l’histoire a souvent fini par honorer »"
      }
     ]
    }
   },
   "listening": {
-   "L26-1": {
-    "questions": [
-     {
-      "why": "« une cinquantaine de familles s’engagent à peser leurs poubelles… et à essayer de les réduire ». B: no tax is mentioned; A is just one criticism discussed at the end of the interview."
-     },
-     {
-      "why": "« Souvent, ce sont les enfants » and « l’argument économique… ils dépensent moins ». Neither C nor A is mentioned."
-     },
-     {
-      "why": "« La peur de ne pas être à la hauteur… Les gens imaginent qu’il faut tout changer d’un coup ». C and B have no basis."
-     },
-     {
-      "why": "« ce qui me frappe le plus, c’est qu’un an après la fin du défi, la plupart… n’ont pas repris leurs anciennes habitudes ». 40% is a figure she mentions first, but it isn’t what “struck her most”."
-     },
-     {
-      "why": "She concedes first, « je ne prétends pas qu’on va sauver la planète avec des bocaux », then says families question shops and « les entreprises finissent par l’entendre ». C is the opposite of the concession; B: she only « refuse d’opposer les deux »."
-     },
-     null,
-     {
-      "why": "« N’attendez pas d’être prêts. Commencez par un geste, un seul ». A and C are the opposite."
-     }
-    ]
-   },
-   "L26-2": {
-    "questions": [
-     {
-      "why": "The segment discusses « l’éco-anxiété… elle touche particulièrement les jeunes » and how to deal with it. A is wrong: psychologists « refusent d’en faire une maladie »; C isn’t covered."
-     },
-     {
-      "why": "« plus de la moitié disent penser au climat « souvent » ou « tout le temps » ». Neither A nor B matches the survey."
-     },
-     {
-      "why": "« Le danger, c’est quand elle paralyse ». B is the opposite of « refusent d’en faire une maladie »; A is the opposite of « touche particulièrement les jeunes »."
-     },
-     {
-      "why": "« faire peur ou rassurer à tort » — écueil = a reef, hence a pitfall; the two pitfalls are frightening pupils and reassuring them wrongly."
-     },
-     null,
-     null,
-     {
-      "why": "« l’aider à trouver une action à sa mesure ». B is exactly what is rejected: « arrête de t’en faire, ça ne marche pas »; C has no basis."
-     }
-    ]
-   },
    "L26-3": {
     "questions": [
      {

@@ -7,67 +7,24 @@
  "challenge": "Today’s challenge: find a news item about scientific research on RFI’s « Journal en français facile » or TV5MONDE, copy out 3 passive sentences or nominalised headlines, then write 3 sentences giving your own view with today’s expressions (e.g. « Cette découverte a été rendue possible grâce à… »).",
  "items": {
   "listening": {
-   "L31-1": {
-    "questions": [
-     {
-      "why": "The whole interview is about why she makes science videos, whether institutions recognise this work and how far to simplify. A is only the topic of her first school talk; B: the lab’s financial difficulties aren’t discussed."
-     },
-     {
-      "why": "« j’ai été frappée par la curiosité des élèves… ils n’avaient aucun endroit où trouver des réponses à la fois fiables et accessibles ». She says « sans grande ambition », which rules out B; C contradicts the fact that her lab doesn’t recognise the work."
-     },
-     {
-      "why": "« une carrière de chercheur est évaluée presque uniquement sur les publications. Les heures passées à préparer une vidéo ne sont prises en compte nulle part ». C goes too far: officially, sharing knowledge is even part of their mission; A isn’t mentioned."
-     },
-     {
-      "why": "« je découvre souvent des points que je n’avais pas vraiment compris moi-même ». C mixes in the “public money” argument; B: she doesn’t say her colleagues were convinced."
-     },
-     {
-      "why": "« on a le droit de simplifier, mais pas de dire quelque chose de faux ». A is too absolute: she can discuss hypotheses, as long as she doesn’t present them as a fait établi; B isn’t mentioned."
-     },
-     {
-      "why": "« ils créent des attentes qui seront forcément déçues. À long terme, c’est la confiance du public qui en souffre ». C and A are unfounded guesses."
-     }
-    ]
-   },
-   "L31-2": {
-    "questions": [
-     {
-      "why": "The column explains two “traps” (relative risk; correlation ≠ causation) and suggests two questions to ask yourself, helping listeners treat the numbers in news reports with care. C is only the example in the title; A: he criticises how numbers are presented, not researchers."
-     },
-     {
-      "why": "The set phrase y perdre son latin = to be baffled, not to know what to make of it: one study says one thing today, another seems to say the opposite tomorrow. C and B are literal misreadings."
-     },
-     {
-      "why": "A 50% increase on “2 in 10,000” only makes “3 in 10,000”: « L’augmentation est réelle, mais elle est très loin de ce que le titre laisse imaginer ». A confuses relative and absolute risk; B: he doesn’t dismiss the study itself."
-     },
-     {
-      "why": "It comes right after « confondre corrélation et causalité »: dog owners see the doctor less, perhaps because they were healthier to begin with or walk more. A is exactly the conclusion he wants to avoid; B: the example is about dog owners, not animal experiments."
-     },
-     {
-      "why": "« posez-vous deux questions : combien de personnes sont réellement concernées, et le lien est-il prouvé ou seulement observé ? ». C is too extreme; B isn’t what he suggests."
-     },
-     {
-      "why": "« le choix de la période de comparaison » — exacte et néanmoins trompeuse: accurate yet misleading — the previous year may have been unusually quiet."
-     }
-    ]
-   },
    "L31-3": {
     "questions": [
      {
-      "why": "« cette confiance varie fortement selon les domaines »: high in medicine and astronomy, low for food and artificial intelligence. B is the opposite; C: AI is precisely an area of low trust."
+      "why": "« cette confiance varie fortement selon les domaines »: high in medicine and astronomy, low for food and artificial intelligence. C is the opposite; B: AI is precisely an area of low trust."
      },
      {
       "why": "« seuls 20 % d’entre eux disent vérifier la source… avant de la partager ». A isn’t mentioned; B is the opposite of « s’informent d’abord sur les réseaux sociaux »."
      },
      {
-      "why": "« les laboratoires de l’université seront exceptionnellement ouverts au public vendredi soir, jusqu’à minuit ». A and C attach details from the earlier news items to this one."
+      "why": "« les laboratoires de l’université seront exceptionnellement ouverts au public vendredi soir, jusqu’à minuit ». B and C attach details from the earlier news items to this one."
      },
      {
       "why": "« Le contenu compte davantage que l’écran » — light plays a part, but a smaller one than claimed."
      }
     ]
    }
-  }
+  },
+  "reading": {}
  },
  "vocab": {
   "V31-01": {

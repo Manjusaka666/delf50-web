@@ -7,57 +7,13 @@
  "challenge": "Today’s challenge: find a news item about consumption or transport on RFI’s « Journal en français facile » or TV5MONDE, write a summary of about 60 words in 3 minutes, then compare it with the original to find 2 grammar errors and 1 misunderstanding of your own, and add them to your error log.",
  "items": {
   "listening": {
-   "L41-1": {
-    "questions": [
-     {
-      "why": "The host explains at the start that the company switched to a four-day week two years ago, and the whole interview covers motives, difficulties, results and advice. B is only the trigger; A: staff still work 35 hours, and no reform of legal working hours is discussed."
-     },
-     {
-      "why": "« On avait un vrai problème de recrutement… »: the aim was to attract job seekers. C: she says it was « pas du tout une démarche militante »; A: unions aren’t mentioned."
-     },
-     {
-      "why": "« Les journées sont donc plus longues… Certains l’ont d’ailleurs mal vécu ». A: hours weren’t cut and pay isn’t mentioned; C: the workshop still runs « cinq jours sur cinq »."
-     },
-     null,
-     {
-      "why": "« La productivité, elle, est restée à peu près stable ». She also specifically says « je me méfie des chiffres miracles », which rules out C."
-     },
-     {
-      "why": "« la coordination avec nos clients, qui, eux, travaillent cinq jours », hence the need for a duty rota. Neither A nor B is mentioned."
-     },
-     {
-      "why": "« si on prend le temps de construire le projet avec eux, oui ». C is exactly what she warns against (« uniquement pour l’image »); B: the law isn’t mentioned."
-     }
-    ]
-   },
-   "L41-2": {
-    "questions": [
-     {
-      "why": "The opening question is « ils ne dorment pas assez ; c’est vraiment le cas ? », followed by analysis of both biological and screen-related causes. A: mental health isn’t discussed; C only comes up as advice at the end."
-     },
-     {
-      "why": "« il faut nuancer… l’horloge interne se décale »: even without phones, going to sleep early is hard. B contradicts « En partie »; A: homework isn’t mentioned."
-     },
-     {
-      "why": "« Le problème, ce n’est pas tant l’écran que l’absence de limite ». Neither C nor B is mentioned."
-     },
-     null,
-     null,
-     {
-      "why": "« Elle soulage, mais elle entretient le problème » — A concession, then a turn; the advice is no more than two hours' shift from weekdays. The last sentence adds that adults must set the example."
-     },
-     {
-      "why": "« ils souhaitent que les cours commencent un peu plus tard le matin ». C: the doctor actually opposes an « interdiction brutale »; B isn’t mentioned."
-     }
-    ]
-   },
    "L41-3": {
     "questions": [
      {
-      "why": "« En cause : d’importants travaux de rénovation énergétique ». Neither B nor A is mentioned."
+      "why": "« En cause : d’importants travaux de rénovation énergétique ». Neither C nor B is mentioned."
      },
      {
-      "why": "The club will train at the pool in Saint-Rémy; school lessons « devront suspendre », ruling out B; ordinary members simply have their membership extended, ruling out C."
+      "why": "The club will train at the pool in Saint-Rémy; school lessons « devront suspendre », ruling out B; ordinary members simply have their membership extended, ruling out A."
      },
      {
       "why": "« Les abonnements en cours seront prolongés de la durée de la fermeture ». C and A are distractors."

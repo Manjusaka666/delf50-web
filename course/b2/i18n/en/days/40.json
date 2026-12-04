@@ -7,49 +7,6 @@
  "challenge": "Today’s challenge: look back at the goals you wrote on day 1, pick a B2-level video on TV5MONDE, listen twice without subtitles and write a 5-line summary (using at least « au fur et à mesure que » and « la plupart »); compare it with your level on day 1, and write down your biggest progress and one concrete goal for the next stage.",
  "items": {
   "listening": {
-   "L40-1": {
-    "questions": [
-     {
-      "why": "The host introduces it: finding a doctor in rural areas is hard, but « certaines ont trouvé des solutions », followed by the interview with a group practice doctor. Neither B nor C is covered."
-     },
-     {
-      "why": "« les habitants devaient faire quarante minutes de route pour la moindre consultation ». C contradicts “the last doctor retired with no successor”; B: the elderly couldn’t get to a doctor, rather than being turned away."
-     },
-     {
-      "why": "« Justement, le fait de ne pas être seul… Chacun peut demander l’avis des autres ». C isn’t mentioned; A: his wife moved with him, rather than him coming because family lived there."
-     },
-     {
-      "why": "« C’est elle qui a rénové le bâtiment et qui nous le loue… Elle a aussi aidé mon épouse à trouver un emploi ». Neither C nor B is mentioned."
-     },
-     {
-      "why": "It is used for « certains suivis simples », but « la téléconsultation ne remplace pas tout. Rien ne vaut un examen clinique ». B is rejected; A goes too far."
-     },
-     null,
-     {
-      "why": "« arrivent avec des préjugés, et repartent en me demandant s’il reste de la place ! ». C: they did come for placements; A contradicts their wanting to stay."
-     }
-    ]
-   },
-   "L40-2": {
-    "questions": [
-     {
-      "why": "From « à peine douze joueuses » to « trois équipes ». C and B contradict this."
-     },
-     {
-      "why": "« Depuis que les grandes compétitions féminines sont retransmises à la télévision, les petites filles ont des modèles ». B and A aren’t mentioned, and A also contradicts the lack of pitches."
-     },
-     {
-      "why": "« Le principal problème, ce sont les installations. Nous n’avons accès au terrain que deux soirs par semaine ». A contradicts « les parents hésitent beaucoup moins »; B isn’t mentioned."
-     },
-     {
-      "why": "« surtout la confiance en soi. Une fille qui ose prendre la parole dans un vestiaire osera aussi la prendre en classe ». Neither C nor B is mentioned."
-     },
-     null,
-     {
-      "why": "« les horaires se sont libérés comme par miracle » — Time conjunctions: Tant que + future, dès que, En attendant que + subjunctive, Depuis que, Aussi longtemps que + future."
-     }
-    ]
-   },
    "L40-3": {
     "questions": [
      null,
@@ -61,7 +18,8 @@
      }
     ]
    }
-  }
+  },
+  "reading": {}
  },
  "vocab": {
   "V40-01": {

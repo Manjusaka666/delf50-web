@@ -12,13 +12,7 @@
      null,
      null,
      {
-      "why": "« La première est la chute des recettes publicitaires » — Note the journalistic nominalisations: la chute, le vieillissement, la hausse, la fermeture."
-     },
-     null,
-     null,
-     null,
-     {
-      "why": "« Elle laisse le champ libre aux groupes de discussion en ligne » — laisser le champ libre à = to leave the field open to."
+      "why": "« La première est la chute des recettes publicitaires »"
      }
     ]
    },
@@ -28,10 +22,10 @@
      null,
      null,
      {
-      "why": "« aucune question n’a fâché » — devoir des comptes = to be answerable."
+      "why": "« Quand il interroge un responsable politique, il le reçoit comme un invité » … « aucune question n’a fâché » — the guest is not held accountable."
      },
      {
-      "why": "« la presse n’a pas attendu les influenceurs pour brouiller les frontières » — complaisant = fawning, soft."
+      "why": "« la presse n’a pas attendu les influenceurs pour brouiller les frontières »"
      }
     ]
    }
@@ -39,60 +33,37 @@
   "listening": {
    "L15-1": {
     "questions": [
+     null,
+     null,
+     null,
      {
-      "why": "« nous allons parler d’un métier peu connu… secrétaire de rédaction », focusing on how headlines and leads are written. B is just an example; C isn’t covered."
-     },
-     {
-      "why": "« je suis un peu le dernier filet de sécurité avant l’impression ». C and A don’t come up."
-     },
-     {
-      "why": "« il doit répondre aux questions essentielles : qui, quoi, où, quand ». A and B don’t fit."
-     },
-     {
-      "why": "« On gagne de la place, et l’information saute aux yeux. » C isn’t a grammatical requirement; B (“hiding the agent”) is a side effect, not the purpose."
-     },
-     {
-      "why": "« il efface celui qui agit… qui a décidé ? Pourquoi ? On ne sait pas. » B contradicts “short”; A isn’t mentioned."
-     },
-     {
-      "why": "« la règle est claire : le titre doit correspondre exactement au contenu de l’article ». A is exactly the temptation she resists; C isn’t mentioned."
-     },
-     {
-      "why": "« Ne vous arrêtez jamais au titre » — Read at least the standfirst (le chapeau); reality is nearly always plus nuancée than the headline."
+      "why": "« On gagne de la place, et l’information saute aux yeux. » — hiding the agent is a side effect, not the aim."
      }
     ]
    },
    "L15-2": {
     "questions": [
-     {
-      "why": "« À la une de la plupart des quotidiens régionaux ce matin : la hausse du prix des transports scolaires. » A and C are other news items."
-     },
-     {
-      "why": "« cette hausse intervient après deux années de gel des prix ». B and A don’t match the recording."
-     },
-     {
-      "why": "« Les familles rurales en première ligne », with an interview with a rural mother. A is the angle of the paper in the east; C isn’t mentioned."
-     },
-     {
-      "why": "« avec ce titre plein de nostalgie ». Neither C nor B fits."
-     },
+     null,
+     null,
+     null,
+     null,
      null,
      null,
      {
-      "why": "« on investit dans les métros des métropoles » — tribune = a signed opinion piece; n’engage que son auteure = it commits only its author."
+      "why": "« on investit dans les métros des métropoles … pendant que l’on demande aux campagnes de financer elles-mêmes leurs cars » — the opinion piece is hers alone."
      }
     ]
    },
    "L15-3": {
     "questions": [
      {
-      "why": "« pour protester contre la suppression de leur émission du soir ». Neither A nor C is mentioned."
+      "why": "« pour protester contre la suppression de leur émission du soir ». Neither A nor B is mentioned."
      },
      {
-      "why": "« La direction… justifie la suppression de l’émission par la baisse de l’audience en soirée. » B and C aren’t mentioned."
+      "why": "« La direction… justifie la suppression de l’émission par la baisse de l’audience en soirée. » C and A aren’t mentioned."
      },
      {
-      "why": "« Les négociations doivent reprendre demain matin. » A and B haven’t been decided yet."
+      "why": "« Les négociations doivent reprendre demain matin. » C and B haven’t been decided yet."
      },
      {
       "why": "« À dire ce que personne d’autre ne dira » — the closed bridge, the village doctor retiring, the handball team going up."

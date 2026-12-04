@@ -6,76 +6,18 @@
  "checkpoint": "Every paragraph of the outline has a topic sentence; zero past participle agreement errors in the final draft; at least 6 different connectors used correctly; can find all 5 errors in the A35-1 paragraph.",
  "challenge": "Today’s challenge: find an education news item on TV5MONDE or RFI’s « Journal en français facile » and write 5 French sentences giving your view, at least 2 of them with avoir + a past participle after a preceding direct object (e.g. « Les réformes qu’on a annoncées… »); leave it for 10 minutes, then check it three times for “meaning → agreement → punctuation” and note what you corrected.",
  "items": {
-  "reading": {
-   "R35-2": {
-    "questions": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     {
-      "why": "« Ce sont les autres qui paient la facture » — de surcroît = moreover."
-     }
-    ]
-   }
-  },
+  "reading": {},
   "listening": {
-   "L35-1": {
-    "questions": [
-     {
-      "why": "The whole interview is about whether “a page full of red ink” helps, and her three suggestions for marking. A and B are mentioned only as background or as views she rebuts."
-     },
-     {
-      "why": "« une copie très annotée n’était pratiquement jamais relue par l’élève. Il regarde la note, il range la copie ». A is the opposite; C isn’t mentioned."
-     },
-     {
-      "why": "« Enfin, et c’est le plus important, on ne lui demande rien en retour ». C and B are the first two reasons, but they aren’t singled out as the most important."
-     },
-     {
-      "why": "« C’est là que l’apprentissage a lieu : quand l’élève corrige lui-même l’erreur qu’on lui a signalée ». C and B aren’t said."
-     },
-     {
-      "why": "« Les élèves qui ont utilisé ce type de grille ont nettement progressé, surtout les plus faibles ». Neither A nor B has any basis."
-     },
-     {
-      "why": "« C’est vrai, je ne dis pas le contraire. Mais corriger vingt erreurs que personne ne lira, c’est aussi du temps perdu »: she concedes, then rebuts. A doesn’t fit the concession; B isn’t proposed."
-     }
-    ]
-   },
-   "L35-2": {
-    "questions": [
-     {
-      "why": "The column states its topic at the outset, « au participe passé employé avec avoir », and covers the rule, reform proposals and the debate. Neither A nor B is the topic."
-     },
-     {
-      "why": "« Avouez que c’est étrange : à l’oral, on n’entend presque jamais la différence ». C contradicts “established centuries ago”; A is an absurd reading of the example."
-     },
-     {
-      "why": "« proposent de rendre le participe invariable avec avoir ». B and A are wrong extrapolations."
-     },
-     {
-      "why": "« toucher à l’orthographe, c’est abîmer la langue ». B contradicts “you can’t hear the difference when speaking”; C: the rule is long-established."
-     },
-     {
-      "why": "« un élève y consacrerait près de quatre-vingts heures de classe » — The conditional consacrerait reports an estimate the speaker does not vouch for."
-     },
-     null,
-     {
-      "why": "« En attendant que le débat soit tranché, la règle s’applique… posez-vous la question « quoi ? ». Si la réponse est placée avant, on accorde ». A is the opposite; C isn’t suggested."
-     }
-    ]
-   },
    "L35-3": {
     "questions": [
      {
-      "why": "« Ils ne rédigeront pas vos travaux à votre place, mais ils vous aideront à construire un plan… repérer vos erreurs ». C is explicitly ruled out; B isn’t mentioned."
+      "why": "« Ils ne rédigeront pas vos travaux à votre place, mais ils vous aideront à construire un plan… repérer vos erreurs ». B is explicitly ruled out; A isn’t mentioned."
      },
      {
       "why": "« le premier, consacré aux connecteurs logiques, aura lieu le 8 octobre ». B and C aren’t mentioned."
      },
      {
-      "why": "« Pensez simplement à apporter votre brouillon et la consigne de votre devoir ». B: the service is free; A is irrelevant."
+      "why": "« Pensez simplement à apporter votre brouillon et la consigne de votre devoir ». C: the service is free; A is irrelevant."
      },
      {
       "why": "« ils viennent chercher un lieu […] le silence des autres les oblige » — loans have halved in ten years."

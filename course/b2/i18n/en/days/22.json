@@ -11,20 +11,7 @@
     "questions": [
      null,
      {
-      "why": "« ont mesuré leur succès au nombre de visiteurs qu’ils avaient attirés » — Past participle agreement with a preceding direct object: les visiteurs qu’ils avaient attirés."
-     }
-    ]
-   },
-   "R22-2": {
-    "questions": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     {
-      "why": "« on peut se réjouir de la démocratisation et regretter l’uniformisation » — prescripteur = that tells people what to choose."
+      "why": "« ont mesuré leur succès au nombre de visiteurs qu’ils avaient attirés » (French in the passage: attirés)"
      }
     ]
    },
@@ -37,48 +24,16 @@
      null,
      null,
      {
-      "why": "« On aura construit une usine à gaz » — une usine à gaz = an overcomplicated contraption."
+      "why": "« On aura construit une usine à gaz » (French in the passage: à)"
      }
     ]
    }
   },
   "listening": {
-   "L22-1": {
-    "questions": [
-     {
-      "why": "« Mais peut-on vraiment s’y fier ? » — discussing whether online reviews can be trusted."
-     },
-     {
-      "why": "« Une bonne partie de ceux que nous avons examinés présentaient des signes suspects ». Neither B nor A is mentioned."
-     },
-     {
-      "why": "« une série d’avis très négatifs… Les réservations ont chuté de presque un tiers »; these guests were people « que nous n’avions jamais vus » — fake reviews."
-     },
-     null,
-     {
-      "why": "« croisez les sources »; A is the opposite (« ne vous arrêtez pas à la note globale »); B: he recommends the middling reviews."
-     }
-    ]
-   },
-   "L22-2": {
-    "questions": [
-     {
-      "why": "« vous prêtez votre logement à une famille, et elle vous prête le sien », with no rent (B is wrong)."
-     },
-     {
-      "why": "« la lettre que la propriétaire m’avait laissée… ses adresses préférées, le nom de sa boulangère, les horaires du marché ». The plans in B are what Karima later exchanged with other families."
-     },
-     null,
-     null,
-     {
-      "why": "« cette contrainte, je l’ai finalement trouvée utile » — Past participles agreeing with a preceding direct object: les propositions que nous avons reçues, je les ai passées, je l’ai trouvée."
-     }
-    ]
-   },
    "L22-3": {
     "questions": [
      {
-      "why": "« sera interdit à la baignade jusqu’à la fin du mois d’août »; walking on the beach is still allowed (B is wrong), and dogs only need to be on a lead (C is wrong)."
+      "why": "« sera interdit à la baignade jusqu’à la fin du mois d’août »; walking on the beach is still allowed (C is wrong), and dogs only need to be on a lead (A is wrong)."
      },
      null,
      null,

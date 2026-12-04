@@ -6,78 +6,18 @@
  "checkpoint": "Reading and listening accuracy ≥80%; in the debate, use a different strategy (concede, refine, rebut, reaffirm) for each of 4 objections, with at least 3 concessive structures and 2 si hypotheticals, without repeating your opening statement word for word.",
  "challenge": "Today’s challenge: find a news item about transport and climate (trains, planes, air ticket taxes, etc.) on TV5MONDE or RFI’s « Journal en français facile » and record a 90-second response: first acknowledge an opposing view with « Certes… mais… », then work through a consequence with « Si l’on… , on… ».",
  "items": {
-  "reading": {
-   "R37-2": {
-    "questions": [
-     null,
-     null,
-     null,
-     null,
-     {
-      "why": "« les habitants découvrent le projet lorsqu’il est bouclé » — être tenu pour quantité négligeable = to be treated as of no account."
-     }
-    ]
-   }
-  },
+  "reading": {},
   "listening": {
-   "L37-1": {
-    "questions": [
-     {
-      "why": "The host opens with: « faut-il taxer beaucoup plus lourdement les billets d’avion ? ». C is the opposite: night trains are the alternative both sides support; A is proposed by no one."
-     },
-     {
-      "why": "« le prix d’un billet ne reflète pas du tout le coût réel du vol pour l’environnement ». C isn’t mentioned; B: she mentions fuel tax on cars only as a comparison, not because she thinks it’s too high."
-     },
-     {
-      "why": "« Ceux qui ont les moyens continueraient de voler… tandis que les familles modestes… renonceraient ». He mentions neither B nor A."
-     },
-     {
-      "why": "« Je reconnais que le risque existe. C’est pourquoi nous proposons une taxe progressive »: she concedes, then adjusts the proposal. B contradicts her concession; A: she refines the idea rather than abandoning it."
-     },
-     {
-      "why": "« comment la contrôler ? … un registre de tous les vols » and « pousserait les voyageurs à partir des aéroports voisins ». Neither C nor A is mentioned."
-     },
-     {
-      "why": "Delaunay: « Là-dessus, nous pouvons nous rejoindre : si le train était plus rapide et moins cher… ». C is the opposite of a progressive tax; B: neither of them argues this."
-     },
-     {
-      "why": "« Encore faut-il que l’offre existe » — Encore faut-il que + subjunctive = provided that… first; he agrees but notes the condition is not yet met."
-     }
-    ]
-   },
-   "L37-2": {
-    "questions": [
-     {
-      "why": "The host introduces it: « fermer ses remontées mécaniques ». B: the mayor says that even with snow cannons it was losing money; A is the opposite of closing."
-     },
-     {
-      "why": "« Si nous avions continué, la commune se serait endettée pour des décennies » (a past hypothetical). A is the opposite: ski workers were angry; C isn’t mentioned."
-     },
-     {
-      "why": "« Je comprends leur colère, même si je reste convaincue que nous n’avions pas le choix »: understanding, but standing firm. C and B don’t match the recording."
-     },
-     {
-      "why": "« Bien que la fréquentation hivernale ait baissé, l’été attire désormais deux fois plus de monde ». A contradicts this; C: most of them retrained as mountain guides."
-     },
-     {
-      "why": "être au pied du mur is an idiom meaning “to have your back to the wall, to have no choice”. She advises changing course early, while there are still resources. B and A are literal misreadings."
-     },
-     null,
-     {
-      "why": "« j’aurais associé les habitants beaucoup plus tôt » — Past conditionals of regret: j’aurais associé, il aurait fallu, nous aurions évité; À supposer que + subjunctive sets a hypothesis."
-     }
-    ]
-   },
    "L37-3": {
     "questions": [
      {
-      "why": "« ils ont adoré dormir dans le train. Pour nous, ça fait partie du voyage ». A contradicts the children “loving it”; C: she doesn’t mention price."
+      "why": "« ils ont adoré dormir dans le train. Pour nous, ça fait partie du voyage ». C contradicts the children “loving it”; A: she doesn’t mention price."
      },
      {
-      "why": "« j’ai deux semaines de congé par an. Si je passe deux jours dans les transports, il ne me reste presque rien ». C contradicts « Bien que je sois conscient du problème »; B isn’t mentioned."
+      "why": "« j’ai deux semaines de congé par an. Si je passe deux jours dans les transports, il ne me reste presque rien ». B contradicts « Bien que je sois conscient du problème »; A isn’t mentioned."
      },
      {
-      "why": "« Ça dépend de la destination »: the train for short trips, but the plane for a long trip to Canada. A and B both contradict « je n’hésiterais pas une seconde à prendre l’avion »."
+      "why": "« Ça dépend de la destination »: the train for short trips, but the plane for a long trip to Canada. B and A both contradict « je n’hésiterais pas une seconde à prendre l’avion »."
      }
     ]
    }

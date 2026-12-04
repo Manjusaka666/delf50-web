@@ -6,72 +6,18 @@
  "checkpoint": "Reading and listening accuracy ≥80%; in the monologue, state the problem and announce the outline within 30 seconds, speak for at least 5 minutes with no pause longer than 5 seconds; use at least 3 cleft sentences and 3 different expressions of cause.",
  "challenge": "Today’s challenge: find a news item about work (remote working, the four-day week, career change, etc.) on RFI’s « Journal en français facile » or TV5MONDE and record a 2-minute mini-monologue on your phone: start with « Ce qui me frappe dans cette information, c’est que… » and announce a two-point outline.",
  "items": {
-  "reading": {
-   "R36-2": {
-    "questions": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     {
-      "why": "« Nous documentions de plus en plus précisément des soins que nous avions de moins en moins le loisir de donner » — insidieux = insidious."
-     }
-    ]
-   }
-  },
+  "reading": {},
   "listening": {
-   "L36-1": {
-    "questions": [
-     {
-      "why": "The host opens with the stereotype « les jeunes n’auraient plus le goût de l’effort », and the whole discussion is about young people’s relationship with work. C and B are details mentioned in passing."
-     },
-     {
-      "why": "« c’est plutôt un lieu où l’on doit pouvoir apprendre et se sentir utile ». C contradicts « pas moins attachés au travail »; B describes their parents’ generation (« d’abord une source de sécurité »)."
-     },
-     {
-      "why": "« Étant donné qu’ils ont commencé par des stages, des contrats courts… Ce n’est pas de l’infidélité, c’est de la prudence ». She explicitly rejects C; A: pay isn’t mentioned in the interview."
-     },
-     {
-      "why": "« l’entreprise ne vous rendra pas forcément ce que vous lui donnez »: effort isn’t necessarily rewarded. B is the opposite; A over-interprets the burn-out example."
-     },
-     {
-      "why": "« les méthodes de management n’ont pas suivi … Faute de les obtenir, il se démotive vite ». A is the opposite: when given responsibility, they « s’investit énormément »; C isn’t mentioned."
-     },
-     {
-      "why": "« D’abord, d’arrêter de raisonner en termes de générations », because differences within one generation are greater. A goes against this logic; B isn’t mentioned."
-     }
-    ]
-   },
-   "L36-2": {
-    "questions": [
-     {
-      "why": "« le présentéisme, c’est-à-dire le fait de rester au bureau plus longtemps que nécessaire, simplement pour être vu ». A isn’t covered; C is just one of the consequences."
-     },
-     {
-      "why": "« Ce n’est pas forcément qu’il a plus de travail… C’est souvent qu’il a peur d’être mal jugé ». A is rejected; C isn’t mentioned."
-     },
-     {
-      "why": "« Un salarié fatigué fait plus d’erreurs, il est moins créatif ». B isn’t mentioned; A is the opposite: it even spreads to colleagues."
-     },
-     {
-      "why": "« Ce qui fait vraiment bouger les choses, ce sont les managers qui montrent l’exemple ». Neither A nor B comes up in the programme."
-     },
-     {
-      "why": "« On ne reste plus tard au bureau ; on reste connecté » — Il l’a déplacé: not removed, only shifted in form; montrer plutôt que faire = showing rather than doing."
-     }
-    ]
-   },
    "L36-3": {
     "questions": [
      {
-      "why": "« se dit satisfait : aucun projet n’a pris de retard, et les absences pour maladie ont nettement reculé ». A contradicts « aucun projet n’a pris de retard »; C contradicts « satisfait »."
+      "why": "« se dit satisfait : aucun projet n’a pris de retard, et les absences pour maladie ont nettement reculé ». B contradicts « aucun projet n’a pris de retard »; A contradicts « satisfait »."
      },
      {
-      "why": "« c’est surtout la confiance accordée aux équipes qui a changé l’ambiance, bien plus que les horaires eux-mêmes » (a cleft sentence). Neither A nor B is mentioned."
+      "why": "« c’est surtout la confiance accordée aux équipes qui a changé l’ambiance, bien plus que les horaires eux-mêmes » (a cleft sentence). Neither A nor C is mentioned."
      },
      {
-      "why": "« sans décompte des heures, le risque serait de travailler davantage sans être mieux payé » (the conditional expresses a hypothetical risk). Neither C nor A is mentioned."
+      "why": "« sans décompte des heures, le risque serait de travailler davantage sans être mieux payé » (the conditional expresses a hypothetical risk). Neither B nor C is mentioned."
      },
      {
       "why": "« Je soigne des postes, pas des personnes » — the check-up is “the visible part, and the least useful”."

@@ -6,70 +6,8 @@
  "checkpoint": "All 6 letter elements present (sender, recipient, Objet subject line, form of address, body, full closing formula); a clear request backed by at least 2 facts; no colloquialisms; correct mood in purpose clauses (afin que / pour que + subjunctive).",
  "challenge": "Today’s challenge: find a news item about town life (transport, noise, green spaces) on RFI’s « Journal en français facile » or TV5MONDE and, imagining you live there, write the body of a letter to the mayor in 5 formal French sentences: 1 stating the purpose (Par la présente…), 2 giving facts, 1 making a request with afin que and 1 closing formula.",
  "items": {
-  "reading": {
-   "R34-1": {
-    "questions": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     {
-      "why": "« Nous avons cru faire des économies, et nous avons éclairé plus » — ambivalent = cutting both ways."
-     }
-    ]
-   }
-  },
+  "reading": {},
   "listening": {
-   "L34-1": {
-    "questions": [
-     {
-      "why": "« la mairie veut rendre piétonne la rue principale du centre-ville ». B: the shopping centre is where Gérard Pons fears customers will go; A: there is no such plan."
-     },
-     {
-      "why": "« Si on leur ferme la rue, ils iront au centre commercial… où le parking est gratuit ». B and A aren’t mentioned."
-     },
-     {
-      "why": "« elle repose sur une idée assez répandue et souvent fausse : celle selon laquelle les clients en voiture dépensent davantage ». Neither B nor C is what she says."
-     },
-     {
-      "why": "« ce n’est pas qu’on abandonne le projet, c’est qu’on prévoie un parking… et une navette gratuite, dans le but de ne perdre aucun client ». He explicitly rules out B."
-     },
-     {
-      "why": "« la mairie a présenté le projet comme une décision déjà prise. Il faut une vraie concertation ». C and A aren’t mentioned."
-     },
-     {
-      "why": "Camille Roy: « Sur la méthode, oui »; Gérard Pons: « si on nous écoute vraiment, je suis prêt à jouer le jeu »: a conditional rapprochement. Neither C nor A fits."
-     },
-     {
-      "why": "« si on nous écoute vraiment, je suis prêt à jouer le jeu » — jouer le jeu = to play along; the condition is introduced by si."
-     }
-    ]
-   },
-   "L34-2": {
-    "questions": [
-     {
-      "why": "The host’s question, « Qu’est-ce qui fait qu’une lettre est efficace ? », leads into all the advice that follows. Neither A nor B is covered."
-     },
-     {
-      "why": "« tenir un petit carnet… de manière à pouvoir citer des exemples concrets » (de manière à + infinitive expresses purpose). A and B have no basis."
-     },
-     {
-      "why": "« une lettre agressive met le destinataire sur la défensive », while polite wording is « bien plus efficace qu’une menace ». C and B are the opposite."
-     },
-     {
-      "why": "« ce document prouvera que vous avez tenté de régler le problème à l’amiable ». A: she says the first letter “needn’t be registered”, not that it’s required; C isn’t mentioned."
-     },
-     {
-      "why": "« on ne laisse à l’autre aucune possibilité de céder sans perdre la face » — perdre la face = to lose face; Je ne dis pas qu’il ne faille jamais…: a subjunctive marking a qualified denial."
-     },
-     null,
-     {
-      "why": "« Solliciter un rendez-vous, c’est montrer qu’on cherche une solution, pas un coupable ». A and C are wrong inferences."
-     }
-    ]
-   },
    "L34-3": {
     "questions": [
      null,

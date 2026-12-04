@@ -6,61 +6,8 @@
  "checkpoint": "Reading and listening accuracy ≥80%; can tell il semble que + subjunctive from il me semble que + indicative, and sans doute (probably) from sans aucun doute (without any doubt); article ≥220 words with accurate modality; a 4-minute monologue without breaking off.",
  "challenge": "Today’s challenge: find a news item on RFI’s « Journal en français facile » or TV5MONDE about climate or scientific research, and write 3 sentences giving information that is “certain”, “very likely” and “still uncertain” (e.g. « Il est certain que… / Il se peut que… »), or record a 1-minute spoken commentary.",
  "items": {
-  "reading": {
-   "R19-1": {
-    "questions": [
-     {
-      "why": "« montrerait des signes d’essoufflement » — The conditionals montrerait / indiqueraient mark what is not yet confirmed: “would seem to show”."
-     },
-     null,
-     null,
-     null,
-     null,
-     {
-      "why": "« Il se peut qu’ils aient raison, mais leurs calculs reposent sur des hypothèses très fragiles » — il se peut que + subjunctive = it may be that (uncertainty)."
-     }
-    ]
-   }
-  },
+  "reading": {},
   "listening": {
-   "L19-1": {
-    "questions": [
-     {
-      "why": "The interview covers in turn the observations, the causes, forecasts and the effects on people in the valleys. Tourism is only one of the consequences."
-     },
-     {
-      "why": "« une perte d’épaisseur de près de quatre mètres en une seule saison »; one metre was the figure for a “bad year” twenty years ago (B is a distractor)."
-     },
-     {
-      "why": "« il a peu neigé en hiver, et il semble que des poussières venues du Sahara aient noirci la neige » (il semble que + past subjunctive)."
-     },
-     {
-      "why": "« la plupart devraient disparaître d’ici à la fin du siècle, quoi que l’on fasse »; “cutting emissions may save some of them” refers to the large glaciers (C is a distractor)."
-     },
-     {
-      "why": "« tout dépendra de nos émissions dans les prochaines décennies » — en revanche sets the contrast: low and mid-altitude glaciers will go “whatever we do”; the large ones depend on emissions. il se peut que + subjunctive expresses possibility."
-     }
-    ]
-   },
-   "L19-2": {
-    "questions": [
-     {
-      "why": "The segment is called « Vrai ou faux ? » and checks a sentence circulating on social media."
-     },
-     {
-      "why": "« Le climat, c’est une moyenne sur au moins trente ans »; C says the opposite."
-     },
-     {
-      "why": "« presque une année sur deux » + « ces gelées font davantage de dégâts » because plants start growing earlier."
-     },
-     {
-      "why": "« l’auteur de la phrase devait être de bonne foi »: devoir for conjecture = he was probably sincere."
-     },
-     {
-      "why": "« ils expriment plutôt une lassitude » — Il est probable que + indicative / Je doute que + subjunctive: the mood follows the degree of certainty."
-     }
-    ]
-   },
    "L19-3": {
     "questions": [
      null,

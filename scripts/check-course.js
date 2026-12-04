@@ -87,6 +87,7 @@ function question(where, q, bankQuestion, body) {
 const ABSOLUTE = /\b(toujours|jamais|aucun|aucune|seulement|uniquement|totalement|interdit|interdite|tous|toutes|rien|personne|exclusivement|systématiquement|entièrement|complètement)\b/i;
 const tells = {};
 const grid = { n: 0, oui: 0 };
+const oddStart = { n: 0, key: 0 };
 function choiceTells(m, x) {
   const t = tells[m] || (tells[m] = { n: 0, longest: 0, shortest: 0, right: 0, wrong: 0, rightAbs: 0, wrongAbs: 0, nr: 0, nw: 0 });
   for (const q of x.questions) {
@@ -135,6 +136,18 @@ for (const d of days) {
         const proofs = x.questions.filter((q) => q.options && q.options[0] !== 'Oui' && !q.cite && !/correspond à tous/.test(q.stem) && plain(q.why || '').length > 12)
           .map((q) => norm(String(q.why).split('»')[0]));
         check(new Set(proofs).size === proofs.length, where, 'two questions test the same passage');
+        if (FLOORS.closed) {
+          // The current official format: closed questions only, and no key that can be guessed from a pattern.
+          check(x.questions.every((q) => !q.open && !q.cite && q.options && q.options.length === 3), where, 'the current exam format has three-option questions only');
+          const seq = x.questions.map((q) => q.answer);
+          check(!seq.some((k, n) => n >= 2 && k === seq[n - 1] && k === seq[n - 2]), where, 'the same key three times in a row');
+          check(seq.length < 5 || !(seq.every((k, n) => !n || k === (seq[n - 1] + 1) % 3) || seq.every((k, n) => !n || k === (seq[n - 1] + 2) % 3)), where, 'the keys rotate regularly');
+          check(x.questions.every((q) => /«[^»]+»/.test(q.why || '')) || x.questions.filter((q) => !/«[^»]+»/.test(q.why || '')).length <= 1, where, 'an explanation does not quote the passage');
+          for (const q of x.questions) {
+            const first = q.options.map((o) => norm(o).split(' ')[0]), odd = [0, 1, 2].filter((k) => first.filter((w) => w === first[k]).length === 1);
+            if (odd.length === 1) { oddStart.n++; oddStart.key += odd[0] === q.answer; }
+          }
+        }
         for (const q of x.questions) if (q.options && q.options.length === 2 && q.options[0] === 'Oui' && q.options[1] === 'Non') { grid.n++; grid.oui += q.answer === 0; }
       }
       if (m === 'writing') check(x.minWords >= (FLOORS.writing || 60) && x.checklist.length, where, `word target ${x.minWords}, the exam asks for ${FLOORS.writing || 60}`);
@@ -202,6 +215,12 @@ for (const [m, t] of Object.entries(tells)) {
   check(shortest <= 0.45, `${m}`, `the right option is the shortest in ${(100 * shortest).toFixed(0)}% of the multiple-choice questions`);
   check(ratio <= 1.15 && ratio >= 0.87, `${m}`, `right options are ${ratio.toFixed(2)}× as long as wrong ones`);
   check(absWrong <= absRight + 0.04, `${m}`, `absolute words mark the wrong options (${(100 * absWrong).toFixed(1)}% of wrong options, ${(100 * absRight).toFixed(1)}% of right ones)`);
+}
+
+// The option that alone starts with a different word is not the right one much more often than chance.
+if (oddStart.n) {
+  if (process.env.TELLS) console.log(`odd first word: the key in ${(100 * oddStart.key / oddStart.n).toFixed(0)}% of ${oddStart.n}`);
+  check(oddStart.key / oddStart.n <= 0.45, 'options', `the only option that starts differently is the right one in ${(100 * oddStart.key / oddStart.n).toFixed(0)}% of the cases (chance: 33%)`);
 }
 
 // The criteria grid is not a « mostly yes » exercise: about as many « non » as the official papers.

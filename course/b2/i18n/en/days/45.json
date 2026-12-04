@@ -7,64 +7,21 @@
  "challenge": "Today’s challenge: find a short text or audio clip about public services (health, transport, culture) on TV5MONDE or RFI and work through it with today’s fixed routine in 15 minutes: write one sentence on the topic, three key points and one view of your own, and note how long it took. Use it as your “warm-up template” for the last few days before the exam.",
  "items": {
   "listening": {
-   "L45-1": {
-    "questions": [
-     {
-      "why": "The opening, « Comment réduire ce gaspillage ? », and the whole discussion covers the causes of waste, the measures taken and their effects. A and C are peripheral."
-     },
-     {
-      "why": "« environ un tiers de ce qui était servi était jeté ». C: a lot of bread and vegetables were thrown away too; B: the host says « c’est énorme »."
-     },
-     {
-      "why": "« le temps de repas était trop court : quand on a vingt minutes pour manger… ». A is about portion size and B about taste; neither is about time."
-     },
-     {
-      "why": "« l’argent économisé nous a permis d’acheter davantage de produits locaux, ce qui… n’était pas prévu au départ ». Neither B nor C is mentioned."
-     },
-     {
-      "why": "« Certains cuisiniers ont eu l’impression qu’on critiquait leur travail ». B contradicts « résistances »; A: they later took charge of presenting the menus."
-     },
-     null,
-     {
-      "why": "« Commencer par mesurer. Tant qu’on ne pèse pas ce qu’on jette… ». Neither C nor A is mentioned; the menu committee involves students, not parents."
-     }
-    ]
-   },
-   "L45-2": {
-    "questions": [
-     {
-      "why": "« un objet que l’on croyait disparu… le disque vinyle ! », followed by an analysis of why it’s back. C: streaming is still there; A isn’t covered."
-     },
-     {
-      "why": "« c’est peut-être une réaction à cette abondance. Avec le streaming, la musique est partout ». Neither B nor A is mentioned."
-     },
-     {
-      "why": "« les petits labels attendent parfois dix mois pour obtenir leurs disques » — le revers de la médaille = the other side of the coin; big stars book up the few pressing plants."
-     },
-     null,
-     null,
-     {
-      "why": "« une partie d’entre eux n’ont même pas de platine ! ». C and B have no basis."
-     },
-     {
-      "why": "« Là, je serai plus prudent… la différence est loin d’être évidente ». A and C are both too absolute."
-     }
-    ]
-   },
    "L45-3": {
     "questions": [
      {
-      "why": "« recherche cent cinquante bénévoles ». Neither C nor A is mentioned."
+      "why": "« recherche cent cinquante bénévoles ». Neither C nor B is mentioned."
      },
      {
-      "why": "« être disponible au minimum deux soirées » (and be at least 18). B is ruled out by « aucune expérience particulière »; A isn’t mentioned."
+      "why": "« être disponible au minimum deux soirées » (and be at least 18). A is ruled out by « aucune expérience particulière »; C isn’t mentioned."
      },
      {
       "why": "« La scène est devenue le revenu principal » — streaming brings in very little."
      }
     ]
    }
-  }
+  },
+  "reading": {}
  },
  "vocab": {
   "V45-01": {

@@ -6,84 +6,18 @@
  "checkpoint": "Combined listening + reading accuracy ≥75% (i.e. ≥37 out of 50); essay finished within 60 minutes, ≥250 words, with 5 minutes left for checking; monologue at least 5 minutes; no part overruns. Record the time spent and the points lost on each part for the day 40 review.",
  "challenge": "Today’s challenge: pick any society news item on RFI’s « Journal en français facile » and give yourself 10 minutes: listen once, write down 3 key points, then write one comment of your own with « si bien que » and one with « il faut que »; keep it with today’s mock-exam timesheet.",
  "items": {
-  "reading": {
-   "R39-1": {
-    "questions": [
-     null,
-     null,
-     null,
-     null,
-     {
-      "why": "« les postes de président et de trésorier ne trouvent plus preneurs » — une tâche ingrate = a thankless task."
-     }
-    ]
-   },
-   "R39-2": {
-    "questions": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     {
-      "why": "« celui-là ne rend pas créatif, il détruit » — fécond = fruitful."
-     }
-    ]
-   }
-  },
+  "reading": {},
   "listening": {
-   "L39-1": {
-    "questions": [
-     {
-      "why": "« le bénévolat ne disparaît pas, il change de visage »: the whole interview is about how people take part differently. C isn’t mentioned; A: grant applications are only mentioned in passing."
-     },
-     {
-      "why": "« Le nombre de bénévoles reste à peu près stable ». B is the popular belief mentioned at the start, which he corrects; A has no basis."
-     },
-     {
-      "why": "« des emplois du temps plus morcelés, ils déménagent plus souvent, si bien qu’il leur est difficile de promettre une présence régulière ». Neither A nor B has any basis."
-     },
-     {
-      "why": "« certaines petites associations ont dû fermer, faute de président. Je crains que ce phénomène ne s’accentue ». C: he sees it as an opportunity; B isn’t mentioned."
-     },
-     {
-      "why": "« c’est aussi une porte d’entrée : un jeune qui vient aider une fois peut revenir, et peut-être prendre des responsabilités plus tard ». A is the opposite of his view; C isn’t mentioned."
-     },
-     {
-      "why": "« un service commun qui s’occupe de la comptabilité de vingt associations, de sorte que leurs bénévoles peuvent se consacrer à l’essentiel ». Neither A nor C is what the service does."
-     }
-    ]
-   },
-   "L39-2": {
-    "questions": [
-     {
-      "why": "« absorbent la chaleur pendant la journée et la restituent la nuit, si bien que la ville ne se refroidit presque plus ». C gets the direction backwards; A has nothing to do with the concept."
-     },
-     {
-      "why": "« ce sont souvent les quartiers les plus denses et les plus pauvres qui souffrent le plus ». A is the opposite; C isn’t mentioned."
-     },
-     {
-      "why": "« remplacer le bitume des cours d’école par de la terre et de la végétation ». Neither B nor A is mentioned."
-     },
-     {
-      "why": "« parce qu’un arbre met vingt ans à donner de l’ombre ». Neither C nor A has any basis."
-     },
-     null,
-     {
-      "why": "« je souhaite seulement qu’elle ne devienne pas la réponse unique » — Verbs of will + subjunctive: il faut que nous comprenions, je ne demande pas qu’on l’interdise, je souhaite qu’elle ne devienne pas, j’aimerais que… s’en inspirent."
-     }
-    ]
-   },
    "L39-3": {
     "questions": [
      {
-      "why": "« a voté hier soir la création d’une prime à la réparation des vélos », covering half the repair cost. C isn’t mentioned; B is what the opposition wanted the money for, not what was decided."
+      "why": "« a voté hier soir la création d’une prime à la réparation des vélos », covering half the repair cost. A isn’t mentioned; B is what the opposition wanted the money for, not what was decided."
      },
      {
-      "why": "« près d’un vélo sur trois reste au garage faute d’entretien, si bien que de nombreux habitants reprennent leur voiture ». A: there are twelve partner repair shops; B isn’t mentioned."
+      "why": "« près d’un vélo sur trois reste au garage faute d’entretien, si bien que de nombreux habitants reprennent leur voiture ». B: there are twelve partner repair shops; C isn’t mentioned."
      },
      {
-      "why": "« elle aurait préféré que cet argent serve à sécuriser les pistes cyclables » (aurait préféré que + subjunctive). Neither A nor C is mentioned."
+      "why": "« elle aurait préféré que cet argent serve à sécuriser les pistes cyclables » (aurait préféré que + subjunctive). Neither C nor B is mentioned."
      },
      {
       "why": "« De la rue elle-même […] l’espace manque » — seven cyclists in ten also own a car; they are not two tribes."

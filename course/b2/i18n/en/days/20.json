@@ -6,64 +6,8 @@
  "checkpoint": "Reading and listening accuracy ≥80%; correct use of plus… plus (no que, no inversion), d’autant plus que and le moindre / pire; forum post ≥220 words with correct comparative structures; can compare three ways of getting around from data and make a recommendation.",
  "challenge": "Today’s challenge: find a news item on RFI’s « Journal en français facile » or TV5MONDE about transport, travel or urban planning, compare it with the situation in your town in 3 sentences (using at least plus… plus and d’autant plus que), or record 1 minute comparing two ways you get around each day.",
  "items": {
-  "reading": {
-   "R20-1": {
-    "questions": [
-     {
-      "why": "« Sont-ils vraiment meilleurs pour le climat ? » — Plus… plus… = the more… the more…."
-     },
-     null,
-     null,
-     {
-      "why": "« D’autant plus lourde qu’elle dispose d’une grande autonomie » — d’autant plus… que = all the more… because."
-     }
-    ]
-   },
-   "R20-2": {
-    "questions": [
-     null,
-     {
-      "why": "« J’ai moi-même pesté, les premiers jours, derrière mon volant » — pester = to grumble, to curse."
-     }
-    ]
-   }
-  },
+  "reading": {},
   "listening": {
-   "L20-1": {
-    "questions": [
-     {
-      "why": "The presenter asks: « faut-il rendre les transports en commun gratuits ? »."
-     },
-     null,
-     {
-      "why": "« une bonne partie d’entre eux marchaient ou prenaient leur vélo auparavant »; he says explicitly « Je ne conteste pas ces chiffres », ruling out B."
-     },
-     null,
-     null,
-     {
-      "why": "« elle s’est accompagnée de nouvelles lignes et de bus plus fréquents » — n’être qu’un outil parmi d’autres = only one tool among others; she grants the drop in car use is modest but real."
-     },
-     {
-      "why": "Dumas: « mieux vaut investir dans la fréquence que dans la gratuité »; Marin: « l’un n’empêche pas l’autre ». Both value public transport, and neither disputes the figures."
-     }
-    ]
-   },
-   "L20-2": {
-    "questions": [
-     {
-      "why": "It opens by saying listeners are hesitating between an electric and a petrol car; the segment compares purchase price, running costs and range."
-     },
-     {
-      "why": "« plus vous roulez, plus l’électrique devient avantageuse »; to buy, it is « nettement plus chère » (A is wrong)."
-     },
-     null,
-     null,
-     null,
-     {
-      "why": "« Pour un habitant d’immeuble sans prise, elle est aussi chère à l’usage, et plus chère à l’achat » — d’autant plus… que = all the more… as; charging at a motorway fast charger costs nearly as much as petrol."
-     }
-    ]
-   },
    "L20-3": {
     "questions": [
      null,

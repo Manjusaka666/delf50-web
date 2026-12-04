@@ -7,60 +7,14 @@
  "challenge": "Today’s challenge: find two news items on RFI’s « Journal en français facile » or TV5MONDE dealing with the same social issue (loneliness, housing, ageing, etc.), write 4 comparative sentences using today’s connectors (alors que, tous deux, de même), then record a 1-minute oral mini-synthèse.",
  "items": {
   "listening": {
-   "L46-1": {
-    "questions": [
-     {
-      "why": "The interview covers, in turn, loneliness at different ages, the difference between isolation and loneliness, the role of social media, effective measures and the role of public authorities. C isn’t covered; B is only one of the questions, and the guest says « il faut nuancer »."
-     },
-     {
-      "why": "« presque aussi fréquent chez les 18-30 ans que chez les plus de 75 ans ». C is exactly the “stereotype” he wants to overturn; A: he doesn’t say it decreases with age."
-     },
-     {
-      "why": "« un décalage entre les relations qu’on a et celles qu’on voudrait avoir ». B and A are the reasons he gives for loneliness in older people (« on perd un conjoint… la possibilité de se déplacer »)."
-     },
-     {
-      "why": "« L’isolement, c’est un fait objectif : on peut le mesurer… La solitude, elle, est un ressenti ». C reverses the two; A contradicts the distinction he calls « essentiel »."
-     },
-     {
-      "why": "« Le problème apparaît quand l’écran remplace les rencontres au lieu de les prolonger ». B and C are precisely the positive examples he gives (« c’est un vrai soutien »)."
-     },
-     {
-      "why": "« les dispositifs qui donnent un rôle aux gens ». C is wrong: he says presenting them as “treating loneliness” « peut être stigmatisant »; A is wrong: the town’s role is « repérage » (identifying people), not running schemes directly."
-     },
-     {
-      "why": "« Un rôle de repérage, avant tout » — repérage = spotting; postmen and pharmacists are often the first to notice that someone no longer goes out, and such signals should be shared better, with respect for privacy."
-     }
-    ]
-   },
-   "L46-2": {
-    "questions": [
-     {
-      "why": "« un habitat participatif… ce sont les futurs habitants eux-mêmes qui ont conçu le projet », with decisions that « se prennent en assemblée ». A is wrong: residents include families and young people; B is wrong too: here each household has its own flat."
-     },
-     {
-      "why": "« des familles avec enfants, mais aussi six personnes qui vivent seules, dont une veuve… et un jeune infirmier ». C is wrong: there are families too; A is wrong: « Chaque foyer a son appartement », and only some spaces are shared."
-     },
-     {
-      "why": "« elle peut fermer sa porte quand elle veut, mais… il y aura toujours quelqu’un si elle a un problème ». B is her joke (“never had so many grandchildren”), not real grandchildren; C isn’t mentioned."
-     },
-     {
-      "why": "« le montage du projet a pris presque sept ans… un capital de départ, ce qui exclut encore beaucoup de ménages modestes ». A exaggerates: it only says discussions can take a long time; C: rents aren’t compared."
-     },
-     null,
-     null,
-     {
-      "why": "« les banques demeurent frileuses » — frileux = timid; Reste que… = the fact remains; Tant que… n’aura pas été levé + future: a future perfect."
-     }
-    ]
-   },
    "L46-3": {
     "questions": [
      {
-      "why": "« recevront chaque semaine l’appel d’un bénévole formé et… une visite à domicile ». Neither C nor A is mentioned, and the deputy mayor makes clear it doesn’t replace social services."
+      "why": "« recevront chaque semaine l’appel d’un bénévole formé et… une visite à domicile ». Neither A nor B is mentioned, and the deputy mayor makes clear it doesn’t replace social services."
      },
      null,
      {
-      "why": "« détecter plus tôt les situations de fragilité ». B isn’t said; C is the opposite of « l’objectif n’est pas de remplacer les services sociaux »."
+      "why": "« détecter plus tôt les situations de fragilité ». C isn’t said; A is the opposite of « l’objectif n’est pas de remplacer les services sociaux »."
      },
      null,
      null,
@@ -69,7 +23,8 @@
      }
     ]
    }
-  }
+  },
+  "reading": {}
  },
  "vocab": {
   "V46-01": {

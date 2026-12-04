@@ -6,72 +6,8 @@
  "checkpoint": "Reading + listening accuracy ≥80%; articles after ni… ni…, sans que + subjunctive and agreement of aucun all correct in the letter; in the debate, rebut at least 3 times with « Ce n’est nullement… », « Personne ne prétend que… ».",
  "challenge": "Today’s challenge: find a news item on RFI’s « Journal en français facile » or TV5MONDE about work (remote work, the four-day week, retirement, recruitment), write down a common stereotype from the story, then write 3 sentences rebutting it with ni… ni…, ne… guère and aucun, and record 1 minute of audio reading out your rebuttal.",
  "items": {
-  "reading": {
-   "R24-1": {
-    "questions": [
-     null,
-     {
-      "why": "« Les études ne la confirment guère » — ne… guère = hardly (a formal negative)."
-     },
-     {
-      "why": "« sans que l’employeur et le postulant parviennent à s’entendre » — sans que + subjunctive = without… -ing."
-     },
-     null,
-     {
-      "why": "« que l’on ne peut ni rentabiliser ni passer chez soi » — ni… ni… = neither… nor…."
-     }
-    ]
-   },
-   "R24-2": {
-    "questions": [
-     null,
-     null,
-     {
-      "why": "« D’autres sont apparues, que nul n’avait prévues » — nul (pronoun) = no one (formal)."
-     },
-     null,
-     null,
-     {
-      "why": "« il devient, le plus souvent, préparateur de commandes » — quiconque = whoever (indefinite pronoun)."
-     }
-    ]
-   }
-  },
+  "reading": {},
   "listening": {
-   "L24-1": {
-    "questions": [
-     {
-      "why": "It discusses stereotypes about employees over 55 (too costly, not adapting to new technology, no discrimination) and rebuts them with research findings."
-     },
-     null,
-     {
-      "why": "« trois fois moins de réponses… avec un CV équivalent »; B contradicts « Personne ne dira ouvertement »."
-     },
-     null,
-     null,
-     {
-      "why": "The second half, « mais de ne pas se passer de leurs compétences », shows the aim is to make use of their skills, not to give them special treatment."
-     }
-    ]
-   },
-   "L24-2": {
-    "questions": [
-     {
-      "why": "« La réunionite »: meeting-itis, i.e. too many meetings."
-     },
-     {
-      "why": "« elle donne l’impression d’agir sans qu’on ait besoin de décider quoi que ce soit »; A contradicts « Les participants s’ennuient »."
-     },
-     {
-      "why": "« rien ne limite le nombre d’invitations » — Elles ont aggravé le mal: with no room to book and no journey to make, nothing limits invitations. Note the negatives ne… ni… ni and nul ne…"
-     },
-     null,
-     null,
-     {
-      "why": "« Aucune réunion sans ordre du jour envoyé à l’avance »; B is the opposite of « Pas plus de six participants »."
-     }
-    ]
-   },
    "L24-3": {
     "questions": [
      null,

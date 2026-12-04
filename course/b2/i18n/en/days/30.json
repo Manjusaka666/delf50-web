@@ -6,89 +6,15 @@
  "checkpoint": "DELF-format self-test: ≥80% accuracy on position questions after a single listen to short recordings; can sum up each speaker’s view in one sentence within 30 seconds; no subjunctive errors after je ne pense pas que in the letter.",
  "challenge": "Today’s challenge: find a vox pop or short commentary on RFI’s « Journal en français facile » or TV5MONDE, listen once only, label each speaker “for / against / with reservations”, then write 2 sentences giving your own view with bien que or même si.",
  "items": {
-  "reading": {
-   "R30-1": {
-    "questions": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     {
-      "why": "« Les quartiers les plus chauds sont aussi les plus pauvres » — épineux = thorny, tricky."
-     }
-    ]
-   },
-   "R30-2": {
-    "questions": [
-     null,
-     null,
-     {
-      "why": "« L’émotion ressentie tient lieu d’engagement » — tenir lieu de = to stand in for."
-     },
-     null,
-     {
-      "why": "« la réaction la plus naturelle n’est pas la révolte, mais l’accablement » — l’accablement = a crushing sense of helplessness."
-     }
-    ]
-   }
-  },
+  "reading": {},
   "listening": {
-   "L30-1": {
-    "questions": [
-     {
-      "why": "At the market, the reporter asks passers-by « comment ils s’informent ». B and C are only background."
-     },
-     {
-      "why": "« on ne peut pas trafiquer une voix aussi facilement qu’une photo… enfin, je crois » (je crois shows she isn’t entirely sure). A and B aren’t mentioned."
-     },
-     {
-      "why": "« quand une nouvelle me paraît bizarre, je vérifie ailleurs ». A and C aren’t mentioned."
-     },
-     {
-      "why": "« Les grandes nouvelles internationales, on les entend déjà partout ». Neither B nor C has any basis."
-     },
-     {
-      "why": "« Même si je sais que ce n’est pas très responsable, je me sens mieux »: même si introduces a concession (she knows it isn’t very responsible); the main clause gives her feeling. B is the opposite; C: she only says « Il paraît que beaucoup de gens font comme moi », without urging others to do it."
-     },
-     {
-      "why": "« quelqu’un me le dit » — She admits it is “not very responsible” (Même si je sais que ce n’est pas très responsable) but feels better."
-     },
-     {
-      "why": "He first criticises (« ils ont tendance à tous parler de la même chose… »), then concedes: « Cela dit, sans les journalistes, on ne saurait pas grand-chose ». A and B are both too absolute."
-     }
-    ]
-   },
-   "L30-2": {
-    "questions": [
-     {
-      "why": "« je voudrais défendre un droit menacé : celui de ne pas avoir d’avis ». A is exactly what she criticises; B over-extends it."
-     },
-     {
-      "why": "« Il faut lire, écouter des points de vue différents, laisser passer un peu de temps ». A and C aren’t mentioned."
-     },
-     {
-      "why": "« Bien sûr, je ne dis pas qu’il faut rester indifférent à tout. Mais… »: Bien sûr… Mais is a typical concessive structure. A and C aren’t mentioned."
-     },
-     null,
-     {
-      "why": "« elles ont été lues par dix fois moins de personnes que mon jugement » — Bien que + subjunctive (n’ait compté) / Quoique + subjunctive (ne soient): concessive clauses."
-     },
-     null,
-     {
-      "why": "« Ce n’est pas de la lâcheté. C’est, à mon sens, la forme la plus honnête de l’esprit critique ». C is directly rejected; A isn’t mentioned."
-     }
-    ]
-   },
    "L30-3": {
     "questions": [
      {
       "why": "« je trouve ça très bien… je pourrai aller voir ma fille plus souvent »; she says « Je n’ai pas de voiture », so A is wrong."
      },
      {
-      "why": "« Ce sont nos impôts qui vont payer. Je ne suis pas sûr que ce soit la priorité, alors que certains quartiers n’ont même pas de bus après 20 heures » (je ne suis pas sûr que + subjunctive). B and A aren’t mentioned."
+      "why": "« Ce sont nos impôts qui vont payer. Je ne suis pas sûr que ce soit la priorité, alors que certains quartiers n’ont même pas de bus après 20 heures » (je ne suis pas sûr que + subjunctive). C and A aren’t mentioned."
      },
      {
       "why": "« C’est une bonne idée, même si ça ne suffira pas… Mais bon, c’est un début »: in favour, with reservations."
