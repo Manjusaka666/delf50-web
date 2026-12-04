@@ -70,22 +70,25 @@
    "L06-2": {
     "questions": [
      {
-      "why": "« c’est tellement facile qu’on finit par ne plus savoir combien on dépense chaque mois » … « Ça l’est, en grande partie. » — our inattention plus deliberate business tactics. It is not a reasoned preference, and the law has not solved it since many sites still cheat."
+      "why": "« Bref, on ne possède plus, on loue l’usage. » — consumption where access replaces ownership. Not the difficulty of cancelling, nor young families' falling purchasing power."
      },
      {
-      "why": "« pris séparément, aucun montant ne paraît inquiétant. Mais une enquête menée auprès de 1 200 ménages montre qu’un foyer cumule en moyenne sept abonnements, pour un total de plus de 80 euros par mois » — small sums add up to over 80 euros. Nothing about ignoring prices or price rises."
-     },
-     null,
-     null,
-     null,
-     {
-      "why": "« C’est une avancée réelle. Encore faudrait-il qu’elle soit appliquée » … « Les contrôles sont rares, si bien que tricher reste rentable. » — a real step forward undermined by lack of enforcement. He neither faults it over free trials nor finds it too demanding."
+      "why": "« un objet loué par plusieurs foyers successifs sert bien davantage qu’un objet qui dort dans un placard. Une perceuse achetée par un particulier, rappelons-le, ne fonctionne en moyenne qu’une douzaine de minutes dans toute sa vie. » — many purchased items sit idle almost all the time. Price is not the point; the pushchair is just another example."
      },
      {
-      "why": "« dix-neuf d’entre eux cachaient toujours ce bouton tout en bas de la page, ou réclamaient un appel téléphonique » — the law is still widely evaded."
+      "why": "« c’est qu’on dépend du bon vouloir de celui qui loue. Vous avez peut-être vu votre film préféré disparaître d’un catalogue du jour au lendemain » — the user depends on the provider's goodwill. The DVD illustrates ownership, not picture quality; no price rises are mentioned."
      },
      {
-      "why": "« Personne n’aime perdre quelque chose. Alors on hésite, on remet à plus tard… » — it exploits loss aversion."
+      "why": "« Parce que notre cerveau traite mal les petites sommes répétées. » … « douze euros par mois, on range ça dans la case » — small repeated sums feel negligible. Prices are not said to be inaccurate, and forgetting services is not the point."
+     },
+     {
+      "why": "« Les entreprises le savent bien, d’ailleurs : elles affichent toujours le prix mensuel, rarement le total. » — they show the monthly price, not the total. No discounts or hidden price rises."
+     },
+     {
+      "why": "« Les plateformes ont longtemps fermé les yeux, parce que cela leur amenait des habitués. Maintenant qu’elles veulent les rentabiliser, elles font payer chaque foyer supplémentaire. » … « le partage était toléré tant qu’il servait à nous rendre dépendants. » — sharing was tolerated to create dependence, then monetised. The platforms did not always fight it, and they were not endangered."
+     },
+     {
+      "why": "« divisez ce que vous payez par le nombre de fois où vous vous en êtes réellement servi » … « L’idée n’est pas de tout supprimer, mais de garder ce qui vaut son prix. » — keep only what is worth its price. Not cutting everything, not comparing providers."
      }
     ]
    },
@@ -104,7 +107,7 @@
       "why": "« Ce sont donc les industriels, plus que les clients, que l’étiquette a fait bouger » — the effect on shoppers is only slight (« un peu »); prices are not mentioned."
      },
      {
-      "why": "« La note compare des produits d’une même famille ; elle ne dit pas qu’une pizza classée B est meilleure pour la santé qu’une huile d’olive classée C » — yet shoppers compare across categories; who grades and price are not discussed."
+      "why": "« La note compare des produits d’une même famille ; elle ne dit pas qu’une boisson light classée B est meilleure pour la santé qu’une poignée de noix classée C » — consumers compare across categories anyway; graders and prices are not mentioned."
      },
      {
       "why": "« pour une question banale, suivre un colis, changer une adresse, le robot fait très bien l’affaire » … « Il commence quand votre situation ne rentre dans aucune case » — she does not say robots beat staff overall, and losing customers is not the consequence she names."
