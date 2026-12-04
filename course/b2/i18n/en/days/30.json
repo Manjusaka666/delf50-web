@@ -6,7 +6,33 @@
  "checkpoint": "DELF-format self-test: ≥80% accuracy on position questions after a single listen to short recordings; can sum up each speaker’s view in one sentence within 30 seconds; no subjunctive errors after je ne pense pas que in the letter.",
  "challenge": "Today’s challenge: find a vox pop or short commentary on RFI’s « Journal en français facile » or TV5MONDE, listen once only, label each speaker “for / against / with reservations”, then write 2 sentences giving your own view with bien que or même si.",
  "items": {
-  "reading": {},
+  "reading": {
+   "R30-1": {
+    "questions": [
+     {
+      "why": "« Les villes sont en première ligne. » … « Depuis quelques années, une autre approche s’impose : transformer l’espace urbain pour qu’il chauffe moins. » — how cities adapt to more frequent heat. Emergency plans are only a part, and global causes are not analysed."
+     },
+     {
+      "why": "« Ce qui relevait autrefois de l’exception devient la règle : selon les climatologues, des épisodes comparables se produiront un été sur deux d’ici le milieu du siècle. » — the exceptional becomes ordinary. Not a new record every summer, nor countryside as hot as cities."
+     }
+    ]
+   },
+   "R30-2": {
+    "questions": [
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Face à des drames lointains et innombrables, sur lesquels nous n’avons aucune prise, la réaction la plus naturelle n’est pas la révolte, mais l’accablement. Le monde paraît trop vaste et trop abîmé pour qu’un individu y change quoi que ce soit. » — resigned powerlessness. Not revolt, nor new curiosity."
+     },
+     null,
+     {
+      "why": "« À un signe simple : lorsque ce que l’on apprend ne modifie plus rien de ce que l’on fait. » — when information no longer affects our actual choices. Not reading time or memory."
+     }
+    ]
+   }
+  },
   "listening": {
    "L30-3": {
     "questions": [
@@ -33,6 +59,35 @@
      },
      {
       "why": "« La gratuité n’est ni une bonne ni une mauvaise idée. C’est une réponse, dont il faudrait d’abord préciser la question » — in a small town it is « indolore », so it is not always too expensive."
+     }
+    ]
+   },
+   "L30-1": {
+    "questions": [
+     {
+      "why": "« Oh, moi, c’est la radio » … « Moi, honnêtement, tout passe par les réseaux sociaux. » … « je ne m’informe presque plus. » — a variety of habits. Not general distrust, and the retired couple still read the paper daily."
+     },
+     {
+      "why": "« on ne peut pas trafiquer une voix aussi facilement qu’une photo… enfin, je crois. » — she immediately hedges. She listens every morning and cites no errors."
+     },
+     {
+      "why": "« Je ne crois pas qu’on soit plus naïfs que nos parents, contrairement à ce qu’on dit. » — he rejects the idea that young people are more gullible. Frequency is not discussed, and he follows journalists."
+     }
+    ]
+   },
+   "L30-2": {
+    "questions": [
+     {
+      "why": "« Aujourd’hui, je voudrais défendre un droit menacé : celui de ne pas avoir d’avis. » — legitimising suspended judgement. She does not attack indifference or promote family debates."
+     },
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Ce n’est pas de la lâcheté. C’est, à mon sens, la forme la plus honnête de l’esprit critique. » — lucid caution, not evasion. Not a clever dodge or excessive modesty."
      }
     ]
    }

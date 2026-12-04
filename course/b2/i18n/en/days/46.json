@@ -31,9 +31,64 @@
       "why": "« C’est un lien, dit-elle ; ce n’est pas un service public » — calls replace neither home care, doctors nor family."
      }
     ]
+   },
+   "L46-1": {
+    "questions": [
+     {
+      "why": "« nous invite à revoir nos idées reçues » … « Qu’est-ce qui fonctionne, concrètement, pour rompre l’isolement ? » — he challenges assumptions about loneliness and suggests remedies. Not housing policy; social media is only one nuanced point."
+     },
+     {
+      "why": "« le sentiment de solitude est aujourd’hui presque aussi fréquent chez les 18-30 ans que chez les plus de 75 ans. » — almost as common among 18–30s as among the over-75s. It neither falls with age nor belongs only to the old."
+     },
+     null,
+     {
+      "why": "« l’isolement, c’est un fait objectif : on peut le mesurer en comptant le nombre de contacts » … « La solitude, elle, est un ressenti. » — isolation is measurable, loneliness is felt. Not the reverse, and not split by age."
+     },
+     null,
+     null,
+     {
+      "why": "« Un rôle de repérage, avant tout. Les mairies, les facteurs, les pharmaciens sont souvent les premiers à remarquer qu’une personne ne sort plus. » — spotting people who withdraw. No social media limits or holidays."
+     }
+    ]
+   },
+   "L46-2": {
+    "questions": [
+     {
+      "why": "« Ici, ce sont les futurs habitants eux-mêmes qui ont conçu le projet avec un architecte » … « les décisions se prennent en assemblée, une fois par mois » — a building designed and run by its residents. Not a care home or a flat-share."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« les charges y sont inférieures d’un cinquième à celles d’un immeuble ordinaire, puisque les habitants assurent eux-mêmes l’entretien. » — charges a fifth lower because residents do the upkeep. It is on the outskirts of Lyon, and the town hall does not set rents."
+     }
+    ]
    }
   },
-  "reading": {}
+  "reading": {
+   "R46-1": {
+    "questions": [
+     {
+      "why": "« Malgré les dispositifs d’ouverture multipliés depuis vingt ans, la composition sociale de ces établissements n’a pratiquement pas bougé. » — opening-up efforts have barely changed a recruitment that favours the well-off. The anonymous exam remains; Paris still dominates."
+     },
+     {
+      "why": "« se présentent comme le sommet d’un système fondé sur le mérite : on y entre par un concours anonyme, identique pour tous. » — a fair, merit-only selection. Not scholarships or training researchers."
+     }
+    ]
+   },
+   "R46-2": {
+    "questions": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Un philosophe américain a parlé de « tyrannie du mérite » pour désigner ce double poison : l’arrogance des gagnants et l’humiliation des perdants. » — winners' arrogance and losers' humiliation. Resentment in democracies is a consequence, not the definition."
+     }
+    ]
+   }
+  }
  },
  "vocab": {
   "V46-01": {

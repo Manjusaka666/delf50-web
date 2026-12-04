@@ -6,7 +6,39 @@
  "checkpoint": "All 6 letter elements present (sender, recipient, Objet subject line, form of address, body, full closing formula); a clear request backed by at least 2 facts; no colloquialisms; correct mood in purpose clauses (afin que / pour que + subjunctive).",
  "challenge": "Today’s challenge: find a news item about town life (transport, noise, green spaces) on RFI’s « Journal en français facile » or TV5MONDE and, imagining you live there, write the body of a letter to the mayor in 5 formal French sentences: 1 stating the purpose (Par la présente…), 2 giving facts, 1 making a request with afin que and 1 closing formula.",
  "items": {
-  "reading": {},
+  "reading": {
+   "R34-1": {
+    "questions": [
+     {
+      "why": "« Les scientifiques parlent de « pollution lumineuse », expression qui a longtemps fait sourire. Elle ne fait plus sourire personne. » — a long-underestimated nuisance with many effects. Not only astronomers, not merely aesthetic."
+     },
+     null,
+     {
+      "why": "« Les insectes, attirés par les lampadaires, tournent autour jusqu’à l’épuisement ; on estime qu’un seul réverbère en tue plusieurs centaines chaque nuit d’été. » — a deadly exhausting trap. No burning or daytime food shortage."
+     },
+     {
+      "why": "« l’obscurité déclenche la production de mélatonine, hormone qui prépare au sommeil. Une exposition nocturne à la lumière, en particulier à la lumière bleue des écrans et de certaines lampes, retarde ce signal. » — it delays the hormonal signal. Not body temperature or eye strain."
+     },
+     {
+      "why": "« La hausse brutale des prix de l’énergie a convaincu des élus jusque-là hésitants » — the sharp rise in electricity prices. No EU law, and astronomers were not decisive."
+     }
+    ]
+   },
+   "R34-2": {
+    "questions": [
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« une personne âgée qui ne trouve pas où s’asseoir sur son trajet renonce à sortir. Ce que l’on présente comme une mesure de sécurité fabrique de l’isolement. » — isolation disguised as security. They do not walk more or move to cafés."
+     },
+     {
+      "why": "« Quant à ceux que l’on voulait écarter, ils ne disparaissent pas. Ils se déplacent, vers un quartier moins surveillé ou un abri plus dangereux. On n’a rien résolu ; on a seulement cessé de voir. » — the problem becomes invisible, not solved. No housing solution; people move to other districts, not out of town."
+     }
+    ]
+   }
+  },
   "listening": {
    "L34-3": {
     "questions": [
@@ -33,6 +65,33 @@
      },
      {
       "why": "« En juillet, tout le monde veut des fraises et des photos. L’hiver, il reste des poireaux et dix fidèles » — she wants customers in winter too; price and supermarkets are not her complaint."
+     }
+    ]
+   },
+   "L34-1": {
+    "questions": [
+     {
+      "why": "« À Montfleury, la mairie veut rendre piétonne la rue principale du centre-ville d’ici trois… non, deux ans. » — pedestrianising the main street. Buses and the out-of-town mall are only context."
+     }
+    ]
+   },
+   "L34-2": {
+    "questions": [
+     {
+      "why": "« D’abord, la précision. » … « Proposez une rencontre. Solliciter un rendez-vous, c’est montrer qu’on cherche une solution, pas un coupable. » — precise complaints that open dialogue. Not preparing a lawsuit or avoiding contact."
+     },
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Sans date, votre courrier restera en bas de la pile. » — it gets left at the bottom of the pile. No loss of legal value or compensation is mentioned."
+     },
+     {
+      "why": "« pas de messages envoyés sous le coup de la colère, à minuit. Une règle simple : écrire son courriel, puis attendre le lendemain pour l’envoyer. » — let anger subside. Dating is a built-in feature, and she warns against copying everyone."
+     },
+     {
+      "why": "« Solliciter un rendez-vous, c’est montrer qu’on cherche une solution, pas un coupable. » — a wish to settle, not to blame. Not demanding apologies or showing weariness."
      }
     ]
    }

@@ -9,12 +9,20 @@
   "reading": {
    "R23-1": {
     "questions": [
+     {
+      "why": "« Ce revirement, observé de près dans toute l’Europe, relance un débat que l’on croyait tranché. » — digital schooling seemed settled. Sweden was a pioneer, and Europe is watching rather than rejecting."
+     },
      null,
+     {
+      "why": "« la page imprimée offre des repères physiques, l’épaisseur du livre, la position d’un passage, qui aident la mémoire. » — physical cues help memory. Reading speed is not claimed, and handwriting is a separate point."
+     },
+     {
+      "why": "« des observations menées en classe indiquent que les élèves équipés d’un ordinateur passent jusqu’à un tiers du temps sur des activités sans rapport avec le cours. » — it quantifies distraction. It says nothing about lesson length or software skills."
+     },
      null,
-     null,
-     null,
-     null,
-     null,
+     {
+      "why": "« Les élèves dyslexiques ou malvoyants bénéficient de logiciels qui lisent les textes à voix haute ou grossissent les caractères. » — texts become accessible. No distance learning or exemption from handwriting."
+     },
      null,
      {
       "why": "« on demande à l’école de suivre les modes, alors qu’elle a besoin de stabilité »"
@@ -26,7 +34,7 @@
    "L23-3": {
     "questions": [
      {
-      "why": "« de diviser le coût par deux tout en limitant les déchets électroniques » — performance and local firms are not mentioned."
+      "why": "« la mesure doit réduire les inégalités d’équipement entre les familles » — schooling should not depend on home equipment. Phones and teachers' practices are not mentioned."
      },
      {
       "why": "« Les syndicats d’enseignants saluent l’initiative, mais rappellent qu’un ordinateur ne remplace pas un professeur » — parents want guarantees on data; support, with reservations."
@@ -45,6 +53,34 @@
      },
      {
       "why": "« Un professeur de mathématiques ou de français pourrait faire de l’erreur le même usage, si on lui en laissait le temps » — she regrets that it takes a robot to teach this."
+     }
+    ]
+   },
+   "L23-1": {
+    "questions": [
+     {
+      "why": "« Plus réservée, oui, mais pas opposée. » … « Sur l’essentiel, je crois » … « Je signe des deux mains. » — they converge on the essentials. The tone never hardens, and both make concessions."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« dans ma classe, le codage n’est pas une matière en plus : il sert les autres disciplines. » … « Bref, ils travaillent les fondamentaux. » — coding serves the basics. It neither replaces lessons nor happens after school."
+     }
+    ]
+   },
+   "L23-2": {
+    "questions": [
+     null,
+     {
+      "why": "« Avec un clavier, en revanche, on a tendance à tout taper mécaniquement, sans vraiment réfléchir. » — it encourages mindless transcription. Slowness and eye strain are not mentioned."
+     },
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Certains pays nordiques, qui avaient fortement réduit l’écriture manuscrite à l’école, ont d’ailleurs fait marche arrière ces dernières années, après avoir constaté une baisse de la compréhension en lecture. » — it may have harmed reading comprehension. Typing speed and private schools are not mentioned."
      }
     ]
    }

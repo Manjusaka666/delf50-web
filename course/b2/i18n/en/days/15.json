@@ -9,10 +9,21 @@
   "reading": {
    "R15-1": {
     "questions": [
+     {
+      "why": "« Les conséquences dépassent le sort d’une profession. » … « L’absence de journal ne crée pas le silence. Elle laisse le champ libre aux groupes de discussion en ligne, où la rumeur circule sans vérification. » — local democracy suffers, not just journalists. Online groups spread rumours rather than compensate, and ageing readers are one cause among several."
+     },
+     {
+      "why": "« La fermeture, le mois dernier, de l’hebdomadaire « Le Courrier du Haut-Pays » n’a fait l’objet d’aucun titre dans la presse nationale. » … « Elle s’inscrit dans un mouvement de fond » — the decline goes largely unnoticed. National papers are not hiding anything, and the author stresses the closure matters."
+     },
+     {
+      "why": "« Les petites annonces immobilières et les offres d’emploi, qui faisaient vivre ces journaux, ont migré vers des plateformes en ligne. » — ads moved online. Ageing readers and paper costs are separate problems."
+     },
+     null,
+     null,
      null,
      null,
      {
-      "why": "« La première est la chute des recettes publicitaires »"
+      "why": "« Quelques initiatives tentent d’enrayer le déclin. » … « L’État verse des aides, jugées toutefois insuffisantes et mal réparties » — the responses remain limited. The State still pays aid, and cooperatives only try to stem the decline."
      }
     ]
    },
@@ -33,18 +44,32 @@
   "listening": {
    "L15-1": {
     "questions": [
+     {
+      "why": "« En fait, je suis un peu le dernier filet de sécurité avant l’impression. » … « Si un lecteur se sent trompé une fois, il ne revient pas. » — behind-the-scenes work on accuracy and clarity that matters to readers. She does not set editorial policy."
+     },
+     null,
+     {
+      "why": "« Le lecteur pressé doit pouvoir s’arrêter là et avoir compris l’essentiel. » — enough for a hurried reader. It carries no personal opinion, and click-bait is what she rejects."
+     },
+     {
+      "why": "« On gagne de la place, et l’information saute aux yeux. » — hiding the agent is a side effect, not the aim."
+     },
      null,
      null,
      null,
      {
-      "why": "« On gagne de la place, et l’information saute aux yeux. » — hiding the agent is a side effect, not the aim."
+      "why": "« Ne vous arrêtez jamais au titre ! » … « Vous verrez que la réalité est presque toujours plus nuancée. » — even an honest title simplifies. Her paper requires faithful titles, so they are not meant to deceive or be wrong."
      }
     ]
    },
    "L15-2": {
     "questions": [
-     null,
-     null,
+     {
+      "why": "« Restons un instant sur ce premier sujet, car la comparaison des titres est instructive. » — he returns to the main story to compare coverage. Topics get unequal space, and he ends with a transport survey, not culture."
+     },
+     {
+      "why": "« Le quotidien rappelle que cette hausse intervient après deux années de gel des prix. » … « formule neutre qui ne désigne aucun responsable » — background that softens the rise, consistent with its neutral headline. It blames no one and announces no new freeze."
+     },
      null,
      null,
      null,

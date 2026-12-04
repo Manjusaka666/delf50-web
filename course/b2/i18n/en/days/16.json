@@ -14,12 +14,35 @@
      {
       "why": "« l’obésité touche quatre fois plus les enfants d’ouvriers que les enfants de cadres. Ce n’est pas que les premiers soient moins bien informés » — têtu = stubborn: facts that will not go away."
      },
-     null,
+     {
+      "why": "« toutes les mères que je reçois savent qu’une pomme vaut mieux qu’un paquet de chips. » … « Quand il reste quatre euros par jour et par personne pour se nourrir, on achète ce qui remplit l’estomac » — the families already know; money decides. She does not criticise the campaigns' design or say mothers reject advice."
+     },
      null,
      null,
      null,
      {
       "why": "« des paroles, face à un système qui rend le mauvais choix facile et le bon choix coûteux »"
+     }
+    ]
+   },
+   "R16-1": {
+    "questions": [
+     null,
+     {
+      "why": "« Étant peu chers à produire, faciles à conserver et conçus pour plaire au goût, ils répondent aux contraintes de ménages disposant de peu de temps et de peu d’argent. » — consumption reflects material constraints as well as taste. The article neither blames ignorance of risks nor claims better information would quickly change things."
+     }
+    ]
+   },
+   "R16-3": {
+    "questions": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Je regrette qu’on en fasse une affaire d’idéologie. » — Cyprien regrets that the issue has become ideological. Anatole and Blandine discuss practical conditions, not the debate itself."
      }
     ]
    }
@@ -28,28 +51,48 @@
    "L16-1": {
     "questions": [
      {
-      "why": "« déjeuner devant son ordinateur »"
+      "why": "« Grave, non, mais ce n’est pas anodin. » — not serious, but not harmless. He calls for no ban and says companies have a key role."
      },
-     null,
+     {
+      "why": "« Il enregistre mal ce que l’on avale. Résultat : on termine son assiette sans s’en rendre compte et, une heure plus tard, on a de nouveau faim. » — the brain barely registers the meal and hunger returns. Slower digestion and fattier food choices are not mentioned."
+     },
      {
       "why": "« certains ont même l’impression qu’en quittant leur bureau à midi, ils seraient mal vus »"
+     },
+     null,
+     null,
+     {
+      "why": "« Au début, les salariés étaient sceptiques. » … « la plupart disaient se sentir moins fatigués en fin de journée. » — initial scepticism, later appreciated. Employees had not demanded it, the effect was not immediate, and no extension is mentioned."
+     },
+     {
+      "why": "« il ne s’agit pas de culpabiliser ceux qui mangent un sandwich devant leur écran de temps en temps. Ce qui compte, c’est l’habitude, pas l’exception. » — he avoids moralising about occasional lapses. He neither excuses companies nor admits his advice is hard to follow."
      }
     ]
    },
    "L16-2": {
     "questions": [
+     {
+      "why": "« tout est fait pour rassurer. » … « Pas toujours. » … « On paie surtout l’image. » — critical: the image promises more than the content. She is neither enthusiastic nor merely quoting dietitians; she did her own comparison."
+     },
+     {
+      "why": "« J’ai comparé une quinzaine de produits en lisant les étiquettes au dos du paquet » — she read the back labels. No lab tests, no questions to manufacturers."
+     },
+     null,
+     {
+      "why": "« Simplement, la betterave, c’est plus vendeur. » — same nutrition, better marketing."
+     },
      null,
      null,
      null,
      {
-      "why": "« Simplement, la betterave, c’est plus vendeur. » — same nutrition, better marketing."
+      "why": "« une pomme et une poignée d’amandes, sans emballage brillant, font souvent un excellent goûter. » — a healthy snack needs no marketing. She says nothing about fibre/protein ratios or about fresh food always being cheaper."
      }
     ]
    },
    "L16-3": {
     "questions": [
      {
-      "why": "« améliorer l’alimentation des patients tout en soutenant l’agriculture locale » — health spending, canteens, training cooks and organic produce are not mentioned."
+      "why": "« Objectif affiché : améliorer l’alimentation des patients tout en soutenant l’agriculture locale. » — one expense serves health and local farming. It provides baskets, not just information, and targets low-income diabetic or overweight patients, not large families."
      },
      {
       "why": "« si les résultats sont encourageants, l’opération pourrait être étendue aux communes voisines » — baskets are « payés au prix du marché », and the priority group is already defined."

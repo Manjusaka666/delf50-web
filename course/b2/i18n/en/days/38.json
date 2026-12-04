@@ -6,7 +6,37 @@
  "checkpoint": "Reading and listening accuracy ≥80%; each part of the monologue within 30 seconds of its target time; all 4 debate replies start with a rephrasing (« Si je vous comprends bien… »), with at least 3 complex comparatives and 4 uses of the pronouns y/en/le, and no mechanical repetition of nouns.",
  "challenge": "Today’s challenge: find a cultural report about a film, exhibition or music festival on TV5MONDE or RFI; first recap it in 30 seconds (« Autrement dit… »), then spend 1 minute comparing it with a cultural event in your own city, using « plus…, plus… » and « en » at least once each.",
  "items": {
-  "reading": {},
+  "reading": {
+   "R38-1": {
+    "questions": [
+     {
+      "why": "« Comment expliquer cette résistance, et durera-t-elle ? » — explaining resilience and weighing its fragility. No prediction of extinction, no quality comparison."
+     },
+     null,
+     {
+      "why": "« Sur chaque billet vendu, une taxe d’environ 11 % est prélevée et reversée à un fonds qui soutient la production de films français, la rénovation des salles et la diffusion dans les petites villes. » — a levy on tickets feeding a fund. Platforms contribute to the fund, not directly to cinemas; the State does not pay for all shoots. (figures: 11)"
+     }
+    ]
+   },
+   "R38-2": {
+    "questions": [
+     null,
+     null,
+     {
+      "why": "« L’époque où un album coûtait le prix de trois repas n’avait rien d’un âge d’or : elle réservait la musique à ceux qui pouvaient payer. » — music was for those who could pay. Not a golden age, and earnings are not compared."
+     },
+     {
+      "why": "« si vous n’aimez que le jazz, votre abonnement finance surtout les trois vedettes mondiales que des millions d’adolescents écoutent du matin au soir. » — he mainly funds stars he never hears. Not his jazz artists, and everyone pays the same."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« La solution est d’abord technique : répartir l’abonnement de chacun entre les artistes qu’il écoute réellement. » — tie each subscription to what that user hears. The radio-style minimum is the political solution; no price rise is proposed."
+     }
+    ]
+   }
+  },
   "listening": {
    "L38-3": {
     "questions": [
@@ -31,6 +61,38 @@
      null,
      {
       "why": "« pendant des siècles, lire, c’était lire aux autres » — not that people read more in the past."
+     }
+    ]
+   },
+   "L38-1": {
+    "questions": [
+     {
+      "why": "« Valérie Lambert, un cinéma dans un si petit village, comment est-ce possible ? » — how a small rural cinema survives. Farmers and the closed café are side points."
+     },
+     {
+      "why": "« Écoutez, le cinéma fonctionne grâce à une trentaine de bénévoles. Sans eux, je n’y arriverais pas » — thirty or so volunteers. No subsidies or high prices are mentioned."
+     },
+     {
+      "why": "« ils viennent rarement seuls. Pour eux, aller au cinéma, c’est une sortie, ce n’est pas juste voir un film. » — a social outing. They rarely come alone, and price is not mentioned."
+     }
+    ]
+   },
+   "L38-2": {
+    "questions": [
+     {
+      "why": "« Pourtant, le jeu vidéo est aujourd’hui l’un des loisirs culturels les plus pratiqués » … « Moi, je réponds oui, au moins pour une partie des jeux. » — defending its cultural legitimacy. Not warning about violent games or reviewing releases."
+     },
+     {
+      "why": "« j’ai souvent droit au même regard un peu inquiet, comme si j’avouais une mauvaise habitude. » — worried disapproval. Not curiosity or envy."
+     },
+     null,
+     {
+      "why": "« Le problème, ce n’est pas le média, c’est l’usage qu’on en fait. » — she blames use, not the medium. No ban, and adults are not said to be immune."
+     },
+     null,
+     null,
+     {
+      "why": "« De s’asseoir à côté de leur enfant, manette en main. On ne peut pas juger un jeu sans l’avoir regardé » — play alongside the child before judging. No time limit; the age rating is an extra, not the only guide."
      }
     ]
    }

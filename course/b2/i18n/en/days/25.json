@@ -6,7 +6,38 @@
  "checkpoint": "Reading + listening accuracy ≥80%; at least 6 different indefinites with correct agreement in the forum reply (la plupart des jeunes pensent, chacun a, toute personne, tous les citoyens); in the debate, call out the other side’s overgeneralisation at least once (« Tous ? Certains, peut-être… »).",
  "challenge": "Today’s challenge: find a news item on TV5MONDE or RFI’s « Journal en français facile » about elections, civic participation or community life, pick out a sweeping statement and rewrite it more precisely with la plupart, certains, quiconque and chacun; then record 1 minute of audio on how residents of your town could take part in public decisions.",
  "items": {
-  "reading": {},
+  "reading": {
+   "R25-1": {
+    "questions": [
+     {
+      "why": "« Les élus y voient un remède à la défiance. » … « Les limites n’en sont pas moins réelles. » — a useful but limited tool. It covers a small share of spending, and adoption has grown from six to over four hundred towns."
+     },
+     {
+      "why": "« Trois millions et demi d’euros, soit 5 % du budget d’investissement de la ville, sont soumis au vote. » — only 5% of investment spending. Not all spending, nor most neighbourhood funds."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« Plusieurs villes ont réagi en réservant une part de l’enveloppe à ces quartiers, ou en envoyant des médiateurs recueillir les idées au pied des immeubles. » — to involve those least reached. Not to curb associations or cut the number of projects."
+     }
+    ]
+   },
+   "R25-2": {
+    "questions": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Ouvrir le vote à seize ans sans renforcer l’éducation civique, ce serait donner un outil sans mode d’emploi. » — pointless without civic education. Party seduction is a general risk, and no gradual rollout is proposed."
+     }
+    ]
+   }
+  },
   "listening": {
    "L25-3": {
     "questions": [
@@ -33,6 +64,28 @@
      },
      {
       "why": "« Les élus de ce conseil sont presque tous de bons élèves, issus de familles déjà engagées » — hence the campaign in vocational schools; debates are in fact serious."
+     }
+    ]
+   },
+   "L25-1": {
+    "questions": [
+     {
+      "why": "« je dis qu’il faut comparer : d’un côté, un risque ; de l’autre, des millions de citoyens qui ne votent plus. » … « c’est aux citoyens et à leurs représentants de délibérer sur les risques qu’ils sont prêts à accepter. » — how to weigh risks against abstention. Neither disputes expert advice or the choice of a test election."
+     },
+     {
+      "why": "« Les Français de l’étranger le font d’ailleurs déjà pour certaines élections. » — online voting already exists in some cases. No comparison of abstention abroad or demand for polling stations."
+     },
+     null,
+     null,
+     {
+      "why": "« la plupart d’entre eux reconnaissent ce problème. Nous ne proposons donc pas de tout changer d’un coup, mais une expérimentation » — she accommodates objections while keeping the project. She does not find it too risky and wants action, not delay."
+     }
+    ]
+   },
+   "L25-2": {
+    "questions": [
+     {
+      "why": "« Un peu tout le monde ! » … « des personnes âgées qui n’ont pas d’ordinateur, des parents qui ne comprennent pas un courrier de la caisse d’allocations, des jeunes qui cherchent leur premier logement » — red tape affects all kinds of people. No volunteer shortage, and visitors are not law students."
      }
     ]
    }

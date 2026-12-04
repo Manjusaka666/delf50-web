@@ -6,7 +6,38 @@
  "checkpoint": "Combined listening + reading accuracy ≥75% (i.e. ≥37 out of 50); essay finished within 60 minutes, ≥250 words, with 5 minutes left for checking; monologue at least 5 minutes; no part overruns. Record the time spent and the points lost on each part for the day 40 review.",
  "challenge": "Today’s challenge: pick any society news item on RFI’s « Journal en français facile » and give yourself 10 minutes: listen once, write down 3 key points, then write one comment of your own with « si bien que » and one with « il faut que »; keep it with today’s mock-exam timesheet.",
  "items": {
-  "reading": {},
+  "reading": {
+   "R39-1": {
+    "questions": [
+     {
+      "why": "« Pourtant, les responsables associatifs s’inquiètent. Derrière un nombre de bénévoles resté à peu près stable, la manière de s’engager a profondément changé. » — changing forms of commitment behind stable numbers. No collapse, no rejection of young people."
+     },
+     null,
+     {
+      "why": "« Celui d’aujourd’hui préfère des missions courtes et précises : une collecte un samedi, un chantier pendant ses vacances, trois heures de compétence offertes à distance. » — short, well-defined missions. No pay is asked, and leadership posts go unfilled."
+     },
+     null,
+     null,
+     {
+      "why": "« Le bénévolat est d’autant plus fréquent que l’on est diplômé et que l’on dispose de revenus confortables : un cadre sur deux s’engage, contre un ouvrier sur cinq. » — the educated and well-off volunteer more. No subsidies or gender gap are discussed."
+     }
+    ]
+   },
+   "R39-2": {
+    "questions": [
+     null,
+     {
+      "why": "« Puis, au bout d’un quart d’heure d’agacement, mon esprit s’est mis à vagabonder » … « Je suis sorti de là presque reposé. » — after irritation, his mind was freed. He only planned to write, and he did not stay exasperated."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« Il existe un ennui sans issue, celui du prisonnier, du chômeur de longue durée, de l’adolescent d’un quartier où il n’y a rien : celui-là ne rend pas créatif, il détruit. » … « Je parle de l’ennui ordinaire » — he limits his praise to ordinary boredom. Prolonged boredom destroys rather than inspires."
+     }
+    ]
+   }
+  },
   "listening": {
    "L39-3": {
     "questions": [
@@ -33,6 +64,46 @@
      },
      {
       "why": "« nous votons pour ceux qui construisent, rarement pour ceux qui entretiennent » — he says « Je ne jette pas la pierre aux élus » and points to voters too."
+     }
+    ]
+   },
+   "L39-1": {
+    "questions": [
+     {
+      "why": "« Eh bien, je dirais que le bénévolat ne disparaît pas, il change de visage. » — how volunteering is changing. Not public funding or sports clubs."
+     },
+     {
+      "why": "« Le nombre de bénévoles reste à peu près stable, mais leur façon de s’engager a profondément évolué. » — stable numbers, changing commitment. Not more volunteers, and no renaming."
+     },
+     {
+      "why": "« Les gens ont des emplois du temps plus morcelés, ils déménagent plus souvent, si bien qu’il leur est difficile de promettre une présence régulière pendant des années. » — long-term presence is hard to promise. Not less generosity or distrust."
+     },
+     null,
+     null,
+     {
+      "why": "« Nous avons créé un service commun qui s’occupe de la comptabilité de vingt associations, de sorte que leurs bénévoles peuvent se consacrer à l’essentiel. » — it handles bookkeeping. Not recruitment or meal distribution."
+     },
+     {
+      "why": "« n’attendez pas d’avoir beaucoup de temps libre. Alors, une heure par semaine, c’est déjà précieux. » — even a little time counts. No full day needed, no waiting for retirement."
+     }
+    ]
+   },
+   "L39-2": {
+    "questions": [
+     {
+      "why": "« le béton, le bitume, les toits sombres absorbent la chaleur pendant la journée et la restituent la nuit, si bien que la ville ne se refroidit presque plus. » — materials store heat and release it at night. Air conditioning only adds to it; population is not her explanation."
+     },
+     {
+      "why": "« ce sont souvent les quartiers les plus denses et les plus pauvres qui souffrent le plus, parce qu’ils ont peu d’arbres et des logements mal isolés. » — poor districts suffer most. No one is said to oppose tree planting."
+     },
+     {
+      "why": "« parce qu’un arbre met vingt ans à donner de l’ombre. Il ne faut pas qu’on attende la prochaine canicule pour agir. » — trees take twenty years to give shade. No price rise or new law."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« Et ces cours restent ouvertes aux habitants du quartier le soir et le week-end, de sorte qu’ils disposent d’un refuge à quatre… non, cinq minutes de chez eux. » — a refuge for residents outside school hours. No air conditioning, not pupils only, no cost comparison."
      }
     ]
    }

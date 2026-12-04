@@ -34,9 +34,65 @@
       "why": "« terminent par une question ou un petit calcul à faire chez soi » — « moins agréable que les applaudissements », but it is where learning starts."
      }
     ]
+   },
+   "L31-1": {
+    "questions": [
+     {
+      "why": "« Alors j’ai commencé à filmer de petites explications, sans grande ambition. » … « Les citoyens ont donc le droit de savoir ce qu’on en fait. » — a scientist's commitment to sharing knowledge. Exoplanets were only the starting point; lab finances are not discussed."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« on a le droit de simplifier, mais pas de dire quelque chose de faux. Par exemple, je ne vais jamais présenter une hypothèse comme un fait établi » — shortcuts yes, inaccuracy no. She does discuss hypotheses, and she criticises sensational titles."
+     },
+     null,
+     null,
+     {
+      "why": "« Qu’ils n’attendent pas d’être des experts reconnus. Et surtout, qu’ils écoutent les questions du public » — start early and value public curiosity. Peer review of videos is her own practice, not her advice."
+     }
+    ]
+   },
+   "L31-2": {
+    "questions": [
+     {
+      "why": "« Bref, la prochaine fois qu’un chiffre vous inquiète, posez-vous deux questions » — tools for reading health figures critically. He does not blame researchers or warn against foods."
+     }
+    ]
    }
   },
-  "reading": {}
+  "reading": {
+   "R31-1": {
+    "questions": [
+     {
+      "why": "« Un siècle plus tard, cette révolution est menacée. Les bactéries s’adaptent, et les médicaments qui les détruisaient deviennent inefficaces. » — a pillar of modern medicine is losing its power. Not new viruses or staff shortages."
+     },
+     null,
+     {
+      "why": "« et, plus massivement encore, dans les élevages industriels, où ils ont longtemps été administrés aux animaux en bonne santé pour accélérer leur croissance. » — healthy livestock fattened faster. Treating pneumonia or premature babies is legitimate use."
+     },
+     {
+      "why": "« les infections résistantes sont directement responsables de plus d’un million de morts par an dans le monde, davantage que le sida ou le paludisme. » — already more deaths than malaria. Some are found mainly in hospitals, and the harm is current."
+     }
+    ]
+   },
+   "R31-2": {
+    "questions": [
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« La communauté scientifique a été unanime à condamner cette expérience, jugée prématurée et dangereuse. » — general condemnation. No split, no cautious approval."
+     },
+     null,
+     null,
+     {
+      "why": "« Mais l’histoire des techniques enseigne que ce qui peut être fait finit par l’être, dès lors qu’il existe une demande et un marché. C’est pourquoi il serait imprudent d’attendre. » — a technique in demand ends up being used. No funding cut or existing ban is mentioned."
+     }
+    ]
+   }
+  }
  },
  "vocab": {
   "V31-01": {

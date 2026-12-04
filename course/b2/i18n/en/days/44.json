@@ -6,7 +6,34 @@
  "checkpoint": "Reading + listening accuracy ≥85%, with every tone/implied-meaning question correct; for each question, can say in one sentence of your own language where the evidence is and why the distractors are wrong; can summarise both sides’ arguments in L44-1 and one concession.",
  "challenge": "Today’s challenge: find a debate or interview with two points of view on TV5MONDE or RFI (3 minutes or less), listen only once, then write in French “A pense que… / B réplique que… / Les deux s’accordent sur…”; check against the transcript and count the paraphrases you missed.",
  "items": {
-  "reading": {},
+  "reading": {
+   "R44-1": {
+    "questions": [
+     {
+      "why": "« On a présenté le recyclage comme la solution, alors qu’il n’est au mieux qu’un pis-aller » … « C’est donc vers la réduction à la source que se tournent désormais les politiques publiques. » — it challenges the central role given to recycling. Substitutes are not always better, and recycling has not solved the problem."
+     },
+     {
+      "why": "« La moitié l’a été au cours des vingt dernières années, et la production annuelle, qui dépasse quatre cents millions de tonnes, devrait encore tripler d’ici 2060 si rien ne change. » — accelerating, possibly tripling by 2060. Not falling or stable."
+     },
+     {
+      "why": "« À l’échelle mondiale, 9 % seulement des plastiques produits depuis l’origine ont été recyclés. » — a tiny share, under a tenth. C quarter is the French packaging rate; nowhere near half. (figures: 9)"
+     },
+     {
+      "why": "« le plastique se dégrade à chaque cycle : une bouteille ne redevient que rarement une bouteille ; elle finit en fibre textile ou en mobilier urbain, qui ne seront plus recyclés. » — it degrades and ends up unrecyclable. It can be melted, and rarely becomes a bottle again."
+     },
+     {
+      "why": "« Enfin, la matière neuve, tirée du pétrole, coûte moins cher que la matière recyclée. » — virgin plastic is cheaper. No shortage of plants or consumer refusal is mentioned."
+     },
+     null,
+     {
+      "why": "« des fabricants connaissaient dès les années 1970 les limites du recyclage, tout en finançant des campagnes qui en faisaient la promotion. » — they promoted recycling while knowing its limits since the 1970s. They neither invented it to cut costs nor opposed sorting."
+     },
+     {
+      "why": "« Elles butent sur une question simple, à laquelle les pays producteurs de pétrole refusent de répondre : faut-il plafonner la production ? » — capping production. Single-use bans and deposits are EU and French measures."
+     }
+    ]
+   }
+  },
   "listening": {
    "L44-3": {
     "questions": [
@@ -33,6 +60,43 @@
      },
      {
       "why": "« Le danger ne vient pas d’une espèce ; il vient de l’alignement » — mix twenty species and each pollen becomes bearable."
+     }
+    ]
+   },
+   "L44-1": {
+    "questions": [
+     {
+      "why": "« Faut-il faire payer plus cher le stationnement aux voitures les plus lourdes ? » — parking prices based on weight. Not a car ban or new car parks."
+     },
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Quant aux recettes, elles seront intégralement consacrées à la sécurisation des trajets scolaires » — safer school routes. No tax cut; park-and-ride is the shopkeeper's wish."
+     }
+    ]
+   },
+   "L44-2": {
+    "questions": [
+     {
+      "why": "« Ce qui m’intéresse, c’est pourquoi on choisit l’anglais quand un mot français existe. » … « Quelles conséquences, justement ? » — causes and effects of English at work. Borrowing history is only a remark; no teaching methods."
+     },
+     {
+      "why": "« Dans beaucoup d’entreprises, c’est une question d’image : on a l’impression que l’anglais fait plus moderne, plus international. C’est un préjugé tenace, mais il ne repose pas sur grand-chose. » — image, based on prejudice. A French word exists, and no management orders are mentioned."
+     },
+     {
+      "why": "« une partie des salariés, souvent les plus âgés ou ceux qui n’ont pas fait d’études longues, ne comprend pas tout, mais n’ose pas le dire. » … « certains finissent par se taire et par se sentir à l’écart. » — they hide their confusion and withdraw. No translation requests or walkouts."
+     },
+     null,
+     {
+      "why": "« Vous entendrez ces mots anglais dans les bureaux, il faut les comprendre. Mais à l’écrit, et surtout le jour de l’examen, préférez le mot français » — understand them, but write French. Not using English to impress, nor a blanket ban."
+     },
+     null,
+     null,
+     {
+      "why": "« ils sont arrivés trop tard, alors que le mot anglais était déjà installé. » … « un mot français n’a de chance que s’il est proposé tôt, s’il est court, et si ceux qui ont de l’influence, les médias notamment, acceptent de l’employer. » — early, short, and backed by influential users. No law, no imitation."
      }
     ]
    }

@@ -12,6 +12,19 @@
      null,
      {
       "why": "« des gestes que l’histoire a souvent fini par honorer »"
+     },
+     {
+      "why": "« La désobéissance civile consiste à enfreindre délibérément une loi, publiquement, sans violence contre les personnes, et en acceptant d’en répondre devant la justice. » — accepting trial sets it apart from crime that evades prosecution. Declared protests are legal anyway, and non-violence is a separate criterion."
+     }
+    ]
+   },
+   "R26-1": {
+    "questions": [
+     {
+      "why": "« Les enquêtes dessinent un tableau nuancé. » … « Il convient cependant de ne pas exagérer l’ampleur du mouvement. » … « La critique la plus intéressante vient de l’intérieur. » — balanced: reasons and objections. It neither idealises nor dismisses the gesture."
+     },
+     {
+      "why": "« ont appelé leurs camarades à « déserter » : à renoncer aux carrières auxquelles leur formation les destinait » — to turn down the careers their training led to. Not to drop out; changing firms from inside is Maëlle Renaudin's view."
      }
     ]
    }
@@ -29,7 +42,7 @@
       "why": "« et une perte pour les habitants pendant deux générations » — three-for-one looks good in figures, but residents wait decades."
      },
      {
-      "why": "« L’expérience est moins pénible que je ne le craignais » — her ordinary waste « a diminué de moitié »."
+      "why": "« L’expérience est moins pénible que je ne le craignais. Elle est aussi moins simple qu’on nous l’avait dit. » — better than feared, but not simple. Neither disappointing nor unreservedly enthusiastic."
      },
      {
       "why": "« elle a oublié qu’un geste nouveau demande quelqu’un pour l’expliquer, puis pour vérifier que cela fonctionne » — hiring « ambassadeurs du tri » is what successful towns do, and she approves."
@@ -42,6 +55,31 @@
      },
      {
       "why": "« on ne les voit pas venir à la fenêtre » — improving the garden helps more than feeding, but brings no visible reward."
+     }
+    ]
+   },
+   "L26-1": {
+    "questions": [
+     {
+      "why": "« On ne leur impose rien : on leur propose des ateliers, du compost, des astuces pour faire ses courses en vrac, et chacun avance à son rythme. » — flexible and gradual. It is neither elitist nor compulsory."
+     },
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« N’attendez pas d’être prêts. Commencez par un geste, un seul, et voyez ce que ça change. » — the first step matters more than perfect readiness. Places are not said to be running out, and long preparation is the opposite of her point."
+     }
+    ]
+   },
+   "L26-2": {
+    "questions": [
+     {
+      "why": "« Ça l’est. » … « Bref, transformer l’inquiétude en énergie. » — serious, yet focused on action. He criticises doom-mongering and takes young people seriously."
+     },
+     {
+      "why": "« Certains vont jusqu’à renoncer à faire des projets, voire à envisager d’avoir des enfants. » — it affects life plans. No activism is reported, and it is not trivial."
      }
     ]
    }

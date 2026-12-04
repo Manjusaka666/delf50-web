@@ -6,7 +6,49 @@
  "checkpoint": "Every paragraph of the outline has a topic sentence; zero past participle agreement errors in the final draft; at least 6 different connectors used correctly; can find all 5 errors in the A35-1 paragraph.",
  "challenge": "Today’s challenge: find an education news item on TV5MONDE or RFI’s « Journal en français facile » and write 5 French sentences giving your view, at least 2 of them with avoir + a past participle after a preceding direct object (e.g. « Les réformes qu’on a annoncées… »); leave it for 10 minutes, then check it three times for “meaning → agreement → punctuation” and note what you corrected.",
  "items": {
-  "reading": {},
+  "reading": {
+   "R35-1": {
+    "questions": [
+     {
+      "why": "« Pendant longtemps, la réponse de l’institution a été la sanction. » … « Les résultats sont encourageants. » — comparing responses to bullying. No phone ban or parental liability is discussed."
+     },
+     {
+      "why": "« avec les téléphones, il ne s’arrête plus à la grille de l’établissement. Les messages humiliants suivent la victime jusque dans sa chambre, à toute heure » — it now extends beyond school, day and night. No rise in physical violence; the rate is one in ten, not one in two."
+     },
+     null,
+     {
+      "why": "« et la grande majorité, qui désapprouve en silence mais n’intervient pas, de peur de devenir la cible suivante. » — they fear becoming the next target. They neither approve nor are unaware."
+     },
+     null,
+     null,
+     {
+      "why": "« Des associations de parents jugent choquant que l’auteur ne soit pas puni. » — the aggressors seem to escape punishment. Not too harsh, and no cost is involved."
+     },
+     {
+      "why": "« La méthode exige du temps et du personnel disponible ; or les établissements manquent d’infirmières, de psychologues et de surveillants. » — too few available adults. Pupils do not refuse, and the method is already generalised."
+     }
+    ]
+   },
+   "R35-2": {
+    "questions": [
+     null,
+     {
+      "why": "« L’école française a longtemps été une école de la peur : peur de la faute, de la note, de l’humiliation publique. » … « Rien ne justifie cela. » — fear long dominated French schools. He does not reject marks or praise flexible classrooms."
+     },
+     {
+      "why": "« supposent de rester un moment sans comprendre, de se heurter à sa propre insuffisance, de recommencer. » — going through incomprehension and starting again. Not age-appropriate syllabuses or comfort."
+     },
+     {
+      "why": "« La joie vient après, et c’est une joie d’une qualité particulière : celle d’avoir surmonté quelque chose. En voulant supprimer l’effort, on prive les élèves de cette récompense. » — the special joy of overcoming. Not parental praise or good marks."
+     },
+     null,
+     null,
+     {
+      "why": "« La bienveillance consiste à croire un élève capable de mieux et à l’aider à y parvenir, en acceptant qu’il échoue plusieurs fois. La complaisance consiste à lui éviter l’épreuve. » — support through the trial rather than sparing it. Not families versus teachers; kindness is the costly one."
+     }
+    ]
+   }
+  },
   "listening": {
    "L35-3": {
     "questions": [
@@ -33,6 +75,46 @@
      },
      {
       "why": "« J’aimerais seulement qu’un second jury note autre chose que l’effet produit : l’exactitude des faits, l’honnêteté des arguments » — she does not want the contests abolished."
+     }
+    ]
+   },
+   "L35-1": {
+    "questions": [
+     {
+      "why": "« Nous avons suivi pendant trois… non, deux ans plusieurs classes de collège » … « Trois choses simples. » — making marking genuinely useful. No syllabus reform; workload is only the host's last objection."
+     },
+     {
+      "why": "« une copie très annotée n’était pratiquement jamais relue par l’élève. Il regarde la note, il range la copie, et c’est fini. » — put away unread. No drop in marks, and not read-but-misunderstood."
+     },
+     null,
+     {
+      "why": "« Franchement, c’est là que l’apprentissage a lieu : quand l’élève corrige lui-même l’erreur qu’on lui a signalée. C’est ça, au fond, le droit à l’erreur. » — letting pupils fix flagged errors themselves. Not ignoring errors or re-teaching the class."
+     },
+     {
+      "why": "« Les élèves qui ont utilisé ce type de grille ont nettement progressé, surtout les plus faibles. » — the weakest pupils benefited most. Not teachers or strong pupils."
+     },
+     null,
+     null,
+     {
+      "why": "« Mieux vaut corriger moins, et faire travailler davantage l’élève sur ses propres corrections. » — fewer comments, more pupil involvement. Not exhaustive red ink or abolishing marks."
+     }
+    ]
+   },
+   "L35-2": {
+    "questions": [
+     {
+      "why": "« Évidemment, la proposition en a fait bondir plus d’un. » … « Mon avis ? En attendant que le débat soit tranché, la règle s’applique » — presenting the debate, then recalling the rule. No call for abolition or medieval history."
+     },
+     {
+      "why": "« Avouez que c’est étrange : à l’oral, on n’entend presque jamais la différence. » — it is almost inaudible. Not recently changed, nor limited to a few verbs."
+     },
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« cherchez chaque verbe conjugué avec avoir et posez-vous la question « quoi ? ». Si la réponse est placée avant, on accorde. » — find the object and check whether it comes first. Not agreeing with the subject or changing tense."
      }
     ]
    }

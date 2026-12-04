@@ -9,9 +9,13 @@
   "reading": {
    "R10-1": {
     "questions": [
+     {
+      "why": "« Faute de piste, le dossier avait été classé au bout de trois ans. » … « L’expert chargé de l’inventaire a consulté, comme le veut la procédure » … « Quant au voleur, son identité demeure inconnue. » — chance and careful procedure, not police work, brought it back. No new inquiry was opened and the thief is still unknown."
+     },
      null,
-     null,
-     null,
+     {
+      "why": "« La correspondance était parfaite, jusqu’à une minuscule fissure dans l’angle inférieur gauche. » — even the crack matched, so the identification was certain. Nothing says the crack came from the theft or from poor care."
+     },
      {
       "why": "« aurait acheté le panneau en 1985 sur un marché aux puces de Bruxelles » … « Rien n’indique à ce stade qu’il en ait connu l’origine » — the conditional marks unconfirmed information."
      },
@@ -25,13 +29,18 @@
     "questions": [
      null,
      {
-      "why": "« J’ai longtemps éprouvé une certaine honte à lire les faits divers » — he felt ashamed."
+      "why": "« J’aurais dû être plus indulgent envers moi-même : cette curiosité, que les moralistes condamnent depuis toujours, mérite mieux que le mépris. » — correcting his former shame introduces his defence of this curiosity. He neither ranks news genres nor criticises newspapers' layout."
      },
      {
       "why": "« livrés à l’opinion avant tout jugement » (French in the passage: dû)"
      },
      {
       "why": "« une majorité de la population est persuadée que la violence augmente »"
+     },
+     null,
+     null,
+     {
+      "why": "« Il est une manière d’éprouver, sans risque, nos peurs et nos limites, comme le faisaient autrefois les contes. » — both let us face our fears vicariously. The author does not call readers undemanding nor mention moral lessons about punishment."
      }
     ]
    },
@@ -52,10 +61,14 @@
    "L10-2": {
     "questions": [
      {
-      "why": "« une vidéo qui montrerait un loup se promenant en pleine nuit dans le centre de Valrive » — the cats are a rumour in comments; the dog is the fact-check result."
+      "why": "« « Le loup serait descendu de la montagne à cause du froid », ou encore « Plusieurs chats auraient disparu dans le quartier ». » … « Quant aux chats disparus, aucune plainte n’a été déposée. » — the comments added invented, frightening details. They did not question the images, and the foreign origin was found by the journalist."
      },
-     null,
-     null,
+     {
+      "why": "« la vidéo a été tournée il y a trois ans… dans une autre ville, à l’étranger. Et l’animal n’est même pas un loup : selon les spécialistes que nous avons interrogés, il s’agirait plutôt d’un gros chien. » — wrong place, wrong date, probably wrong animal. The video was not edited, and experts think it shows a dog."
+     },
+     {
+      "why": "« Parce qu’il coche toutes les cases : une image spectaculaire, un lieu qu’on connaît, et une petite peur. » — spectacle, familiarity and fear. Media picked it up only later, and the anonymous account explains the source, not the spread."
+     },
      null,
      null,
      {
@@ -85,6 +98,20 @@
      },
      {
       "why": "« dix crimes racontés en une semaine donnent le sentiment que la violence augmente, alors même que les statistiques baissent depuis vingt ans » — each story is true, yet the overall picture is false."
+     }
+    ]
+   },
+   "L10-1": {
+    "questions": [
+     {
+      "why": "« Et la plupart du temps, ce sont des erreurs simples. » … « Sans réseau téléphonique, ils auraient pu passer deux nuits dehors, voire pire. » — a real case shows ordinary mistakes can be costly. Lack of rescue resources is not raised, and apps are only one point."
+     },
+     {
+      "why": "« Elle annonçait des orages en fin de journée, et on s’est dit qu’on serait redescendus avant. On a pris l’avertissement à la légère, clairement. » — they counted on being down before the storm. They did not distrust forecasts, and the fog was unforeseen."
+     },
+     null,
+     {
+      "why": "« En fait, ces deux jeunes ont eu le bon réflexe d’appeler et de rester sur place. Mais s’ils étaient partis plus tôt le matin, ils seraient redescendus avant l’orage. » — good reaction, poor preparation. Phone reliance is not their only fault, and staying put was correct."
      }
     ]
    }

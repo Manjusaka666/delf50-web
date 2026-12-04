@@ -6,7 +6,41 @@
  "checkpoint": "Reading and listening accuracy ≥80%; in the debate, use a different strategy (concede, refine, rebut, reaffirm) for each of 4 objections, with at least 3 concessive structures and 2 si hypotheticals, without repeating your opening statement word for word.",
  "challenge": "Today’s challenge: find a news item about transport and climate (trains, planes, air ticket taxes, etc.) on TV5MONDE or RFI’s « Journal en français facile » and record a 90-second response: first acknowledge an opposing view with « Certes… mais… », then work through a consequence with « Si l’on… , on… ».",
  "items": {
-  "reading": {},
+  "reading": {
+   "R37-1": {
+    "questions": [
+     {
+      "why": "« L’État prévoit d’en construire une cinquantaine d’ici 2050 » … « Sur les côtes, l’accueil est contrasté. » — it advances despite varied opposition. No consensus, and it has created shipyard jobs."
+     },
+     {
+      "why": "« Longtemps en retard sur ses voisins britannique, allemand et danois, la France entend désormais rattraper le temps perdu. » — France lagged behind its neighbours. No interruption, and it is not ahead."
+     },
+     {
+      "why": "« En mer, le vent souffle plus fort et plus régulièrement que sur terre : une éolienne marine produit en moyenne deux fois plus qu’une éolienne terrestre. » — stronger, steadier winds. Turbines are far offshore, and the cost fell by three over ten years, not relative to onshore."
+     },
+     {
+      "why": "« Les zones retenues, peu profondes et proches des côtes, correspondent souvent à leurs meilleurs lieux de pêche. » — they occupy the best fishing grounds. Tourism fears belong to resort towns; no bathing pollution is mentioned."
+     }
+    ]
+   },
+   "R37-2": {
+    "questions": [
+     null,
+     {
+      "why": "« Élu local depuis trois mandats, j’ai longtemps partagé ce jugement. J’en suis revenu. » — he abandoned his harsh judgement. Nothing about leaving office or moving home."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« Les incinérateurs, les entrepôts, les lignes à haute tension se concentrent dans les communes pauvres, là où les habitants ont le moins de moyens de protester. » — harmful facilities pile up in poorer places. Not local taxes or national representation."
+     },
+     {
+      "why": "« Partager les bénéfices : là où les habitants deviennent copropriétaires d’un parc éolien, l’opposition s’effondre. » — opposition collapses. No lower bills or fewer facilities are mentioned."
+     }
+    ]
+   }
+  },
   "listening": {
    "L37-3": {
     "questions": [
@@ -33,6 +67,29 @@
      },
      {
       "why": "« On me demande d’être vertueuse dans un monde organisé pour que je ne le sois pas » — the train line closed ten years ago while a new terminal opens."
+     }
+    ]
+   },
+   "L37-1": {
+    "questions": [
+     {
+      "why": "« faut-il taxer beaucoup plus lourdement les billets d’avion ? » — whether to raise air-ticket taxes sharply. Night trains are to be developed, and no ban is discussed."
+     },
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Une taxe qui ne propose aucune alternative serait effectivement une punition. » — it would be merely punitive. Not too little revenue or rejection abroad."
+     }
+    ]
+   },
+   "L37-2": {
+    "questions": [
+     {
+      "why": "« ce n’est pas une décision prise de gaieté de cœur. Mais les chiffres sont là » — painful but forced by facts. Not requested by instructors, nor temporary."
      }
     ]
    }

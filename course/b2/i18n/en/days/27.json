@@ -9,13 +9,39 @@
   "reading": {
    "R27-1": {
     "questions": [
-     null,
-     null,
-     null,
+     {
+      "why": "« il existe une voie que beaucoup ignorent : le médiateur. » … « Dans les faits, près de huit dossiers sur dix aboutissent à un accord. » … « Le dispositif a néanmoins ses faiblesses. » — effective, flawed and little known. It cannot impose decisions and is not a compulsory step."
+     },
+     {
+      "why": "« Il n’a pas le pouvoir d’imposer une décision » … « Dans les faits, près de huit dossiers sur dix aboutissent à un accord. » — no power, yet most cases end in agreement. His opinions are not binding, and the service is free."
+     },
+     {
+      "why": "« J’avais écrit trois fois, sans obtenir la moindre réponse. Au téléphone, on me demandait de patienter. Je ne dormais plus. » — distress at an organisation's silence. The mediator took only six weeks, and the error was the fund's, not hers."
+     },
      null,
      null,
      {
       "why": "« j’explique à l’habitant la règle, et à l’administration ce que cette règle produit dans une vie »"
+     },
+     {
+      "why": "« beaucoup de médiateurs sont rémunérés par l’organisme même dont ils examinent les décisions, ce qui ne manque pas de susciter des doutes. » — they are paid by the bodies they review. They are not appointed by user groups, and reports need no approval."
+     },
+     {
+      "why": "« Les associations demandent en conséquence que les avis des médiateurs soient rendus publics et que les services soient tenus de motiver par écrit tout refus de les suivre. Il serait souhaitable, ajoutent-elles, que chaque courrier administratif mentionne clairement l’existence de ce recours. » — more weight and visibility. They do not demand binding opinions or abolishing court cases."
+     }
+    ]
+   },
+   "R27-2": {
+    "questions": [
+     null,
+     {
+      "why": "« Je dirige depuis dix-sept ans le service des relations avec la clientèle d’une entreprise de transport, et j’ai lu, je crois, plus de deux cent mille réclamations. » — long professional experience. No consumer survey, and teaching the exercise is only his proposal."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« Cette phrase inquiète infiniment plus un service juridique que trois lignes d’insultes, lesquelles finissent, je l’avoue, dans un dossier que nul ne rouvre. » — aggression backfires. Insults are not passed to the courts, and lawyers worry more about calm wording."
      }
     ]
    }
@@ -46,6 +72,46 @@
      },
      {
       "why": "« Il faut que les deux parties soient à peu près à égalité » … « mieux vaut un juge » — between neighbours conciliation works well."
+     }
+    ]
+   },
+   "L27-1": {
+    "questions": [
+     {
+      "why": "« Je ne suis pas juge : je n’impose rien. Mon travail, c’est de rétablir le dialogue. » — a go-between restoring dialogue. Neither a judge nor a lawyer for one side."
+     },
+     {
+      "why": "« Le bruit, de très loin. » — noise, by far. Hedges and parking come after."
+     },
+     {
+      "why": "« D’abord, d’aller lui parler, tout simplement. Écoutez, ça paraît évident, mais beaucoup de gens écrivent avant même d’avoir frappé à la porte. » — the simplest step is often skipped. Letters are not better, and neighbours do not usually refuse to open."
+     },
+     {
+      "why": "« une lettre recommandée avec accusé de réception. C’est important, parce que ça laisse une trace écrite. » — proof of your attempt. It does not force a reply and is not required by the conciliator."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« Écrire « Vous êtes un égoïste » ne fera jamais avancer les choses. Écrire « Le 12 mars, la musique s’est prolongée jusqu’à 3 heures du matin » est bien plus utile. » — a verifiable fact versus a personal attack. Not politeness or length."
+     }
+    ]
+   },
+   "L27-2": {
+    "questions": [
+     {
+      "why": "« Non, et je préfère le dire sans détour. » … « C’est vrai que c’est plus restrictif. » — frank about the limits. He neither dodges nor calls the rules generous."
+     },
+     null,
+     {
+      "why": "« la demande doit être déposée dans les deux mois qui suivent les faits, sous peine d’être rejetée. Bon, beaucoup de clients s’y prennent trop tard. » — many miss the deadline. No mention of form errors or missing times."
+     },
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« ils ne traitent pas moins vite les messages agressifs, mais un message clair et poli leur fait gagner un temps précieux. » — no penalty for rudeness, yet politeness helps. Courtesy is not useless, and aggressive messages get no priority."
      }
     ]
    }

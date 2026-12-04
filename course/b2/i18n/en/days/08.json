@@ -9,9 +9,13 @@
   "reading": {
    "R08-1": {
     "questions": [
+     {
+      "why": "« La première tient à l’âge » … « La deuxième critique porte sur l’opacité. » … « Le ministère fait valoir que neuf bacheliers sur dix reçoivent au moins une proposition » — criticisms first, then the ministry's defence. The platform ended worse practices, so it is not useless, and Nordic countries are only a passing example."
+     },
      null,
-     null,
-     null,
+     {
+      "why": "« cinquante-quatre heures par an en théorie, est rarement assuré faute de personnel : on compte un conseiller pour mille cinq cents élèves » — the figure explains why the guidance hours exist only on paper. Choosing familiar jobs and hiring private firms are linked to other causes."
+     },
      {
       "why": "« qui ne sont publiés que dans leurs grandes lignes » (French in the passage: l’opacité)"
      },
@@ -49,16 +53,33 @@
   "listening": {
    "L08-1": {
     "questions": [
-     null,
-     null,
+     {
+      "why": "« En partie, oui. » … « Il faut créer des passerelles, pour qu’un élève qui s’est trompé de filière puisse changer de voie sans tout recommencer. » — she partly agrees and proposes ways to limit the damage rather than postponing the choice; she does not think most choose well."
+     },
+     {
+      "why": "« Ils connaissent à peine une dizaine de métiers : ceux de leurs parents, de leurs proches, et ceux qu’ils voient dans les séries. Comment voulez-vous qu’ils choisissent vraiment ? » — their view of working life is very narrow. Companies refusing interns and pupils' indifference are not mentioned."
+     },
      {
       "why": "« dès douze ou treize ans, les élèves rencontrent régulièrement des professionnels » … « Pas une fois par an lors d’un forum » — a yearly forum is precisely what she finds insufficient."
+     },
+     null,
+     {
+      "why": "« beaucoup de jeunes n’osent pas suivre leurs envies, de crainte de perdre une année. Résultat : ils choisissent par défaut, ou suivent les conseils de leurs parents sans conviction » — fear of losing a year makes them settle. Repeating a year is not mentioned, and it is parents, not the school, whose advice they follow."
+     },
+     null,
+     {
+      "why": "« Un rôle important, à condition de ne pas projeter leurs propres rêves sur leurs enfants. » — some parents project their own dreams onto their children. She does not say they are too distant, nor that they ignore vocational tracks."
+     },
+     {
+      "why": "« L’orientation, ce n’est pas une décision unique prise à quinze ans, c’est un parcours. » — she rejects the idea of a single once-and-for-all choice. Parents have a role, and the remark about yearly forums came earlier."
      }
     ]
    },
    "L08-2": {
     "questions": [
-     null,
+     {
+      "why": "« Au départ, c’était pour que les enfants bougent davantage. » … « Mais très vite, j’ai découvert que la nature était aussi un formidable outil pédagogique. » — the teaching value came later. It was not planned as a teaching tool, and parents were reluctant rather than asking for it."
+     },
      null,
      {
       "why": "« de peur que leurs enfants ne tombent malades. Mais en deux ans, nous n’avons pas eu plus d’absences qu’avant. » — the town only lent a shelter; families provided the gear."
@@ -66,13 +87,18 @@
      null,
      {
       "why": "« D’autres redoutaient, à juste titre, la question de la responsabilité » — rightly; the “long break” view is one she does not share. (French in the passage: à)"
+     },
+     null,
+     null,
+     {
+      "why": "« Ils sont plus calmes, et plus solidaires aussi. Dehors, on a besoin les uns des autres pour porter le matériel, pour construire une cabane… » — outdoor tasks require cooperation. Struggling pupils blossom rather than being looked after, and grades are not mentioned."
      }
     ]
    },
    "L08-3": {
     "questions": [
      {
-      "why": "« les groupes étant limités à quinze enfants, l’inscription est obligatoire » — the workshops are free (« gratuits »), and marks are not mentioned."
+      "why": "« Les élèves seront accompagnés par des étudiants et des enseignants retraités bénévoles, afin que chacun puisse avancer à son rythme. Les groupes étant limités à quinze enfants » — small groups so each child goes at their own pace. The workshops help with homework rather than replace it, and they are open to all pupils, not prioritised."
      },
      {
       "why": "« une expérience similaire menée dans un seul quartier avait réuni une centaine d’enfants, et les enseignants avaient noté des devoirs mieux faits » — many children and better homework; the target is primary and lower secondary pupils, not lycéens."

@@ -6,7 +6,38 @@
  "checkpoint": "Can point out at least 2 instances of irony or implied meaning in R32-2 and explain what is really meant; ≥80% accuracy on the day’s multiple-choice questions; at least 4 correct uses of concession and hedging in the letter.",
  "challenge": "Today’s challenge: find a social commentary or report on RFI’s « Journal en français facile » or TV5MONDE, copy out a sentence with a conditional (e.g. « il y aurait… ») or a concessive structure, and write one sentence in your own language explaining the attitude the author conveys with it; then write a reply of your own with « Certes…, mais… ».",
  "items": {
-  "reading": {},
+  "reading": {
+   "R32-1": {
+    "questions": [
+     {
+      "why": "« Les pouvoirs publics ont fait de ce vœu une priorité. » … « Reste à savoir si le pays s’en donne les moyens. » — it questions the real means of a consensual policy. It does not dispute the wish or advocate care homes."
+     },
+     {
+      "why": "« coûte en effet moins cher à la collectivité qu’une place en établissement, et les scandales qui ont récemment éclaboussé certaines maisons de retraite privées ont achevé de convaincre l’opinion. » — cost, plus distrust of care homes. No EU directive, and the jobs are poorly paid."
+     },
+     null,
+     null,
+     {
+      "why": "« Faute de personnel, des associations refusent désormais de nouvelles demandes, et des familles se retrouvent sans solution. » — some families get no help at all. No night price rise; serviced residences remain marginal."
+     },
+     null,
+     {
+      "why": "« Des aides financières existent pour adapter les habitations, mais les démarches sont longues et les artisans manquent. » — slow procedures and too few workers. Aid amounts are not criticised, and no refusal is mentioned."
+     }
+    ]
+   },
+   "R32-2": {
+    "questions": [
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Si nous sommes si pressés, c’est aussi que le temps nous manque réellement. » … « L’impatience est alors moins un défaut de caractère que le symptôme d’une vie trop remplie. » — a real lack of time in overloaded lives. Not a character flaw, nor staff cuts."
+     }
+    ]
+   }
+  },
   "listening": {
    "L32-3": {
     "questions": [
@@ -30,6 +61,34 @@
      },
      {
       "why": "« Ce n’est pas une solution au manque de logements ni à la solitude des personnes âgées » — three pairs out of ten split before Christmas, not most."
+     }
+    ]
+   },
+   "L32-1": {
+    "questions": [
+     {
+      "why": "« faut-il verser une aide financière à tous les jeunes de 18 à 25 ans qui n’ont pas de revenus ? » — whether to give universal support to young adults aged 18 to 25 without income. Not guidance reform or rent caps."
+     }
+    ]
+   },
+   "L32-2": {
+    "questions": [
+     {
+      "why": "« une quinzaine d’habitants ont décidé de racheter les murs pour y ouvrir un café associatif. » … « Même si on devait fermer demain, on aurait prouvé qu’un village n’est pas condamné au silence. » — a volunteer-run place at the heart of village life. Not run by the town hall or meant for tourists."
+     },
+     null,
+     {
+      "why": "« chacun met ce qu’il veut dans une boîte, et, à en croire le trésorier, les gens donnent plutôt plus que dans un bistrot ordinaire. » — pay what you like, often generously. No fixed price; paying more is voluntary."
+     },
+     null,
+     {
+      "why": "« elle ne connaissait personne, et l’on n’entre pas facilement, disons-le, dans la vie d’un village. C’est ici qu’elle a rencontré ceux qui sont devenus ses amis. » — integration is hard and the café helped. She stayed and volunteers; villagers do not distrust the café."
+     },
+     {
+      "why": "« Le maire reconnaît en souriant que les réunions durent plus longtemps qu’avant, mais que les décisions sont mieux comprises. » — positive despite longer meetings. Residents ask questions at the end, and debates end amicably."
+     },
+     {
+      "why": "« Les bénévoles s’épuisent un peu, et les recettes suffisent tout juste à payer le chauffage. » — tired volunteers, barely enough income. No generational conflict; the town rents the place for one symbolic euro."
      }
     ]
    }

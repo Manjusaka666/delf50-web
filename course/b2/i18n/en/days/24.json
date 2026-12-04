@@ -6,7 +6,53 @@
  "checkpoint": "Reading + listening accuracy ≥80%; articles after ni… ni…, sans que + subjunctive and agreement of aucun all correct in the letter; in the debate, rebut at least 3 times with « Ce n’est nullement… », « Personne ne prétend que… ».",
  "challenge": "Today’s challenge: find a news item on RFI’s « Journal en français facile » or TV5MONDE about work (remote work, the four-day week, retirement, recruitment), write down a common stereotype from the story, then write 3 sentences rebutting it with ni… ni…, ne… guère and aucun, and record 1 minute of audio reading out your rebuttal.",
  "items": {
-  "reading": {},
+  "reading": {
+   "R24-1": {
+    "questions": [
+     {
+      "why": "« Sur les chantiers, dans les abattoirs, au volant des camions, la même pénurie se répète. » — a concrete face for a shortage across many sectors. It is not about bad management or Normandy specifically."
+     },
+     {
+      "why": "« L’explication la plus répandue consiste à incriminer les chômeurs, qui ne voudraient plus travailler. Les études ne la confirment guère. » — a widespread cliché poorly supported by evidence. The public survey contradicts it, and unions are not mentioned."
+     },
+     {
+      "why": "« dans la grande majorité des cas, des candidats s’étaient présentés, mais sans que l’employeur et le postulant parviennent à s’entendre. » — candidates came but no agreement was reached. Not too few replies or late applicants."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« Régis Lamotte a fini par augmenter les salaires de 15 %, supprimer la coupure et garantir deux jours de repos consécutifs. » … « Depuis, j’ai recruté quatre personnes, et aucune n’est partie. » — better conditions attract and retain staff. His small restaurant did raise pay, and no public aid is mentioned."
+     }
+    ]
+   },
+   "R24-2": {
+    "questions": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Leurs travailleurs n’ont ni salaire fixe, ni congés, ni protection en cas d’accident. On appelle cela l’indépendance. Je n’y vois guère qu’une dépendance sans contrepartie. » — a flattering word hides the lack of protection. He does not praise this freedom or say workers refuse contracts."
+     }
+    ]
+   },
+   "R24-3": {
+    "questions": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« On discute de chiffres sans jamais poser la question de fond : que deviendrait le travail ? » — Tiphaine says the cost debate hides the real question. Sosthène is the one doing the sums; Raymonde talks about stigma and checks."
+     }
+    ]
+   }
+  },
   "listening": {
    "L24-3": {
     "questions": [
@@ -33,6 +79,38 @@
      },
      {
       "why": "« Le lieu ne rapporte pas d’argent à la commune, reconnaît le maire. Mais le café d’en face a rouvert, et il n’est plus question de fermer la gare » — no income, but it has revived village life."
+     }
+    ]
+   },
+   "L24-1": {
+    "questions": [
+     {
+      "why": "« Ces idées sont très répandues, mais notre étude ne les confirme nullement. » … « je ne demande pas qu’on favorise les seniors. » — he uses data to refute clichés. He explicitly seeks no special favours and does not encourage early retirement."
+     },
+     null,
+     null,
+     {
+      "why": "« Le jeune apprend des gestes qu’aucun manuel ne décrit, et le senior se sent utile jusqu’au bout. » — both benefit. No training-cost savings are mentioned, and not only the young gain."
+     }
+    ]
+   },
+   "L24-2": {
+    "questions": [
+     {
+      "why": "« on se réunit le lundi pour préparer la réunion du mardi, et le mardi, on décide… de se revoir jeudi. » … « Si, bien entendu, et je ne voudrais pas qu’on me fasse dire le contraire. » — mocking, yet he admits some meetings are useful. He wants no ban and is not merely neutral."
+     },
+     null,
+     null,
+     {
+      "why": "« Une réunion est irremplaçable dès qu’il faut trancher, négocier ou se comprendre. » — to settle, negotiate or reach understanding. Simple information needs only a document, and habit-driven meetings are what he criticises."
+     },
+     null,
+     null,
+     {
+      "why": "« Et une règle que j’adore : ceux qui n’ont rien à dire peuvent partir, sans avoir à se justifier. » — people with nothing to add may leave. No fifteen-minute limit or youngest-chairs rule."
+     },
+     {
+      "why": "« Une société lyonnaise a même supprimé toutes les réunions le mercredi. Ni la production ni l’ambiance n’en ont souffert, bien au contraire. » — the meetings were not needed. No email flood, and no sign staff liked them."
      }
     ]
    }

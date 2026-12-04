@@ -9,16 +9,24 @@
   "reading": {
    "R18-1": {
     "questions": [
+     {
+      "why": "« D’où un déséquilibre soigneusement entretenu : s’abonner se fait en deux clics, résilier relève du parcours d’obstacles. » … « Les techniques sont bien rodées. » — deliberate company strategies. Consumer forgetfulness is what they exploit, not the main cause, and legal complexity is not discussed."
+     },
      null,
-     null,
-     null,
+     {
+      "why": "« pour une entreprise, un revenu régulier et prévisible vaut mieux qu’une vente unique. Encore faut-il que le client reste. » — the model only pays if customers stay, which leads to the obstacles described next. It is not about service quality or gyms."
+     },
      {
       "why": "« On m’a demandé de confirmer cinq fois … J’ai fini par y renoncer, à la résiliation. » — ironically, she gave up cancelling, not her well-being."
      },
-     null,
-     null,
      {
-      "why": "« leur application laisse à désirer » (French in the passage: à, désirer)"
+      "why": "« Ils exploitent des mécanismes psychologiques connus, la lassitude, la peur de perdre un avantage, la tendance à remettre au lendemain. » — ordinary psychological reactions. No technical flaws, and the law actually bans such interfaces."
+     },
+     {
+      "why": "« s’abonner se fait en deux clics, résilier relève du parcours d’obstacles. » … « tout contrat souscrit en ligne doit désormais pouvoir être résilié en ligne, en trois clics au plus, grâce à un bouton visible. » — the law targets the easy-in, hard-out imbalance, not prices or the number of subscriptions."
+     },
+     {
+      "why": "« Les associations de consommateurs saluent ces avancées, tout en constatant que leur application laisse à désirer : un an après l’entrée en vigueur de la loi, un tiers des sites contrôlés ne s’y conformaient pas » — welcome in principle, doubtful in practice. They are not hostile, and a third of sites did not comply."
      }
     ]
    }
@@ -26,16 +34,28 @@
   "listening": {
    "L18-1": {
     "questions": [
+     {
+      "why": "« des bénévoles vous aident à le réparer. Gratuitement. » … « ils l’auraient jeté. » — free mutual help that saves objects from the bin. It is neither paid nor a club for experts."
+     },
+     {
+      "why": "« on ne le répare pas à votre place : on le fait avec vous. L’idée, c’est que vous repartiez avec votre objet, mais aussi avec un peu de savoir-faire. » — to pass on practical skills. Not to lighten volunteers' work; dangerous appliances are dealt with separately."
+     },
      null,
      {
-      "why": "« on ne le répare pas à votre place : on le fait avec vous » … « Gratuitement »"
+      "why": "« Parce que, très souvent, ça coûte presque aussi cher que d’en acheter un nouveau. Le déplacement, le diagnostic, la main-d’œuvre… » — the bill nearly equals a new device. No mention of delays or refusals."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« On cherche des bricoleurs, bien sûr, mais aussi des gens pour accueillir le public et servir le café. Il y en a pour tous les talents. » — non-handy people can help too. Not only experts, and money is not mentioned."
      }
     ]
    },
    "L18-3": {
     "questions": [
      {
-      "why": "« Le retour est gratuit, alors pourquoi s’en priver ? » — quality is not mentioned; slow refunds are the second speaker’s experience."
+      "why": "« Le retour est gratuit, alors pourquoi s’en priver ? » — the rhetorical question shows she sees nothing wrong since returns are free. She neither complains nor admits a problem; the environmental concern is the third speaker's."
      },
      {
       "why": "« les colis renvoyés, souvent, on ne les revend pas : on les détruit » — so she checks reviews and sizes; return costs and choice are not mentioned."
@@ -57,6 +77,25 @@
      },
      {
       "why": "« est-ce que cet achat en remplace un autre, ou est-ce qu’il s’y ajoute ? » — she mentions long-distance parcels, but the test is replacement, not addition; brands are not mentioned."
+     }
+    ]
+   },
+   "L18-2": {
+    "questions": [
+     {
+      "why": "« ma connexion internet a été coupée pendant huit… non, neuf jours le mois dernier » … « Je pense avoir droit à un dédommagement. » — compensation for a nine-day outage. He does not cancel or dispute a bill."
+     },
+     {
+      "why": "« Neuf euros ? Franchement, c’est symbolique. » — the sum is out of proportion to his loss. He is not surprised by the clause, and he finally accepts both refund and free month."
+     },
+     null,
+     {
+      "why": "« J’ai dû souscrire un forfait de données mobiles, à vingt-cinq euros, pour assurer mes visioconférences. J’ai conservé la facture. » — he can prove a backup mobile plan. He worked in a café, not a rented office, and missed a meeting rather than losing a client."
+     },
+     null,
+     null,
+     {
+      "why": "« Bon, dans ce cas, j’accepte. Vous pouvez me le confirmer par courriel ? » — a written record of the promise. Nothing about e-billing or escalating a complaint."
      }
     ]
    }

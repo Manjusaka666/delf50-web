@@ -31,9 +31,86 @@
       "why": "« Le tandem apprend à oser. Il n’apprend pas à parler correctement » — she says « Je ne regrette rien », so it is not useless."
      }
     ]
+   },
+   "L42-1": {
+    "questions": [
+     {
+      "why": "« Quelles sont les erreurs que vous rencontrez le plus souvent dans les copies de niveau B2 ? » — helping candidates avoid costly errors at level A2. No admin or written-oral comparison."
+     },
+     null,
+     {
+      "why": "« Je conseille de la souligner, de numéroter chaque élément demandé et de vérifier à la fin que chaque numéro correspond bien à un paragraphe. » — break the task into points and check each. No copying the prompt or full draft."
+     },
+     null,
+     null,
+     {
+      "why": "« Une erreur systématique, on peut la cibler. Si on identifie ses trois ou quatre erreurs récurrentes et qu’on les travaille vraiment, on peut gagner plusieurs points en quelques semaines. » — it can be targeted. It is not penalised once only, nor does it vanish by itself."
+     },
+     {
+      "why": "« ne relisez pas une seule fois en cherchant tout. Faites plusieurs passages courts, chacun avec un objectif : un pour les accords, un pour les verbes, un pour la ponctuation. » — several short targeted checks. Not one slow pass, and reading aloud is not mentioned."
+     }
+    ]
+   },
+   "L42-2": {
+    "questions": [
+     {
+      "why": "« Après « après que », on emploie l’indicatif » … « Prenez « bien que » et « alors que ». » — mood choice after conjunctions. No new words or Quebec comparison."
+     },
+     {
+      "why": "« Par analogie avec « avant que », qui, lui, est suivi du subjonctif. » — by analogy with avant que. Not difficulty or a recent rule change."
+     },
+     {
+      "why": "« « Après que », au contraire, renvoie à un fait accompli, réel, d’où l’indicatif. » — the fact is presented as accomplished. Same subject is irrelevant; uncertainty belongs to avant que. (French in the passage: après)"
+     },
+     null,
+     {
+      "why": "« Quant à « malgré que », que l’on entend de plus en plus, il reste critiqué par la plupart des grammaires ; dans une copie, remplacez-le par « bien que ». » — replace it with bien que. Not preferred, and no indicative rule. (French in the passage: malgré)"
+     },
+     null,
+     null,
+     {
+      "why": "« Mon conseil, si vous hésitez : évitez la difficulté. Au lieu de « après qu’il est parti », dites « après son départ ». » — sidestep with a noun or infinitive. Not the subjunctive, not avoiding the passé composé."
+     }
+    ]
    }
   },
-  "reading": {}
+  "reading": {
+   "R42-1": {
+    "questions": [
+     {
+      "why": "« Que se passe-t-il ? » … « Sur les causes, en revanche, les avis divergent, et la prudence s’impose. » — untangling disputed causes. It does not urge phone limits, and young people do not refuse help."
+     },
+     {
+      "why": "« la dégradation est réelle, et elle a précédé la pandémie, qui l’a amplifiée sans la créer. » — it worsened an existing problem. It did not cause it or interrupt an improvement."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« Une partie de la hausse tient au fait que des souffrances autrefois tues sont désormais nommées et déclarées. » — hidden suffering is now voiced. Not a more fragile generation or better screening."
+     }
+    ]
+   },
+   "R42-2": {
+    "questions": [
+     null,
+     null,
+     {
+      "why": "« Jamais les adolescents n’ont autant lu, si l’on veut bien compter tout ce qu’ils lisent » — overlooking much of what they read. Television is the old scapegoat; screen time is not discussed."
+     },
+     {
+      "why": "« Un texte qui ne récompense pas dans les trois premières pages est abandonné. Les téléphones n’ont pas supprimé la lecture ; ils ont raccourci la patience. » — less willingness to persevere. Reading time is not halved, and reading has not disappeared."
+     },
+     null,
+     {
+      "why": "« J’ai vu trop de professeurs dégoûter des élèves de la lecture en leur expliquant que leurs livres n’en étaient pas. » — belittling what pupils like. No holiday reading or short novels issue."
+     },
+     {
+      "why": "« Dans mon lycée, chaque jour après le déjeuner, tout le monde lit pendant quinze minutes, élèves, professeurs, agents d’entretien, ce qu’il veut, en silence. » — everyone reads freely each day. No phone ban or prizes."
+     }
+    ]
+   }
+  }
  },
  "vocab": {
   "V42-01": {

@@ -6,7 +6,21 @@
  "checkpoint": "Stage check: reading and listening accuracy ≥80%; the reported parts of your essay are clearly separated from your own view; can summarise a long article orally as 5 nominalised headlines within 90 seconds.",
  "challenge": "Today’s challenge: find a French-language news item from Africa, Belgium, Switzerland or Quebec on TV5MONDE or RFI, note 1 regional word or expression you don’t know, write a news headline using nominalisation, then write 2 reporting sentences with il semblerait que / à en croire.",
  "items": {
-  "reading": {},
+  "reading": {
+   "R28-1": {
+    "questions": [
+     {
+      "why": "« Où parle-t-on le plus français dans le monde ? La réponse n’est plus Paris. » — the question overturns a common assumption. There is no survey of Parisians, and Paris's centrality is precisely what is denied."
+     },
+     {
+      "why": "« Ce déplacement du centre de gravité, encore mal perçu en Europe, constitue l’un des faits linguistiques majeurs de notre époque. » — a major shift Europe still underestimates. France is not said to have promoted it, and it is not widely known."
+     },
+     {
+      "why": "« Du fait de la croissance démographique du continent et des progrès de la scolarisation, cette proportion pourrait atteindre 85 % en 2060. » — population growth and schooling. No expatriates or abandonment of local languages."
+     }
+    ]
+   }
+  },
   "listening": {
    "L28-3": {
     "questions": [
@@ -14,7 +28,7 @@
       "why": "« Les participants peuvent écrire seuls ou à plusieurs, mais chacun ne peut envoyer qu’un seul texte » — co-writing is allowed, and the word may come from Belgium, Haiti, Cameroon or Quebec."
      },
      {
-      "why": "« seront lues en public lors d’une soirée festive le 20 mars » … « seront aussi publiées dans un petit recueil, distribué gratuitement » — the collection is free, not sold."
+      "why": "« dont les nouvelles seront lues en public lors d’une soirée festive le 20 mars. » … « Les nouvelles retenues seront aussi publiées dans un petit recueil, distribué gratuitement dans les bibliothèques de la ville. » — to share the texts widely. Nothing is sold, and no publishers are involved."
      },
      {
       "why": "« l’école consacre aujourd’hui deux fois moins d’heures à l’orthographe qu’il y a cinquante ans » — she rejects the idea that pupils are less serious; screens are not mentioned."
@@ -33,6 +47,26 @@
      },
      {
       "why": "« Une langue ne se défend pas par des lamentations. Elle se défend en inventant » — the examples are « courriel » and « clavardage »; no law or purity is mentioned."
+     }
+    ]
+   },
+   "L28-1": {
+    "questions": [
+     {
+      "why": "« Tout dépendra de la scolarisation » … « Moi, j’y vois plutôt une compétence » — optimistic but realistic, with schooling as the key. She rejects the impoverishment view and defends local variants and mother tongues."
+     }
+    ]
+   },
+   "L28-2": {
+    "questions": [
+     {
+      "why": "« Pratique, non ? » … « Bref, chacun trouve les autres un peu bizarres, ce qui est plutôt rassurant : cela prouve que la langue vit partout. » — playful and appreciative. She does not correct variants and gives her own opinion."
+     },
+     {
+      "why": "« vous filez au dépanneur, la petite épicerie du coin, ouverte tard le soir. » — a late-opening corner shop, not a mechanic or repairman. (French in the passage: dépanneur)"
+     },
+     {
+      "why": "« avouez que la formation du mot est d’une logique irréprochable, sur le modèle de boulangerie ou d’épicerie. » — it follows a standard French pattern. No African origin or future replacement in France is claimed. (French in the passage: épicerie)"
      }
     ]
    }

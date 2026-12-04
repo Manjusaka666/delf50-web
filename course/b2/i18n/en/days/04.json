@@ -10,7 +10,7 @@
    "R04-1": {
     "questions": [
      {
-      "why": "« reconvertir les bureaux dont plus personne ne veut en logements dont tout le monde a besoin » — conversion rather than demolition; new office towers are not mentioned."
+      "why": "« Le calcul paraît évident. » … « Pourquoi, dans ces conditions, de telles opérations restent-elles rares ? » … « À ces contraintes techniques s’ajoute un obstacle financier » — a promising idea held back by technical, financial and political obstacles. Such projects remain rare, and La Défense residents like their flats, so it is no failure."
      },
      {
       "why": "« un chiffre que la généralisation du télétravail a fait bondir » — the vacancy tax is a later response, not a cause."
@@ -19,7 +19,7 @@
       "why": "« la structure en béton, qui représente l’essentiel du carbone émis lors d’une construction, est conservée » — water and heating are not mentioned."
      },
      {
-      "why": "« rien, dans un immeuble de bureaux, n’a été pensé pour qu’on y vive. Les étages sont trop profonds » — light, windows and pipes are the problem, not materials or height."
+      "why": "« Les étages sont trop profonds : au centre du plateau, à quinze mètres de la façade, la lumière du jour n’arrive pas. » … « il a fallu percer un puits de lumière sur toute la hauteur du bâtiment » — the light well addresses the dark centre of deep floors. Sealed windows and grouped pipes are other problems, not solved by a light well."
      },
      {
       "why": "« Un mètre carré de bureau se loue, dans les quartiers recherchés, deux à trois fois plus cher qu’un mètre carré d’habitation. » — the unspoken reason is profit; banks and conversion costs are not mentioned."
@@ -38,7 +38,7 @@
    "R04-2": {
     "questions": [
      {
-      "why": "« Qu’on ne voie pas ici un plaidoyer contre la propriété. » … « Je conteste seulement qu’il n’y ait qu’une manière respectable de se loger. » — he explicitly does not oppose ownership."
+      "why": "« Cette conviction est si répandue qu’on ne songe plus à l’examiner. Elle mérite pourtant de l’être » … « Qu’on ne voie pas ici un plaidoyer contre la propriété. » … « tantôt avantageux, tantôt nettement perdant » — he questions an unexamined belief without opposing ownership; buying is sometimes good, sometimes bad, not usually a loss."
      },
      null,
      {
@@ -75,13 +75,13 @@
    "L04-1": {
     "questions": [
      {
-      "why": "« la reconversion de l’ancienne filature de Valmoreuil, une friche industrielle » — she says they will not raze everything; the bus line is one response to critics."
+      "why": "« l’idée centrale, c’est de ne pas tout raser » … « ce sont eux qui ont insisté pour garder la grande cheminée » … « on installera des logements, une école de musique et des ateliers pour des artisans » — keeping the old buildings while giving them new uses. It is no break with the industrial past, and tourists are never mentioned."
      },
      {
       "why": "« un lieu auquel les habitants sont très attachés … Mais c’est aussi un lieu qu’ils évitent, parce qu’il est fermé, un peu inquiétant » — attached to it, yet avoiding it."
      },
      {
-      "why": "« Les anciens entrepôts, eux, deviendront une halle couverte où se tiendra un marché trois fois par semaine. » — housing, music school and workshops go in the main buildings."
+      "why": "« On va conserver les bâtiments principaux, dans lesquels on installera des logements, une école de musique et des ateliers pour des artisans. Les anciens entrepôts, eux, deviendront une halle couverte où se tiendra un marché trois fois par semaine. » — the warehouses become a market hall; housing, music school and workshops go in the main buildings, and nothing is demolished."
      },
      {
       "why": "« Nous voulions éviter un quartier réservé à ceux qui en ont les moyens. » — young households are only one third; revenue is not mentioned."
@@ -101,7 +101,7 @@
    "L04-2": {
     "questions": [
      {
-      "why": "« Gisèle, 81 ans, et Rayan, 23 ans, qui vivent sous le même toit à Nancy depuis un an » — the association only matches people; they get on well."
+      "why": "« Rayan m’a appris à faire des appels vidéo avec mes petits-enfants. Et moi, je lui ai transmis la recette du pot-au-feu » … « Bien sûr. Écoutez, les premières semaines, je n’osais plus regarder la télévision le soir » — mutual benefits, difficulties included. Savings are only one of Rayan's reasons, and the charter is a helpful frame, not the focus."
      },
      {
       "why": "« je me suis retrouvée seule dans un grand appartement dont je n’utilisais plus que deux pièces » — the rent is symbolic; her daughter only suggested the association."
@@ -118,6 +118,9 @@
      null,
      {
       "why": "« Au début, je vérifiais si la porte était bien fermée après son passage. Maintenant, c’est lui qui me rappelle de prendre mes clés ! » — the roles have reversed: distrust became trust; it is humour, not memory loss."
+     },
+     {
+      "why": "« Oui, mais à condition d’être patient et à l’écoute. Ce n’est pas une simple colocation, c’est une vraie relation. » — it involves a real relationship, not just sharing a flat. He does not claim more freedom, and the point is the relationship, not the rules."
      }
     ]
    },

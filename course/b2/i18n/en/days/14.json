@@ -12,7 +12,9 @@
      {
       "why": "« On ne peut pas les appeler de l’indifférence. » … « Il y a donc bien un problème. » — not indifference, yet abstention is a real problem."
      },
-     null,
+     {
+      "why": "« On en conclut, avec une tristesse un peu satisfaite, que la jeunesse se désintéresse de la chose publique » … « Je n’ai jamais rencontré la génération égoïste qu’on me décrit. » — irony at critics who enjoy condemning the young. The author rejects their view, and the satisfaction is theirs, not the young people's."
+     },
      {
       "why": "« Ce qui a changé, c’est que cet écart ne se résorbe plus avec l’âge aussi vite qu’autrefois. » — se résorber: the gap closes more slowly with age."
      },
@@ -25,11 +27,17 @@
    },
    "R14-1": {
     "questions": [
+     {
+      "why": "« Cette singularité s’efface. » … « Plusieurs facteurs se conjuguent. » … « Faut-il s’en alarmer ? Les avis divergent. » — it explains why France is no longer an exception. Family policy is not declared a failure, and experts disagree on how alarming ageing is."
+     },
+     {
+      "why": "« Le premier est mécanique : les femmes en âge d’avoir des enfants sont moins nombreuses qu’auparavant. Mais cela n’explique pas tout, puisque chacune d’elles en a, en moyenne, moins que ses aînées. » — fewer women of childbearing age, regardless of choice. Studies, jobs and housing are separate factors."
+     },
      null,
      null,
-     null,
-     null,
-     null,
+     {
+      "why": "« Les raisons avancées sont diverses : désir de liberté, inquiétude face au changement climatique, refus d’une charge qui repose encore très majoritairement sur les mères. » — the burden falling on mothers. Crèche shortages belong to the material obstacles, and university costs are not mentioned."
+     },
      {
       "why": "« Ma génération n’a pas cessé d’aimer les enfants » … « Elle a cessé de considérer qu’en avoir allait de soi. » — climate is only one of several reasons."
      }
@@ -62,6 +70,40 @@
      },
      {
       "why": "« qui acceptera, demain, les responsabilités ingrates, les réunions, les dossiers de subvention » — she never lacks helpers now (« n’a plus jamais manqué de bras »); premises are not mentioned."
+     }
+    ]
+   },
+   "L14-1": {
+    "questions": [
+     {
+      "why": "« Parce qu’elle répond à deux problèmes en même temps. » … « des étudiants qui ne trouvent pas de logement à un prix raisonnable ; de l’autre, des personnes âgées qui vivent seules » — one arrangement for two needs. Care-home costs are not mentioned, and students pay little or nothing."
+     },
+     {
+      "why": "« Cette année, nous avons reçu trois fois plus de candidatures que de chambres disponibles. » — supply falls far short. Seniors' reluctance and strict selection are not mentioned."
+     },
+     null,
+     null,
+     {
+      "why": "« Si les attentes ne sont pas claires dès le départ, ça se passe mal, c’est vrai. Mais quand elles le sont, les deux parties y gagnent. » — she concedes the risk but says preparation controls it. She does not deny problems or call the charter insufficient."
+     }
+    ]
+   },
+   "L14-2": {
+    "questions": [
+     {
+      "why": "« Alors, le premier lieu, c’est la maison. Le deuxième, c’est le travail. Et le troisième, c’est tout le reste » — defined by elimination from home and work. No official definition or history is given."
+     },
+     {
+      "why": "« Sans doute parce que beaucoup de lieux de rencontre ont disparu : le café du village a fermé, le bureau de poste aussi. Les tiers-lieux comblent ce vide. » — a gap that third places fill. They did not cause the closures, nor do they take over postal services."
+     },
+     {
+      "why": "« Si les collectivités ne les soutiennent pas sur la durée, une partie d’entre eux risque de fermer. » — lasting support from local authorities. Big companies and reopening shops are not mentioned."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« Une responsable de tiers-lieu me disait qu’elle passait désormais la moitié de son temps à remplir des dossiers de subvention, au lieu d’animer le lieu. » — fundraising eats into running the place. Subsidies are not generous, and users do not refuse to pay; higher prices would drive them away."
      }
     ]
    }

@@ -6,7 +6,37 @@
  "checkpoint": "DELF-format self-test: ≥5 of 6 long-listening questions correct after two listens; can recap the interview’s main points from 5 lines of notes; a well-structured 5-minute monologue.",
  "challenge": "Today’s challenge: pick an interview or report of 5+ minutes on RFI or TV5MONDE and listen twice, exam-style: first note just 5 keywords, then expand them into 3 reporting sentences (Selon l’invité, … / Il a expliqué que…) and check yourself against the original or the transcript.",
  "items": {
-  "reading": {},
+  "reading": {
+   "R29-1": {
+    "questions": [
+     {
+      "why": "« Pourtant, derrière cette stabilité apparente, les habitudes se transforment en profondeur. » — overall figures hide deep changes. Audiences are not said to be inflated, and no collapse is predicted."
+     },
+     null,
+     {
+      "why": "« Ils n’ont pas cessé d’écouter ; ils écoutent autrement. » — a different way of listening, not disinterest. They do not reject audio, and cost is not the issue."
+     },
+     {
+      "why": "« Certains sont de simples rediffusions d’émissions de radio ; d’autres, dits « natifs », sont créés spécialement pour ce format. » — designed for on-demand listening from the start. Not about mother tongue or prior broadcast."
+     }
+    ]
+   },
+   "R29-2": {
+    "questions": [
+     null,
+     {
+      "why": "« J’ai longtemps cru que ces protestations étaient le signe que je faisais bien mon travail. L’émission a été supprimée l’an dernier, faute d’audience. » — he is now less sure. He does not side with the complainers or regret his guests."
+     },
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Mais entre ce que l’on ne saurait admettre et ce avec quoi l’on est simplement en désaccord, il y a un territoire immense, et c’est celui-là que nous désertons. » — views we disagree with but can accept. Hate speech is outside it, and technical topics are irrelevant."
+     }
+    ]
+   }
+  },
   "listening": {
    "L29-3": {
     "questions": [
@@ -33,6 +63,47 @@
      },
      {
       "why": "« Plutôt que de montrer comment on fabrique un mensonge, montrer comment on établit un fait » — doubt is not abandoned: « Apprendre le doute, oui, mais après »."
+     }
+    ]
+   },
+   "L29-1": {
+    "questions": [
+     {
+      "why": "« Surtout pas ! Et je le dis clairement aux auditeurs. » … « Bon, je ne suis pas un soignant, je le répète toujours. Mais la nuit, la radio est parfois la seule voix qui répond. » — real human value, without claiming to be a therapist. It is not mere entertainment, and callers are screened."
+     },
+     {
+      "why": "« Et puis beaucoup de personnes seules, qui ne trouvent pas le sommeil. » … « Un auditeur m’a dit un jour que j’étais la seule personne à qui il avait parlé de toute la semaine. » — the loneliness of some callers. Not loyalty or a busy switchboard."
+     },
+     {
+      "why": "« hors antenne, l’équipe lui donne les coordonnées de services d’écoute spécialisés. » — referral off air to specialist helplines. Not asking them to call back or extending the show."
+     },
+     null,
+     {
+      "why": "« À la radio, on entend une voix, une hésitation, une émotion. Il semblerait que ça désamorce beaucoup de tensions. » — the voice humanises and calms. Radio is not faster, and disagreement still happens."
+     },
+     {
+      "why": "« Les auditeurs ont envoyé des centaines de messages, et la station a finalement décidé de la maintenir. » — listener pressure saved it. No cost or ratings argument."
+     },
+     {
+      "why": "« Je crois que ça montre que la radio, la nuit, ça sert surtout à une chose : tenir compagnie. » — keeping people company. Not news, and listeners opposed replacing it with music."
+     }
+    ]
+   },
+   "L29-2": {
+    "questions": [
+     {
+      "why": "« leur succès ne se dément pas. » … « C’est là que le tableau s’assombrit. » — popular, yet precarious for creators. Radio is not obsolete, and younger people listen more."
+     },
+     {
+      "why": "« Le podcast, c’est la radio libérée de l’horloge : on l’écoute quand on veut, en différé, dans le métro ou en courant. » — no fixed schedule for the listener. It is not about episode length or editing."
+     },
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Quand il se passe quelque chose d’important, c’est encore vers la radio qu’on se tourne. Bref, plutôt que d’opposer les deux, il vaudrait mieux voir le podcast comme une manière, un peu à contre-courant de l’info en continu, de prendre son temps. » — complementary uses. No merger or identical audience is claimed."
      }
     ]
    }

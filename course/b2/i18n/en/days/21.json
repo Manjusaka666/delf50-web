@@ -6,7 +6,31 @@
  "checkpoint": "Reading + listening accuracy ≥80%; all agreements with après avoir/être + PP correct in the application letter (e.g. après être partie); at least 3 kinds of sequencing structure in a 4-minute monologue without breaking off.",
  "challenge": "Today’s challenge: find a report on TV5MONDE or RFI’s « Journal en français facile » about a career change or vocational training, write one sentence each with après avoir…, ayant… and une fois… retelling the steps of the person’s path, then record 1 minute of audio about your own (or a relative’s) career path.",
  "items": {
-  "reading": {},
+  "reading": {
+   "R21-1": {
+    "questions": [
+     {
+      "why": "« Les avantages sont réels. » … « Le tableau comporte pourtant des zones d’ombre. » — real success, with abuses and a high cost. It mostly benefits graduates, not low-qualified youth, and its image has changed."
+     },
+     {
+      "why": "« on y envoyait les élèves dont le collège ne savait plus quoi faire. » … « Les familles y voyaient une orientation subie. » — accepted for lack of alternatives. Families did not refuse outright, nor choose it for job prospects."
+     },
+     {
+      "why": "« Ce renversement doit beaucoup à une réforme qui a simplifié la création de formations et, surtout, accordé aux employeurs une prime de plusieurs milliers d’euros pour chaque apprenti recruté. » — hiring became financially attractive for employers. Longer placements and free university are not mentioned."
+     }
+    ]
+   },
+   "R21-2": {
+    "questions": [
+     null,
+     null,
+     null,
+     {
+      "why": "« Ce que le marché ne précisait pas, c’est que le « ensuite » n’arrive jamais. Une fois le sommet atteint, on découvre qu’il faut travailler autant pour s’y maintenir. » — the promised reward keeps receding. She did get promotions, and the work did not get lighter."
+     }
+    ]
+   }
+  },
   "listening": {
    "L21-3": {
     "questions": [
@@ -33,6 +57,42 @@
      },
      {
       "why": "« On n’a pas baissé le niveau d’exigence ; on a cessé d’exiger autre chose que le métier » — standards are not lowered; the actual craft is assessed."
+     }
+    ]
+   },
+   "L21-1": {
+    "questions": [
+     {
+      "why": "« Comparez avec : « Après avoir passé deux… non, trois ans en magasin, j’ai été promu chef de rayon » » … « Par exemple : « Mon poste ayant été supprimé lors d’une restructuration, j’en ai profité pour me former à la gestion de projet. » » — practical, with model sentences. No psychology studies, and not a list of fatal mistakes."
+     },
+     {
+      "why": "« Parce que les candidats la prennent pour une formalité. Ils récitent leur CV, poste après poste, sans fil conducteur. » — they treat it as a formality and just list jobs. No criticism of talking about plans or exaggerating."
+     },
+     null,
+     {
+      "why": "« C’est exact, mais c’est plat. » … « Là, on comprend une logique, une progression. » — the same career is more convincing when the links are explicit. Listing every promotion and sector comparisons are not the point."
+     },
+     {
+      "why": "« il ne s’agit pas de se comparer aux autres, qu’on ne connaît pas, mais de relier deux ou trois de ses compétences aux besoins précis du poste. » — you do not know them. She does not say it seems arrogant or too long."
+     },
+     {
+      "why": "« On l’évoque en une phrase, puis on montre les leçons qu’on en a tirées. » … « Le recruteur retient surtout la deuxième partie de la phrase. » — turn the setback into a springboard. She says neither to hide it nor dwell on causes."
+     },
+     {
+      "why": "« Et entraînez-vous à voix haute, pas seulement dans votre tête : beaucoup de candidats découvrent le jour de l’entretien qu’ils ne savent pas comment terminer. » — they find out too late they cannot finish. Speed and forgetting the company name are not mentioned."
+     },
+     {
+      "why": "« terminez toujours par l’avenir. » … « dites ce que vous voulez faire, et pourquoi dans cette entreprise-là. » — end with future goals in this company. No diploma reminder or questions about conditions."
+     }
+    ]
+   },
+   "L21-2": {
+    "questions": [
+     {
+      "why": "« Ce mot vient de la barre oblique, le « slash » en anglais, qu’on place entre deux métiers » — people holding two jobs at once. Not job-hoppers or people retraining after layoffs."
+     },
+     {
+      "why": "« Je n’ai pas quitté mon premier métier, je lui ai ajouté une deuxième vie. » — she added a new life while keeping her original job. She has no regrets, and dance is three evenings a week, not her main job."
      }
     ]
    }

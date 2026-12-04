@@ -10,10 +10,10 @@
    "R01-1": {
     "questions": [
      {
-      "why": "« le retour est plus éprouvant que le départ » … « un constat qui surprend toujours les intéressés » — the whole article is about a return that people underestimate. The children are a detail; companies fail at the return, not the departure."
+      "why": "« le retour est plus éprouvant que le départ » … « Mais le plus déroutant est d’ordre intime » … « une évidence trop longtemps négligée » — the thesis is that the return is harder than leaving and long neglected. Paperwork comes first but the text says the most disorienting part is intimate; companies are only beginning to take it seriously."
      },
      {
-      "why": "« Revenir à Lyon, sa ville natale, lui semblait une formalité. » — a formality means something easy. She neither dreaded it nor expected a better job. (French in the passage: formalité)"
+      "why": "« elle pensait que le plus difficile était derrière elle » … « Revenir à Lyon, sa ville natale, lui semblait une formalité. » … « J’ai mis dix-huit mois à m’en remettre » — the list of trials she overcame explains why she expected an easy return, which makes the eighteen months of recovery all the more striking. Nothing says she was eager to leave or that the posting failed."
      },
      {
       "why": "« Celui qui revient croit retrouver un monde familier. Or ce monde a changé sans lui » — the returnee expects nothing to have changed. Employer preparation is not compared, and the indulgence concerns the one who leaves."
@@ -25,7 +25,7 @@
       "why": "« elle ne sait plus quoi faire de vous ici » … « personne ne s’intéresse à ce que vous avez appris » — firms lose interest once employees are back. The post removed is the one promised at home, and responsibilities abroad are not criticised."
      },
      {
-      "why": "« Dès que je commençais une phrase par \"À Singapour…\", je voyais les regards se détourner » — her friends were clearly bored. The text speaks of friends, not colleagues, and she misses that period rather than wanting to forget it."
+      "why": "« Les amis n’ont guère de curiosité pour des récits qui leur paraissent lointains, voire prétentieux. » — remote from their lives and even boastful. Nothing suggests the friends regret not leaving or suspect exaggeration. (French in the passage: prétentieux)"
      },
      {
       "why": "« celui d’une vie plus intense, où chaque jour apportait sa part de nouveauté » — what is mourned is a more stimulating life, not people left behind or guilt towards family."
@@ -73,7 +73,9 @@
      {
       "why": "« Une fois déduits le loyer et la garde, j’y aurais perdu de l’argent » — a 30 % higher salary would have left her worse off."
      },
-     null,
+     {
+      "why": "« Je reconnais que cela ne vaut pas pour tous les métiers. » — Idriss concedes that remote work does not suit every job, i.e. those requiring physical presence. Maxence concedes a loss for his town and Solveig argues for staying; neither discusses the limits of remote work."
+     },
      {
       "why": "« Si tous les jeunes diplômés s’en vont, qui fera vivre ces territoires ? Partir a été une chance pour moi et une perte pour ma ville » — only Maxence speaks of the loss for the region."
      }
@@ -84,7 +86,7 @@
    "L01-1": {
     "questions": [
      {
-      "why": "« Il y a six… non, sept ans, il était ingénieur … Aujourd’hui, il dirige une petite coopérative d’énergie solaire près de Thiès » — a life story; solar technology and schools are details."
+      "why": "« On me demandait de régler tous les problèmes, comme si j’avais une baguette magique. » … « Moi, je propose des solutions techniques, mais je ne décide plus seul. » — he went from expected saviour to one adviser on a council. Three months did become seven years, but he says he will leave one day; villagers never distrusted him, they relied on him too much."
      },
      {
       "why": "« J’avais travaillé huit ans sans vraiment lever la tête, et j’étais épuisé. Un ami … m’a proposé de venir l’aider pendant trois mois » — no dismissal is mentioned; Wolof is a later regret."
@@ -96,7 +98,7 @@
       "why": "« je pensais que j’allais apporter des solutions toutes faites. Je m’étais complètement trompé. » — he was overconfident, not shy or attached to comfort."
      },
      {
-      "why": "« elle est venue me voir, elle a rencontré l’équipe, et à partir de là, elle a cessé de poser la question » — the visit reassured her; no report or promise is mentioned."
+      "why": "« Et puis elle est venue me voir, elle a rencontré l’équipe, et à partir de là, elle a cessé de poser la question. » — once she saw his life and team, her worry vanished, so it came from not knowing. It is not resignation, and no promise to return is mentioned."
      },
      {
       "why": "« Je regrette de ne pas avoir appris le wolof plus tôt. » — he encourages people not to wait, so he regrets neither leaving nor accepting quickly."
@@ -105,14 +107,14 @@
       "why": "« Le jour où je partirai, et ce jour viendra, il faut que la coopérative continue sans moi. » — sustainability is the reason. His joke about mistakes is self-irony, and villagers never rejected him."
      },
      {
-      "why": "« ne pas attendre d’être sûr à cent pour cent » — had he waited to be ready, he would still be in Grenoble. The leave and the language are his experience, not his advice."
+      "why": "« Moi, si j’avais attendu d’être prêt, je serais encore devant mon écran à Grenoble. » — waiting to feel ready means never acting. He is not nostalgic for his old job; the image supports his advice not to wait for certainty rather than criticising his former work."
      }
     ]
    },
    "L01-2": {
     "questions": [
      {
-      "why": "« Élodie Garnier, qui a quitté Paris il y a deux ans pour s’installer à Aurillac » … « Je suis graphiste. » — a freelance designer, not a company founder; a personal interview, not a survey."
+      "why": "« Mieux que je ne le craignais, mais ce n’était pas idyllique non plus. Le premier hiver a été long. » … « je n’ai qu’une envie : reprendre le train dans l’autre sens » — overall positive while admitting early hardships. She has been accepted since the poster episode, and after three days in Paris she wants to go back."
      },
      {
       "why": "« je me suis rendu compte que je n’étais pas sortie de chez moi depuis quatre jours. Ça m’a fait peur. » — she kept her Paris clients, and no death is mentioned."

@@ -6,7 +6,36 @@
  "checkpoint": "No new difficulties today: listening and reading accuracy ≥ 80%, clearly structured writing with no careless mistakes; a fluent 5-minute monologue without breaking off; write one page with an “exam-day checklist + C1 plan” (concrete weekly arrangements for reading, listening and synthèse practice).",
  "challenge": "Today’s challenge: pick a long programme you’re interested in (10+ minutes) on TV5MONDE or RFI and, afterwards, write an 80-word mini-synthèse with no personal opinion, as your first exercise towards DALF C1; then write a 3-sentence message in French to yourself a year from now.",
  "items": {
-  "reading": {},
+  "reading": {
+   "R50-1": {
+    "questions": [
+     {
+      "why": "« Mais depuis quelques années, un mouvement inverse se dessine. » … « Ce qui renaît porte le même nom, mais répond à un besoin nouveau » — village cafés coming back in a new form. Road checks are only one cause of decline; the topic is rural, not urban."
+     },
+     {
+      "why": "« Derrière ces comptoirs, on trouve rarement un patron traditionnel : ce sont des communes, des associations, des coopératives d’habitants » — councils and residents' groups. Retired owners found no successors."
+     },
+     null,
+     null,
+     {
+      "why": "« Le nouveau café de village ne vit pas de ses seules consommations. Il fait aussi dépôt de pain, épicerie de dépannage, point de retrait de colis, relais de poste » — many services besides drinks. The council owns the premises and charges a token rent; associations are only one kind of user."
+     }
+    ]
+   },
+   "R50-3": {
+    "questions": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Mes ancêtres ont été déportés sur les navires de cet homme, et je traverse chaque matin une place où il trône, en bronze, au-dessus de moi. » — Fatoumata's ancestors were deported on this man's ships; she passes the statue every morning. Évariste and Gaspard argue from teaching and procedure."
+     }
+    ]
+   }
+  },
   "listening": {
    "L50-3": {
     "questions": [
@@ -17,22 +46,59 @@
       "why": "« j’ai eu l’impression de découvrir un autre livre » — he does not criticise the translation."
      },
      {
-      "why": "« Des amis partout : au Québec, en Belgique, au Cameroun » — he has spoken French and Wolof since childhood."
+      "why": "« Des amis partout : au Québec, en Belgique, au Cameroun. C’est une langue qui voyage. » — friends in many countries. He has spoken French and Wolof since childhood."
      },
      {
       "why": "« Ce sont ceux qui continuent de parler quand ils en font une » — she says « Ce ne sont pas ceux qui font le moins de fautes »."
      },
      {
-      "why": "« montre exactement ce qu’on attend à ce niveau : qu’il sait se corriger seul » — a strength, not a weakness."
+      "why": "« Celui qui se reprend d’un mot, « pardon, je voulais dire… », montre exactement ce qu’on attend à ce niveau : qu’il sait se corriger seul. » — he can correct himself. Not a lack of confidence or preparation."
      },
      {
       "why": "« Beaucoup s’entraînent à exposer, et s’effondrent à la première objection. Or c’est là que l’épreuve commence vraiment » — reciting a textbook idea is worse than clumsily defending one’s own."
      },
      {
-      "why": "« L’application m’a appris à reconnaître la bonne réponse parmi quatre. Elle ne m’a jamais obligé à en produire une » — he admits he learned words and conjugations."
+      "why": "« L’application m’a appris à reconnaître la bonne réponse parmi quatre. Elle ne m’a jamais obligé à en produire une » — recognising, not producing. He did learn words, and the app kept praising him."
      },
      {
       "why": "« La première séance a été humiliante. C’est, je crois, la première fois en deux ans que j’apprenais vraiment quelque chose » — he kept the app."
+     }
+    ]
+   },
+   "L50-1": {
+    "questions": [
+     {
+      "why": "« À quelques jours des examens, beaucoup d’entre vous nous écrivent pour nous dire qu’ils sont stressés. Franchement, pour les aider, nous recevons Nicolas Berthier » — to help candidates manage exam stress. No criticism of exams, no biology."
+     },
+     {
+      "why": "« un certain niveau de stress est utile : il mobilise l’attention, il donne de l’énergie. Le problème, c’est quand il dépasse un seuil et qu’il paralyse. » — useful up to a threshold. It need not be eliminated."
+     },
+     {
+      "why": "« je conseille de garder un rythme régulier, de dormir suffisamment et de continuer à faire un peu d’exercice. Et puis, de faire une ou deux simulations dans les conditions réelles, chronomètre en main » — a steady routine and timed mock exams. No last-minute cramming, but no complete break either."
+     },
+     null,
+     {
+      "why": "« On la laisse de côté et on y revient plus tard. Beaucoup d’étudiants perdent un temps précieux à s’acharner sur une difficulté » — skip it and come back. Persisting wastes time."
+     }
+    ]
+   },
+   "L50-2": {
+    "questions": [
+     {
+      "why": "« vous aviez le B2. Qu’est-ce qui a changé entre les deux ? » — how she bridged the gap from C2 to A1. Not settling in Lyon or teaching Chinese."
+     },
+     null,
+     null,
+     {
+      "why": "« Le soir, je lui présentais un exposé de dix minutes sur un sujet d’actualité, et elle me posait des questions difficiles. » — talks to her flatmate, followed by hard questions. No pronunciation classes or recordings."
+     },
+     null,
+     {
+      "why": "« Ce qui m’a aidée, c’est d’écouter chaque matin la même émission de radio : à force d’entendre les mêmes voix, j’ai fini par deviner quand elles plaisantaient. » — the same radio show every morning. She says grammar gives no clue to irony."
+     },
+     null,
+     {
+      "why": "« Pendant des mois, j’ai cru qu’il fallait écrire le plus possible pour montrer mon niveau. » … « J’en étais vexée ; elle avait raison. » — she mistook quantity for quality. She was upset but admits the teacher was right; her texts were too long, not too short."
      }
     ]
    }

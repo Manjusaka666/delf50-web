@@ -33,7 +33,9 @@
      },
      null,
      null,
-     null,
+     {
+      "why": "« On me dira que tout dépend de l’usage. J’en conviens volontiers. Un traducteur chevronné qui confie un premier jet à la machine pour se concentrer sur les nuances ne s’appauvrit pas » — a concession to legitimate use, after which the warning about beginners stands. The translator still handles the nuances, and professionals are not told to give the tools up."
+     },
      {
       "why": "« On ne peut déléguer sans risque que ce que l’on saurait faire soi-même. » — experienced translators are not at risk. (French in the passage: chevronné)"
      }
@@ -44,7 +46,7 @@
    "L07-1": {
     "questions": [
      {
-      "why": "« Bien que ce principe paraisse évident, il est très difficile à appliquer. » — no sanctions are mentioned; parents are just one example."
+      "why": "« la déconnexion n’a de sens que si l’on réfléchit aussi à l’organisation du travail » — managers' example and work organisation matter more than the rule. Penalties are never mentioned, and personal limits are just one tip beside collective action."
      },
      {
       "why": "« en dehors de ses horaires de travail, un salarié n’est pas obligé de lire ses messages professionnels ni d’y répondre » — a right, not a ban or a duty."
@@ -53,11 +55,15 @@
    },
    "L07-2": {
     "questions": [
-     null,
      {
-      "why": "« pour les commerçants, il y a moins de risques de vol » — the other two are her arguments for cash."
+      "why": "« Franchement, je le crois. Même si le numérique est l’avenir, garder la possibilité de payer en billets, c’est garder une liberté de choix. » — she accepts digital payment as the future but wants cash kept as an option. She does not want cash to dominate again nor call cards too risky."
      },
-     null,
+     {
+      "why": "« Pour beaucoup de gens, sans aucun doute. » … « Mais bien que le paiement électronique progresse partout, l’argent liquide reste indispensable pour une partie de la population. » — she grants the benefits but some people still need cash. She does not call them exaggerated, and customers benefit too (no change needed)."
+     },
+     {
+      "why": "« Et puis il y a la question de la vie privée : chaque paiement électronique laisse une trace. » — privacy: every card payment is recorded. Cards actually reduce theft risk for shops, and hidden card fees are never mentioned."
+     },
      null,
      {
       "why": "« un commerçant ne peut pas les refuser, sauf si le client n’a pas l’appoint ou si la somme dépasse mille euros » — 150 euros is the fine."

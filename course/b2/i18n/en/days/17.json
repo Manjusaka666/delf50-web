@@ -9,10 +9,14 @@
   "reading": {
    "R17-1": {
     "questions": [
-     null,
-     null,
      {
-      "why": "« Ce sont les demandes répétées des États africains, restées sans réponse pendant des décennies, qui ont fini par imposer la question. » — the cleft Ce sont… qui stresses the African demands; the report came afterwards."
+      "why": "« c’est la première fois qu’un ensemble aussi important était rendu par la France à un pays africain. » … « Cette restitution est l’aboutissement d’un long processus. » — a striking case that opens a wider debate on restitution. The article is not mainly a denunciation of 1892 nor an advert for a museum."
+     },
+     {
+      "why": "« Exposées à Cotonou, ces œuvres ont attiré en trois mois plus de deux cent mille visiteurs, dont beaucoup n’avaient jamais franchi la porte d’un musée. » — it drew people who did not usually visit museums. Nothing about foreign tourists or museums being closed."
+     },
+     {
+      "why": "« Ce sont les demandes répétées des États africains, restées sans réponse pendant des décennies, qui ont fini par imposer la question. » — persistent, long-ignored demands from African states. European museums did not take the initiative, and the report only measured the scale afterwards."
      }
     ]
    },
@@ -31,11 +35,25 @@
   "listening": {
    "L17-2": {
     "questions": [
-     null,
-     null,
+     {
+      "why": "« Nous enregistrons les souvenirs des habitants les plus âgés » … « nous en faisons des balades sonores qu’on peut écouter sur son téléphone en se promenant dans les rues. » — elders' memories turned into sound walks. The photo exhibition is a future one-off, and there is no audiovisual training."
+     },
      null,
      {
+      "why": "« Ce que je trouve formidable, c’est que des liens se créent entre des générations qui ne se parlaient pas. » — generations that never talked now connect. The shops are only remembered, and no reconciliation is mentioned."
+     },
+     {
       "why": "« Ce n’est qu’à la quatrième rencontre qu’il a raconté la grève de 1968. C’est là que j’ai compris qu’il fallait du temps » — Ce n’est qu’à… que = not until."
+     },
+     null,
+     {
+      "why": "« nous ne corrigeons pas les témoins : ce sont leurs souvenirs qui nous intéressent. Mais lorsqu’une date est fausse, nous le signalons dans le commentaire. » — testimony kept intact, accuracy preserved separately. They neither sacrifice the accounts nor dismiss dates, since a historian checks the archives."
+     },
+     {
+      "why": "« Au départ, nous pensions faire appel à eux pour la partie technique : enregistrer, monter les fichiers sonores. Mais les collégiens ont voulu poser eux-mêmes les questions. » — they went beyond the technical role planned for them. No speed comparison, and they did not recruit their teachers."
+     },
+     {
+      "why": "« Les professeurs d’histoire nous disent que les élèves retiennent beaucoup mieux une période quand ils ont entendu quelqu’un la raconter. » — a living account fixes knowledge. Teachers do not say archives bore pupils or that the project should replace lessons."
      }
     ]
    },
@@ -64,6 +82,17 @@
      },
      {
       "why": "« ce sont souvent les mêmes qui refusent tout changement d’usage et qui n’y entrent jamais » — funding and selling are not mentioned."
+     }
+    ]
+   },
+   "L17-1": {
+    "questions": [
+     {
+      "why": "« faut-il le reconstruire à l’identique ou oser un geste contemporain ? » — identical rebuilding versus a contemporary design. No parish conflict or demolition is discussed."
+     },
+     null,
+     {
+      "why": "« ce clocher-là n’était pas d’origine. Il avait lui-même remplacé, en 1860, une tour plus ancienne. Autrement dit, chaque époque a laissé sa marque sur ce monument. » — she questions the idea of one authentic original state. She does not deny its value, and cost is not the point here. (figures: 1860)"
      }
     ]
    }

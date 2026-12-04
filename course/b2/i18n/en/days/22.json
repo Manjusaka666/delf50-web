@@ -9,9 +9,17 @@
   "reading": {
    "R22-1": {
     "questions": [
-     null,
+     {
+      "why": "« Les premiers résultats sont encourageants. » … « La mesure ne fait pourtant pas l’unanimité. » … « Reste que les quotas déplacent parfois le problème sans le résoudre. » — effective locally, yet flawed and sometimes unfair. It works, and tourism businesses oppose it."
+     },
      {
       "why": "« ont mesuré leur succès au nombre de visiteurs qu’ils avaient attirés » (French in the passage: attirés)"
+     },
+     {
+      "why": "« Les sols, piétinés, s’étaient érodés au point de mettre à nu les racines des pins » — severe erosion from trampling. No tree felling or fires are mentioned."
+     },
+     {
+      "why": "« Les visiteurs eux-mêmes, que la mesure avait d’abord irrités, se disent satisfaits à plus de 90 % » — from irritation to broad approval, the opposite of the other two paths."
      }
     ]
    },
@@ -25,6 +33,16 @@
      null,
      {
       "why": "« On aura construit une usine à gaz » (French in the passage: à)"
+     }
+    ]
+   },
+   "R22-2": {
+    "questions": [
+     null,
+     null,
+     null,
+     {
+      "why": "« tout le monde va au même endroit. » … « ils se pressent désormais devant une boulangerie qu’une série a rendue célèbre. » — crowds go where screens send them. It is not real interest in local life or food over monuments."
      }
     ]
    }
@@ -55,6 +73,48 @@
      },
      {
       "why": "« celles qui ont posé une limite avant d’être débordées » … « Après, il est trop tard » — housing reserved for residents, for instance; he claims no ready-made solution."
+     }
+    ]
+   },
+   "L22-1": {
+    "questions": [
+     {
+      "why": "« nous avons analysé des centaines de commentaires. » … « Il y a deux ans, une série d’avis très négatifs est apparue en quelques jours sur notre page. » — an association's analysis and a hotelier's experience. No academic studies or dissatisfied guests."
+     },
+     {
+      "why": "« des textes très courts, tous publiés la même semaine, souvent écrits dans le même style. » — text form and timing. Star counts and authors' origin are not mentioned."
+     },
+     null,
+     {
+      "why": "« j’ai signalé les avis à la plateforme, qui a fini par les supprimer, mais il a fallu six semaines. » — it acted, but slowly, while bookings had fallen. It did not refuse, and the hotelier checked the register herself."
+     },
+     null,
+     {
+      "why": "« lisez les avis détaillés, surtout les avis moyens, qui sont souvent les plus honnêtes. » — they tend to be the most sincere. Nothing about quantity or regular guests."
+     },
+     null,
+     {
+      "why": "« certaines le font déjà : elles n’autorisent un avis qu’après une réservation effectuée sur leur propre site. Les faux avis y sont beaucoup plus rares. » — some platforms already do it successfully. No hotelier opposition or law is mentioned."
+     }
+    ]
+   },
+   "L22-2": {
+    "questions": [
+     {
+      "why": "« vous prêtez votre logement à une famille, et elle vous prête le sien » … « Il n’y a pas d’argent échangé » — a mutual loan of homes, no money. Not a cheap rental, and owners are away."
+     },
+     {
+      "why": "« elle y avait noté ses adresses préférées, le nom de sa boulangère, les horaires du marché. » … « nous avons découvert la ville comme des habitants. » — seeing the city through a local's eyes. No savings on tours or lasting friendship mentioned."
+     },
+     null,
+     null,
+     {
+      "why": "« Mais cette contrainte, je l’ai finalement trouvée utile : on redécouvre son propre logement avec les yeux d’un visiteur. » — you see your home afresh. Nothing about subscription fees or neighbours."
+     },
+     null,
+     null,
+     {
+      "why": "« Depuis, je prends systématiquement une assurance annulation. » — she always takes cancellation insurance. No last-minute tickets or only known families."
      }
     ]
    }

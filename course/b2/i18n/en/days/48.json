@@ -6,7 +6,38 @@
  "checkpoint": "Each part of the exposé cites at least two different documents; the problem is phrased as Dans quelle mesure… ? or Faut-il… ?; the 7-minute monologue has an introduction, two parts and a conclusion; reading and listening accuracy ≥ 80%.",
  "challenge": "Today’s challenge: find a science-ethics news item (genetics, artificial intelligence, health data, etc.) on RFI’s « Journal en français facile » or TV5MONDE, write a problem statement with Dans quelle mesure… ?, then a 4-line exposé outline using Dans un premier temps / Dans un second temps, and record a 1-minute introduction.",
  "items": {
-  "reading": {},
+  "reading": {
+   "R48-1": {
+    "questions": [
+     {
+      "why": "« Leur promesse est considérable ; les questions qu’ils posent ne le sont pas moins. » — a mixed assessment: real gains, open issues. No call to suspend it, no prediction that radiologists will be replaced."
+     },
+     null,
+     {
+      "why": "« Dans un pays où il faut parfois attendre trois mois pour un examen, et où des régions entières manquent de spécialistes, l’argument pèse lourd. » — long waits (up to three months) and a shortage of specialists. Nothing about cost or recruitment freezes."
+     },
+     null,
+     null,
+     {
+      "why": "« Face à une machine réputée fiable, le médecin tend à relâcher sa vigilance. » — doctors relax their vigilance before a trusted tool. Beginners actually follow the machine more, not less."
+     }
+    ]
+   },
+   "R48-2": {
+    "questions": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Une civilisation se juge moins à l’âge qu’atteignent ses champions qu’à la manière dont elle traite ses vieillards ordinaires. » — by how it treats ordinary old people. Not record ages or anti-ageing spending."
+     }
+    ]
+   }
+  },
   "listening": {
    "L48-3": {
     "questions": [
@@ -30,6 +61,43 @@
      },
      {
       "why": "« qui commencent par apprendre, interrogent des experts en désaccord, puis rédigent ensemble un avis » — « l’on n’y fait pas salle comble », and « Cela coûte du temps »."
+     }
+    ]
+   },
+   "L48-1": {
+    "questions": [
+     {
+      "why": "« les tests génétiques vendus sur internet » … « elle avait reçu cette information par courriel, un vendredi soir, sans personne pour la lui expliquer. » — the risks of genetic tests without medical support. Alzheimer's is only an example; costs are not discussed."
+     },
+     {
+      "why": "« beaucoup de porteurs de ce variant ne développeront jamais la maladie, et beaucoup de malades ne le portent pas. » — carrying the variant does not mean falling ill. The test was not wrong; no cure is mentioned."
+     },
+     null,
+     {
+      "why": "« avant de faire un test, on prend le temps d’en parler » … « on annonce le résultat en consultation, jamais seulement par écrit. » — a discussion beforehand, results given face to face. It is not compulsory; some prefer not to know."
+     },
+     null,
+     null,
+     {
+      "why": "« je conseille toujours de faire vérifier un résultat inquiétant avant de prendre la moindre décision. » — have it checked before deciding anything, in a medical lab rather than another online company."
+     }
+    ]
+   },
+   "L48-2": {
+    "questions": [
+     {
+      "why": "« la police dispose de l’ADN d’un suspect inconnu » … « on le compare à ceux que des particuliers ont versés dans des bases de généalogie en ligne. » — using genealogy databases to identify criminals. Not the sites' popularity or police errors."
+     },
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Pour l’instant, très peu, parce que la loi française est beaucoup plus restrictive. » — French law is much stricter. Some victims' families actually want these methods allowed."
+     },
+     null,
+     {
+      "why": "« Faute de telles règles, préviennent-ils, nous aurons constitué sans jamais l’avoir décidé un fichier génétique de toute la population. » — an unplanned genetic database of the whole population."
      }
     ]
    }

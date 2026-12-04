@@ -6,12 +6,44 @@
  "checkpoint": "Reading and listening accuracy ≥80%; correct use of plus… plus (no que, no inversion), d’autant plus que and le moindre / pire; forum post ≥220 words with correct comparative structures; can compare three ways of getting around from data and make a recommendation.",
  "challenge": "Today’s challenge: find a news item on RFI’s « Journal en français facile » or TV5MONDE about transport, travel or urban planning, compare it with the situation in your town in 3 sentences (using at least plus… plus and d’autant plus que), or record 1 minute comparing two ways you get around each day.",
  "items": {
-  "reading": {},
+  "reading": {
+   "R20-1": {
+    "questions": [
+     {
+      "why": "« La réponse des études les plus complètes est oui, mais avec des nuances importantes. » — yes, with significant limits. The manufacturing debt is repaid over time, and the studies are thorough."
+     },
+     null,
+     null,
+     {
+      "why": "« Ce bilan dépend toutefois d’un facteur que les constructeurs mettent peu en avant : le poids. » … « Or les modèles les plus vendus sont des véhicules de loisirs volumineux » — weight undermines the green image of their best-sellers. Nothing about measurement problems or buyers' indifference."
+     },
+     null,
+     {
+      "why": "« Les propriétaires d’une maison avec garage branchent leur véhicule la nuit sans difficulté ; pour ceux qui vivent en appartement, la situation est d’autant plus compliquée » — house owners versus flat dwellers. No urban/rural or new/used comparison is made."
+     },
+     {
+      "why": "« Le marché de l’occasion, enfin, demeure étroit, alors que c’est là que s’équipent les ménages modestes. » — it limits access for low-income households. No link to recycling or new-car prices."
+     }
+    ]
+   },
+   "R20-2": {
+    "questions": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« les cyclistes, d’autant plus nombreux que la différence de vitesse avec les voitures se réduit, cessent de frôler la mort à chaque dépassement. » — a smaller speed gap makes cycling safer. No new lanes are mentioned, and the author says little time is lost."
+     }
+    ]
+   }
+  },
   "listening": {
    "L20-3": {
     "questions": [
      {
-      "why": "« L’argument est solide. Mais dans le wagon, on nous en oppose un autre » — the reporter first grants the region’s point, then gives passengers’ objections."
+      "why": "« L’argument est solide. Mais dans le wagon, on nous en oppose un autre. » — it grants the financial logic, then raises other concerns. It neither rejects the figures nor backs closure."
      },
      {
       "why": "« la moitié des habitués avaient alors acheté une voiture, et n’étaient jamais revenus » — after six months’ closure half the regulars never came back; punctuality is not mentioned."
@@ -20,7 +52,7 @@
       "why": "« On les juge peu fréquentées, on réduit donc le nombre de trains ; les horaires deviennent impraticables, et la fréquentation baisse encore » — a vicious circle; train cost is a fact, not the paradox, and the schoolgirl does not want the coach."
      },
      {
-      "why": "« une partie de leurs utilisateurs prenaient auparavant le bus depuis leur village : ils ont repris le volant » — the centre has « moins de bruit », and surrounding areas see more cars."
+      "why": "« une partie de leurs utilisateurs prenaient auparavant le bus depuis leur village : ils ont repris le volant jusqu’au parking, parce que c’est plus commode. » — former bus users drive again. The centre got quieter and surrounding towns see more traffic."
      },
      {
       "why": "« Mais les communes alentour voient passer davantage de voitures qu’avant » — the centre gains while surrounding towns take more traffic."
@@ -29,10 +61,34 @@
       "why": "« l’automobiliste veut conduire le plus longtemps possible » — car parks twenty kilometres out mean leaving the car earlier; cost and central parking spaces are not mentioned."
      },
      {
-      "why": "« On présente toujours les bus de nuit comme un service pour les fêtards » — she notices night workers; about twenty people are waiting, so buses are not empty."
+      "why": "« On présente toujours les bus de nuit comme un service pour les fêtards, et c’est ainsi qu’on les supprime sans remords quand le budget se resserre. » — this image makes cuts easy. She stresses night workers, not students or popularity."
      },
      {
       "why": "« C’est demander à une aide-soignante de marcher une heure après douze heures de garde » — a concrete image of what cutting the line costs; pay and taxis are not her demands."
+     }
+    ]
+   },
+   "L20-1": {
+    "questions": [
+     {
+      "why": "« Sylvie Marin, vous êtes adjointe au maire de Vauclair, une ville qui a instauré la gratuité » … « Olivier Dumas, vous êtes plus sceptique ? » — a deputy mayor defending an existing policy versus a sceptical economist. Not two officials, and she has no regrets."
+     },
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Les tickets ne rapportaient d’ailleurs que quinze pour cent du coût du réseau : le reste était déjà payé par la collectivité. » — giving up ticket revenue cost relatively little. She does not say fares were too low, nor that companies pay most."
+     }
+    ]
+   },
+   "L20-2": {
+    "questions": [
+     {
+      "why": "« Donc, plus vous roulez, plus l’électrique devient avantageuse. » … « Sinon, le calcul change du tout au tout. » — worthwhile for some drivers only. Not cheaper in every case, nor too expensive for most."
+     },
+     {
+      "why": "« Si vous la rechargez chez vous, cent kilomètres vous reviennent environ deux… non, trois fois moins cher qu’avec de l’essence. » … « Donc, plus vous roulez, plus l’électrique devient avantageuse. » — the more you drive, the faster it pays off. Low-mileage drivers take years, and motorway fast charging costs almost as much as petrol."
      }
     ]
    }

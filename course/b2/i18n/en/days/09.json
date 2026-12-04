@@ -9,9 +9,15 @@
   "reading": {
    "R09-1": {
     "questions": [
-     null,
-     null,
-     null,
+     {
+      "why": "« Le pays n’a pourtant jamais compté autant de praticiens : le problème n’est pas leur nombre, mais leur répartition. On dénombre quatre fois plus de généralistes par habitant sur la Côte d’Azur que dans le centre de la France. » — the comparison proves the issue is distribution, not numbers. Tourist regions attracting patients is not mentioned, and record numbers do not mean too many."
+     },
+     {
+      "why": "« pour maîtriser les dépenses de santé, l’État a limité le nombre d’étudiants admis en médecine. On pensait alors que moins de médecins signifierait moins de prescriptions. » — fewer doctors were expected to mean fewer prescriptions and lower spending. Distribution and training quality were not the rationale."
+     },
+     {
+      "why": "« Si l’on avait formé davantage de praticiens à l’époque, les départs massifs à la retraite que l’on observe aujourd’hui auraient été compensés. » — retirements would have been offset. The appeal of general practice and the effect of bonuses are unrelated to this hypothesis."
+     },
      null,
      null,
      null,
@@ -47,13 +53,21 @@
   "listening": {
    "L09-1": {
     "questions": [
-     null,
-     null,
+     {
+      "why": "« C’est un cercle vertueux. » … « Oui, et c’est le principal frein. » … « Ensuite, il y a toujours un risque d’abandon » — promising but held back by cost and drop-out. It is prescribed to some patients, not as a universal drug substitute, and its benefits are presented as real."
+     },
      null,
      null,
      null,
      {
-      "why": "« on creuse encore les inégalités de santé » (French in the passage: inégalités)"
+      "why": "« Bon, au bout de quelques semaines, les patients se sentent mieux, dorment mieux, et ça les motive à continuer. C’est un cercle vertueux. » — feeling better fuels motivation. Prescription renewal is not mentioned, and the group effect comes later in a different story."
+     },
+     {
+      "why": "« il faudrait que chacun puisse en bénéficier, indépendamment de ses revenus. Sinon, on creuse encore les inégalités de santé. » — only those who can pay would benefit. Doctors giving up and the symbolic weight of prescriptions are unrelated to cost."
+     },
+     null,
+     {
+      "why": "« Si on avait commencé il y a vingt ans, on aurait sans doute évité beaucoup de maladies. Mais il n’est jamais trop tard » — he regrets the delay but says it is never too late. He does not blame patients and explicitly denies that prevention comes too late."
      }
     ]
    },
@@ -79,6 +93,24 @@
      },
      {
       "why": "« La vaccination chez le médecin était aussi l’occasion de parler d’autre chose » … « Cette conversation-là disparaît » — she misses the chance to talk about blood pressure or mood; injection errors and income are not mentioned."
+     }
+    ]
+   },
+   "L09-2": {
+    "questions": [
+     {
+      "why": "« Et chez les adolescents, c’est encore pire. » … « Vous disiez que la situation est pire chez les adolescents. Pourquoi ? » — it announces a worse case explained later. The survey covered adults, and she says teenagers are not to blame, without criticising parents."
+     },
+     {
+      "why": "« Mais quand le manque de sommeil devient chronique, on accumule ce qu’on appelle une dette de sommeil. Et cette dette, on finit par la payer » — chronic loss is eventually paid for. Weekend catch-up only partly works, and chronic short nights, not just sleepless ones, cause harm."
+     },
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Franchement, vous verrez : si chacun dormait une demi-heure de plus, on serait tous de bien meilleure humeur le matin ! » — a light-hearted promise of a shared benefit, neither alarmist nor reproachful."
      }
     ]
    }

@@ -6,7 +6,33 @@
  "checkpoint": "Reading and listening accuracy ≥80%; in the monologue, state the problem and announce the outline within 30 seconds, speak for at least 5 minutes with no pause longer than 5 seconds; use at least 3 cleft sentences and 3 different expressions of cause.",
  "challenge": "Today’s challenge: find a news item about work (remote working, the four-day week, career change, etc.) on RFI’s « Journal en français facile » or TV5MONDE and record a 2-minute mini-monologue on your phone: start with « Ce qui me frappe dans cette information, c’est que… » and announce a two-point outline.",
  "items": {
-  "reading": {},
+  "reading": {
+   "R36-1": {
+    "questions": [
+     {
+      "why": "« Les employés conservaient l’intégralité de leur salaire en travaillant 80 % du temps, à condition de maintenir le même niveau de production. » — output had to stay the same. No pay cut, no on-call day off. (figures: 80)"
+     },
+     null,
+     {
+      "why": "« Les réunions ont été raccourcies ou supprimées, les courriels inutiles traqués, des plages de travail sans interruption instaurées. » — cutting useless tasks and meetings. Hiring concerns hospitals; longer days are the French variant."
+     }
+    ]
+   },
+   "R36-2": {
+    "questions": [
+     null,
+     {
+      "why": "« Je l’ai quitté il y a deux ans, non parce que je n’aimais plus soigner, mais parce qu’on m’empêchait de le faire. » — she could no longer care as she thought right. Not weariness or software."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« Nous documentions de plus en plus précisément des soins que nous avions de moins en moins le loisir de donner. » — care is recorded ever more precisely while less is given. Data entry did not shrink, and computers give no care."
+     }
+    ]
+   }
+  },
   "listening": {
    "L36-3": {
     "questions": [
@@ -33,6 +59,30 @@
      },
      {
       "why": "« La prime récompense donc surtout ceux qui pouvaient déjà pédaler : des cadres logés près du centre » — early-shift workers and those living far away cannot benefit."
+     }
+    ]
+   },
+   "L36-1": {
+    "questions": [
+     {
+      "why": "« On entend souvent dire que les jeunes n’auraient plus le goût de l’effort » … « Alors, non, pas vraiment. Ce que montrent nos enquêtes, c’est que les jeunes ne sont pas moins attachés au travail que leurs aînés. » — qualifying a cliché. Not job hunting or interns' conditions."
+     }
+    ]
+   },
+   "L36-2": {
+    "questions": [
+     {
+      "why": "« Je veux parler du présentéisme, c’est-à-dire le fait de rester au bureau plus longtemps que nécessaire, simplement pour être vu. » — staying longer than needed. Sick leave is a consequence, not the practice."
+     },
+     {
+      "why": "« Ce n’est pas forcément qu’il a plus de travail que les autres. C’est souvent qu’il a peur d’être mal jugé s’il part plus tôt. » — fear of being judged. Not necessarily more work, and overtime pay is not mentioned."
+     },
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Dans plusieurs pays du nord de l’Europe, celui qui s’attarde le soir passe pour quelqu’un qui s’organise mal, et non pour un salarié dévoué. » — poor organisation. Not devotion or ambition."
      }
     ]
    }

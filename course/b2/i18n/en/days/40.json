@@ -34,9 +34,59 @@
       "why": "« Faut-il donc renoncer à ces courses ? Je ne le crois pas » … « il me reste à faire le chèque » — a direct gift would give research fourteen euros."
      }
     ]
+   },
+   "L40-1": {
+    "questions": [
+     {
+      "why": "« Le dernier médecin du bourg était parti à la retraite sans trouver de successeur » … « Mais certaines ont trouvé des solutions. » — coping after the last doctor left. No hospital, no local nurse training."
+     },
+     {
+      "why": "« Certains patients âgés, qui ne conduisent plus, ne se soignaient tout simplement plus. » — they had stopped seeking care. No free transport or home visits."
+     },
+     null,
+     null,
+     {
+      "why": "« Écoutez, nous recevons beaucoup plus de demandes que nous ne pouvons en accepter. » — demand exceeds capacity. No doctor has left, and teleconsultation is only a supplement."
+     },
+     null,
+     {
+      "why": "« Je crains qu’on présente parfois la télémédecine comme une solution miracle, pour éviter de se poser la vraie question : comment donner envie aux médecins de venir s’installer ici. » — it may dodge the question of attracting doctors. Not about city specialists or banning surgeries."
+     }
+    ]
+   },
+   "L40-2": {
+    "questions": [
+     {
+      "why": "« Quand j’ai commencé, nous étions à peine douze joueuses » … « Aujourd’hui, nous avons trois équipes » — from twelve players to three teams. Not shrinking or stable."
+     }
+    ]
    }
   },
-  "reading": {}
+  "reading": {
+   "R40-1": {
+    "questions": [
+     {
+      "why": "« plutôt que de vendre des objets, pourquoi ne pas vendre le service qu’ils rendent ? » — charging for use rather than selling ownership. It favours durability and does not stop new sales."
+     }
+    ]
+   },
+   "R40-2": {
+    "questions": [
+     null,
+     {
+      "why": "« Le mot, dans notre langue, a pris une nuance de condescendance » — a compliment tinged with disdain. It is used when there is nothing to say about skills; business schools teach assertiveness."
+     },
+     {
+      "why": "« Celui qui cède par peur du conflit n’est pas gentil ; il est craintif. » — he acts out of fear. Flattery is another case, and real kindness is what takes strength."
+     },
+     null,
+     null,
+     {
+      "why": "« Partout, les groupes où règnent l’entraide et le respect obtiennent de meilleurs résultats que ceux où domine la compétition. » — cooperation beats rivalry. The research does not show helpful people being exploited."
+     }
+    ]
+   }
+  }
  },
  "vocab": {
   "V40-01": {

@@ -10,7 +10,7 @@
    "R03-1": {
     "questions": [
      {
-      "why": "« Leur travail consiste à examiner ce que les autres publient » … « c’est là sa première faiblesse » — the job of fact-checkers and its limits. They do not write dispatches; fake-image tools are one paragraph."
+      "why": "« Ce travail exige du temps, et c’est là sa première faiblesse. » … « La seconde difficulté touche à la confiance. » … « Faut-il en conclure que la bataille est perdue ? Lucien Abadie s’y refuse. » — the article presents the job, its weaknesses, and its value. Fake images complicate the task but the expert refuses defeat; partiality is an accusation the article reports, not endorses."
      },
      {
       "why": "« Neuf fois sur dix, la photo est authentique, mais elle a été prise ailleurs ou à un autre moment. » — shadows are a clue for dating, not something altered."
@@ -41,7 +41,7 @@
       "why": "« On croit volontiers qu’être informé plus vite, c’est être mieux informé. Il me semble que c’est confondre la quantité et la compréhension. » — life-saving alerts are a concession, and he says newsrooms are not less careful."
      },
      {
-      "why": "« on ne savait rien de ce qui se passait, et l’on ne s’en portait pas plus mal » — people were no worse off."
+      "why": "« Entre les deux, il ne se passait rien, ou plutôt on ne savait rien de ce qui se passait, et l’on ne s’en portait pas plus mal. » — he corrects himself: events did happen, people just did not know, and this did them no harm. He expresses no regret and does not compare reliability."
      },
      {
       "why": "« doit remplir vingt-quatre heures d’antenne, qu’il y ait ou non quelque chose à dire. Elle comble donc le vide » — audience taste and staff shortages are not mentioned."
@@ -84,7 +84,7 @@
    "L03-1": {
     "questions": [
      {
-      "why": "« peut-on encore faire confiance à l’information gratuite ? » — prices and phones are side details."
+      "why": "« Sandrine Michaud, journaliste dans un hebdomadaire régional, et Paul Okafor, professeur d’histoire-géographie » … « Non, et je ne voudrais pas qu’on caricature. » … « je ne crois pas que le fait de payer garantisse la qualité » — a journalist and a teacher. Neither is a partisan of paid or free news: she admits serious free sites exist, he doubts paying guarantees quality."
      },
      {
       "why": "« quelqu’un paie quand même, souvent la publicité. Et il est évident que la publicité récompense ce qui attire les clics, pas forcément ce qui est exact. » — she says some free sites are serious; amateurs are not mentioned."
@@ -103,23 +103,23 @@
       "why": "« elle coule toute seule. Mais quand on leur montre combien coûte une enquête, les choses changent » — the image means they think news comes for free, not that it is vital or impure."
      },
      {
-      "why": "« J’espère surtout que l’éducation aux médias deviendra une priorité, et pas seulement une option. » — direct reader funding is Sandrine’s idea."
+      "why": "« Moi aussi. J’espère surtout que l’éducation aux médias deviendra une priorité, et pas seulement une option. » — “not just an option” implies media education is still optional today. He shares her optimism about reader funding; his students' reluctance to pay came earlier."
      }
     ]
    },
    "L03-2": {
     "questions": [
      {
-      "why": "« comment une rumeur a enflammé une petite ville » — the petition targeted the rumoured closure, not the works."
+      "why": "« quand on a contacté la mairie » … « J’ai voulu remonter à l’origine. » … « La mairie n’est pas exempte de reproches. » — she works back from the effects to the source, like an investigation. She calls the first poster sincere and also criticises the town hall, so it is neither an indictment of residents nor a defence of the council."
      },
      {
-      "why": "« la piscine va bien fermer… mais seulement trois semaines, pour des travaux de rénovation » — permanent closure was the rumour."
+      "why": "« la piscine va bien fermer… mais seulement trois semaines, pour des travaux de rénovation » — a real but temporary closure was blown up into a permanent one. The works were voted, not abandoned, and the council was not hiding a closure."
      },
      {
       "why": "« Enfin, et c’est sans doute le point essentiel, personne n’a pensé à poser la question directement à la mairie avant de partager. » — attachment is one cause but not the main one; the petition is a consequence."
      },
      {
-      "why": "« Le standard de la mairie a reçu plus de quatre cents appels en deux jours, au point que les agents ne pouvaient plus répondre aux demandes ordinaires. » — the manager posted a clarification; he did not resign."
+      "why": "« Les conséquences, elles, ont été bien réelles. Le standard de la mairie a reçu plus de quatre cents appels en deux jours » — the list of consequences shows that a false rumour has tangible effects. The attack on the director is just one example, and attachment to the pool was cited earlier as a cause."
      },
      {
       "why": "« Il parlait de son propre contrat, qui s’achevait ce jour-là. » … « personne n’a menti ; chacun a simplement complété ce qu’il ne savait pas » — the first poster acted in good faith."

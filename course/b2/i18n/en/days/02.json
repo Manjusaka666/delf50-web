@@ -46,7 +46,9 @@
      {
       "why": "« je ne regrette nullement l’époque où l’on tenait pour normal de souffrir à son poste » — a pre-emptive clarification; he does not miss the past."
      },
-     null,
+     {
+      "why": "« Car une condition, on la doit au salarié ; un résultat, on l’exige de lui. Dès lors que l’entreprise se donne pour objectif que chacun soit heureux, celui qui ne l’est pas devient un problème. » — once happiness is a required result, the unhappy employee becomes the problem. Lower absenteeism is the effect of good conditions, and the author says firms avoid reorganising."
+     },
      {
       "why": "« Qu’elle fît parfaitement son métier semblait secondaire » — she worked perfectly yet was blamed for not smiling."
      },
@@ -66,6 +68,13 @@
      null,
      {
       "why": "« présenté comme une modernisation. Personne n’a été dupe : il s’agissait de louer un étage de moins » — nobody was fooled: it was a cost cut. (French in the passage: être)"
+     },
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« il y a sept postes pour dix personnes, et les jours de réunion, certains travaillent debout dans la cuisine » — Clothilde says some people end up with no real desk. Honorine arrives early to get a seat by a window, not because seats run out; Rodrigue is satisfied."
      }
     ]
    }
@@ -74,7 +83,7 @@
    "L02-1": {
     "questions": [
      {
-      "why": "« nous parlons de fatigue au travail » … « On entend beaucoup parler d’épuisement professionnel. » — burnout and prevention; the law is only mentioned in passing."
+      "why": "« j’aimerais tellement qu’ils viennent me voir avant d’en arriver là » … « Ce qui manque souvent, c’est un espace où l’on puisse parler de la charge de travail » … « Qu’ils n’attendent pas d’être à bout pour demander de l’aide. » — her recurring point is that silence and delay worsen a preventable problem. She rejects working hours as the main cause and refuses to blame managers, who are overwhelmed too."
      },
      {
       "why": "« les gens viennent de plus en plus tard. Souvent, ils attendent que leur corps les oblige à s’arrêter » — back pain is one example; ignoring advice is not mentioned."
@@ -89,7 +98,7 @@
       "why": "« La loi exige que l’employeur protège la santé de ses salariés » … « je ne veux pas qu’on caricature : beaucoup de managers sont eux-mêmes débordés » — employers have legal duties, but she refuses to caricature managers."
      },
      {
-      "why": "« Il a fallu que la directrice reconnaisse elle-même qu’elle était parfois dépassée pour que la parole se libère. » — anonymous meetings and outside facilitators are not mentioned."
+      "why": "« Au début, personne n’osait s’exprimer. Il a fallu que la directrice reconnaisse elle-même qu’elle était parfois dépassée pour que la parole se libère. » — staff spoke only once the director admitted her own difficulties. The monthly meetings alone were not enough, and no outside party is mentioned."
      },
      {
       "why": "« qui faisait pourtant les mêmes horaires qu’il y a dix ans » … « Je ne suis pas fatiguée de travailler, je suis fatiguée de mal travailler. » — same hours; what changed is paperwork instead of care."
@@ -102,7 +111,7 @@
    "L02-2": {
     "questions": [
      {
-      "why": "« ces grands espaces ouverts où personne n’a plus de place attitrée » — remote work and staggered hours are not discussed."
+      "why": "« Ça peut paraître anecdotique, mais ces petits repères comptent énormément » … « Les chiffres confirment ces témoignages. » … « faites le calcul » — he backs each testimony with figures. He says they only seem anecdotal, and he does not want the model abandoned."
      },
      {
       "why": "« Les entreprises veulent que les équipes se croisent davantage » … « cela permet aussi d’économiser des mètres carrés » — staff were not asked, and no regulation is mentioned."
@@ -117,7 +126,7 @@
       "why": "« alors que ces espaces étaient censés multiplier les échanges, les conversations de vive voix y ont diminué » — people message and wear headphones instead of talking."
      },
      {
-      "why": "« la direction a demandé aux équipes de redessiner elles-mêmes les plateaux » — no return to individual offices, no remote work."
+      "why": "« Les économies de surface sont moindres que prévu, mais l’absentéisme a reculé, ce qui, tout compte fait, revient moins cher. » — giving up some savings paid off. The fix introduced team zones rather than total freedom, and surface savings were smaller than planned."
      },
      {
       "why": "« sur une année, cela représente près d’une semaine de travail perdue à s’installer. On est loin des économies promises. » — the sum shows the promised savings are largely illusory."
@@ -136,7 +145,7 @@
       "why": "« Les syndicats saluent l’initiative, mais doutent qu’elle soit réalisable sans embauches supplémentaires » — they welcome it in principle but worry about staffing; the one-year trial is the mayor’s wish, and they do not reject the plan."
      },
      {
-      "why": "« avec des résultats contrastés : un meilleur équilibre de vie, mais une fatigue plus grande en fin de journée » — gains and drawbacks; recruitment is the unions’ worry about this town, and nothing says other trials were dropped."
+      "why": "« D’autres collectivités ont déjà tenté l’expérience, avec des résultats contrastés : un meilleur équilibre de vie, mais une fatigue plus grande en fin de journée. » — better balance, but more tiredness. Hiring needs are the unions' worry, not an observed result, and total hours do not fall."
      },
      {
       "why": "« ces bilans sont rédigés par des entreprises volontaires, qui avaient tout intérêt à réussir » — volunteer firms wanted the trial to succeed; the reports do mention fewer absences (« moins d’absences »), and they are written by firms, not employees."
@@ -145,7 +154,7 @@
       "why": "« Je ne dis pas que l’idée est mauvaise. Je dis qu’on confond encore une expérience réussie chez quelques-uns avec une preuve valable pour tous » — he objects to generalising too soon; he explicitly denies the idea is bad, and public service is what he fears would suffer."
      },
      {
-      "why": "« ne fuient pas le travail : elles fuient un travail qui a perdu son sens » — he explicitly denies they want to work less; fear of losing their job is never mentioned."
+      "why": "« les personnes que je reçois ne fuient pas le travail : elles fuient un travail qui a perdu son sens » — he rejects the idea that they want an easier life. Imprudence is the host's question, answered separately by preparation; layoffs are never mentioned."
      },
      {
       "why": "« elles transportent dans leur nouveau métier ce qu’elles savaient faire dans l’ancien » — he calls it a mistake to wipe the slate clean (« L’erreur, c’est de croire qu’il faut tout effacer »), and income drops for two or three years."

@@ -9,12 +9,23 @@
   "reading": {
    "R06-1": {
     "questions": [
-     null,
-     null,
+     {
+      "why": "« Là où une enseigne traditionnelle propose quelques milliers de références par an, la plus connue de ces plateformes met en ligne jusqu’à sept mille nouveaux modèles par jour. » — a few thousand a year versus seven thousand a day conveys the staggering pace. It says nothing about traditional shops resisting or about how prices stay low."
+     },
      null,
      null,
      {
-      "why": "« On montre du doigt le plus mauvais élève pour faire oublier le reste de la classe » — the law spares European chains that are hardly better."
+      "why": "« La première est un malus, c’est-à-dire une pénalité financière ajoutée au prix de chaque article » … « les sommes collectées serviraient à soutenir les fabricants de vêtements durables » — it penalises throwaway fashion and funds durable makers. Shop closures are not compensated, and the influencer ban is the second measure."
+     },
+     {
+      "why": "« en ne visant que les acteurs dont les volumes sont les plus extravagants, la loi épargnerait les grandes chaînes européennes » … « On montre du doigt le plus mauvais élève pour faire oublier le reste de la classe » — singling out the worst distracts from the others. She does not find the law too harsh, nor want consumers targeted."
+     },
+     null,
+     {
+      "why": "« Les parlementaires répondent que le vêtement bon marché coûte cher à l’usage, puisqu’il faut le remplacer sans cesse. » — they dispute that cheap clothes are really cheap over time. No exemption is mentioned, and malus revenue goes to durable manufacturers, not poor households."
+     },
+     {
+      "why": "« Reste à savoir si le texte sera applicable. Les plateformes visées, établies hors d’Europe, ont déjà annoncé qu’elles le contesteraient devant les tribunaux. » — whether the law bites depends on the courts. Parliament is not said to reconsider, and the platforms announced lawsuits, not new practices."
      }
     ]
    },
@@ -38,24 +49,38 @@
   "listening": {
    "L06-1": {
     "questions": [
-     null,
+     {
+      "why": "« quand un site annonce que la livraison est offerte, ce coût ne disparaît pas, il se répercute ailleurs » … « À court terme, oui. Mais regardez les comportements. » — the cost is shifted, not removed. Websites are not said to be ruined, and the benefit to consumers is only short-term."
+     },
      null,
      {
-      "why": "« on commande plus souvent, et en plus petites quantités » — grouping orders is her later proposal, not current behaviour."
+      "why": "« Les camionnettes font donc beaucoup plus de trajets pour transporter beaucoup moins de marchandises, d’où une hausse importante de la circulation en ville et des émissions de CO2. » — more trips with lighter loads. Shoppers driving to stores are not mentioned, and fast driving concerns road safety, not pollution."
      },
      {
       "why": "« d’autres coûtent si peu cher à produire qu’il est plus rentable pour l’entreprise de les écouler en lots à bas prix que de les vérifier un par un » — only some are damaged; no law is mentioned."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« tout le monde paie la livraison, y compris ceux qui viennent chercher leur commande en magasin » … « Vous imaginez les conséquences sur leurs conditions de travail » — store pick-up customers and couriers bear the cost. The cycling shopkeepers are the transparent counter-example, and firms pass the cost on rather than absorbing it."
      }
     ]
    },
    "L06-2": {
     "questions": [
+     {
+      "why": "« c’est tellement facile qu’on finit par ne plus savoir combien on dépense chaque mois » … « Ça l’est, en grande partie. » — our inattention plus deliberate business tactics. It is not a reasoned preference, and the law has not solved it since many sites still cheat."
+     },
+     {
+      "why": "« pris séparément, aucun montant ne paraît inquiétant. Mais une enquête menée auprès de 1 200 ménages montre qu’un foyer cumule en moyenne sept abonnements, pour un total de plus de 80 euros par mois » — small sums add up to over 80 euros. Nothing about ignoring prices or price rises."
+     },
      null,
      null,
      null,
-     null,
-     null,
-     null,
+     {
+      "why": "« C’est une avancée réelle. Encore faudrait-il qu’elle soit appliquée » … « Les contrôles sont rares, si bien que tricher reste rentable. » — a real step forward undermined by lack of enforcement. He neither faults it over free trials nor finds it too demanding."
+     },
      {
       "why": "« dix-neuf d’entre eux cachaient toujours ce bouton tout en bas de la page, ou réclamaient un appel téléphonique » — the law is still widely evaded."
      },

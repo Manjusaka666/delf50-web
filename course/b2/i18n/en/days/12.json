@@ -9,8 +9,12 @@
   "reading": {
    "R12-1": {
     "questions": [
-     null,
-     null,
+     {
+      "why": "« Aucun n’était spécialiste. Tous avaient été désignés par tirage au sort, à partir de listes téléphoniques, de manière à refléter la population française par l’âge, le sexe, la région et le niveau de diplôme. » — the list shows a body built to mirror the country. Health jobs do not dominate, and none were specialists."
+     },
+     {
+      "why": "« Qu’obtient-on si l’on donne à des citoyens ordinaires du temps, des informations contradictoires et la possibilité de discuter entre eux ? » — an experiment in informed, shared deliberation. It contrasts with polls' instant reactions, and no reform was decided in advance."
+     },
      {
       "why": "« elle avait changé trois fois d’avis au fil des auditions » — reported speech in the pluperfect."
      },
@@ -18,7 +22,9 @@
      {
       "why": "« n’ayant de comptes à rendre à personne » (French in the passage: à)"
      },
-     null,
+     {
+      "why": "« Le chef de l’État avait promis que les conclusions seraient transmises au Parlement ; il n’avait pas garanti qu’elles seraient reprises. » — only transmission was promised, not adoption; nothing says the promise came late."
+     },
      {
       "why": "« une minorité seulement avait été adoptée sans modification, et beaucoup de participants avaient dit s’être sentis trahis » — a disappointing outcome. (French in the passage: goût)"
      }
@@ -29,7 +35,9 @@
      {
       "why": "« Je demande plutôt qu’on les lise comme on lit une étiquette » (French in the passage: l’honnêteté)"
      },
-     null,
+     {
+      "why": "« Ayant moi-même commandé et commenté des enquêtes pendant vingt ans, je crois utile de rappeler ce qu’elles mesurent réellement, et ce qu’elles fabriquent. » … « je ne mets pas en cause l’honnêteté des professionnels » — insider experience lends weight. He admits no cheating, and his aim is critique, not defending the trade."
+     },
      {
       "why": "« Elle en produit un sur-le-champ, pour ne pas paraître ignorante, et l’oubliera une heure plus tard. » — opinions made up on the spot."
      },
@@ -43,13 +51,17 @@
   "listening": {
    "L12-1": {
     "questions": [
-     null,
-     null,
+     {
+      "why": "« un autre participant m’a dit qu’il attendrait de voir les décisions concrètes avant de se réjouir » … « Les participants ont l’impression qu’on leur a demandé leur avis pour la forme. » … « En fait, on verra s’il tient parole. » — trust between residents and officials. The cost is lower than people think, and competence is not the issue."
+     },
+     {
+      "why": "« Il a aussi promis que les plus importantes seraient soumises au conseil municipal avant la fin de l’année » — the main ones go to the council by year-end. He promised at least ten, not all, and no referendum."
+     },
      null,
      null,
      null,
      {
-      "why": "« Les participants ont l’impression qu’on leur a demandé leur avis pour la forme. » — a mere formality."
+      "why": "« quand on a passé cinq… non, six mois à travailler bénévolement, le soir et le week-end, on attend des résultats » — great effort breeds high expectations. No demand for more pay or criticism of the debates is mentioned."
      }
     ]
    },
@@ -78,6 +90,24 @@
      },
      {
       "why": "« ils affaiblissent leur cause en promettant un air plus pur » — since « les mesures ne montrent presque aucune différence »; on lost time he sides with supporters, and shops are not mentioned."
+     }
+    ]
+   },
+   "L12-2": {
+    "questions": [
+     null,
+     {
+      "why": "« La deuxième, une étudiante, m’a dit qu’elle était pour, mais elle m’a demandé qui paierait. » — in favour, but asking who pays. The retiree objected, and the first passer-by promised to ride daily."
+     },
+     {
+      "why": "« On interroge ceux qui passent à un endroit précis, à une heure précise, et qui acceptent de répondre. » — place, time and willingness decide who speaks. They are not picked for their views, and they do not represent the population."
+     },
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Six passants étaient devenus, en vingt-quatre heures, une demande populaire. » … « avait pourtant montré que les habitants étaient partagés : quatre sur dix y étaient favorables, trois hésitaient » — the claimed popular demand had no basis. Opponents were not a majority, and higher taxes were a fear, not a fact."
      }
     ]
    }

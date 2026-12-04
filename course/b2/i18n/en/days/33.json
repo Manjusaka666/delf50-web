@@ -6,7 +6,34 @@
  "checkpoint": "The forum contribution reaches 250 words, with a clear position statement, 1 response to someone else’s view, 2 concessive structures and 5+ different connectors; self-check against the 6 criteria of the official marking grid with no obvious gaps.",
  "challenge": "Today’s challenge: find a news item about screens, social media or artificial intelligence on TV5MONDE or RFI’s « Journal en français facile » and write 5 sentences as if replying on a forum: concede first with « Certes… », then state your position with « Toutefois / Quant à… / En définitive… ».",
  "items": {
-  "reading": {},
+  "reading": {
+   "R33-1": {
+    "questions": [
+     {
+      "why": "« Chaque recherche, chaque achat, chaque déplacement enregistré par un téléphone alimente des profils d’une précision insoupçonnée, qui sont ensuite monnayés. » … « Le bilan est pourtant mitigé. » — data trading thrives despite weak protection. No prediction of paid services; the EU rules did not end the trade."
+     },
+     {
+      "why": "« Si c’est gratuit, c’est vous le produit. » — the price is the use of what users reveal. Not a step towards paying, and users do not sell their own data."
+     },
+     {
+      "why": "« achètent, croisent et revendent des informations issues d’applications, de cartes de fidélité, de registres publics. » — they compile and sell profiles. They neither enforce rules nor protect public registers."
+     },
+     null,
+     null,
+     {
+      "why": "« chacun a le droit de consulter ce qu’une entreprise sait de lui, de le faire corriger ou effacer » — the right to have data erased. Citizens get no share of fines and no payment for data."
+     }
+    ]
+   },
+   "R33-2": {
+    "questions": [
+     null,
+     {
+      "why": "« Magistrate pendant vingt ans, spécialisée dans les affaires de cyberharcèlement, je le crois à la fois inexact et dangereux. » — long judicial experience. She was not a victim, and the Korean case is cited, not her own study."
+     }
+    ]
+   }
+  },
   "listening": {
    "L33-3": {
     "questions": [
@@ -30,6 +57,33 @@
      },
      {
       "why": "« l’essentiel de la pollution a lieu à la fabrication, bien avant » — she says only « une petite partie » of the metals is recovered, not that it is impossible."
+     }
+    ]
+   },
+   "L33-1": {
+    "questions": [
+     {
+      "why": "« Plusieurs pays envisagent d’interdire les réseaux sociaux aux moins de quinze ans. Bonne idée ou fausse solution ? » — two ways to protect teenagers. Not funding or phones in class."
+     },
+     {
+      "why": "« Et ces conflits ne s’arrêtent plus à la porte du collège : ils continuent le soir, la nuit, le week-end. » — they follow pupils beyond school hours. They are between pupils, and parents are not discussed here."
+     }
+    ]
+   },
+   "L33-2": {
+    "questions": [
+     {
+      "why": "« depuis un an, chez vous, les courriels ne sont plus distribués entre vingt heures et sept heures du matin. » — emails are held overnight. Working from home is not banned, and emails are not abolished."
+     },
+     null,
+     null,
+     {
+      "why": "« S’il y a un problème grave, une panne dans un entrepôt par exemple, on téléphone. Chaque service a un cadre d’astreinte » — call the manager on duty. Not a priority email, nor waiting until morning."
+     },
+     null,
+     null,
+     {
+      "why": "« Ainsi, ils gardent leur souplesse, et leurs collègues ne reçoivent pas de messages en pleine nuit. » — flexibility without disturbing colleagues at night. Messages still leave at seven; the later start applies to the Asia teams."
      }
     ]
    }

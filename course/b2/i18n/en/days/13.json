@@ -9,13 +9,21 @@
   "reading": {
    "R13-1": {
     "questions": [
-     null,
      {
-      "why": "« l'« encre » (French in the passage: constituée, à, près)"
+      "why": "« Face à cette pénurie, que les campagnes en faveur du don ne suffisent pas à combler, des équipes de recherche explorent une voie qui aurait relevé de la science-fiction » — since donation campaigns fall short, a radically different route is explored. No blame on donors and no new campaign is announced."
      },
-     null,
-     null,
-     null,
+     {
+      "why": "« Ces cellules sont déposées couche après couche par une machine, selon un modèle numérique, au sein d’un gel qui leur sert de support. Elles s’organisent ensuite d’elles-mêmes pour former un tissu. » — the machine places cells; they form tissue by themselves. Multiplication happens in culture, and whole organs cannot yet be made."
+     },
+     {
+      "why": "« Puisqu’elles proviennent du malade, le risque de rejet, principal obstacle des greffes classiques, est en théorie écarté. » — “in theory” means it is reasoned, not yet proven. No trials are said to guarantee it, nor is it limited to skin."
+     },
+     {
+      "why": "« Ailleurs, une oreille, un fragment de cornée, un morceau de cartilage ont été reconstruits et greffés avec succès. » — successes concern thin or small tissues. Animal testing was reduced, not ended, and vital organs remain far off."
+     },
+     {
+      "why": "« Une peau est un tissu mince, que les cellules peuvent nourrir par simple contact » … « Un organe épais doit être parcouru par des milliers de vaisseaux sanguins, jusqu’aux plus fins. » — thickness requires a vascular network that skin does without. Cell culture and gel strength are not the issue."
+     },
      null,
      {
       "why": "« elles sont accusées de susciter de faux espoirs » (French in the passage: accusées, jugées)"
@@ -40,7 +48,17 @@
    "L13-1": {
     "questions": [
      {
-      "why": "« Aujourd’hui, l’intelligence artificielle à l’hôpital. » — she does not believe the profession will vanish."
+      "why": "« Le logiciel ne remplace pas le médecin : il attire son attention. » … « C’est pour ça qu’il faut absolument garder un regard humain. » — useful but requiring constant vigilance. She does not fear for her job, and rare cases are precisely where it may fail."
+     },
+     {
+      "why": "« Ensuite, chaque image est examinée par un radiologue, qui garde le dernier mot. Le logiciel ne remplace pas le médecin : il attire son attention. » — the doctor has the final say. The software may miss rare cases, and most patients do not even know it is used."
+     },
+     null,
+     {
+      "why": "« Il lui arrive de signaler une anomalie qui n’existe pas. » … « mais si un cas est très rare, il peut tout simplement ne pas le reconnaître » — false alarms and missed rare cases. Fatigue affects doctors, not the software, and lost files are not mentioned."
+     },
+     {
+      "why": "« Bon, la plupart ne le savent pas, ou ne se posent pas la question. Ceux qui sont informés posent souvent la même » — only informed patients ask. Most do not know, and the hospital did not restrict the software."
      }
     ]
    },
@@ -69,6 +87,20 @@
      },
      {
       "why": "« l’innovation la plus utile de ma commune a été de repeindre les passages piétons et d’allonger de dix secondes le feu devant l’école » — the simplest change was the most useful; budgets and absent officials are not mentioned."
+     }
+    ]
+   },
+   "L13-2": {
+    "questions": [
+     {
+      "why": "« Les chercheurs eux-mêmes ne sont pas toujours innocents. » … « À chaque étape, on perd une précaution » — every link in the chain shares responsibility. Journalists are short of time rather than dishonest, and study quality is not blamed."
+     },
+     {
+      "why": "« Entre-temps, les souris avaient disparu, et la substance était devenue une tablette de chocolat. » — mice became humans and a compound became chocolate bars. The effect was not reversed, nor credited to another team."
+     },
+     null,
+     {
+      "why": "« Deux : regarder combien de personnes ont été étudiées. Vingt, ce n’est pas dix mille. » — beware of small samples. Ten thousand is not a literal requirement, and replication is her third, separate tip."
      }
     ]
    }

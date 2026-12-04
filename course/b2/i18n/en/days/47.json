@@ -34,9 +34,74 @@
       "why": "« C’est la mesure de ce que nous ne voulons pas voir » — the mother waiting for an empty street hints at hidden poverty; it is « pas seulement » proof of generosity."
      }
     ]
+   },
+   "L47-1": {
+    "questions": [
+     {
+      "why": "« faut-il encore montrer des animaux sauvages sous les chapiteaux ? » … « C’est pourquoi nous demandons une transition sur plusieurs années, et non une interdiction brutale. » — whether to ban wild animals from circuses and how to manage the transition. Not spectator safety or zoos."
+     }
+    ]
+   },
+   "L47-2": {
+    "questions": [
+     {
+      "why": "« on est passés de trois gros sacs de déchets par soir à moins d’un petit seau par semaine » — how he cut his restaurant's waste. No new restaurant or eating habits."
+     },
+     null,
+     {
+      "why": "« Moins de références, c’est moins de produits qui dorment au frigo. » — fewer products sitting in the fridge. Not loyalty or prep time."
+     },
+     null,
+     {
+      "why": "« Faire une liste avant les courses, et regarder ce qui reste dans le frigo avant d’ouvrir un livre de recettes. » — start from what is left in the fridge. Not precise recipes or bulk buying."
+     },
+     null,
+     null,
+     {
+      "why": "« Les repas non servis sont remis chaque soir à un organisme qui les distribue dans le quartier » — given each evening to a local organisation. Organic waste, not meals, goes to the market gardener."
+     }
+    ]
    }
   },
-  "reading": {}
+  "reading": {
+   "R47-1": {
+    "questions": [
+     {
+      "why": "« alors que huit Français sur dix se déclarent favorables au don, plus d’un tiers des prélèvements possibles n’ont pas lieu. » — wide support for donation, yet frequent refusals. The law does not forbid it; refusals come from families, not hospitals."
+     },
+     {
+      "why": "« toute personne est présumée avoir consenti au don de ses organes après sa mort, à moins qu’elle n’ait exprimé son opposition de son vivant » — presumed consent unless the person objected while alive. No donor card or written family consent required."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« le taux de refus est plus élevé dans les territoires les plus pauvres et lorsque l’accueil à l’hôpital a été vécu comme froid ou expéditif. » — when the family felt the welcome was cold or hasty. Nothing about length of stay or doctors on duty."
+     },
+     {
+      "why": "« Sa loi est identique à la nôtre. Ce qui diffère, c’est l’organisation : dans chaque hôpital, des médecins formés à l’annonce et à l’écoute accompagnent les familles dès l’arrivée aux urgences » — trained staff support families from the start. Same law, no compensation."
+     },
+     {
+      "why": "« Dire un soir, à table : \"Moi, je suis d’accord\", ou \"Moi, je ne veux pas\". Cela prend dix secondes. » — tell your family your wishes. Not registering a refusal, nor letting doctors decide."
+     }
+    ]
+   },
+   "R47-2": {
+    "questions": [
+     null,
+     null,
+     {
+      "why": "« Les études préalables, commandées par les organisateurs, annoncent toujours des dizaines de milliers d’emplois » … « Les études menées après coup par des chercheurs indépendants sont bien plus réservées. » — independent later studies are far more cautious. No convergence; no more lasting jobs."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« Consultées par référendum, Hambourg, Munich, Boston, Calgary ont dit non. Les candidatures se raréfient » — growing reluctance to host. Fewer candidates, not more rivalry."
+     }
+    ]
+   }
+  }
  },
  "vocab": {
   "V47-01": {

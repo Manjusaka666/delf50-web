@@ -11,12 +11,14 @@
     "questions": [
      null,
      null,
-     null,
+     {
+      "why": "« Des dispositifs existent » … « Ces aides sont toutefois mal connues, et les dossiers sont si nombreux que la moitié sont refusés. » — the aid exists but is little known and often refused. It does not offset the income drop, and nothing excludes people who have already left."
+     },
      null,
      null,
      null,
      {
-      "why": "« elles ont été préparées longtemps avant le départ » (French in the passage: tête)"
+      "why": "« Ceux qui tiennent sont ceux qui ont fait un stage pendant leurs vacances, rencontré des professionnels, calculé leur budget jusqu’à ce qu’ils sachent exactement combien de mois ils pouvaient tenir. » — testing the plan against reality before leaving. C diploma first is not mentioned, and many retrainees earn less."
      }
     ]
    },
@@ -32,6 +34,12 @@
      null,
      {
       "why": "« Un employeur n’a pas besoin de payer cher quelqu’un qui se dit chanceux d’être là. » — passion is used to justify low pay. (French in the passage: pâtir)"
+     },
+     {
+      "why": "« Aussitôt qu’un salarié réclame, on lui fait sentir qu’il manque d’enthousiasme. » — any demand is turned against him as lack of passion. Colleagues are not mentioned, and overtime is poorly paid, not legally unpayable."
+     },
+     {
+      "why": "« éprouvent quelque chose qui n’a rien d’une passion dévorante, et qui suffit à remplir une journée » — satisfaction without passion. The examples mix manual and office jobs, and the author denies it is passion."
      }
     ]
    }
@@ -39,13 +47,22 @@
   "listening": {
    "L11-2": {
     "questions": [
+     {
+      "why": "« On estime qu’un départ précoce revient à six mois de salaire environ. » … « J’ai recueilli le témoignage d’une jeune ingénieure » — costs and real cases. No new law or foreign comparison is mentioned."
+     },
      null,
-     null,
-     null,
-     null,
+     {
+      "why": "« environ un sur cinq a pensé à partir avant même que sa période d’essai ne soit terminée. Et beaucoup l’ont fait. » — early departures, considered and often carried out. Sick leave and conflicts with mentors are not mentioned."
+     },
+     {
+      "why": "« Ça paraît anodin, mais ça change tout. Eh bien, le salarié se sent attendu, et il arrive beaucoup moins stressé. » — a small gesture with a big effect. Firms do not find it burdensome, and it adds to, not replaces, the mentor."
+     },
      null,
      {
       "why": "« le nouvel arrivant aura raconté son expérience autour de lui, et parfois sur des sites où les candidats notent les employeurs » — bad word of mouth will already have spread."
+     },
+     {
+      "why": "« Elle ne savait pas à qui poser ses questions et n’osait pas déranger. Depuis que cette entreprise a compris son erreur, elle exige que les deux premières semaines se déroulent sur place » — remote onboarding without support isolates. Only the first two weeks are on site, and it is not specific to engineers."
      }
     ]
    },
@@ -74,6 +91,32 @@
      },
      {
       "why": "« Rien ne s’est effondré » — everything carried on without her, so she is not indispensable; she neither compares herself with her colleague nor missed key decisions."
+     }
+    ]
+   },
+   "L11-1": {
+    "questions": [
+     {
+      "why": "« Il faut au contraire intervenir dès le début. » … « considérez cet entretien comme un dialogue, pas comme un jugement » — be an active participant. She says calm disagreement is welcome, and pay is only one topic."
+     },
+     {
+      "why": "« Il commence deux ou trois semaines avant, dès que vous recevez la convocation. » — the weeks of preparation largely decide the outcome. No prior verdict by the manager or informal meeting is mentioned."
+     },
+     {
+      "why": "« Parce que, vous voyez, en janvier, on a oublié ce qu’on a fait en mars ! » — to make up for forgetting. The manager does not demand a written report, and re-reading last year's goals is advised."
+     },
+     {
+      "why": "« Le piège, c’est de laisser le manager parler pendant trente… non, quarante minutes avant d’oser prendre la parole. » … « ne pas attendre que le manager aborde la question de l’évolution » — the trap is passivity. She advises speaking early, and raising pay early is not called a mistake."
+     },
+     {
+      "why": "« Mais rien n’empêche de signaler vos attentes. L’essentiel, c’est d’avoir des arguments : on ne demande pas une augmentation parce qu’on est là depuis longtemps » — you may raise it even where pay is negotiated separately, with arguments. Seniority is explicitly not a good reason."
+     },
+     null,
+     {
+      "why": "« D’abord, ne pas réagir à chaud » … « Ensuite, on peut demander un deuxième rendez-vous, une fois les esprits calmés, pour présenter son point de vue avec des éléments concrets. » — wait, then argue with facts. She advises neither reacting on the spot nor silent acceptance."
+     },
+     {
+      "why": "« beaucoup de salariés pensent qu’un désaccord va leur nuire. En réalité, un désaccord exprimé calmement, avec des arguments, est souvent mieux perçu qu’un silence qui cache une frustration. » — silence is wrongly thought safer. Comments can be added to the report, and a second meeting may be requested."
      }
     ]
    }

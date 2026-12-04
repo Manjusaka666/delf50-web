@@ -34,9 +34,75 @@
       "why": "« un adulte sur six ne sait pas nager. La plupart se détendent aussitôt » — they believed they were the only ones."
      }
     ]
+   },
+   "L41-1": {
+    "questions": [
+     {
+      "why": "« Il y a trois… non, deux ans, elle a fait passer ses soixante salariés à la semaine de quatre jours. » — a concrete review of a change. Recruitment was only the trigger; hours were not cut."
+     },
+     {
+      "why": "« au départ, ce n’était pas du tout une démarche militante. On avait un vrai problème de recrutement » — a practical need, not a conviction. No union demand or industry rule."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« Et puis la coordination avec nos clients, qui, eux, travaillent cinq jours. Il a fallu assurer des permanences » — on-call cover for clients. No departures or pay rises."
+     },
+     null,
+     {
+      "why": "« Si on le fait uniquement pour l’image, sans associer les salariés, ça risque d’échouer. Mais si on prend le temps de construire le projet avec eux, oui, ça vaut la peine d’essayer. » — involve staff, not use it as a showcase. No waiting for a law, no rushing for image."
+     }
+    ]
+   },
+   "L41-2": {
+    "questions": [
+     {
+      "why": "« En partie, mais il faut nuancer. » … « Non, et il faut se garder de les accuser de tout. » — many causes. Later school starts are only a suggestion; social networks are not his focus."
+     },
+     {
+      "why": "« à l’adolescence, l’horloge interne se décale. Les jeunes ont naturellement sommeil plus tard le soir. » — the body clock shifts later. Homework and commuting are other factors mentioned later."
+     },
+     {
+      "why": "« Le problème, ce n’est pas tant l’écran que l’absence de limite. » — not knowing when to stop. Not cost or weekend gaming."
+     }
+    ]
    }
   },
-  "reading": {}
+  "reading": {
+   "R41-1": {
+    "questions": [
+     {
+      "why": "« la forêt française ne recule pas, elle avance. » … « Ce chiffre rassurant masque pourtant une réalité préoccupante. Depuis une dizaine d’années, la forêt dépérit. » — it grows while weakening. It is not shrinking, and mass planting is only a plan."
+     },
+     {
+      "why": "« L’abandon de terres agricoles peu rentables, en montagne notamment, a laissé les arbres reconquérir d’anciens pâturages. » — trees reclaimed abandoned farmland. No state planting over two centuries, no industrial sites."
+     },
+     null,
+     null,
+     {
+      "why": "« Cette capacité a été divisée par deux en dix ans : les arbres malades poussent moins, et ceux qui meurent relâchent leur carbone. » — absorption halved in ten years. 15 % was the past figure, and transport is not compared."
+     },
+     null,
+     {
+      "why": "« les trois quarts de la forêt française appartiennent à des propriétaires privés, plus de trois millions, dont la plupart possèdent moins de quatre hectares. » — ownership is fragmented. Not foreign groups, not the State."
+     }
+    ]
+   },
+   "R41-2": {
+    "questions": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Le conflit n’oppose pas les amis de la nature à ses ennemis ; il oppose deux manières de l’habiter. » — rival views of how we inhabit nature. Not academic disciplines or land prices."
+     }
+    ]
+   }
+  }
  },
  "vocab": {
   "V41-01": {

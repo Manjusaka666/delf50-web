@@ -34,9 +34,82 @@
       "why": "« Elle l’admet. Mais elle préfère, dit-elle, un festival un peu moins commode » — she makes no promise about train times."
      }
     ]
+   },
+   "L45-1": {
+    "questions": [
+     {
+      "why": "« Chaque jour, dans les cantines scolaires, des quantités considérables de nourriture finissent à la poubelle. Comment réduire ce gaspillage ? » — reducing food waste in school canteens. Not staff recruitment or nutrition."
+     },
+     {
+      "why": "« nous avons fait peser les restes pendant trois… non, deux semaines, et nous nous sommes aperçus qu’environ un tiers de ce qui était servi était jeté. » — she corrects “three” to two weeks; about a third was thrown away. Half is the later reduction."
+     },
+     null,
+     {
+      "why": "« Et on a créé un « comité des menus », où des élèves donnent leur avis chaque mois. » — a monthly pupils' committee on menus. No family survey or parents' tasting."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« Commencer par mesurer. Tant qu’on ne pèse pas ce qu’on jette, on ne se rend pas compte de l’ampleur du problème. » — first measure what is thrown away. No advice about parents or fewer dishes."
+     }
+    ]
+   },
+   "L45-2": {
+    "questions": [
+     {
+      "why": "« Il y a une vingtaine d’années, on le considérait comme une relique pour collectionneurs. Aujourd’hui, les ventes progressent chaque année » — the comeback of the vinyl record. Not streaming's decline or high-end turntables."
+     },
+     null,
+     {
+      "why": "« Les usines capables d’en presser sont peu nombreuses, et les grandes vedettes y réservent des centaines de milliers d’exemplaires. Conséquence : les petits labels attendent parfois dix mois pour obtenir leurs disques. » — long waits, since factories serve the stars first. Not sales or supermarket competition."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« D’ailleurs, une partie d’entre eux n’ont même pas de platine ! Ils achètent le disque pour soutenir un artiste ou pour l’exposer. » — they buy records without owning a turntable. No reselling or jazz reissues."
+     },
+     {
+      "why": "« Là, je serai plus prudent. » … « Ce qu’on aime dans le vinyle, je crois, c’est moins le son que l’expérience. » — cautious; the appeal lies in the experience, not the sound. Experts disagree; he does not call it worse."
+     }
+    ]
    }
   },
-  "reading": {}
+  "reading": {
+   "R45-1": {
+    "questions": [
+     {
+      "why": "« Ceux qui ont siégé en gardent presque tous un souvenir marquant. » … « Cette tradition est pourtant en recul. » — a popular judicial tradition, valued by those who took part but now shrinking. The reform reduced jurors' role; Corinne's case is only an illustration."
+     },
+     {
+      "why": "« Son nom avait été tiré au sort sur les listes électorales. » — chosen by lot among voters. She did not volunteer and was not put forward by her employer."
+     },
+     {
+      "why": "« Leur voix pèse autant que celle des juges, sur la culpabilité comme sur la peine. » — equal weight to the judges, on guilt and on sentence. Not merely advisory, nor limited to guilt."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« Les premiers bilans indiquent du reste que le gain de temps est plus faible qu’espéré. » — the time saved is smaller than hoped. No division by three; many lawyers still oppose it."
+     }
+    ]
+   },
+   "R45-2": {
+    "questions": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Ces peines ne sont pas plus douces ; elles sont plus exigeantes, car elles demandent au condamné de faire quelque chose, là où la cellule lui demande seulement d’attendre. » — they require the offender to act rather than wait. Nothing about longer duration or paying for supervision."
+     }
+    ]
+   }
+  }
  },
  "vocab": {
   "V45-01": {

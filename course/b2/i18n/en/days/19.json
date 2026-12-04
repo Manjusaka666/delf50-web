@@ -6,7 +6,32 @@
  "checkpoint": "Reading and listening accuracy ≥80%; can tell il semble que + subjunctive from il me semble que + indicative, and sans doute (probably) from sans aucun doute (without any doubt); article ≥220 words with accurate modality; a 4-minute monologue without breaking off.",
  "challenge": "Today’s challenge: find a news item on RFI’s « Journal en français facile » or TV5MONDE about climate or scientific research, and write 3 sentences giving information that is “certain”, “very likely” and “still uncertain” (e.g. « Il est certain que… / Il se peut que… »), or record a 1-minute spoken commentary.",
  "items": {
-  "reading": {},
+  "reading": {
+   "R19-1": {
+    "questions": [
+     {
+      "why": "« Le groupe international d’experts sur le climat juge « très probable » un affaiblissement au cours du siècle, mais « peu probable » un arrêt complet avant 2100. » … « le risque n’est pas nul, et qu’il augmente avec chaque dixième de degré. » — a real but uncertain danger. Most experts do not see collapse as imminent, and measurements do suggest a slowdown. (figures: 2100)"
+     },
+     null,
+     null,
+     {
+      "why": "« Il convient toutefois de rester prudent : vingt ans d’observations ne suffisent sans doute pas à distinguer une tendance de fond des variations naturelles. » — the observation period is too short. Sensor reliability and objections from other countries are not mentioned."
+     }
+    ]
+   },
+   "R19-2": {
+    "questions": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Il faut distinguer ce qui est établi de ce qui ne l’est pas, et c’est là que nous, chercheurs, avons sans doute mal communiqué. » — they failed to separate settled facts from open questions. Tobacco illustrates manufactured doubt, and 19th-century physics is a basis, not the failing."
+     }
+    ]
+   }
+  },
   "listening": {
    "L19-3": {
     "questions": [
@@ -33,6 +58,39 @@
      },
      {
       "why": "« non pas la peur, mais l’exemple. On isole sa maison quand le voisin l’a fait et s’en trouve bien » — hence fewer alerts and more success stories; he once thought information was enough and admits he was wrong."
+     }
+    ]
+   },
+   "L19-1": {
+    "questions": [
+     {
+      "why": "« nous avons mesuré une perte d’épaisseur de près de quatre mètres en une seule saison. » … « Les projections sont assez claires » — field measurements and model projections. Hikers, a hut keeper and old signs are only side illustrations."
+     },
+     null,
+     null,
+     {
+      "why": "« la plupart devraient disparaître d’ici à la fin du siècle, quoi que l’on fasse. » — their fate is sealed whatever is done. Emission cuts might save part of the largest glaciers only; tourism is irrelevant."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« chaque dixième de degré compte. Ce n’est pas un slogan, c’est ce que montrent nos mesures. » — his hope rests on measurements. He neither admits oversimplifying nor attacks activists."
+     }
+    ]
+   },
+   "L19-2": {
+    "questions": [
+     {
+      "why": "« une phrase a beaucoup circulé sur les réseaux sociaux. » … « C’est surtout une confusion très répandue entre la météo et le climat. » — checking a viral claim and correcting its logic. It is not a forecast, and farmers are only mentioned."
+     },
+     {
+      "why": "« Une journée froide ne dit donc rien de la tendance, de même qu’une journée chaude ne suffit pas à la prouver. » — a single day neither proves nor disproves a trend. No slower warming is suggested, and frost damage is a separate point."
+     },
+     null,
+     null,
+     {
+      "why": "« Il est probable que beaucoup de ceux qui relaient ce genre de phrase ne nient pas vraiment le réchauffement ; ils expriment plutôt une lassitude. On leur annonce des catastrophes pour 2050, et ils grelottent en attendant leur bus. » — weariness with doom talk, not denial. She assumes good faith, and no sceptical scientists are mentioned. (figures: 2050)"
      }
     ]
    }

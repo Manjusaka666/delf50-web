@@ -6,7 +6,32 @@
  "checkpoint": "All four parts finished within the time limits, with no blank answers; reading + listening accuracy ≥75%; letter ≥250 words with at least 8 minutes left for checking; monologue ends between 5–7 minutes with a clear conclusion; timing sheet filled in completely.",
  "challenge": "Today’s challenge: pick an episode of RFI’s « Journal en français facile », listen only once and give yourself 5 minutes to note the key points of three news items (who, what, why); then check against the transcript for what you missed and note which kind of information (numbers, names, causes) you most often lose marks on.",
  "items": {
-  "reading": {},
+  "reading": {
+   "R43-1": {
+    "questions": [
+     {
+      "why": "« Son sort illustre un débat qui concerne un tiers du réseau ferroviaire français » … « Le pire est de ne pas choisir » — keep or close secondary lines. Coaches are only one alternative; high-speed extension is not proposed."
+     },
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Le pire est de ne pas choisir : laisser les lignes se dégrader lentement, ce qui coûte cher et ne sert personne. » — letting things decay through indecision. He accepts some closures and does not advocate investing everywhere."
+     }
+    ]
+   },
+   "R43-2": {
+    "questions": [
+     null,
+     {
+      "why": "« un impôt que neuf personnes sur dix n’acquitteront jamais est détesté par huit sur dix. » — a hated tax that few pay. People overestimate the rate, and the rich make no such demand."
+     }
+    ]
+   }
+  },
   "listening": {
    "L43-3": {
     "questions": [
@@ -33,6 +58,37 @@
      },
      {
       "why": "« neuf objets sur dix lui sont rapportés par des voyageurs, pas par des agents » — so people are more honest than they think."
+     }
+    ]
+   },
+   "L43-1": {
+    "questions": [
+     {
+      "why": "« Aujourd’hui, les trains de nuit font leur retour dans plusieurs pays européens. » … « Mais je voudrais nuancer l’enthousiasme » — causes and limits of the revival. Low-cost airlines are background; high-speed history is not the topic."
+     },
+     null,
+     {
+      "why": "« Parce qu’ils coûtaient cher et rapportaient peu. » — costly and unprofitable. No bans or safety fears."
+     }
+    ]
+   },
+   "L43-2": {
+    "questions": [
+     null,
+     {
+      "why": "« Si on regarde le nombre de romans lus par plaisir, il baisse, c’est vrai, surtout à partir du lycée. » — novels read for pleasure. Comics are widely read, and libraries are not discussed."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« Les enquêtes montrent que les enfants qui voient leurs parents lire lisent davantage, beaucoup plus que ceux à qui l’on répète simplement de lire. Ce n’est donc pas une question de discours, mais d’exemple. » — by example, not instructions. Buying books is not mentioned; reminders work less well."
+     },
+     {
+      "why": "« Bien sûr, la lecture d’un roman long exige une concentration particulière, et c’est cette capacité-là qui inquiète les enseignants. » — sustained concentration. Not manga violence or book prices."
+     },
+     {
+      "why": "« Commencer par ne pas mépriser ce qu’ils lisent déjà. » … « c’est en partant de ses goûts qu’on amène un lecteur vers d’autres livres. » — start from their tastes. No imposed classics or screen ban."
      }
     ]
    }
