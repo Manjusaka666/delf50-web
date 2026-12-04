@@ -1,8 +1,8 @@
 {
  "canDo": "Can define and add precise detail about a place, a project or a way of living when talking about cities and housing, using compound relative pronouns (dans lequel, auquel, autour duquel, grâce auquel, au cours desquelles) and dont, ce dont, ce à quoi.",
  "review": "Review the B1 relatives qui, que, où, dont, and link them to day 3’s opinion language: when presenting an urban project, describe it precisely and show how certain you are.",
- "input": "Read: a report on “participatory housing”, an opinion piece questioning the detached-house model and a forum post from an international student looking for a flat; listen: an urban planner on redeveloping an old industrial site, an interview about intergenerational home-sharing and a notice to residents. Strategy: find every relative pronoun, draw an arrow to its antecedent and say which preposition it corresponds to (à, de, dans, grâce à…).",
- "output": "Write: a formal letter to the mayor on behalf of a residents’ group, describing a vacant plot and proposing an alternative (180+ words); speak: a 3-minute monologue on “should short-term rentals be restricted in the centre?”, then a debate on “should new detached houses be banned on the outskirts?”.",
+ "input": "Read: the informative article « Des bureaux vides transformés en logements », the opinion piece « Propriétaire à tout prix ? » and the three-voice forum « Faut-il limiter les locations touristiques en ville ? » — questions first, then the text, finding the evidence for each answer; listen: « Villes en mouvement : la renaissance d’une filature » and « Vivre ensemble : 81 ans et 23 ans sous le même toit » twice each, then three short recordings once each.",
+ "output": "Write: a formal letter to the mayor on behalf of a residents’ group, describing a vacant plot and proposing an alternative (250+ words); speak: a 3-minute monologue on “should short-term rentals be restricted in the centre?”, then a debate on “should new detached houses be banned on the outskirts?”.",
  "checkpoint": "Reading and listening accuracy ≥80%; at least 4 different compound relative pronouns in the letter, with the right prepositions; a 3-minute monologue describing at least two specific places or measures accurately with relative clauses.",
  "challenge": "Today’s challenge: find a report on TV5MONDE or RFI’s « Journal en français facile » about housing, urban regeneration or rising rents, and write 1 sentence each with dans lequel, auquel, dont and grâce auquel describing a place or measure from the report; then record 1 minute of audio describing your ideal neighbourhood to a friend.",
  "items": {
@@ -10,57 +10,63 @@
    "R04-1": {
     "questions": [
      {
-      "why": "Using Les Glycines as its example, the article presents the principles of participatory housing (paragraph 2), its advantages (shared spaces, community life) and its difficulties (paragraphs 4 and 5). B: the architect is just one of the people quoted; C: the text doesn’t discuss rising house prices."
+      "why": "« Le calcul paraît évident. » … « Pourquoi, dans ces conditions, de telles opérations restent-elles rares ? » … « À ces contraintes techniques s’ajoute un obstacle financier » — a promising idea held back by technical, financial and political obstacles. Such projects remain rare, and La Défense residents like their flats, so it is no failure."
      },
      {
-      "why": "The text says: « ne l’ont pas simplement acheté sur plan : elles l’ont conçu ensemble… avec un architecte auquel elles avaient confié une mission inhabituelle ». A is exactly what is denied; C isn’t mentioned."
+      "why": "« un chiffre que la généralisation du télétravail a fait bondir » — the vacancy tax is a later response, not a cause."
      },
      {
-      "why": "« une grande salle autour de laquelle s’organise la vie de l’immeuble », where they hold « les réunions mensuelles au cours desquelles se prennent toutes les décisions ». A overgeneralises (uniquement); B: the text only says they sometimes welcome neighbours, not that it is rented out."
+      "why": "« la structure en béton, qui représente l’essentiel du carbone émis lors d’une construction, est conservée » — water and heating are not mentioned."
      },
      {
-      "why": "The explanation follows immediately: « On renonce à quelques mètres carrés privés pour gagner une vraie vie de voisinage » — giving something up in exchange for another benefit. B is wrong: the price is the same, only the space is smaller; C: the text says nothing about time pressure."
+      "why": "« Les étages sont trop profonds : au centre du plateau, à quinze mètres de la façade, la lumière du jour n’arrive pas. » … « il a fallu percer un puits de lumière sur toute la hauteur du bâtiment » — the light well addresses the dark centre of deep floors. Sealed windows and grouped pipes are other problems, not solved by a light well."
      },
      {
-      "why": "The text says: « Ce qui nous a le plus manqué, c’est le temps ». Neither A nor C is the architect’s conclusion."
+      "why": "« Un mètre carré de bureau se loue, dans les quartiers recherchés, deux à trois fois plus cher qu’un mètre carré d’habitation. » — the unspoken reason is profit; banks and conversion costs are not mentioned."
      },
      {
-      "why": "The text says: « Reste une question à laquelle personne n’a encore vraiment répondu : comment ouvrir l’habitat participatif aux ménages modestes… ? ». A was a past debate; B: the text says towns are starting to take an interest, so it isn’t an open question."
+      "why": "« Tant qu’il coûtera moins cher d’attendre que de transformer, les bureaux resteront vides » — owners follow their financial interest; no state buy-back is mentioned, and they wait for a recovery, not a fall."
+     },
+     {
+      "why": "« un immeuble de bureaux rapporte des impôts sans exiger ni écoles ni crèches » — traffic and farmland are not the mayors’ reasons. (French in the passage: réticent)"
+     },
+     {
+      "why": "« On ne fabrique pas un quartier en changeant l’usage d’une tour. Il faut transformer aussi ce qu’il y a autour. » — residents miss local life; he does not reject conversion."
      }
     ]
    },
    "R04-2": {
     "questions": [
      {
-      "why": "The text says: « il est temps de mesurer ce que ce modèle coûte à la collectivité ». A contradicts the ending « Je ne demande pas que l’on interdise les maisons individuelles »; C: the author admits the centre is expensive and noisy, but argues for improving it rather than abandoning it."
+      "why": "« Cette conviction est si répandue qu’on ne songe plus à l’examiner. Elle mérite pourtant de l’être » … « Qu’on ne voie pas ici un plaidoyer contre la propriété. » … « tantôt avantageux, tantôt nettement perdant » — he questions an unexamined belief without opposing ownership; buying is sometimes good, sometimes bad, not usually a loss."
+     },
+     null,
+     {
+      "why": "« Il oublie les intérêts versés à la banque, les frais d’acquisition, la taxe foncière … autant de dépenses que le locataire ignore » — the economists’ figures are long-term, not short."
      },
      {
-      "why": "The text says: « l’usage quotidien de la voiture, sans laquelle il devient impossible d’aller travailler… ». B and C are the opposite of the text."
+      "why": "« selon les villes et les époques, l’achat se révèle tantôt avantageux, tantôt nettement perdant » — results vary, so the certainty is a belief; it is neither false in most cities nor impossible to calculate."
+     },
+     null,
+     {
+      "why": "« ont surtout eu pour effet de soutenir les prix, donc d’enrichir ceux qui possédaient déjà » — aid propped prices up; the young buy ever smaller and further away."
      },
      {
-      "why": "« On me dira que… C’est vrai, et c’est précisément le problème auquel il faudrait s’attaquer »: he first concedes the objection, then turns it into his own argument. A: he clearly does respond; C: he doesn’t change his position."
+      "why": "« plus de la moitié des habitants sont locataires toute leur vie, sans que personne y voie un échec » — they are positive examples."
      },
      {
-      "why": "horizon is figurative here, “prospect, goal”, so unique horizon means “the only model regarded as a successful life”. A is the literal meaning; B is unrelated."
-     },
-     {
-      "why": "« Je ne demande pas… Je demande que… »: a firm position, but he explicitly rejects banning detached houses — a measured tone. B: he is actively making demands; C: there is no irony in the text."
+      "why": "« non pas en aidant toujours davantage à acheter, mais en faisant de la location autre chose qu’une salle d’attente » — renting is seen as a waiting stage before buying."
      }
     ]
    },
    "R04-3": {
     "questions": [
+     null,
+     null,
+     null,
+     null,
      {
-      "why": "She asks « Quelqu’un a-t-il déjà utilisé ce système ? » to find out about the state guarantee scheme. B: she is looking for a flat; C: the university is just location information."
-     },
-     {
-      "why": "The text says: « Le problème, ce n’est pas tant les visites que le dossier ». A is exactly what is ruled out; C isn’t mentioned."
-     },
-     {
-      "why": "The text says: « Mes parents vivent à l’étranger et ne peuvent pas se porter garants ». A and B have no basis in the text."
-     },
-     {
-      "why": "retour d’expérience = feedback from people who have been through it, echoing the previous sentence « Quelqu’un a-t-il déjà utilisé ce système ? ». A and B are literal misreadings of retour."
+      "why": "« une ville où plus personne n’habite cesse d’être une ville, et finit par ne plus intéresser les visiteurs non plus » — inference: visitors will lose interest too."
      }
     ]
    }
@@ -69,54 +75,80 @@
    "L04-1": {
     "questions": [
      {
-      "why": "The presenter says: « la reconversion de l’ancienne filature de Valmoreuil, une friche industrielle ». A contradicts « ne pas tout raser »; C: extending the bus line is just one response to criticism."
+      "why": "« l’idée centrale, c’est de ne pas tout raser » … « ce sont eux qui ont insisté pour garder la grande cheminée » … « on installera des logements, une école de musique et des ateliers pour des artisans » — keeping the old buildings while giving them new uses. It is no break with the industrial past, and tourists are never mentioned."
      },
      {
-      "why": "The recording says: « un lieu auquel les habitants sont très attachés… Mais c’est aussi un lieu qu’ils évitent ». B contradicts attachés; C: the place is closed off and unsettling."
+      "why": "« un lieu auquel les habitants sont très attachés … Mais c’est aussi un lieu qu’ils évitent, parce qu’il est fermé, un peu inquiétant » — attached to it, yet avoiding it."
      },
      {
-      "why": "The recording says: « Les anciens entrepôts, eux, deviendront une halle couverte où se tiendra un marché ». A and B are planned for the main building (« dans lesquels on installera… »)."
+      "why": "« On va conserver les bâtiments principaux, dans lesquels on installera des logements, une école de musique et des ateliers pour des artisans. Les anciens entrepôts, eux, deviendront une halle couverte où se tiendra un marché trois fois par semaine. » — the warehouses become a market hall; housing, music school and workshops go in the main buildings, and nothing is demolished."
      },
      {
-      "why": "The recording says: « Nous voulions éviter un quartier réservé à ceux qui en ont les moyens », so the three types of housing are a third each. B: young families are just one category; C isn’t mentioned."
+      "why": "« Nous voulions éviter un quartier réservé à ceux qui en ont les moyens. » — young households are only one third; revenue is not mentioned."
      },
      {
-      "why": "The recording says: « ce sont eux qui ont insisté pour garder la grande cheminée, que nous pensions démolir ». A was commissioned by the town hall; C: the length of the works is what is criticised, not something residents decided."
+      "why": "« ce sont eux qui ont insisté pour garder la grande cheminée, que nous pensions démolir » — the planners meant to demolish it; no petition is mentioned."
      },
      {
-      "why": "The recording says: « Ce sont des inquiétudes légitimes, auxquelles nous essayons de répondre… en limitant fortement le stationnement et en prolongeant la ligne de bus ». A contradicts légitimes; B isn’t mentioned."
+      "why": "« L’objectif, c’est qu’on puisse vivre ici sans voiture, pas qu’on soit obligé de s’en passer. » — one shared underground car park; cars are not banned."
+     },
+     null,
+     {
+      "why": "« ce sont des inquiétudes légitimes, auxquelles nous essayons de répondre, par exemple en limitant fortement le stationnement et en prolongeant la ligne de bus » — legitimate concerns; nothing is abandoned. (French in the passage: légitime)"
      }
     ]
    },
    "L04-2": {
     "questions": [
      {
-      "why": "The introduction presents Gisèle, 81, and Rayan, 23, « qui vivent sous le même toit à Nancy depuis un an ». A: the association only puts people in touch; B: the two get on well."
+      "why": "« Rayan m’a appris à faire des appels vidéo avec mes petits-enfants. Et moi, je lui ai transmis la recette du pot-au-feu » … « Bien sûr. Écoutez, les premières semaines, je n’osais plus regarder la télévision le soir » — mutual benefits, difficulties included. Savings are only one of Rayan's reasons, and the charter is a helpful frame, not the focus."
      },
      {
-      "why": "The recording says: « je me suis retrouvée seule dans un grand appartement dont je n’utilisais plus que deux pièces ». A: Rayan only pays a token amount; C: it was her daughter who told her about the association."
+      "why": "« je me suis retrouvée seule dans un grand appartement dont je n’utilisais plus que deux pièces » — the rent is symbolic; her daughter only suggested the association."
      },
      {
-      "why": "The recording says: « je suis présent le soir et je fais quelques courses ». B: teaching video calls is an extra, not part of the deal, and isn’t paid; C isn’t mentioned."
+      "why": "« je suis présent le soir et je fais quelques courses » — teaching video calls is a bonus, not part of the deal."
      },
      {
-      "why": "The recording says: « chacun a sa chambre, dans laquelle l’autre n’entre pas sans frapper ». A: they only eat together on Sunday evenings; C isn’t mentioned."
+      "why": "« Nous étions si polis que c’en devenait pesant. » — excessive politeness made it heavy."
      },
      {
-      "why": "The recording says: « à condition d’être patient et à l’écoute ». A and B aren’t the conditions he gives."
+      "why": "« l’argent n’est pas la seule raison pour laquelle je reste » … « c’est elle qui a trouvé les mots » — his friends do not all understand him."
+     },
+     null,
+     {
+      "why": "« Au début, je vérifiais si la porte était bien fermée après son passage. Maintenant, c’est lui qui me rappelle de prendre mes clés ! » — the roles have reversed: distrust became trust; it is humour, not memory loss."
+     },
+     {
+      "why": "« Oui, mais à condition d’être patient et à l’écoute. Ce n’est pas une simple colocation, c’est une vraie relation. » — it involves a real relationship, not just sharing a flat. He does not claim more freedom, and the point is the relationship, not the rules."
      }
     ]
    },
    "L04-3": {
     "questions": [
      {
-      "why": "The recording says: « En raison du remplacement de l’ascenseur du bâtiment B, celui-ci sera hors service… ». B: the caretaker is only the contact person; C: the bike shed restera ouvert."
+      "why": "« Mais elle ne reviendrait en arrière pour rien au monde » — she admits the long process, the tensions and slow decisions, yet has no regrets; she neither calls it simpler nor advises against it."
      },
      {
-      "why": "The recording says: « Les résidents pour lesquels l’usage des escaliers est difficile peuvent contacter la gardienne ». A and C aren’t mentioned."
+      "why": "« Ses voisins gardent ses clés, les enfants de l’étage au-dessus viennent goûter chez elle » — everyday mutual help, echoing « habiter en ville sans vivre seul »; slow decisions are a drawback mentioned elsewhere."
      },
      {
-      "why": "The recording says: « restera ouvert, mais l’entrée se fera exceptionnellement par la cour intérieure ». A contradicts restera ouvert; B isn’t mentioned."
+      "why": "« ce modèle restera marginal, tant il demande d’énergie ; il montre néanmoins qu’on peut habiter en ville sans vivre seul » — it will not spread but sets an example; Mireille’s age does not make it a model for older people."
+     },
+     {
+      "why": "« un peu, et pas pour tout le monde. Là où la règle est contrôlée, les loyers des petits logements ont cessé d’augmenter » — a modest effect that depends on checks; landlords selling or letting to tourists exist but the trend is « bien plus limité qu’on ne l’annonçait »."
+     },
+     {
+      "why": "« On en observe certains » … « Mais le phénomène est bien plus limité qu’on ne l’annonçait » — real but exaggerated; not disproved, and not linked to rising rents."
+     },
+     {
+      "why": "« Une loi que personne n’applique ne protège que ceux qui connaissent leurs droits, c’est-à-dire rarement les plus fragiles » — without checks the weakest tenants are unprotected; landlords’ knowledge and repeal are not discussed."
+     },
+     {
+      "why": "« Nous avons choisi la ville pour son animation » … « et nous voudrions qu’à vingt-deux heures elle se taise comme un village » — the contradiction of city dwellers; complaints rise « chaque année davantage », and he acknowledges that rules exist."
+     },
+     {
+      "why": "« Je leur ai demandé de m’inviter la prochaine fois » — he humorously chooses closeness over complaint; the letter to the syndic was only a thought he disliked in himself."
      }
     ]
    }

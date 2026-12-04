@@ -1,8 +1,8 @@
 {
  "canDo": "Can keep all four skills steady during a light review: read articles about language learning and exams, follow a psychologist’s advice on handling pre-exam stress, write a magazine article of ≥ 250 words summing up your own learning methods, and draw up a personal plan for moving from B2 to C1.",
  "review": "Light review of key points throughout: concession and restriction (quitte à, certes… mais), speculation and hedging (il semble que, ce serait aller trop vite) and formal connectors; look back at the synthèse and exposé techniques from days 46 and 48 as a starting point for C1.",
- "input": "Read: R50-1 on multilingualism and the brain (informative), R50-2 on daring to make mistakes (column) and R50-3, exam-day instructions; answer the questions without a time limit, focusing on how the texts are structured. Listen: L50-1, a psychologist on exam stress (twice), L50-2, a Chinese student’s experience going from B2 to C1, and L50-3, a vox pop from around the French-speaking world.",
- "output": "Write: W50-1, a magazine article, “Learning a language as an adult”, ≥ 250 words, with a headline and a lead paragraph; speak: S50-1, a 5-minute monologue (should foreign languages be taught from nursery school?), and S50-2, a 4-minute debate; mediation: compile an exam-day checklist and summarise L50-2 for a classmate.",
+ "input": "Read: the informative article « Le dernier café du village », the opinion piece « « C’était mieux avant » : anatomie d’une illusion » and the three-voice forum « Faut-il déboulonner les statues contestées ? » — questions first, then the text, finding the evidence for each answer; listen: « Apprivoiser le stress avant l’examen » and « Du B2 au C1 : le parcours de Lin » twice each, then three short recordings once each.",
+ "output": "Write: W50-1, a magazine article, “Learning a language as an adult”, ≥ 250 words, with a headline and a lead paragraph; speak: S50-1, a 5-minute monologue (should foreign languages be taught from nursery school?), and S50-2, a 4-minute debate; mediation: turn the forum discussion into a list of key points and summarise L50-2 for a classmate.",
  "checkpoint": "No new difficulties today: listening and reading accuracy ≥ 80%, clearly structured writing with no careless mistakes; a fluent 5-minute monologue without breaking off; write one page with an “exam-day checklist + C1 plan” (concrete weekly arrangements for reading, listening and synthèse practice).",
  "challenge": "Today’s challenge: pick a long programme you’re interested in (10+ minutes) on TV5MONDE or RFI and, afterwards, write an 80-word mini-synthèse with no personal opinion, as your first exercise towards DALF C1; then write a 3-sentence message in French to yourself a year from now.",
  "items": {
@@ -10,110 +10,95 @@
    "R50-1": {
     "questions": [
      {
-      "why": "It opens with the question « Mais qu’en dit réellement la recherche ? », then reviews the early studies, later doubts and the current consensus. A isn’t the main aim (the author is cautious about “cognitive benefits”); C: the text gives no learning methods."
+      "why": "« Mais depuis quelques années, un mouvement inverse se dessine. » … « Ce qui renaît porte le même nom, mais répond à un besoin nouveau » — village cafés coming back in a new form. Road checks are only one cause of decline; the topic is rural, not urban."
      },
      {
-      "why": "« un bilingue doit sans cesse sélectionner une langue et inhiber l’autre, ce qui entraînerait en permanence ses fonctions de contrôle ». B is a confounding factor raised by later researchers, not the early explanation; C isn’t mentioned."
+      "why": "« Derrière ces comptoirs, on trouve rarement un patron traditionnel : ce sont des communes, des associations, des coopératives d’habitants » — councils and residents' groups. Retired owners found no successors."
      },
+     null,
+     null,
      {
-      "why": "The text goes on to say that larger studies « n’ont pas retrouvé ces différences, ou seulement de manière très faible », i.e. the conclusions are no longer so clear-cut. A is wrong: research is ongoing; B is the opposite."
-     },
-     {
-      "why": "« les études concluant à un avantage auraient plus de chances d’être publiées que celles qui ne trouvent rien ». Neither A nor C is mentioned."
-     },
-     {
-      "why": "« certaines observations suggèrent… un peu plus tard… même si ce résultat reste débattu ». B exaggerates (« un peu plus tard », not “prevents entirely”); C contradicts « certaines observations suggèrent »."
-     },
-     {
-      "why": "« on oublierait presque l’essentiel : une langue est d’abord une porte ouverte sur d’autres manières de penser… ». A has no basis; B contradicts the text’s cautious conclusion."
-     }
-    ]
-   },
-   "R50-2": {
-    "questions": [
-     {
-      "why": "« la peur de l’erreur fait plus de dégâts que l’erreur elle-même »: the whole text develops this idea. B goes against « une faute… coûte rarement cher »; C distorts the opening example."
-     },
-     {
-      "why": "« chaque conversation évitée est une occasion d’apprendre qui ne reviendra pas ». A isn’t mentioned; B is the opposite of “spoken mistakes cost little”."
-     },
-     {
-      "why": "« Certaines erreurs méritent qu’on s’y attarde… Mais il faut les distinguer des petites imperfections ». A is the opposite of “distinguishing”; C is wrong: she only notes in passing that native speakers make small mistakes too (soit dit en passant), without criticising them."
-     },
-     {
-      "why": "« notez vos erreurs récurrentes dans un carnet, travaillez-les à tête reposée, et, le reste du temps, parlez ». A and B are the opposite."
-     },
-     {
-      "why": "« Il évalue votre capacité à vous faire comprendre, à argumenter, à vous corriger »; B contradicts « n’attend pas de vous un français parfait »; C isn’t mentioned."
+      "why": "« Le nouveau café de village ne vit pas de ses seules consommations. Il fait aussi dépôt de pain, épicerie de dépannage, point de retrait de colis, relais de poste » — many services besides drinks. The council owns the premises and charges a token rent; associations are only one kind of user."
      }
     ]
    },
    "R50-3": {
     "questions": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
      {
-      "why": "The document explains how admission slips are sent, arrival times, ID, banned items, publication of results and procedures for absence: it is all about organisation and rules. A only names the exam papers without describing them; B isn’t mentioned."
-     },
-     {
-      "why": "« l’épreuve orale individuelle, qui peut avoir lieu à une date différente ». B isn’t mentioned; C contradicts « individuelle »."
-     },
-     {
-      "why": "« Aucun candidat ne sera admis dans la salle après le début de l’épreuve de compréhension de l’oral ». Neither A nor C is a rule."
-     },
-     {
-      "why": "« doivent transmettre un certificat dans les cinq jours suivant l’examen ». Neither A nor B is mentioned."
+      "why": "« Mes ancêtres ont été déportés sur les navires de cet homme, et je traverse chaque matin une place où il trône, en bronze, au-dessus de moi. » — Fatoumata's ancestors were deported on this man's ships; she passes the statue every morning. Évariste and Gaspard argue from teaching and procedure."
      }
     ]
    }
   },
   "listening": {
+   "L50-3": {
+    "questions": [
+     {
+      "why": "« Mais au-delà du travail » … « Le français m’a donné un métier, bien sûr, mais surtout une communauté » — literature is the second man’s experience."
+     },
+     {
+      "why": "« j’ai eu l’impression de découvrir un autre livre » — he does not criticise the translation."
+     },
+     {
+      "why": "« Des amis partout : au Québec, en Belgique, au Cameroun. C’est une langue qui voyage. » — friends in many countries. He has spoken French and Wolof since childhood."
+     },
+     {
+      "why": "« Ce sont ceux qui continuent de parler quand ils en font une » — she says « Ce ne sont pas ceux qui font le moins de fautes »."
+     },
+     {
+      "why": "« Celui qui se reprend d’un mot, « pardon, je voulais dire… », montre exactement ce qu’on attend à ce niveau : qu’il sait se corriger seul. » — he can correct himself. Not a lack of confidence or preparation."
+     },
+     {
+      "why": "« Beaucoup s’entraînent à exposer, et s’effondrent à la première objection. Or c’est là que l’épreuve commence vraiment » — reciting a textbook idea is worse than clumsily defending one’s own."
+     },
+     {
+      "why": "« L’application m’a appris à reconnaître la bonne réponse parmi quatre. Elle ne m’a jamais obligé à en produire une » — recognising, not producing. He did learn words, and the app kept praising him."
+     },
+     {
+      "why": "« La première séance a été humiliante. C’est, je crois, la première fois en deux ans que j’apprenais vraiment quelque chose » — he kept the app."
+     }
+    ]
+   },
    "L50-1": {
     "questions": [
      {
-      "why": "The psychologist gives concrete advice for “the days before → exam day → during the exam → mindset”. A: the role of stress is only touched on at the start; C isn’t covered."
+      "why": "« À quelques jours des examens, beaucoup d’entre vous nous écrivent pour nous dire qu’ils sont stressés. Franchement, pour les aider, nous recevons Nicolas Berthier » — to help candidates manage exam stress. No criticism of exams, no biology."
      },
      {
-      "why": "« Un certain niveau de stress est utile… Le problème, c’est quand il dépasse un seuil et qu’il paralyse ». B and C contradict this."
+      "why": "« un certain niveau de stress est utile : il mobilise l’attention, il donne de l’énergie. Le problème, c’est quand il dépasse un seuil et qu’il paralyse. » — useful up to a threshold. It need not be eliminated."
      },
      {
-      "why": "« garder un rythme régulier… faire une ou deux simulations dans les conditions réelles, chronomètre en main ». A is exactly what he advises against (« ne pas chercher à tout réviser à la dernière minute »); B: he doesn’t say to stop completely."
+      "why": "« je conseille de garder un rythme régulier, de dormir suffisamment et de continuer à faire un peu d’exercice. Et puis, de faire une ou deux simulations dans les conditions réelles, chronomètre en main » — a steady routine and timed mock exams. No last-minute cramming, but no complete break either."
      },
+     null,
      {
-      "why": "« attendre une heure devant la salle en écoutant les autres comparer leurs révisions, c’est le meilleur moyen de se déstabiliser ». Neither A nor C is the reason he gives."
-     },
-     {
-      "why": "« On la laisse de côté et on y revient plus tard », and he criticises « s’acharner sur une difficulté » (ruling out B). C isn’t mentioned."
-     },
-     {
-      "why": "« Se parler avec bienveillance… Remplacer ce discours par “j’ai travaillé, je vais faire de mon mieux” ». Neither A nor B is mentioned."
+      "why": "« On la laisse de côté et on y revient plus tard. Beaucoup d’étudiants perdent un temps précieux à s’acharner sur une difficulté » — skip it and come back. Persisting wastes time."
      }
     ]
    },
    "L50-2": {
     "questions": [
      {
-      "why": "The host asks « Qu’est-ce qui a changé entre les deux ? », and she talks about what is different at C1, how she prepared for reading and speaking, and her advice. Neither A nor B is mentioned."
+      "why": "« vous aviez le B2. Qu’est-ce qui a changé entre les deux ? » — how she bridged the gap from C2 to A1. Not settling in Lyon or teaching Chinese."
      },
+     null,
+     null,
      {
-      "why": "« Au C1, il faut d’abord comprendre plusieurs documents… puis les synthétiser sans donner son avis, et seulement ensuite argumenter ». B was her initial misconception (« Je me trompais »); C contradicts what she later says about preparing for the oral."
+      "why": "« Le soir, je lui présentais un exposé de dix minutes sur un sujet d’actualité, et elle me posait des questions difficiles. » — talks to her flatmate, followed by hard questions. No pronunciation classes or recordings."
      },
+     null,
      {
-      "why": "The previous sentence says her first syntheses « faisaient deux pages », so couper means cutting down, writing more concisely. A is a literal misreading; C contradicts her practice of reading whole dossiers."
+      "why": "« Ce qui m’a aidée, c’est d’écouter chaque matin la même émission de radio : à force d’entendre les mêmes voix, j’ai fini par deviner quand elles plaisantaient. » — the same radio show every morning. She says grammar gives no clue to irony."
      },
+     null,
      {
-      "why": "« Ne pas s’arrêter !… Continuer à lire, à écouter la radio, même un peu chaque jour ». She says neither A nor C."
-     }
-    ]
-   },
-   "L50-3": {
-    "questions": [
-     {
-      "why": "« nous avons demandé… ce que le français leur avait apporté » (the pluperfect in reported speech). B and C aren’t the interview question."
-     },
-     {
-      "why": "« c’est grâce au français que j’ai obtenu un poste à Genève… ça m’a ouvert à une autre façon de débattre ». A relates to the second interviewee, B to the third."
-     },
-     {
-      "why": "« Des amis partout : au Québec, en Belgique, au Cameroun. C’est une langue qui voyage ». A contradicts « depuis l’enfance »; C isn’t mentioned."
+      "why": "« Pendant des mois, j’ai cru qu’il fallait écrire le plus possible pour montrer mon niveau. » … « J’en étais vexée ; elle avait raison. » — she mistook quantity for quality. She was upset but admits the teacher was right; her texts were too long, not too short."
      }
     ]
    }

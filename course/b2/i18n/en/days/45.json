@@ -1,119 +1,111 @@
 {
  "canDo": "Can complete a third full mock exam following a fixed exam routine (read the questions → locate → check; outline → write → three rounds of checking; problem → outline → conclusion), with each part’s score varying by no more than 2 points compared with Mock 1 and Mock 2.",
  "review": "Review the error logs, timing records and three-step listening/reading method from Day 41–44; go back over the structure of a forum post (response → position → concession → argument → proposal → conclusion) and common concession and condition structures (je reconnais que, cependant, à condition que, au motif que).",
- "input": "Read: the closure of rural public service counters (long article), a column on free museum entry and a forum post about volunteering, using the same routine throughout: “questions first, then the text, with the evidence marked for each question”. Listen: an interview on reducing food waste in a school canteen, a column on the vinyl revival and an ad recruiting festival volunteers, with the set number of plays.",
+ "input": "Read: the informative article « Jurés d’assises : quand les citoyens rendent la justice », the opinion piece « La prison rend-elle meilleur ? » and the three-voice forum « Faut-il filmer les procès ? » — questions first, then the text, finding the evidence for each answer; listen: « Moins de gaspillage à la cantine » and « Le vinyle tourne encore » twice each, then three short recordings once each.",
  "output": "Write: a forum post giving your view on “should rural post offices be replaced by counters in local shops?” (250+ words); speak: a 5-minute monologue on “should space tourism be banned?”, then a debate with the examiner on “should museums be free for everyone?”. Afterwards, enter the scores from all three mock exams in one table and compare them.",
  "checkpoint": "Each of the four skills above 15/25, total ≥60/100; no skill drops by more than 2 points compared with Mock 2; your personal recurring errors no longer appear in your writing; the monologue has a clear problem, outline and conclusion.",
  "challenge": "Today’s challenge: find a short text or audio clip about public services (health, transport, culture) on TV5MONDE or RFI and work through it with today’s fixed routine in 15 minutes: write one sentence on the topic, three key points and one view of your own, and note how long it took. Use it as your “warm-up template” for the last few days before the exam.",
  "items": {
-  "reading": {
-   "R45-1": {
-    "questions": [
-     {
-      "why": "The article covers, in turn, the situation (paragraph 1), causes (paragraph 2), remedies tried so far (paragraphs 3–4) and the issues still under debate (paragraph 5): it is an informative analysis. B: the author doesn’t take sides; C: only one mayor is quoted."
-     },
-     {
-      "why": "« La baisse de fréquentation des bureaux de poste, liée au déclin du courrier, a rendu de nombreux guichets peu rentables ». Neither A nor C is mentioned."
-     },
-     {
-      "why": "« une partie de la population, notamment les personnes âgées et celles qui ne disposent pas d’une bonne connexion, s’est retrouvée sans interlocuteur ». Neither A nor B is in the text."
-     },
-     {
-      "why": "« On ne sauve pas un guichet en manifestant une fois par an… Ce qui marche, c’est de proposer autre chose ». B is the opposite of what she says; C: she actually thinks something can be done."
-     },
-     {
-      "why": "« elles offrent rarement tous les services d’un vrai bureau, et leurs horaires restent souvent limités ». Neither A nor C is mentioned."
-     },
-     {
-      "why": "trancher = to settle, to decide; loin d’être tranché means “far from settled”. A means the opposite; B contradicts « une question qui divise »."
-     }
-    ]
-   },
-   "R45-2": {
-    "questions": [
-     {
-      "why": "Paragraph 1 ends with « Il est temps que cela change », and the last sentence is « il serait logique que tous puissent y entrer »: the whole text argues for free entry. B and C are just details in the argument."
-     },
-     {
-      "why": "« C’est vrai, et c’est bien la preuve que le prix n’est pas le seul obstacle. Mais il en est un »: concession, then rebuttal. A: he accepts the fact; C: he explicitly mentions this objection."
-     },
-     {
-      "why": "péage originally means a “toll”; here it is a metaphor for the entry fee as a barrier that sends the message « ce lieu n’est pas pour tout le monde ». A is a literal misreading; B has nothing to do with the context."
-     },
-     {
-      "why": "« Les recettes de billetterie ne représentent qu’une part modeste du budget », and visitors spend money elsewhere. Neither B nor C is mentioned."
-     },
-     {
-      "why": "« Bien sûr, la gratuité seule ne suffira pas » is a concession, and « Mais refuser d’essayer… » restates the position. A is the opposite; C doesn’t appear."
-     }
-    ]
-   },
-   "R45-3": {
-    "questions": [
-     {
-      "why": "Sophie describes going from “no time” to volunteering regularly, ending with « Si vous hésitez, commencez par une seule fois ». B: she is a volunteer, not an employee; C: “no time” is precisely the excuse she is reflecting on."
-     },
-     {
-      "why": "« une amie m’a proposé de l’accompagner une seule fois ». A: the hospital is where she works; C: her children only came along later."
-     },
-     {
-      "why": "« cachait surtout la peur de m’engager sur la durée »; crainte paraphrases peur. Neither A nor B has any basis."
-     },
-     {
-      "why": "crouler sous qqch = to be weighed down by, to be overwhelmed by something very heavy. B and C are misunderstandings."
-     }
-    ]
-   }
-  },
   "listening": {
+   "L45-3": {
+    "questions": [
+     {
+      "why": "« Il faut en revanche avoir au moins dix-huit ans et être disponible au minimum deux soirées » — the tasks « ne demandent aucune expérience particulière »."
+     },
+     {
+      "why": "« un accès gratuit aux concerts en dehors de leurs heures de service, ainsi que des repas et d’un tee-shirt » — there is no pay."
+     },
+     {
+      "why": "« Avec l’écoute en ligne, un million d’écoutes rapporte quelques milliers d’euros. La scène est devenue le revenu principal » — record income has fallen, not risen."
+     },
+     {
+      "why": "« Un spectateur qui a dépensé son budget de l’année en une soirée ne va plus dans les petites salles » — and that is where tomorrow’s artists emerge."
+     },
+     {
+      "why": "« sans elles, dans vingt ans, les stades n’auront plus personne à programmer » — it is in the stadiums’ own interest."
+     },
+     {
+      "why": "« Les trois quarts des émissions viennent d’ailleurs : du trajet des spectateurs » — cups, dry toilets and solar power together « ne pèse presque rien »."
+     },
+     {
+      "why": "« les gobelets sont utiles, mais qu’ils servent surtout à montrer qu’on agit » — the real work is « moins photogénique »."
+     },
+     {
+      "why": "« Elle l’admet. Mais elle préfère, dit-elle, un festival un peu moins commode » — she makes no promise about train times."
+     }
+    ]
+   },
    "L45-1": {
     "questions": [
      {
-      "why": "The opening, « Comment réduire ce gaspillage ? », and the whole discussion covers the causes of waste, the measures taken and their effects. B and C are peripheral."
+      "why": "« Chaque jour, dans les cantines scolaires, des quantités considérables de nourriture finissent à la poubelle. Comment réduire ce gaspillage ? » — reducing food waste in school canteens. Not staff recruitment or nutrition."
      },
      {
-      "why": "« environ un tiers de ce qui était servi était jeté ». A: a lot of bread and vegetables were thrown away too; C: the host says « c’est énorme »."
+      "why": "« nous nous sommes aperçus qu’environ un tiers de ce qui était servi était jeté » — the weighing showed about a third of the food was thrown away. A half is the later reduction in waste; bread and desserts are not mentioned."
      },
+     null,
      {
-      "why": "« le temps de repas était trop court : quand on a vingt minutes pour manger… ». A is about portion size and B about taste; neither is about time."
+      "why": "« Et on a créé un « comité des menus », où des élèves donnent leur avis chaque mois. » — a monthly pupils' committee on menus. No family survey or parents' tasting."
      },
+     null,
+     null,
+     null,
      {
-      "why": "« l’argent économisé nous a permis d’acheter davantage de produits locaux, ce qui… n’était pas prévu au départ ». Neither B nor C is mentioned."
-     },
-     {
-      "why": "« Certains cuisiniers ont eu l’impression qu’on critiquait leur travail ». A contradicts « résistances »; C: they later took charge of presenting the menus."
-     },
-     {
-      "why": "« Commencer par mesurer. Tant qu’on ne pèse pas ce qu’on jette… ». Neither A nor B is mentioned; the menu committee involves students, not parents."
+      "why": "« Commencer par mesurer. Tant qu’on ne pèse pas ce qu’on jette, on ne se rend pas compte de l’ampleur du problème. » — first measure what is thrown away. No advice about parents or fewer dishes."
      }
     ]
    },
    "L45-2": {
     "questions": [
      {
-      "why": "« un objet que l’on croyait disparu… le disque vinyle ! », followed by an analysis of why it’s back. B: streaming is still there; C isn’t covered."
+      "why": "« Il y a une vingtaine d’années, on le considérait comme une relique pour collectionneurs. Aujourd’hui, les ventes progressent chaque année » — the comeback of the vinyl record. Not streaming's decline or high-end turntables."
+     },
+     null,
+     {
+      "why": "« Les usines capables d’en presser sont peu nombreuses, et les grandes vedettes y réservent des centaines de milliers d’exemplaires. Conséquence : les petits labels attendent parfois dix mois pour obtenir leurs disques. » — long waits, since factories serve the stars first. Not sales or supermarket competition."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« D’ailleurs, une partie d’entre eux n’ont même pas de platine ! Ils achètent le disque pour soutenir un artiste ou pour l’exposer. » — they buy records without owning a turntable. No reselling or jazz reissues."
      },
      {
-      "why": "« c’est peut-être une réaction à cette abondance. Avec le streaming, la musique est partout ». Neither A nor C is mentioned."
+      "why": "« Là, je serai plus prudent. » … « Ce qu’on aime dans le vinyle, je crois, c’est moins le son que l’expérience. » — cautious; the appeal lies in the experience, not the sound. Experts disagree; he does not call it worse."
+     }
+    ]
+   }
+  },
+  "reading": {
+   "R45-1": {
+    "questions": [
+     {
+      "why": "« Ceux qui ont siégé en gardent presque tous un souvenir marquant. » … « Cette tradition est pourtant en recul. » — a popular judicial tradition, valued by those who took part but now shrinking. The reform reduced jurors' role; Corinne's case is only an illustration."
      },
      {
-      "why": "« une partie d’entre eux n’ont même pas de platine ! ». A and B have no basis."
+      "why": "« Son nom avait été tiré au sort sur les listes électorales. » — chosen by lot among voters. She did not volunteer and was not put forward by her employer."
      },
      {
-      "why": "« Là, je serai plus prudent… la différence est loin d’être évidente ». B and C are both too absolute."
+      "why": "« Leur voix pèse autant que celle des juges, sur la culpabilité comme sur la peine. » — equal weight to the judges, on guilt and on sentence. Not merely advisory, nor limited to guilt."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« Les premiers bilans indiquent du reste que le gain de temps est plus faible qu’espéré. » — the time saved is smaller than hoped. No division by three; many lawyers still oppose it."
      }
     ]
    },
-   "L45-3": {
+   "R45-2": {
     "questions": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
      {
-      "why": "« recherche cent cinquante bénévoles ». Neither A nor C is mentioned."
-     },
-     {
-      "why": "« être disponible au minimum deux soirées » (and be at least 18). B is ruled out by « aucune expérience particulière »; C isn’t mentioned."
-     },
-     {
-      "why": "« accès gratuit aux concerts en dehors de leurs heures de service, ainsi que des repas et d’un tee-shirt ». A: volunteers aren’t paid; B isn’t mentioned."
+      "why": "« Ces peines ne sont pas plus douces ; elles sont plus exigeantes, car elles demandent au condamné de faire quelque chose, là où la cellule lui demande seulement d’attendre. » — they require the offender to act rather than wait. Nothing about longer duration or paying for supervision."
      }
     ]
    }

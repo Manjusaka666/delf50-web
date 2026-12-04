@@ -1,119 +1,88 @@
 {
  "canDo": "Can complete a combined test of all four skills on your own and use the results to identify your weak areas on the B2 marking grid (task completion, coherence and cohesion, vocabulary, grammar), drawing up a personal remedial plan for the full mock exams on days 41–50.",
  "review": "Review day 11’s time expressions (avant que… ne + subjunctive, après que + indicative, jusqu’à ce que, depuis que, au fur et à mesure que, dès que + future perfect) and day 25’s indefinites and quantifiers (quiconque, n’importe quel, la plupart, chacun, tel ou tel, aucun, tout), and look back at the points lost in day 39’s mini mock exam.",
- "input": "Read: a long article on “is it still worth learning languages in the age of machine translation?”, a column calling for empty office blocks to be converted into student housing and a media library announcement; listen: an interview with a doctor at a rural group practice (twice), an interview with a women’s football coach in Liège, Belgium, and a public transport announcement on a bus network overhaul. After each text or recording, write one sentence giving “topic + the author’s/speaker’s position”.",
+ "input": "Read: the informative article « Réparer, louer, partager : l’économie de l’usage », the opinion piece « La gentillesse est-elle une faiblesse ? » and the three-voice forum « Faut-il noter ses professeurs ? » — questions first, then the text, finding the evidence for each answer; listen: « Une maison de santé contre le désert médical » and « Football féminin : un succès qui manque de terrains » twice each, then three short recordings once each.",
  "output": "Write: a formal letter to the mayor as a parents’ representative, asking for training slots at the municipal pitch to be shared fairly (≥250 words); speak: a 6-minute monologue on a document about “is esports a sport?”, then a 5-minute debate with the examiner on “should foreign languages remain compulsory at secondary school?”. Afterwards, assess yourself item by item against the official marking grid.",
  "checkpoint": "Reading and listening accuracy ≥80%; essay ≥250 words with at least 3 time expressions and 3 indefinites in the correct mood; monologue ≥5 minutes and replies to 4 objections in the debate; give yourself a score on each of the grid’s five criteria, list the 3 points most in need of work and put them in your day 41 plan.",
  "challenge": "Today’s challenge: look back at the goals you wrote on day 1, pick a B2-level video on TV5MONDE, listen twice without subtitles and write a 5-line summary (using at least « au fur et à mesure que » and « la plupart »); compare it with your level on day 1, and write down your biggest progress and one concrete goal for the next stage.",
  "items": {
-  "reading": {
-   "R40-1": {
-    "questions": [
-     {
-      "why": "Paragraph 1 asks « à quoi bon passer des années à apprendre une langue étrangère ? », and the whole text is about the relationship between machine translation and language learning. A and C are just related details."
-     },
-     {
-      "why": "« près d’un quart déclarent avoir renoncé à un cours de langue optionnel ». B contradicts « la plupart utilisent ces outils plusieurs fois par semaine »; C is the opposite of documents now being handled by software."
-     },
-     {
-      "why": "The text goes on to explain that learning a language also means understanding humour and implied meaning, and how to disagree without offending. A over-interprets; B isn’t mentioned."
-     },
-     {
-      "why": "« Ils restent fragiles dès que le texte devient ambigu, ironique ou très technique ». The text says neither B nor C."
-     },
-     {
-      "why": "« au fur et à mesure que les logiciels progressent, leur métier se transforme et se tourne vers la relecture, l’adaptation et le contrôle de qualité ». A is ruled out by « ne disparaissent pas »; C isn’t mentioned."
-     },
-     {
-      "why": "« pourrait devenir non pas une concurrente, mais une alliée. À condition… que quelqu’un sache encore la corriger ». A and B don’t fit this conciliatory position."
-     }
-    ]
-   },
-   "R40-2": {
-    "questions": [
-     {
-      "why": "The title, « une piste qu’on aurait tort d’ignorer », and the concrete proposals in paragraph 4 show the author is defending the idea. B is only the opening background; C: remote working is mentioned only as the reason offices are empty, without criticism."
-     },
-     {
-      "why": "« livrés en moins de deux ans, bien plus vite qu’une construction neuve, et sans consommer un mètre carré de terres agricoles ». A contradicts paragraph 3’s « Il arrive que le coût des travaux dépasse… »; C isn’t mentioned."
-     },
-     {
-      "why": "« Certes, la transformation n’est pas toujours simple… C’est pourquoi chaque bâtiment doit être étudié avant que le projet ne soit lancé »: it admits the limits, then proposes a remedy. A goes against the whole text’s position; B: there is no personal experience."
-     },
-     {
-      "why": "« ces conversions restent confidentielles, faute d’incitations et de volonté politique ». Neither B nor C is mentioned."
-     },
-     {
-      "why": "rester confidentiel here means “to remain small-scale, little known”, in contrast with the following « pour qu’elles se multiplient ». A misreads confidentiel literally as “secret”; C distorts the meaning."
-     }
-    ]
-   },
-   "R40-3": {
-    "questions": [
-     {
-      "why": "The announcement covers Sunday opening, longer Thursday hours and a self-service loans system. A is the opposite of “longer opening”; C isn’t mentioned."
-     },
-     {
-      "why": "« Cette décision fait suite à une consultation… la plupart des personnes interrogées… regrettaient de ne pas pouvoir venir ». B isn’t mentioned; C: the building work only affects where the children’s section is."
-     },
-     {
-      "why": "« Le personnel, ainsi libéré de certaines tâches répétitives, sera davantage disponible pour conseiller le public » (dès que + future perfect). Neither A nor B is mentioned."
-     },
-     {
-      "why": "« Toute personne extérieure peut s’inscrire moyennant une cotisation annuelle de 15 euros »; residents of the town register free. A and C contradict « gratuite pour tous les habitants »."
-     }
-    ]
-   }
-  },
   "listening": {
+   "L40-3": {
+    "questions": [
+     {
+      "why": "« Ceux qui perdent un arrêt devant leur porte le savent tout de suite et protestent. Ceux qui gagneront dix minutes ne le savent pas encore » — buses actually become more frequent."
+     },
+     {
+      "why": "« Quand on n’a plus besoin de consulter un horaire, on prend le bus comme on prend l’ascenseur » — fewer lines, and some people walk further."
+     },
+     {
+      "why": "« ont gagné des voyageurs, et perdu ceux qui n’avaient pas d’autre moyen » — they cut local services while overall ridership rose."
+     },
+     {
+      "why": "« Les parents ne sont pas moins généreux qu’avant. Ils sont moins disponibles de la même façon » — now “I can come twice”, not every Saturday for ten years."
+     },
+     {
+      "why": "« on nous traite de plus en plus comme un service » — it is parents who complain about late coaches, who are volunteers."
+     },
+     {
+      "why": "« celui qui a tenu le chronomètre une fois ne parle plus du club comme d’un fournisseur » — a small task meant to change attitudes."
+     },
+     {
+      "why": "« Sur mes quinze euros, six sont allés à la recherche » — she says « Rien de malhonnête », and the T-shirts were paid out of the fee."
+     },
+     {
+      "why": "« Faut-il donc renoncer à ces courses ? Je ne le crois pas » … « il me reste à faire le chèque » — a direct gift would give research fourteen euros."
+     }
+    ]
+   },
    "L40-1": {
     "questions": [
      {
-      "why": "The host introduces it: finding a doctor in rural areas is hard, but « certaines ont trouvé des solutions », followed by the interview with a group practice doctor. Neither A nor C is covered."
+      "why": "« Le dernier médecin du bourg était parti à la retraite sans trouver de successeur » … « Mais certaines ont trouvé des solutions. » — coping after the last doctor left. No hospital, no local nurse training."
      },
      {
-      "why": "« les habitants devaient faire quarante minutes de route pour la moindre consultation ». B contradicts “the last doctor retired with no successor”; C: the elderly couldn’t get to a doctor, rather than being turned away."
+      "why": "« Certains patients âgés, qui ne conduisent plus, ne se soignaient tout simplement plus. » — they had stopped seeking care. No free transport or home visits."
      },
+     null,
+     null,
      {
-      "why": "« Justement, le fait de ne pas être seul… Chacun peut demander l’avis des autres ». A isn’t mentioned; B: his wife moved with him, rather than him coming because family lived there."
+      "why": "« Écoutez, nous recevons beaucoup plus de demandes que nous ne pouvons en accepter. » — demand exceeds capacity. No doctor has left, and teleconsultation is only a supplement."
      },
+     null,
      {
-      "why": "« C’est elle qui a rénové le bâtiment et qui nous le loue… Elle a aussi aidé mon épouse à trouver un emploi ». Neither B nor C is mentioned."
-     },
-     {
-      "why": "It is used for « certains suivis simples », but « la téléconsultation ne remplace pas tout. Rien ne vaut un examen clinique ». A is rejected; C goes too far."
-     },
-     {
-      "why": "« arrivent avec des préjugés, et repartent en me demandant s’il reste de la place ! ». A: they did come for placements; B contradicts their wanting to stay."
+      "why": "« Je crains qu’on présente parfois la télémédecine comme une solution miracle, pour éviter de se poser la vraie question : comment donner envie aux médecins de venir s’installer ici. » — it may dodge the question of attracting doctors. Not about city specialists or banning surgeries."
      }
     ]
    },
    "L40-2": {
     "questions": [
      {
-      "why": "From « à peine douze joueuses » to « trois équipes ». A and C contradict this."
-     },
+      "why": "« Quand j’ai commencé, nous étions à peine douze joueuses » … « Aujourd’hui, nous avons trois équipes » — from twelve players to three teams. Not shrinking or stable."
+     }
+    ]
+   }
+  },
+  "reading": {
+   "R40-1": {
+    "questions": [
      {
-      "why": "« Depuis que les grandes compétitions féminines sont retransmises à la télévision, les petites filles ont des modèles ». B and C aren’t mentioned, and C also contradicts the lack of pitches."
-     },
-     {
-      "why": "« Le principal problème, ce sont les installations. Nous n’avons accès au terrain que deux soirs par semaine ». B contradicts « les parents hésitent beaucoup moins »; A isn’t mentioned."
-     },
-     {
-      "why": "« surtout la confiance en soi. Une fille qui ose prendre la parole dans un vestiaire osera aussi la prendre en classe ». Neither A nor C is mentioned."
+      "why": "« plutôt que de vendre des objets, pourquoi ne pas vendre le service qu’ils rendent ? » — charging for use rather than selling ownership. It favours durability and does not stop new sales."
      }
     ]
    },
-   "L40-3": {
+   "R40-2": {
     "questions": [
+     null,
      {
-      "why": "« le réseau de bus… sera entièrement réorganisé… trois lignes à haute fréquence, avec un passage toutes les huit minutes ». Neither A nor C is mentioned."
+      "why": "« Le mot, dans notre langue, a pris une nuance de condescendance » — a compliment tinged with disdain. It is used when there is nothing to say about skills; business schools teach assertiveness."
      },
      {
-      "why": "« certains arrêts peu fréquentés seront supprimés, et la ligne de nuit ne circulera plus que le vendredi et le samedi ». B isn’t mentioned; C contradicts « du lundi au samedi »."
+      "why": "« Celui qui cède par peur du conflit n’est pas gentil ; il est craintif. » — he acts out of fear. Flattery is another case, and real kindness is what takes strength."
      },
+     null,
+     null,
      {
-      "why": "« Les abonnements en cours restent valables, sans aucune démarche de votre part ». A and B both contradict “no action needed”."
+      "why": "« Partout, les groupes où règnent l’entraide et le respect obtiennent de meilleurs résultats que ceux où domine la compétition. » — cooperation beats rivalry. The research does not show helpful people being exploited."
      }
     ]
    }

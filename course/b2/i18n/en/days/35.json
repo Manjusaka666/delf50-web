@@ -1,8 +1,8 @@
 {
  "canDo": "Can draw up a 3-part outline before writing (one topic sentence per paragraph) and, after writing, check step by step in the order “task → structure → connectors → agreement → punctuation”, correcting past participle agreement errors and misused connectors on your own.",
  "review": "Review past participle agreement (with être it agrees with the subject; with avoir only with a preceding direct object; pronominal verbs such as se rendre compte where there is no agreement) and discourse connectors (en revanche for contrast, en outre for addition, c’est pourquoi for result); build on days 33–34’s forum post and formal letter: today the focus is on “after you’ve written it”.",
- "input": "Read: an analysis of the debate over “abolishing marks”, a teacher’s column arguing for “teaching students to check their own work” and an extract from a writing guide, “the five-step check”; listen: an education researcher on marking and rewriting, a language column on the debate over past participle agreement rules and an announcement from a university writing support centre.",
- "output": "Write: an argumentative essay of 250+ words, “Should marks be abolished in middle school?”; write the outline first, then check your work with R35-3’s five-step method and mark at least 3 corrections; speak: a 6-minute monologue on “should homework be abolished?”, then debate “can automatic correction / AI be used for homework?” with the examiner.",
+ "input": "Read: the informative article « Harcèlement scolaire : ce qui fonctionne vraiment », the opinion piece « L’école doit-elle rendre les élèves heureux ? » and the three-voice forum « Faut-il supprimer les vacances d’été trop longues ? » — questions first, then the text, finding the evidence for each answer; listen: « Des copies couvertes de rouge : à quoi bon ? » and « Le participe passé, ce casse-tête » twice each, then three short recordings once each.",
+ "output": "Write: an argumentative essay of 250+ words, “Should marks be abolished in middle school?”; write the outline first, then check your work in five steps (task, outline, connectors, agreements, spelling) and mark at least 3 corrections; speak: a 6-minute monologue on “should homework be abolished?”, then debate “can automatic correction / AI be used for homework?” with the examiner.",
  "checkpoint": "Every paragraph of the outline has a topic sentence; zero past participle agreement errors in the final draft; at least 6 different connectors used correctly; can find all 5 errors in the A35-1 paragraph.",
  "challenge": "Today’s challenge: find an education news item on TV5MONDE or RFI’s « Journal en français facile » and write 5 French sentences giving your view, at least 2 of them with avoir + a past participle after a preceding direct object (e.g. « Les réformes qu’on a annoncées… »); leave it for 10 minutes, then check it three times for “meaning → agreement → punctuation” and note what you corrected.",
  "items": {
@@ -10,116 +10,111 @@
    "R35-1": {
     "questions": [
      {
-      "why": "The article presents, in turn, the supporters’ arguments, the results of trials, the opponents’ arguments and a compromise: a balanced overview of the debate. B: there is no official decision in the text; C: there is no historical review."
+      "why": "« Pendant longtemps, la réponse de l’institution a été la sanction. » … « Les résultats sont encourageants. » — comparing responses to bullying. No phone ban or parental liability is discussed."
      },
      {
-      "why": "« la note serait souvent vécue comme un jugement sur la personne plutôt que sur le travail », leading students to see themselves as “bad” and give up. A is too absolute; C isn’t mentioned."
+      "why": "« avec les téléphones, il ne s’arrête plus à la grille de l’établissement. Les messages humiliants suivent la victime jusque dans sa chambre, à toute heure » — it now extends beyond school, day and night. No rise in physical violence; the rate is one in ten, not one in two."
+     },
+     null,
+     {
+      "why": "« et la grande majorité, qui désapprouve en silence mais n’intervient pas, de peur de devenir la cible suivante. » — they fear becoming the next target. They neither approve nor are unaware."
+     },
+     null,
+     null,
+     {
+      "why": "« Des associations de parents jugent choquant que l’auteur ne soit pas puni. » — the aggressors seem to escape punishment. Not too harsh, and no cost is involved."
      },
      {
-      "why": "The second half of the sentence explains it: « un 10 sur 20 peut correspondre à des difficultés très différentes ». A and B misread cacher literally."
-     },
-     {
-      "why": "« ces effets restent difficiles à mesurer… car les écoles qui ont tenté l’expérience étaient souvent déjà très engagées dans l’innovation pédagogique »: the sample itself is biased. C contradicts « plutôt encourageants »."
-     },
-     {
-      "why": "It comes straight after « Beaucoup de parents disent ne plus savoir où en est leur enfant »: she never finished reading the three-page skills chart. A is the opposite; C is a separate argument in the next sentence."
-     },
-     {
-      "why": "« conserver des notes, mais en moins grand nombre, et les accompagner systématiquement de commentaires précis et de possibilités de rattrapage ». A and B are the two extremes the voie médiane is meant to avoid."
+      "why": "« La méthode exige du temps et du personnel disponible ; or les établissements manquent d’infirmières, de psychologues et de surveillants. » — too few available adults. Pupils do not refuse, and the method is already generalised."
      }
     ]
    },
    "R35-2": {
     "questions": [
+     null,
      {
-      "why": "« se relire n’a rien de naturel : c’est une technique, qui s’apprend », and the ending proposes counting checking time in the marking. A: the author actually says errors often don’t come from not knowing the rules; C is explicitly rejected (« je ne prétends pas qu’il faille les interdire »)."
+      "why": "« L’école française a longtemps été une école de la peur : peur de la faute, de la note, de l’humiliation publique. » … « Rien ne justifie cela. » — fear long dominated French schools. He does not reject marks or praise flexible classrooms."
      },
      {
-      "why": "lire en diagonale = to skim; the following phrase, « en voyant ce qu’ils voulaient écrire et non ce qu’ils ont réellement écrit », explains it further. A means the opposite; B is irrelevant."
+      "why": "« supposent de rester un moment sans comprendre, de se heurter à sa propre insuffisance, de recommencer. » — going through incomprehension and starting again. Not age-appropriate syllabuses or comfort."
      },
      {
-      "why": "« relire plusieurs fois, en cherchant à chaque passage un type d’erreur précis : d’abord…, ensuite…, enfin… », with the advice to set the text aside first. B contradicts « laisser reposer son texte »; C isn’t mentioned."
+      "why": "« La joie vient après, et c’est une joie d’une qualité particulière : celle d’avoir surmonté quelque chose. En voulant supprimer l’effort, on prive les élèves de cette récompense. » — the special joy of overcoming. Not parental praise or good marks."
      },
+     null,
+     null,
      {
-      "why": "A Certes… Mais concession: they « ont fait d’immenses progrès », but « ne détectent pas tout, loin de là », and « l’élève… n’apprend rien ». A and C are extreme positions."
-     },
-     {
-      "why": "« Ce n’est pas du temps perdu ; c’est peut-être le temps le mieux employé de toute l’épreuve ». A: she only suggests setting aside 10 minutes within the existing time; B is the opposite of what is meant."
-     }
-    ]
-   },
-   "R35-3": {
-    "questions": [
-     {
-      "why": "Imperatives set out five steps (Vérifiez, Contrôlez, Observez, Traquez, Lisez): it is a method guide. Neither B nor C is in the text."
-     },
-     {
-      "why": "« fusionnez-les » = merge them. A: it doesn’t mean “delete”; C belongs to the third step and wouldn’t fix the repetition."
-     },
-     {
-      "why": "en revanche introduces a contrast: « plan clair » is set against « conclusion trop courte ». A and B both add a further point and would need en outre or de plus."
-     },
-     {
-      "why": "« avec avoir, il ne s’accorde qu’avec un complément d’objet direct placé avant le verbe », e.g. les erreurs que j’ai corrigées. A is the rule for être."
-     },
-     {
-      "why": "« c’est bien peu, comparé aux points que vous éviterez de perdre »: a small investment for a big return. B contradicts “around ten minutes”; C gets it backwards."
+      "why": "« La bienveillance consiste à croire un élève capable de mieux et à l’aider à y parvenir, en acceptant qu’il échoue plusieurs fois. La complaisance consiste à lui éviter l’épreuve. » — support through the trial rather than sparing it. Not families versus teachers; kindness is the costly one."
      }
     ]
    }
   },
   "listening": {
+   "L35-3": {
+    "questions": [
+     {
+      "why": "« Ils ne rédigeront pas vos travaux à votre place » — they help with plans and paragraphs, see students « sans rendez-vous », and give no marks."
+     },
+     {
+      "why": "« plus de huit cents étudiants ont fréquenté le centre, en particulier en première année » — master’s students are the tutors, not the main users."
+     },
+     {
+      "why": "« Les étudiants ne viennent plus chercher des ouvrages ; ils viennent chercher un lieu » — loans « ont diminué de moitié »."
+     },
+     {
+      "why": "« Ici, le silence des autres les oblige » — at home there is the bed, the phone, flatmates; reading advice belongs to the past."
+     },
+     {
+      "why": "« notre mission n’a pas changé » … « Ce sont les moyens qui ont changé » — it is some colleagues who miss recommending books."
+     },
+     {
+      "why": "« la gagnante a défendu, avec le même talent, une thèse puis son contraire » … « l’art de se passer de convictions ? » — the candidates were « brillants » and well prepared."
+     },
+     {
+      "why": "« Les Grecs, qui ont inventé la rhétorique, s’en inquiétaient déjà » — the tension between rhetoric and sincerity is old."
+     },
+     {
+      "why": "« J’aimerais seulement qu’un second jury note autre chose que l’effet produit : l’exactitude des faits, l’honnêteté des arguments » — she does not want the contests abolished."
+     }
+    ]
+   },
    "L35-1": {
     "questions": [
      {
-      "why": "The whole interview is about whether “a page full of red ink” helps, and her three suggestions for marking. B and C are mentioned only as background or as views she rebuts."
+      "why": "« Nous avons suivi pendant trois… non, deux ans plusieurs classes de collège » … « Trois choses simples. » — making marking genuinely useful. No syllabus reform; workload is only the host's last objection."
      },
      {
-      "why": "« une copie très annotée n’était pratiquement jamais relue par l’élève. Il regarde la note, il range la copie ». A is the opposite; C isn’t mentioned."
+      "why": "« une copie très annotée n’était pratiquement jamais relue par l’élève. Il regarde la note, il range la copie, et c’est fini. » — put away unread. No drop in marks, and not read-but-misunderstood."
+     },
+     null,
+     {
+      "why": "« Franchement, c’est là que l’apprentissage a lieu : quand l’élève corrige lui-même l’erreur qu’on lui a signalée. C’est ça, au fond, le droit à l’erreur. » — letting pupils fix flagged errors themselves. Not ignoring errors or re-teaching the class."
      },
      {
-      "why": "« Enfin, et c’est le plus important, on ne lui demande rien en retour ». A and B are the first two reasons, but they aren’t singled out as the most important."
+      "why": "« Les élèves qui ont utilisé ce type de grille ont nettement progressé, surtout les plus faibles. » — the weakest pupils benefited most. Not teachers or strong pupils."
      },
+     null,
+     null,
      {
-      "why": "« C’est là que l’apprentissage a lieu : quand l’élève corrige lui-même l’erreur qu’on lui a signalée ». A and C aren’t said."
-     },
-     {
-      "why": "« Les élèves qui ont utilisé ce type de grille ont nettement progressé, surtout les plus faibles ». Neither B nor C has any basis."
-     },
-     {
-      "why": "« C’est vrai, je ne dis pas le contraire. Mais corriger vingt erreurs que personne ne lira, c’est aussi du temps perdu »: she concedes, then rebuts. A doesn’t fit the concession; C isn’t proposed."
+      "why": "« Mieux vaut corriger moins, et faire travailler davantage l’élève sur ses propres corrections. » — fewer comments, more pupil involvement. Not exhaustive red ink or abolishing marks."
      }
     ]
    },
    "L35-2": {
     "questions": [
      {
-      "why": "The column states its topic at the outset, « au participe passé employé avec avoir », and covers the rule, reform proposals and the debate. Neither A nor C is the topic."
+      "why": "« Évidemment, la proposition en a fait bondir plus d’un. » … « Mon avis ? En attendant que le débat soit tranché, la règle s’applique » — presenting the debate, then recalling the rule. No call for abolition or medieval history."
      },
      {
-      "why": "« Avouez que c’est étrange : à l’oral, on n’entend presque jamais la différence ». A contradicts “established centuries ago”; B is an absurd reading of the example."
+      "why": "« Avouez que c’est étrange : à l’oral, on n’entend presque jamais la différence. » — it is almost inaudible. Not recently changed, nor limited to a few verbs."
      },
+     null,
+     null,
+     null,
+     null,
+     null,
      {
-      "why": "« proposent de rendre le participe invariable avec avoir ». B and C are wrong extrapolations."
-     },
-     {
-      "why": "« toucher à l’orthographe, c’est abîmer la langue ». A contradicts “you can’t hear the difference when speaking”; C: the rule is long-established."
-     },
-     {
-      "why": "« En attendant que le débat soit tranché, la règle s’applique… posez-vous la question « quoi ? ». Si la réponse est placée avant, on accorde ». A is the opposite; B isn’t suggested."
-     }
-    ]
-   },
-   "L35-3": {
-    "questions": [
-     {
-      "why": "« Ils ne rédigeront pas vos travaux à votre place, mais ils vous aideront à construire un plan… repérer vos erreurs ». A is explicitly ruled out; C isn’t mentioned."
-     },
-     {
-      "why": "« le premier, consacré aux connecteurs logiques, aura lieu le 8 octobre ». B and C aren’t mentioned."
-     },
-     {
-      "why": "« Pensez simplement à apporter votre brouillon et la consigne de votre devoir ». A: the service is free; B is irrelevant."
+      "why": "« cherchez chaque verbe conjugué avec avoir et posez-vous la question « quoi ? ». Si la réponse est placée avant, on accorde. » — find the object and check whether it comes first. Not agreeing with the subject or changing tense."
      }
     ]
    }

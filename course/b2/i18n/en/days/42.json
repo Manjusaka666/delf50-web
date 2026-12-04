@@ -1,119 +1,112 @@
 {
  "canDo": "Can use the Mock 1 error log to pin down 3–4 recurring grammar errors (e.g. bien que + subjunctive, après que + indicative, dont/que, past participle agreement), state the rules, and use them without a single slip in a 250-word forum post.",
  "review": "Review the Day 41 error log, focusing on subjunctive triggers (bien que, à moins que, sans que, pour que), the relative pronouns dont/lequel, the contrast in mood between après que and avant que, past participle agreement with a preceding object when the auxiliary is avoir, and the difference between formal and informal register.",
- "input": "Read: a popular-science article on “mistakes and learning”, a column on automatic correction tools and a learners’ forum post; circle the structures related to your own errors as you read. Listen: an interview with a written-exam marker, a grammar column on “après que” and an ad for a media library writing workshop; note any advice you can use directly to check your own work.",
+ "input": "Read: the informative article « Santé mentale des jeunes : une génération en souffrance ? », the opinion piece « Les jeunes ne lisent plus : vraiment ? » and the three-voice forum « Faut-il taxer les livres d’occasion ? » — questions first, then the text, finding the evidence for each answer; listen: « Ce que voient les correcteurs » and « « Après que » : la faute que tout le monde fait » twice each, then three short recordings once each.",
  "output": "Write: a post on a learners’ forum (250+ words) giving your view on automatic correction tools, then revise it in three rounds using the “check one type of error at a time” method; speak: a 5-minute monologue on “should spelling mistakes rule candidates out of a job?”, then a debate on “simplifying French spelling”.",
  "checkpoint": "0 personal recurring errors in the forum post and ≤3 grammar errors overall; can explain the 3 chosen rules aloud with 2 correct example sentences each; reading and listening accuracy ≥80%; all five errors in rewriting exercise A42-2 correctly fixed.",
  "challenge": "Today’s challenge: find a grammar or writing exercise in TV5MONDE’s « Apprendre le français », then add the items you got wrong to your own “error notebook” (wrong sentence → rule → two new example sentences); redo the same exercise a week later and compare results.",
  "items": {
-  "reading": {
-   "R42-1": {
-    "questions": [
-     {
-      "why": "Paragraph 1 sets out the core idea: « se tromper, à condition de comprendre pourquoi, serait l’un des moyens les plus efficaces d’apprendre », and the rest covers mechanisms, conditions and methods. B is touched on only indirectly in paragraph 4; C is the opposite of the article’s point."
-     },
-     {
-      "why": "A mistake triggers a « signal d’erreur » that forces the brain to adjust, which « améliorent souvent la mémorisation ». A: rankings aren’t mentioned; C is the opposite: « alors même que les élèves y obtiennent de mauvais résultats »."
-     },
-     {
-      "why": "The second group received corrections with explanations the next day, and after a term they « commettaient nettement moins d’erreurs récurrentes ». A isn’t mentioned; B is the opposite of the finding."
-     },
-     {
-      "why": "Paragraph 3 sets a first condition with « Encore faut-il que… » (timely feedback), and paragraph 4 adds another with « Reste un obstacle de taille » (overcoming fear of mistakes). A: there is no contradiction; C: paragraph 4 quotes a different trainer."
-     },
-     {
-      "why": "« Elle recommande de distinguer clairement les moments d’entraînement… des moments d’évaluation ». B is too extreme; C is exactly what she criticises."
-     },
-     {
-      "why": "être coutumier de qqch = to be in the habit of, to regularly (do something), here referring to mistakes you make again and again. Neither A nor B matches the meaning."
-     }
-    ]
-   },
-   "R42-2": {
-    "questions": [
-     {
-      "why": "Paragraph 2 acknowledges the tools’ benefits (« Certes… rendent de grands services »), and paragraphs 3–4 warn of the risks: a balanced position with reservations. A ignores the criticism; C: the author clearly says « Il serait absurde de les rejeter par principe »."
-     },
-     {
-      "why": "« Certes » marks a concession, followed by a list of three benefits. B is the opposite; C: the text gives no technical explanation."
-     },
-     {
-      "why": "« On clique, on accepte, on passe à la suite… sans que la règle ait jamais été intégrée ». A: the tool does make the correction every time; C isn’t mentioned."
-     },
-     {
-      "why": "aveugle literally means “blind”: trusting completely without judgement, even though the tool itself makes mistakes. A is the opposite; B isn’t what the word means."
-     },
-     {
-      "why": "The “teacher” helps us understand, while the “secretary” does the work for us; the author explains straight after: « se demander pourquoi avant de cliquer ». B and C are literal misreadings."
-     }
-    ]
-   },
-   "R42-3": {
-    "questions": [
-     {
-      "why": "Mei replies to the forum topic “how to stop making the same mistakes”, describing her error-notebook method and giving advice. B: her teacher is the one who helped her spot the problem; C: she isn’t asking a question."
-     },
-     {
-      "why": "« sur dix copies, j’avais oublié quinze fois le subjonctif »: writing a lot didn’t mean progress. A: she writes three essays a week, which isn’t little; C isn’t mentioned."
-     },
-     {
-      "why": "« je la recopie, j’écris la règle avec mes propres mots et j’invente deux phrases correctes ». Neither A nor B is mentioned."
-     },
-     {
-      "why": "je vous l’accorde is a concession meaning “I grant you that”; here she admits the method is “not much fun”. A and C are meanings accorder can’t have in this context."
-     },
-     {
-      "why": "« Choisissez trois erreurs, pas plus ». A is the opposite of « ne cherchez pas à tout corriger en même temps »; C: she thinks writing more on its own doesn’t help."
-     }
-    ]
-   }
-  },
   "listening": {
+   "L42-3": {
+    "questions": [
+     {
+      "why": "« il ne s’agit pas d’un service de correction : c’est vous qui réécrivez, elle vous guide » — participants rewrite themselves; no model letters are provided."
+     },
+     {
+      "why": "« afin de pouvoir comparer vos erreurs d’une copie à l’autre » — the aim is to spot recurring mistakes."
+     },
+     {
+      "why": "« Elles mesurent bien ce qu’elles mesurent » … « C’est précieux pour une université ou un employeur » — yet a certificate « photographie un moment »."
+     },
+     {
+      "why": "« deux ans plus tard, ils avaient perdu l’aisance. Le certificat, lui, n’avait pas changé » — cost and difficulty are not mentioned."
+     },
+     {
+      "why": "« dès qu’on pose une question imprévue, tout s’effondre » — they memorise set phrases and plans; she says « Trop bien, parfois »."
+     },
+     {
+      "why": "« Entre amies, on ne se corrige pas : on se comprend, et cela suffit » — so she confidently repeats uncorrected mistakes."
+     },
+     {
+      "why": "« Le tandem apprend à oser. Il n’apprend pas à parler correctement » — she says « Je ne regrette rien », so it is not useless."
+     }
+    ]
+   },
    "L42-1": {
     "questions": [
      {
-      "why": "The host’s first question is about the most common mistakes in B2 papers, followed by task, register, grammar and checking methods. Neither B nor C is covered."
+      "why": "« Quelles sont les erreurs que vous rencontrez le plus souvent dans les copies de niveau B2 ? » — helping candidates avoid costly errors at level A2. No admin or written-oral comparison."
+     },
+     null,
+     {
+      "why": "« Je conseille de la souligner, de numéroter chaque élément demandé et de vérifier à la fin que chaque numéro correspond bien à un paragraphe. » — break the task into points and check each. No copying the prompt or full draft."
+     },
+     null,
+     null,
+     {
+      "why": "« Une erreur systématique, on peut la cibler. Si on identifie ses trois ou quatre erreurs récurrentes et qu’on les travaille vraiment, on peut gagner plusieurs points en quelques semaines. » — it can be targeted. It is not penalised once only, nor does it vanish by itself."
      },
      {
-      "why": "« La première, c’est de ne pas répondre à toute la consigne », and she stresses this has nothing to do with the quality of the language. A: she says what costs most is « pas forcément des fautes de grammaire »; C isn’t mentioned."
-     },
-     {
-      "why": "« commencent une lettre formelle très correctement, puis glissent vers des expressions familières ». A is the wrong way round; B isn’t mentioned."
-     },
-     {
-      "why": "« Une erreur systématique, on peut la cibler »: a few weeks of targeted practice is enough to gain marks. B and C are guesses."
-     },
-     {
-      "why": "« Faites plusieurs passages courts, chacun avec un objectif ». A is exactly what she advises against; B isn’t possible in the exam and isn’t mentioned."
+      "why": "« ne relisez pas une seule fois en cherchant tout. Faites plusieurs passages courts, chacun avec un objectif : un pour les accords, un pour les verbes, un pour la ponctuation. » — several short targeted checks. Not one slow pass, and reading aloud is not mentioned."
      }
     ]
    },
    "L42-2": {
     "questions": [
      {
-      "why": "The whole segment is about whether « après que » takes the indicative or the subjunctive. Neither B nor C is covered."
+      "why": "« Après « après que », on emploie l’indicatif » … « Prenez « bien que » et « alors que ». » — mood choice after conjunctions. No new words or Quebec comparison."
      },
      {
-      "why": "« Par analogie avec “avant que”, qui, lui, est suivi du subjonctif ». A and C are unfounded guesses."
+      "why": "« Par analogie avec « avant que », qui, lui, est suivi du subjonctif. » — by analogy with avant que. Not difficulty or a recent rule change."
      },
      {
-      "why": "« “Après que”… renvoie à un fait accompli, réel, d’où l’indicatif ». A is the reason avant que takes the subjunctive; B: with the same subject he recommends the infinitive instead, which isn’t a reason for the indicative."
+      "why": "« « Après que », au contraire, renvoie à un fait accompli, réel, d’où l’indicatif. » — the fact is presented as accomplished. Same subject is irrelevant; uncertainty belongs to avant que. (French in the passage: après)"
+     },
+     null,
+     {
+      "why": "« Quant à « malgré que », que l’on entend de plus en plus, il reste critiqué par la plupart des grammaires ; dans une copie, remplacez-le par « bien que ». » — replace it with bien que. Not preferred, and no indicative rule. (French in the passage: malgré)"
+     },
+     null,
+     null,
+     {
+      "why": "« Mon conseil, si vous hésitez : évitez la difficulté. Au lieu de « après qu’il est parti », dites « après son départ ». » — sidestep with a noun or infinitive. Not the subjunctive, not avoiding the passé composé."
+     }
+    ]
+   }
+  },
+  "reading": {
+   "R42-1": {
+    "questions": [
+     {
+      "why": "« Que se passe-t-il ? » … « Sur les causes, en revanche, les avis divergent, et la prudence s’impose. » — untangling disputed causes. It does not urge phone limits, and young people do not refuse help."
      },
      {
-      "why": "« après son départ » / « après être parti »: « en cas de doute, un nom ou un infinitif ! ». A is exactly the incorrect usage; C isn’t mentioned."
+      "why": "« la dégradation est réelle, et elle a précédé la pandémie, qui l’a amplifiée sans la créer. » — it worsened an existing problem. It did not cause it or interrupt an improvement."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« Une partie de la hausse tient au fait que des souffrances autrefois tues sont désormais nommées et déclarées. » — hidden suffering is now voiced. Not a more fragile generation or better screening."
      }
     ]
    },
-   "L42-3": {
+   "R42-2": {
     "questions": [
+     null,
+     null,
      {
-      "why": "« il ne s’agit pas d’un service de correction : c’est vous qui réécrivez, elle vous guide ». A is explicitly ruled out; C isn’t mentioned."
+      "why": "« Jamais les adolescents n’ont autant lu, si l’on veut bien compter tout ce qu’ils lisent » — overlooking much of what they read. Television is the old scapegoat; screen time is not discussed."
      },
      {
-      "why": "« par groupes de six personnes au maximum ». « dix-huit » is the start time (18:00), a number used as a distractor."
+      "why": "« Un texte qui ne récompense pas dans les trois premières pages est abandonné. Les téléphones n’ont pas supprimé la lecture ; ils ont raccourci la patience. » — less willingness to persevere. Reading time is not halved, and reading has not disappeared."
+     },
+     null,
+     {
+      "why": "« J’ai vu trop de professeurs dégoûter des élèves de la lecture en leur expliquant que leurs livres n’en étaient pas. » — belittling what pupils like. No holiday reading or short novels issue."
      },
      {
-      "why": "« afin de pouvoir comparer vos erreurs d’une copie à l’autre ». Neither A nor B is mentioned."
+      "why": "« Dans mon lycée, chaque jour après le déjeuner, tout le monde lit pendant quinze minutes, élèves, professeurs, agents d’entretien, ce qu’il veut, en silence. » — everyone reads freely each day. No phone ban or prizes."
      }
     ]
    }

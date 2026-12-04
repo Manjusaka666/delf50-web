@@ -1,7 +1,7 @@
 {
  "canDo": "Can allocate time across the parts of a monologue (introduction ≤1 minute, body 4 minutes, conclusion 30 seconds), and respond quickly to the examiner in a debate with rephrasing and complex comparatives, using pronouns flexibly instead of repeating nouns.",
  "review": "Review day 18’s advanced personal pronouns (y, en, double object pronouns, neuter le) and day 20’s complex comparisons (plus… plus, d’autant plus que, de plus en plus, autant… autant, comme si), keeping the monologue and debate framework from days 36–37.",
- "input": "Read: an article on cinemas holding out against streaming, a column against the prejudice that “series are inferior to films” and an announcement from a village cinema; underline every pronoun and find what it refers to. Listen: an interview with the manager of a village cinema in the Belgian Ardennes (twice), a short cultural commentary on video games and an ad for a short film festival; rephrase each answer in one sentence as you listen.",
+ "input": "Read: the informative article « Le cinéma en salle a-t-il encore un avenir ? », the opinion piece « La culture gratuite a-t-elle un prix ? » and the three-voice forum « Les jeux vidéo sont-ils un art ? » — questions first, then the text, finding the evidence for each answer; listen: « Un cinéma de village dans les Ardennes » and « La chronique culture : le jeu vidéo, une culture comme une autre ? » twice each, then three short recordings once each.",
  "output": "Write: an article for a city culture magazine comparing “cultural entertainment at home” with “going out for culture” (≥250 words); speak: a timed 6-minute monologue on a document about “a culture voucher for young people”, then a 4–5-minute debate with the examiner on “should phones be banned during performances?”, starting each reply by rephrasing the examiner’s point.",
  "checkpoint": "Reading and listening accuracy ≥80%; each part of the monologue within 30 seconds of its target time; all 4 debate replies start with a rephrasing (« Si je vous comprends bien… »), with at least 3 complex comparatives and 4 uses of the pronouns y/en/le, and no mechanical repetition of nouns.",
  "challenge": "Today’s challenge: find a cultural report about a film, exhibition or music festival on TV5MONDE or RFI; first recap it in 30 seconds (« Autrement dit… »), then spend 1 minute comparing it with a cultural event in your own city, using « plus…, plus… » and « en » at least once each.",
@@ -10,110 +10,89 @@
    "R38-1": {
     "questions": [
      {
-      "why": "The title, « n’a pas dit son dernier mot », and paragraph 1’s « Pourtant, les salles résistent » state the topic. A is the prediction rejected at the start of the article; C isn’t covered."
+      "why": "« Comment expliquer cette résistance, et durera-t-elle ? » — explaining resilience and weighing its fragility. No prediction of extinction, no quality comparison."
      },
+     null,
      {
-      "why": "« Ce qui attire ces spectateurs… c’est l’expérience collective », confirmed by Léa’s words, « Rire avec deux cents inconnus ». A contradicts the rising ticket prices in paragraph 4; B isn’t mentioned."
-     },
-     {
-      "why": "plus… plus expresses proportional change: the richer the online offer, the more going to the cinema feels like a special occasion. B and C misread the subject and the logical link."
-     },
-     {
-      "why": "« misent sur ce qui les distingue : rencontres avec des réalisateurs, ciné-débats… » and « on ne la trouve qu’ici ». A isn’t mentioned; C is exactly what multiplexes do."
-     },
-     {
-      "why": "« Le tableau n’est pas pour autant idyllique » introduces ticket prices, village cinema closures and art films being pulled quickly: it adds to and qualifies what came before. B is the opposite; C: the author states facts without blaming anyone."
-     },
-     {
-      "why": "« Autant…, autant… » contrasts the strengths of both, concluding that cinemas have an advantage that can’t be taken away, « celui de nous rassembler ». A and B are the opposite."
+      "why": "« Sur chaque billet vendu, une taxe d’environ 11 % est prélevée et reversée à un fonds qui soutient la production de films français, la rénovation des salles et la diffusion dans les petites villes. » — a levy on tickets feeding a fund. Platforms contribute to the fund, not directly to cinemas; the State does not pay for all shoots. (figures: 11)"
      }
     ]
    },
    "R38-2": {
     "questions": [
+     null,
+     null,
      {
-      "why": "The title, « Arrêtons d’opposer », and the ending, « les deux », show the author refuses to rank one above the other. A goes too far: he says « aussi ambitieuses », not superior across the board; B is the prejudice the author attacks."
+      "why": "« L’époque où un album coûtait le prix de trois repas n’avait rien d’un âge d’or : elle réservait la musique à ceux qui pouvaient payer. » — music was for those who could pay. Not a golden age, and earnings are not compared."
      },
      {
-      "why": "« Leur longueur leur offre un luxe que le cinéma n’a pas : le temps ». Neither B nor C is mentioned."
+      "why": "« si vous n’aimez que le jazz, votre abonnement finance surtout les trois vedettes mondiales que des millions d’adolescents écoutent du matin au soir. » — he mainly funds stars he never hears. Not his jazz artists, and everyone pays the same."
      },
+     null,
+     null,
+     null,
      {
-      "why": "« Je ne prétends pas que tout se vaille » is a concession admitting that assembly-line series exist; he then defends his argument with « Mais le cinéma a, lui aussi, ses produits formatés ». A is the opposite; C: the text says « personne n’en conclut que le septième art est mort »."
-     },
-     {
-      "why": "« Le vrai danger… c’est la façon dont on la regarde. Enchaîner six épisodes en une soirée… Plus on consomme vite, moins on se souvient ». A and C aren’t what the author calls the “real danger”."
-     },
-     {
-      "why": "avoir la vie dure means “to be deeply rooted, hard to get rid of”. B is a literal misreading; C is the opposite of the persistence implied by « la scène se répète »."
-     }
-    ]
-   },
-   "R38-3": {
-    "questions": [
-     {
-      "why": "Low-price screenings, a free shuttle, extra family screenings and audience-chosen films are all part of « Cinéma pour tous ». Neither B nor C is in the announcement."
-     },
-     {
-      "why": "« de plus en plus d’habitants renoncent à venir en salle, que ce soit pour des raisons financières ou faute de moyens de transport ». A and C aren’t mentioned."
-     },
-     {
-      "why": "« il suffira de la réserver la veille par téléphone » (la = la navette). A: the shuttle is free; B gets both the timing and the method wrong."
-     },
-     {
-      "why": "en stands for « de suggestions »: the three films with the most suggestions. B: viewers are the ones making suggestions, not what is received; C makes no sense."
+      "why": "« La solution est d’abord technique : répartir l’abonnement de chacun entre les artistes qu’il écoute réellement. » — tie each subscription to what that user hears. The radio-style minimum is the political solution; no price rise is proposed."
      }
     ]
    }
   },
   "listening": {
+   "L38-3": {
+    "questions": [
+     {
+      "why": "« Nouveauté cette année : le prix du public sera décerné par les spectateurs eux-mêmes » — meetings and the pass exist but are not presented as new."
+     },
+     {
+      "why": "« il est gratuit pour les moins de dix-huit ans » — 4 euros is the price of a single ticket."
+     },
+     {
+      "why": "« ceux qui venaient par habitude, faute d’autre chose à faire le samedi soir » — age and families are not mentioned."
+     },
+     {
+      "why": "« le fait de rire ou d’avoir peur avec deux cents inconnus » — she admits she cannot compete with a streaming catalogue."
+     },
+     {
+      "why": "« Je peux offrir une soirée dont on se souvient » — debates, directors, school screenings; she says « Je ne peux pas rivaliser »."
+     },
+     {
+      "why": "« la lecture est une affaire silencieuse et privée » — he found this normal (« J’ai longtemps trouvé cela normal »)."
+     },
+     null,
+     {
+      "why": "« pendant des siècles, lire, c’était lire aux autres » — not that people read more in the past."
+     }
+    ]
+   },
    "L38-1": {
     "questions": [
      {
-      "why": "The host introduces Valérie Lambert as running the village’s only cinema, and the whole conversation is about how it runs, its audience, its programming and its projects. A and C are just examples from the interview."
+      "why": "« Valérie Lambert, un cinéma dans un si petit village, comment est-ce possible ? » — how a small rural cinema survives. Farmers and the closed café are side points."
      },
      {
-      "why": "« Le cinéma fonctionne grâce à une trentaine de bénévoles. Sans eux, je n’y arriverais pas ». B and C aren’t mentioned."
+      "why": "« Écoutez, le cinéma fonctionne grâce à une trentaine de bénévoles. Sans eux, je n’y arriverais pas » — thirty or so volunteers. No subsidies or high prices are mentioned."
      },
      {
-      "why": "« ils viennent rarement seuls. Pour eux, aller au cinéma, c’est une sortie ». B contradicts « rarement seuls »; A isn’t mentioned."
-     },
-     {
-      "why": "« Il faut des films grand public pour remplir la salle, sinon on ne tiendrait pas ». A contradicts « je tiens aussi à montrer des films d’auteur »; C isn’t mentioned."
-     },
-     {
-      "why": "« je ne la vois pas comme une menace mortelle… plus les gens passent de temps seuls devant leur écran, plus ils ont besoin de lieux où se retrouver ». She rejects A; B: she admits she “of course feels it”."
-     },
-     {
-      "why": "y refers back to « le cinéma en salle »: children who have seen a film at the cinema usually come back. B and C get the referent of y wrong."
+      "why": "« ils viennent rarement seuls. Pour eux, aller au cinéma, c’est une sortie, ce n’est pas juste voir un film. » — a social outing. They rarely come alone, and price is not mentioned."
      }
     ]
    },
    "L38-2": {
     "questions": [
      {
-      "why": "The host asks « est-ce que c’est vraiment de la culture ? », and the whole commentary discusses whether video games count as culture. B is only an analogy; C isn’t mentioned."
+      "why": "« Pourtant, le jeu vidéo est aujourd’hui l’un des loisirs culturels les plus pratiqués » … « Moi, je réponds oui, au moins pour une partie des jeux. » — defending its cultural legitimacy. Not warning about violent games or reviewing releases."
      },
      {
-      "why": "« j’ai souvent droit au même regard un peu inquiet, comme si j’avouais une mauvaise habitude ». A and C don’t fit."
+      "why": "« j’ai souvent droit au même regard un peu inquiet, comme si j’avouais une mauvaise habitude. » — worried disapproval. Not curiosity or envy."
      },
+     null,
      {
-      "why": "« La différence, c’est que le joueur n’est pas spectateur : il agit, il fait des choix ». A: she says game music « n’ont rien à envier au cinéma », i.e. it is comparable, not different; B isn’t mentioned."
+      "why": "« Le problème, ce n’est pas le média, c’est l’usage qu’on en fait. » — she blames use, not the medium. No ban, and adults are not said to be immune."
      },
+     null,
+     null,
      {
-      "why": "« Évidemment, je ne le nie pas… Le problème, ce n’est pas le média, c’est l’usage qu’on en fait ». A is the opposite of « je ne le nie pas »; B: she only advises « jouez moins, mais jouez mieux »."
-     }
-    ]
-   },
-   "L38-3": {
-    "questions": [
-     {
-      "why": "« Nouveauté cette année : le prix du public sera décerné par les spectateurs eux-mêmes ». The ad doesn’t present A or C as new."
-     },
-     {
-      "why": "« il est gratuit pour les moins de dix-huit ans ». €4 is the price of a single screening, and €20 is the adult festival pass."
-     },
-     {
-      "why": "« les séances du week-end affichent souvent complet : pensez à réserver vos places à l’avance ». Neither A nor B is mentioned."
+      "why": "« De s’asseoir à côté de leur enfant, manette en main. On ne peut pas juger un jeu sans l’avoir regardé » — play alongside the child before judging. No time limit; the age rating is an extra, not the only guide."
      }
     ]
    }
