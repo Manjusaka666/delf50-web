@@ -188,6 +188,7 @@ export default {
   'ex.extra': 'not this one',
   'ex.rightOrder': 'The right order',
   'ex.also': 'Also possible',
+  'ex.kept': 'The wording to replace is still there: « {w} »',
   'ex.yourCase': 'Your case',
   'ex.yourText': 'Your text',
   'ex.oneWay': 'One way to write it',

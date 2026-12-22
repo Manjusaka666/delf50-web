@@ -42,12 +42,12 @@ export const triggerDoc = (doc) => (doc ? html`<figure class="trigger" lang="fr"
   <div class="prose small">${doc.text.map((p) => html`<p>${frText(p)}</p>`)}</div></figure>` : '');
 
 /**
- * A document's paragraphs: "## " opens a section heading, "• " a list line, "[…]" marks a cut;
+ * A document's paragraphs: "## " opens a section heading, "• " a list line, "[…]" marks a cut and "[résumé]" tells what was cut;
  * a line break inside one is kept (verse); "NOM. — " opens a line of a play.
  */
 export const paragraphs = (text) => text.map((p) => (p.startsWith('## ') ? html`<h3 class="doc-h">${frText(p.slice(3))}</h3>`
   : p.startsWith('• ') ? html`<p class="doc-li">${frText(p)}</p>`
-  : p === '[…]' ? html`<p class="doc-cut">[…]</p>` : html`<p>${lines(p)}</p>`));
+  : /^\[[^\]]*\]$/.test(p) ? html`<p class="doc-cut">${frText(p)}</p>` : html`<p>${lines(p)}</p>`));
 const lines = (p) => {
   const role = /^([\p{Lu}][\p{Lu}’' -]+)(,[^—]*)?\. — /u.exec(p);
   if (role) return html`<b class="role">${role[1]}</b>${role[2] ? html`<i>${role[2]}</i>` : ''}. — ${frText(p.slice(role[0].length))}`;

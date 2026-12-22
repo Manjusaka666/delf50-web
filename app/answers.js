@@ -4,10 +4,12 @@
  *   choice — {options, answer}: the index of the option chosen.
  *   cite   — {options: [Vrai, Faux], answer, cite}: true or false, justified by quoting the text;
  *            stored as {c: the option chosen, j: the quotation}. As in the exam, the point needs both:
- *            the right option and a quotation of the passage that proves it.
+ *            the right option and a quotation of the passage that proves it. cites lists other
+ *            passages that prove it as well.
  *   open   — {open: true, accept, need?, model}: a short answer written out; stored as the text.
  *            accept lists the elements the answer must contain (each one a list of accepted
- *            wordings); need is how many of them it must contain (all by default).
+ *            wordings); need is how many of them it must contain (all by default). avoid lists the
+ *            wordings a rewriting must get rid of: an answer that keeps one is wrong.
  *
  * The workshop kinds (views/exercise.js), named by q.kind, one stored answer each:
  *
@@ -57,6 +59,9 @@ export function elementsFound(text, accept) {
   const hay = line(text);
   return accept.filter((alts) => alts.some((alt) => { const w = line(alt); return w.trim() && hay.includes(w); })).length;
 }
+
+/** The wording to get rid of that a rewriting still contains, or null. */
+export const kept = (q, v) => (q.avoid || []).find((a) => ` ${fold(v)} `.includes(` ${fold(a)} `)) || null;
 
 /** The sentence to rewrite, handed back as it was. */
 const copies = (text, given) => fold(text).includes(fold(given));
@@ -116,8 +121,8 @@ export function parts(q, v) {
 export function isCorrect(q, v) {
   if (!answered(v)) return false;
   switch (kindOf(q)) {
-    case 'open': return typeof v === 'string' && !(q.given && copies(v, q.given)) && elementsFound(v, q.accept) >= needed(q);
-    case 'cite': return typeof v === 'object' && v.c === q.answer && quotes(v.j, q.cite);
+    case 'open': return typeof v === 'string' && !(q.given && copies(v, q.given)) && !kept(q, v) && elementsFound(v, q.accept) >= needed(q);
+    case 'cite': return typeof v === 'object' && v.c === q.answer && [q.cite, ...(q.cites || [])].some((c) => quotes(v.j, c));
     case 'multi': case 'find': return same(v, q.key);
     case 'order': case 'match': { const p = parts(q, v); return p.right === p.total; }
     case 'cloze': { if (q.free) return true; const p = parts(q, v); return p.right === p.total; }

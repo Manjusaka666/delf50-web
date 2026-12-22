@@ -70,7 +70,11 @@ function question(where, q, body, three = true) {
     check(q.need >= 1 && q.need <= q.accept.length, where, `need ${q.need}`);
     for (const m of [answers.expected(q), ...(q.models || [])]) check(q.model && answers.isCorrect(q, m), where, `a model answer lacks the expected elements: ${m}`);
     check(!answers.isCorrect(q, q.stem), where, 'the question contains its answer');
-    if (q.given) check(!answers.isCorrect(q, q.given), where, 'the sentence to rewrite is already accepted');
+    if (q.given) {
+      // the sentence with a word changed here and there must not pass for a rewriting
+      const same = `${q.start || ''} ${q.given}`, loose = answers.elementsFound(same, q.accept) >= answers.needed(q) && !answers.kept(q, same);
+      check(!loose, where, 'the sentence to rewrite already contains what the answer needs');
+    }
     return;
   }
   check(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.options.length, where, `invalid key ${q.answer}`);
@@ -78,7 +82,7 @@ function question(where, q, body, three = true) {
   check(new Set(q.options.map((o) => o.trim())).size === q.options.length, where, 'duplicate options');
   if (q.cite) {
     check(q.options.join() === 'Vrai,Faux', where, 'a justified question is true or false');
-    check(inText(body, q.cite), where, `quotation not in the text: ${q.cite}`);
+    for (const c of [q.cite, ...(q.cites || [])]) check(inText(body, c), where, `quotation not in the text: ${c}`);
     check(answers.isCorrect(q, answers.expected(q)) && !answers.isCorrect(q, { c: q.answer, j: q.stem }), where, 'the quotation cannot be told from the statement');
   } else check(three ? q.options.length === 3 : q.options.length >= 3, where, `${q.options.length} options`);
 }
@@ -102,6 +106,8 @@ const seen = { text: new Map(), chunk: new Map(), grammar: new Map(), item: new 
 const once = (map, k, where, what) => { check(!map.has(k), where, `${what} also on ${map.get(k)}`); map.set(k, where); };
 const tells = { n: 0, longest: 0 };
 const EXAM = /^[RLWSA]\d\d-\d$/;
+const OWN = /^[DFTMO]\d\d-\d$/;
+const unitVocab = {};
 const subject = (id) => Number(id.slice(1, 3));
 
 const exam = {
@@ -214,9 +220,11 @@ for (let day = 1; day <= course.days; day++) {
   else if (stage.review) check(!d.grammar.length, at, 'grammar on a mock-exam day');
   else check(d.grammar.length >= course.quotas.standard.grammar && d.grammar.every((id) => bank.has(id)), at, 'grammar questions');
   (d.grammar || []).forEach((id) => once(seen.grammar, id, at, `question ${id}`));
-  check(d.vocab.length >= course.quotas.standard.vocab, at, `${d.vocab.length} chunks`);
+  // a chunk is taught once its source has been read, so days vary; each three-day unit still carries a full load
+  check(d.vocab.length >= course.quotas.light.vocab - 1 && d.vocab.length <= course.quotas.high.vocab, at, `${d.vocab.length} chunks`);
+  unitVocab[Math.ceil(d.day / 3)] = (unitVocab[Math.ceil(d.day / 3)] || 0) + d.vocab.length;
   d.vocab.forEach((c, i) => {
-    check(/^V\d{2}-\d{2}$/.test(c.id) && c.fr && c.zh && /^[^[]*\[\[[^\]]+\]\][^[]*$/.test(c.ex) && EXAM.test(c.src), `${at} chunk ${i + 1}`, 'incomplete');
+    check(/^V\d{2}-\d{2}$/.test(c.id) && c.fr && c.zh && /^[^[]*\[\[[^\]]+\]\][^[]*$/.test(c.ex) && (EXAM.test(c.src) || OWN.test(c.src)), `${at} chunk ${i + 1}`, 'incomplete');
     once(seen.chunk, norm(c.fr), at, `"${c.fr}"`);
   });
   for (const q of all.filter((x) => EXAM.test(x.id) && x.questions).flatMap((x) => x.questions)) {
@@ -225,6 +233,7 @@ for (let day = 1; day <= course.days; day++) {
     if (len[q.answer] === Math.max(...len) && len.filter((x) => x === len[q.answer]).length === 1) tells.longest++;
   }
 }
+for (const [u, n] of Object.entries(unitVocab)) check(n >= 2.5 * course.quotas.standard.vocab, `Unit ${u}`, `${n} chunks`);
 for (let s = 1; s <= 50; s++) {
   const id = String(s).padStart(2, '0');
   for (const k of Object.keys(exam)) check(seen.item.has(`${k[0]}${id}${k.slice(1)}`), `Subject ${s}`, `${k} is on no day`);

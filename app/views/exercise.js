@@ -7,7 +7,7 @@
 import { store, commit, refresh } from '../store.js';
 import { questionState } from '../progress.js';
 import { answerChoice, recordId, countWords } from '../state.js';
-import { kindOf, chosen, gaps, gapRight, shuffled, dictation, parts, graded } from '../answers.js';
+import { kindOf, chosen, gaps, gapRight, shuffled, dictation, parts, graded, kept } from '../answers.js';
 import { html, icon, frText, LETTERS } from '../ui.js';
 import { currentLevel } from '../course.js';
 import { t } from '../i18n.js';
@@ -49,11 +49,11 @@ export function exercises(d, module, item) {
     cite: (q, i, s) => (s
       ? html`${options(q, i, s)}${given(t('text.yourQuote'), frText(s.selected.j))}
         ${s.selected.c === q.answer && !s.correct ? html`<p class="notice bad small">${t('text.quoteMissing')}</p>` : ''}
-        ${given(t('text.expectedQuote'), frText(`« ${q.cite} »`), 'expect')}`
+        ${given(t('text.expectedQuote'), frText([q.cite, ...(q.cites || [])].map((c) => `« ${c} »`).join(' / ')), 'expect')}`
       : html`${box(i, 2, t('text.quotePrompt'))}${need(i, t('text.quoteFirst'))}${options(q, i, s)}`),
 
     open: (q, i, s) => html`${q.given ? html`<blockquote class="ex-given" lang="fr">${frText(q.given)}</blockquote>` : ''}${q.start ? html`<p class="ex-start" lang="fr">${frText(q.start)}…</p>` : ''}
-      ${s ? html`${given(t('text.yourAnswer'), frText(s.selected))}${given(t('text.expectedAnswer'), frText(q.model), 'expect')}
+      ${s ? html`${given(t('text.yourAnswer'), frText(s.selected))}${!s.correct && kept(q, s.selected) ? html`<p class="notice bad small">${t('ex.kept', { w: kept(q, s.selected) })}</p>` : ''}${given(t('text.expectedAnswer'), frText(q.model), 'expect')}
           ${(q.models || []).map((m) => given(t('ex.also'), frText(m), 'expect'))}`
         : html`${box(i, 3, t(q.given ? 'ex.rewrite' : 'text.answerPrompt'))}${need(i, t('text.answerFirst'))}${submit(i, t('text.submitAnswer'))}`}`,
 

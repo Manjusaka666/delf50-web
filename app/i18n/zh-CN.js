@@ -206,6 +206,7 @@ export default {
   'ex.extra': '不该选',
   'ex.rightOrder': '正确顺序',
   'ex.also': '也可以说',
+  'ex.kept': '仍保留了应当替换的表达：« {w} »',
   'ex.yourCase': '你的理由',
   'ex.yourText': '你的文字',
   'ex.oneWay': '另一种写法',
