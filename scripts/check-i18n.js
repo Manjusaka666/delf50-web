@@ -20,7 +20,7 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
-const COURSES = ['course', 'course/b2'];
+const COURSES = ['course', 'course/b2', 'course/c1'];
 const LOCALES = ['en'];
 const HAN = /[㐀-鿿豈-﫿]/;
 const report = process.argv.includes('--report');

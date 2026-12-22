@@ -8,23 +8,28 @@ import { t } from '../i18n.js';
 import * as speech from '../speech.js';
 import * as recording from '../recording.js';
 import { currentLevel } from '../course.js';
-import { dayContext, crumbs, pager, nextLink, examNotes } from './common.js';
+import { dayContext, crumbs, pager, nextLink, examNotes, paragraphs } from './common.js';
 
 /**
  * A listening script drawn from the sentences it is read in: each turn of a
  * dialogue on its own line, each sentence a span the player highlights and
- * that can be clicked to hear it.
+ * that can be clicked to hear it. `who` names the speaker of each paragraph
+ * (authentic broadcasts); the name is printed where the speaker changes.
  */
-function transcript(script) {
+function transcript(script, who) {
   const segs = speech.segments(script), paras = [];
   segs.forEach((s, i) => {
     const p = paras[s.para] || (paras[s.para] = []);
     const turn = p[s.turn] || (p[s.turn] = { dialogue: s.dialogue, speaker: s.speaker, parts: [] });
     turn.parts.push(html`<span class="s" data-s="${i}">${frText(s.text)}</span>`);
   });
-  return html`<div class="prose script" lang="fr" data-script>${paras.map((p) => html`<p>${p.filter(Boolean).map((turn) =>
+  return html`<div class="prose script" lang="fr" data-script>${paras.map((p, k) => html`<p>${who && who[k] && who[k] !== who[k - 1] ? html`<b class="who">${who[k]}</b>` : ''}${p.filter(Boolean).map((turn) =>
     html`<span class="turn ${turn.dialogue ? `spk spk-${turn.speaker}` : ''}">${turn.dialogue ? html`<span class="dash" aria-hidden="true">—</span> ` : ''}${turn.parts.map((x, k) => html`${k ? ' ' : ''}${x}`)}</span>`)}</p>`)}</div>`;
 }
+
+/** Points in French notation: « 1,5 point », « 18,5 / 25 points ». */
+const points = (n, total) => { const f = (x) => String(Math.round(x * 10) / 10).replace('.', ','); return `${f(n)}${total ? ` / ${f(total)}` : ''} point${(total || n) >= 2 ? 's' : ''}`; };
+const sum = (qs) => qs.reduce((n, q) => n + (q.pts || 0), 0);
 
 export async function textView(d, module, n) {
   const ctx = await dayContext(d);
@@ -58,7 +63,7 @@ export async function textView(d, module, n) {
         <div class="rates" role="radiogroup" aria-label="${t('player.speed')}">${recording.RATES.map((r) => html`<button role="radio" aria-checked="${x.rate === r}" class="${x.rate === r ? 'on' : ''}" data-act="rate" data-r="${r}">${r}×</button>`)}</div>
       </div>
       ${mine && x.error ? html`<p class="notice bad small" role="alert">${t(x.error === 'blocked' ? 'player.blocked' : 'player.audioFailed')}</p>` : ''}
-      <p class="player-foot muted small"><span>${t('player.voices', { n: speech.segments(item.script).some((s) => s.speaker === 1) ? 2 : 1 })}</span><span class="keys-hint">${t('player.keys')}</span></p>
+      <p class="player-foot muted small"><span>${item.who ? t('player.broadcast', { n: new Set(item.who).size }) : t('player.voices', { n: speech.segments(item.script).some((s) => s.speaker === 1) ? 2 : 1 })}</span><span class="keys-hint">${t('player.keys')}</span></p>
     </div>`;
   };
 
@@ -82,7 +87,7 @@ export async function textView(d, module, n) {
         <p class="notice bad small" data-need="${i}" hidden>${t(kind === 'cite' ? 'text.quoteFirst' : 'text.answerFirst')}</p>
         ${kind === 'open' ? html`<button class="btn small" data-act="submit" data-q="${i}">${t('text.submitAnswer')}</button>` : ''}`;
     return html`<li class="q ${s ? (s.correct ? 'is-ok' : 'is-bad') : ''}" data-key="q${i}" data-state="${s ? (s.correct ? 'ok' : 'bad') : ''}">
-      <p class="q-stem" lang="fr"><span class="q-num">${i + 1}</span>${frText(q.stem)}</p>
+      <p class="q-stem" lang="fr"><span class="q-num">${i + 1}</span>${frText(q.stem)}${q.pts ? html` <span class="q-pts">${points(q.pts)}</span>` : ''}</p>
       ${kind === 'cite' ? html`${s ? '' : write}${opts}${s ? write : ''}` : kind === 'open' ? write : opts}
       ${s && q.why ? html`<p class="why">${frText(q.why)}</p>` : ''}
     </li>`;
@@ -100,7 +105,8 @@ export async function textView(d, module, n) {
 
   const render = () => {
     const st = itemState(store.S, module, d, item);
-    const right = item.questions.filter((_, i) => { const s = questionState(store.S, module, d, item, i); return s && s.correct; }).length;
+    const ok = item.questions.filter((_, i) => { const s = questionState(store.S, module, d, item, i); return s && s.correct; }), right = ok.length;
+    // An exam paper is marked in points, as the official barème does.
     return html`<article class="page text ${module}">
       ${crumbs(d, moduleName(module), `${pad2(n)} / ${pad2(items.length)}`)}
       ${pager(d, module, items, n, due, (it) => { const x = itemState(store.S, module, d, it); return { done: x.done, started: x.answered > 0 }; })}
@@ -108,17 +114,18 @@ export async function textView(d, module, n) {
         <section class="passage">
           <p class="eyebrow">${moduleFr(module)}${item.meta ? ` · ${item.meta.genre}` : ''}${n > due ? ` · ${t('common.optional')}` : ''}</p>
           <h1 class="passage-title" lang="fr">${frText(item.title)}</h1>
-          ${item.meta ? html`<p class="passage-meta"><span class="tag">${item.meta.domain}</span><span class="tag">${item.meta.level}</span>${item.meta.plays ? html`<span class="tag soft">${item.meta.plays === 1 ? t('text.playedOnce') : t('text.playedTwice')}</span>` : ''}</p>` : ''}
+          ${item.meta ? html`<p class="passage-meta"><span class="tag">${item.meta.domain}</span><span class="tag">${item.meta.level}</span>${item.meta.minutes ? html`<span class="tag soft">${t('common.minutes', { n: item.meta.minutes })}</span>` : ''}${item.meta.plays ? html`<span class="tag soft">${item.meta.plays === 1 ? t('text.playedOnce') : t('text.playedTwice')}</span>` : ''}</p>` : ''}
+          ${item.instructions ? html`<p class="consigne small" lang="fr">${frText(item.instructions)}</p>` : ''}
           ${listening ? player() : ''}
           ${listening ? html`<button class="btn ghost small" data-act="script" aria-expanded="${showScript}">${icon('eye')} ${showScript ? t('text.hideScript') : t('text.showScript')}</button>` : ''}
-          ${listening ? (showScript ? transcript(item.script) : html`<p class="muted script-hint">${t('text.listenFirst')}</p>`)
-            : html`<div class="prose" lang="fr">${item.text.map((p) => html`<p>${frText(p)}</p>`)}</div>`}
+          ${listening ? (showScript ? transcript(item.script, item.who) : html`<p class="muted script-hint">${t('text.listenFirst')}</p>`)
+            : html`<div class="prose" lang="fr">${paragraphs(item.text)}</div>`}
           ${item.source ? html`<p class="source">${t('common.source')} · ${item.source.url ? html`<a href="${item.source.url}" target="_blank" rel="noopener">${item.source.label}</a>` : item.source.label}</p>` : ''}
         </section>
         <section class="questions" aria-label="${t('text.questions')}">
           <header class="questions-head">
             <h2 class="section-title"><span>Questions</span>${t('text.comprehension')}</h2>
-            <p class="score ${st.done ? 'done' : ''}">${st.done ? t('common.correctOf', { n: right, total: item.questions.length }) : t('common.answeredOf', { n: st.answered, total: item.questions.length })}</p>
+            <p class="score ${st.done ? 'done' : ''}">${st.done ? (item.questions[0].pts ? points(sum(ok), sum(item.questions)) : t('common.correctOf', { n: right, total: item.questions.length })) : t('common.answeredOf', { n: st.answered, total: item.questions.length })}</p>
           </header>
           <ol class="qs">${item.questions.map(question)}</ol>
           ${examNotes(module)}

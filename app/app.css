@@ -253,7 +253,7 @@ small { font-size: .82em; }
 .hero .phases { grid-column: 1 / -1; margin-top: 16px; }
 @media (min-width: 900px) { .hero { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); } }
 @media (max-width: 899px) { .hero-art .matisse { display: none; } }
-.phases { display: flex; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.phases { display: flex; min-width: 0; gap: 6px; margin: 0; padding: 0; list-style: none; }
 .phases li { position: relative; flex: var(--w) 1 0; display: grid; gap: 10px; font-size: 12px; letter-spacing: .03em; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .phases li::before { content: ""; height: 3px; border-radius: 2px; background: var(--paper-2); }
 .phases li.past::before { background: var(--azur-soft); }
@@ -463,6 +463,8 @@ a.mod:hover .mod-name, a.tile:hover .tile-title { color: var(--azur); }
 .checklist li { position: relative; padding-left: 20px; font: 400 17px/1.5 var(--serif); color: var(--ink-2); }
 .checklist li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 5px; height: 5px; border-radius: 50%; background: var(--abricot); }
 .checklist ol { margin: 0; padding-left: 22px; display: grid; gap: 6px; font: 400 17px/1.5 var(--serif); color: var(--ink-2); }
+.checklist ol > li { padding-left: 4px; }
+.checklist ol > li::before { display: none; }
 .method summary { cursor: pointer; list-style: none; }
 .method summary::-webkit-details-marker { display: none; }
 .method summary::after { content: " +"; }
@@ -734,3 +736,24 @@ span.gap { display: inline-block; border-bottom: 2px solid var(--abricot); color
   body::before, .nav, .topbar, .pager, .dots { display: none; }
   .view { margin: 0; padding: 0; }
 }
+
+/* ── DALF C1: authentic documents, dossiers, points ── */
+.prose .doc-h { margin: 1.6em 0 .5em; font: 500 1.22em/1.3 var(--serif); }
+.prose .doc-li { margin: 0 0 .5em; padding-left: 1em; text-indent: -.8em; }
+.prose .doc-cut { color: var(--muted); }
+.script .who { display: block; margin: .4em 0 .1em; font-size: 12.5px; font-weight: 600; color: var(--azur); }
+.script p:has(.who)::first-letter { float: none; font: inherit; padding: 0; color: inherit; }
+.prose p.doc-li:first-child:first-child::first-letter { float: none; font: inherit; padding: 0; color: inherit; }
+.q-pts { margin-left: 6px; font-size: 12px; font-weight: 400; color: var(--muted); white-space: nowrap; }
+.dossier { margin: 0 0 32px; }
+.dossier-doc { border-top: 1px solid var(--paper-3); padding: 14px 0; }
+.dossier-doc:last-child { border-bottom: 1px solid var(--paper-3); }
+.dossier-doc summary { display: grid; gap: 2px; cursor: pointer; font: 500 19px/1.3 var(--serif); }
+.dossier-doc summary small { font: 500 12px var(--sans); color: var(--muted); }
+.dossier-doc .prose { margin-top: 14px; }
+.dossier-doc .source { margin-top: 12px; }
+.meter.over i { background: var(--terre); }
+.meter.over b { color: var(--terre); }
+.seg.subjects { margin-bottom: 12px; }
+
+.q-src { font-size: .82rem; color: var(--muted, #6b6b6b); margin-top: .4rem; }

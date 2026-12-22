@@ -6,8 +6,10 @@ import { addSpeaking, saveDraft, draftKey, countWords, recordId } from '../state
 import { upload, newClipId } from '../media.js';
 import { html, icon, pad2, frText, fmtDateTime, fmtDuration, moduleName, moduleFr } from '../ui.js';
 import { t } from '../i18n.js';
-import { dayContext, crumbs, pager, nextLink, clip, listenAction, triggerDoc, examNotes } from './common.js';
+import { dayContext, crumbs, pager, nextLink, clip, listenAction, triggerDoc, dossier, examNotes } from './common.js';
 
+// Speech needs no more than 32 kb/s in Opus: a ten-minute exposé weighs 2.4 MB instead of 10.
+const BITRATE = 32000;
 const MIME = ['audio/webm;codecs=opus', 'audio/mp4', 'audio/webm', 'audio/ogg;codecs=opus'];
 const canRecord = typeof MediaRecorder !== 'undefined' && navigator.mediaDevices && navigator.mediaDevices.getUserMedia;
 
@@ -15,7 +17,11 @@ export async function speakView(d, n) {
   const ctx = await dayContext(d);
   const items = ctx.day.items.speaking, due = ctx.plan.speaking.length;
   n = Math.min(Math.max(1, n), items.length);
-  const item = items[n - 1];
+  let item = items[n - 1];
+  // DALF: the candidate draws two subjects and presents one of them. Both share the item's plan and rounds; the round keeps the title presented.
+  const base = item, choose = (i) => { item = { ...base, ...base.subjects[i], id: base.id, rev: base.rev, part: base.part }; };
+  let subject = 0;
+  if (base.subjects) choose(0);
   // The point of view (DELF part 3) starts from a short document: a reading of this or an earlier day.
   const docDay = item.doc ? Number(item.doc.slice(1, 3)) : 0;
   const doc = item.doc ? (await loadDay(docDay)).items.reading.find((r) => r.id === item.doc) : null;
@@ -35,7 +41,7 @@ export async function speakView(d, n) {
     try { stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } }); }
     catch (e) { error = t('speak.micError'); refresh(); return; }
     const type = MIME.find((m) => MediaRecorder.isTypeSupported(m)) || '';
-    rec = new MediaRecorder(stream, type ? { mimeType: type } : undefined);
+    rec = new MediaRecorder(stream, { ...(type ? { mimeType: type } : {}), audioBitsPerSecond: BITRATE });
     chunks = [];
     rec.ondataavailable = (e) => { if (e.data && e.data.size) chunks.push(e.data); };
     rec.onstop = () => {
@@ -105,9 +111,12 @@ export async function speakView(d, n) {
       <div class="task">
         <section class="brief">
           <p class="eyebrow">${moduleFr('speaking')} · ${item.part}${n > due ? ` · ${t('common.optional')}` : ''}</p>
+          ${base.subjects ? html`<div class="seg subjects" role="radiogroup" aria-label="${t('speak.subjects')}">${base.subjects.map((s, i) => html`<button role="radio" aria-checked="${i === subject}" class="${i === subject ? 'on' : ''}" data-act="subject" data-i="${i}" ${mode === 'idle' ? '' : 'disabled'}>Sujet ${i + 1}</button>`)}</div>
+          <p class="muted small">${t('speak.subjectsNote')}</p>` : ''}
           <h1 class="passage-title" lang="fr">${frText(item.title)}</h1>
           <p class="consigne" lang="fr">${frText(item.prompt)}</p>
           ${triggerDoc(item.trigger)}
+          ${dossier(item.docs)}
           ${item.followUps && item.followUps.length ? html`<div class="checklist"><p class="label">${t('speak.followUps')} · Relances</p><ol>${item.followUps.map((q) => html`<li lang="fr">${frText(q)}</li>`)}</ol></div>` : ''}
           ${doc ? html`<a class="doc-link" href="#/day/${docDay}/reading/${Number(item.doc.split('-')[1])}">${icon('reading')}<span><small>${t('speak.doc', { d: docDay })}</small><span lang="fr">${frText(doc.title)}</span></span>${icon('right')}</a>` : ''}
           ${item.checklist && item.checklist.length ? html`<div class="checklist"><p class="label">${t('speak.checklist')}</p><ul>${item.checklist.map((c) => html`<li lang="fr">${frText(c)}</li>`)}</ul></div>` : ''}
@@ -118,6 +127,8 @@ export async function speakView(d, n) {
       ${st.records.length ? html`<section class="versions">
         <h2 class="section-title"><span>Prises</span>${t('speak.done')} <small>${t('speak.rounds', { n: st.records.length })}</small></h2>
         <ul class="rounds">${st.records.slice().reverse().map(roundItem)}</ul>
+        ${item.model ? html`<details class="version model"><summary><span>${t('speak.model')} · Plan possible</span></summary>
+          <div class="prose small" lang="fr">${item.model.map((p) => html`<p>${frText(p)}</p>`)}</div></details>` : ''}
         <div class="qnav end">${nextLink(d, 'speaking', n, items.length)}</div>
       </section>` : ''}
     </article>`;
@@ -143,6 +154,7 @@ export async function speakView(d, n) {
       }
     },
     actions: {
+      subject: (el) => { subject = Number(el.dataset.i); choose(subject); refresh(); },
       record,
       finish,
       discard,

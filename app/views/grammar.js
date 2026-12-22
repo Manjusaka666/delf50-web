@@ -81,7 +81,7 @@ export async function grammarView(d, n) {
                 ${a && i === q.answer ? icon('check', 'opt-mark') : a && i === a.selectedIndex ? icon('cross', 'opt-mark') : ''}</button>`;
             })}
           </div>
-          ${a ? html`<div class="feedback"><p class="feedback-head">${a.correct ? t('common.correct') : t('common.toErrors')}</p>${q.why ? html`<p>${frText(q.why)}</p>` : ''}</div>` : html`<p class="hint">${t('grammar.hint', { keys: LETTERS.slice(0, q.options.length).join(' / ') })}</p>`}
+          ${a ? html`<div class="feedback"><p class="feedback-head">${a.correct ? t('common.correct') : t('common.toErrors')}</p>${q.why ? html`<p>${frText(q.why)}</p>` : ''}${q.src ? html`<p class="q-src" lang="fr">Phrase authentique · ${q.src}</p>` : ''}</div>` : html`<p class="hint">${t('grammar.hint', { keys: LETTERS.slice(0, q.options.length).join(' / ') })}</p>`}
           <div class="qnav">
             <button class="btn ghost" data-act="prev" ${n > 1 ? '' : 'disabled'}>${icon('left')} ${t('common.prev')}</button>
             ${n < qs.length ? html`<button class="btn ${a ? '' : 'ghost'}" data-act="next">${t('common.nextQ')} ${icon('right')}</button>` : html`<button class="btn" data-act="toProd">${moduleName('production')} ${icon('right')}</button>`}

@@ -4,7 +4,7 @@ const p = (n, one, other = one + 's') => (Math.abs(n) === 1 ? one : other);
 const list = (xs) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`);
 
 export default {
-  'meta.description': 'DELF B1 · B2 in 50 days: grammar, reading, listening, writing, speaking and interaction on a fixed daily route. Switch level any time.',
+  'meta.description': 'DELF B1 · B2 · DALF C1 in 50 days: grammar, reading, listening, writing, speaking and interaction on a fixed daily route. Switch level any time.',
   'meta.noscript': 'DELF50 needs JavaScript.',
 
   'module.grammar': 'Grammar', 'module.production': 'Output practice', 'module.reading': 'Reading', 'module.listening': 'Listening', 'module.writing': 'Writing',
@@ -33,7 +33,7 @@ export default {
 
   'auth.welcome': 'Welcome back', 'auth.create': 'Create your account',
   'auth.leadLogin': 'Sign in to continue your 50-day course.',
-  'auth.leadRegister': 'Sign up to start the 50-day DELF B1 or B2 course; you can switch level any time. Every answer, text and recording is saved to your account as you go, so you can pick up on any device.',
+  'auth.leadRegister': 'Sign up to start the 50-day DELF B1, B2 or DALF C1 course; you can switch level any time. Every answer, text and recording is saved to your account as you go, so you can pick up on any device.',
   'auth.login': 'Sign in', 'auth.register': 'Sign up', 'auth.mode': 'Sign in or sign up',
   'auth.name': 'Name', 'auth.namePh': 'What should we call you?', 'auth.email': 'Email', 'auth.password': 'Password', 'auth.passwordMin': ' (at least 8 characters)',
   'auth.submitLogin': 'Sign in', 'auth.submitRegister': 'Sign up and start', 'auth.wait': 'One moment…',
@@ -49,6 +49,7 @@ export default {
   'common.words': ({ n }) => `${n} ${p(n, 'word')}`, 'common.wordUnit': ({ n }) => p(n, 'word'),
   'common.correctOf': ({ n, total }) => `${n} / ${total} correct`, 'common.answeredOf': ({ n, total }) => `${n} / ${total} answered`,
   'common.playback': 'Play', 'common.clipUnavailable': 'Recording unavailable', 'common.timed': 'Timed round', 'common.source': 'Source',
+  'common.minutes': ({ n }) => `${n} min`, 'dossier.title': ({ n }) => `Documents · ${n}`,
   'common.prev': 'Previous', 'common.nextQ': 'Next', 'common.prevItem': 'Previous', 'common.nextItem': 'Next',
   'common.correct': 'Correct', 'common.toErrors': 'Added to your mistakes', 'common.options': 'Options',
   'exam.method': 'Exam method', 'exam.grid': 'Official assessment grid',
@@ -63,7 +64,7 @@ export default {
   'day.modules': 'Today’s modules', 'day.notes': 'Today’s plan', 'day.nav': 'Other days',
   'day.canDo': 'Can do', 'day.review': 'Review', 'day.input': 'Input', 'day.output': 'Output', 'day.checkpoint': 'Checkpoint', 'day.challenge': 'Challenge',
 
-  'grammar.contrast': 'Contrast', 'grammar.errors': 'Common mistakes', 'grammar.delf': 'In the DELF', 'grammar.examples': 'Examples',
+  'grammar.contrast': 'Contrast', 'grammar.errors': 'Common mistakes', 'grammar.delf': 'In the exam', 'grammar.examples': 'Examples',
   'grammar.summary': ({ done, total, answered, right }) => `Today ${done} / ${total} · ${answered} answered, ${right} correct`,
   'grammar.remedial': ({ list: xs }) => `Today’s remedial practice targets your weakest grammar points from Days 1–30: ${xs.join(' · ')}. The questions continue where each point’s question bank left off.`,
   'grammar.questions': 'Questions',
@@ -93,12 +94,14 @@ export default {
   'player.idle': 'Play the recording', 'player.paused': 'Paused', 'player.playing': 'Playing',
   'player.sentence': ({ at, total }) => `Sentence ${at} of ${total}`,
   'player.prev': 'Previous sentence', 'player.next': 'Next sentence', 'player.repeat': 'Repeat this sentence', 'player.speed': 'Speed',
+  'player.broadcast': ({ n }) => (n > 1 ? `Real broadcast · ${n} speakers` : 'Real broadcast'),
   'player.voices': ({ n }) => (n > 1 ? `Dialogue · ${n} voices` : 'One voice'),
   'player.keys': 'Space play/pause · ← → previous/next sentence · R repeat',
 
   'write.chunks': 'Useful expressions · tap to insert', 'write.checklist': 'Check before you submit', 'write.again': 'Write another version', 'write.answer': 'Your answer',
   'write.draftSaved': 'Draft saved as you type',
-  'write.short': ({ min }) => `This is under ${min} words, and the DELF deducts points for short texts. Submit this version anyway?`,
+  'write.short': ({ min }) => `This is under ${min} words, and the exam deducts points for short texts. Submit this version anyway?`,
+  'write.long': ({ max }) => `This is over ${max} words, and a synthèse beyond the limit loses points. Submit this version anyway?`, 'write.ideas': 'Key ideas to find',
   'write.submitAnyway': 'Submit anyway', 'write.submit': 'Submit', 'write.submitted': 'Submitted', 'write.versions': ({ n }) => `${n} ${p(n, 'version')}`,
   'write.model': 'Model answer', 'write.modelNote': 'Compare after you submit: structure, connectors, moods',
 
@@ -111,6 +114,7 @@ export default {
   'speak.timer': 'Timed round (no recording)', 'speak.notesThen': 'Plan / script at the time',
   'speak.notes': 'Plan / script', 'speak.notesNote': 'Saved as you type; each round keeps the version you had',
   'speak.followUps': 'Likely follow-up questions', 'speak.doc': ({ d }) => `Read the source document first · Jour ${d}`, 'speak.checklist': 'What’s assessed',
+  'speak.subjects': 'Subject', 'speak.subjectsNote': 'As in the exam: choose one of two subjects, prepare for an hour, then present it.', 'speak.model': 'Possible outline',
   'speak.done': 'Done', 'speak.rounds': ({ n }) => `${n} ${p(n, 'round')}`,
 
   'vocab.summary': ({ done, total, known, again }) => `Today ${done} / ${total} · ${known} spelled right · ${again} to practise again.`,

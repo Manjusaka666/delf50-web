@@ -1,6 +1,6 @@
 /**
  * Course data, one root per course (CEFR level): course/ is DELF B1, course/b2/
- * DELF B2. Each holds the 50-day map, the grammar points, one file per day and
+ * DELF B2, course/c1/ DALF C1. Each holds the 50-day map, the grammar points, one file per day and
  * one question bank per grammar point (questions/). A day is fixed material —
  * except Days 41–50, whose grammar is drawn from the learner's weakest points
  * and fixed when the day is first opened. The intensity only decides how much
@@ -21,7 +21,7 @@ export const SOURCE_LOCALE = 'zh-CN';
 export const LEVELS = [
   { id: 'delf-b1', level: 'B1', root: '/course' },
   { id: 'delf-b2', level: 'B2', root: '/course/b2' },
-  { id: 'dalf-c1', level: 'C1', root: null }
+  { id: 'dalf-c1', level: 'C1', root: '/course/c1' }
 ];
 export const levelOf = (id) => LEVELS.find((l) => l.id === id) || null;
 

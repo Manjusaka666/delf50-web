@@ -41,10 +41,26 @@ export async function studiedProgress(extra = []) {
 export const triggerDoc = (doc) => (doc ? html`<figure class="trigger" lang="fr"><figcaption>${frText(doc.title)}</figcaption>
   <div class="prose small">${doc.text.map((p) => html`<p>${frText(p)}</p>`)}</div></figure>` : '');
 
+/** A document's paragraphs: "## " opens a section heading, "• " a list line, "[…]" marks a cut. */
+export const paragraphs = (text) => text.map((p) => (p.startsWith('## ') ? html`<h3 class="doc-h">${frText(p.slice(3))}</h3>`
+  : p.startsWith('• ') ? html`<p class="doc-li">${frText(p)}</p>`
+  : p === '[…]' ? html`<p class="doc-cut">[…]</p>` : html`<p>${frText(p)}</p>`));
+
+/**
+ * A dossier: the authentic documents a C1 task is built on (the synthèse and
+ * the exposé start from two of them), each with its author, date and link.
+ */
+export const dossier = (docs) => (docs && docs.length ? html`<div class="dossier" lang="fr">
+  <p class="label">${t('dossier.title', { n: docs.length })} · Dossier</p>
+  ${docs.map((doc, i) => html`<details class="dossier-doc" ${i === 0 ? 'open' : ''}><summary><small>Document ${i + 1}</small><span>${frText(doc.title)}</span></summary>
+    <div class="prose small">${paragraphs(doc.text)}</div>
+    <p class="source">${doc.author}${doc.date ? `, ${doc.date}` : ''} · <a href="${doc.source.url}" target="_blank" rel="noopener">${doc.source.label}</a></p></details>`)}
+</div>` : '');
+
 /** The course's method (official advice) and evaluation criteria for a skill, folded away. */
 export function examNotes(module) {
   const c = getCourse(), tips = (c.methods || {})[module], grid = (c.rubrics || {})[module];
-  return html`${tips ? html`<details class="checklist method"><summary class="label">${t('exam.method')} · Méthode DELF ${c.exam ? c.exam.name.split(' ')[1] : ''}</summary><ul>${tips.map((tip) => html`<li>${tip}</li>`)}</ul></details>` : ''}
+  return html`${tips ? html`<details class="checklist method"><summary class="label">${t('exam.method')} · Méthode ${c.exam ? c.exam.name.split(' ').slice(0, 2).join(' ') : 'DELF'}</summary><ul>${tips.map((tip) => html`<li>${tip}</li>`)}</ul></details>` : ''}
     ${grid ? html`<details class="checklist method"><summary class="label">${t('exam.grid')} · Grille</summary><dl class="grid-dl">${grid.map(([k, v]) => html`<dt lang="fr">${frText(k)}</dt><dd>${v}</dd>`)}</dl></details>` : ''}`;
 }
 
@@ -134,7 +150,7 @@ export function recallCard(c, card) {
         <p class="feedback-head">${r.ok ? t('recall.ok') : r.typed ? t('recall.bad') : t('recall.shown')}</p>
         ${!r.ok && r.typed ? diffLine(r.typed.trim(), gap) : ''}
         <p class="recall-fr" lang="fr">${frText(c.fr)}<button class="icon-btn" data-act="say" aria-label="${t('recall.say')}">${icon('play')}</button></p>
-        <p class="muted">${c.exZh}</p>
+        ${c.exZh ? html`<p class="muted">${c.exZh}</p>` : ''}
       </div>
       <div class="qnav end"><button class="btn" data-act="next-chunk">${t('recall.next')} <kbd>Enter</kbd></button></div>`
     : html`<p class="hint">${t('recall.first')} <b lang="fr">${gap.trim()[0] || ''}</b> · ${t('recall.words', { n: gap.trim().split(/\s+/).length })}${t('punct.stop')}${t('recall.rule')}</p>

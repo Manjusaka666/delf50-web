@@ -1,7 +1,8 @@
 'use strict';
 /**
- * Speaking recordings in Cloudflare R2; delf50.media_objects is their record.
- * Everything is per course: keys are u/<user>/<course>/speaking/<clip>.<ext>.
+ * Speaking recordings in object storage (storage.js); delf50.media_objects is
+ * their record. Everything is per course: keys are
+ * [<store>:]u/<user>/<course>/speaking/<clip>.<ext>.
  *
  * Web upload: PUT /media/raw?clipId&type&size[&part&parts] streams each
  *   ≤ 3.5 MB part through the function (Vercel's body limit is 4.5 MB; the
@@ -9,10 +10,10 @@
  *   complete with POST /media/complete {clipId, parts}.
  * App upload: POST /media/upload-url → PUT to the presigned URL → complete.
  * Download: GET /media/raw?clipId[&part] or GET /media/url (presigned).
- * The object is verified in R2 (HEAD, exact size) before a row turns 'stored'.
+ * The object is verified in storage (HEAD, exact size) before a row turns 'stored'.
  */
 const db = require('./db');
-const r2 = require('./r2');
+const storage = require('./storage');
 const { HttpError, readRaw, send, str, int } = require('./http');
 
 const CLIP_RE = /^[A-Za-z0-9._-]{1,120}$/;
@@ -25,7 +26,7 @@ const EXT = { webm: 'webm', ogg: 'ogg', mp4: 'm4a', 'x-m4a': 'm4a', aac: 'aac', 
 const COLS = 'course, clip_id, object_key, mime_type, size_bytes, parts, status, created_at, uploaded_at';
 
 function need() {
-  if (!r2.configured()) throw new HttpError(503, 'r2_not_configured', 'Media storage is not configured');
+  if (!storage.configured()) throw new HttpError(503, 'storage_not_configured', 'Media storage is not configured');
 }
 
 const clipOf = (v) => str(v, 'clipId', { max: 120, pattern: CLIP_RE });
@@ -40,7 +41,7 @@ async function find(user, course, clipId) {
 /** Creates (or returns) the pending record for a clip. */
 async function open(user, course, clipId, type, size) {
   const mime = str(type || 'audio/webm', 'type', { max: 130, pattern: TYPE_RE });
-  const key = `u/${user.id}/${course}/speaking/${clipId}.${EXT[mime.split(';')[0].split('/')[1].toLowerCase()] || 'bin'}`;
+  const key = storage.newKey(`u/${user.id}/${course}/speaking/${clipId}.${EXT[mime.split(';')[0].split('/')[1].toLowerCase()] || 'bin'}`);
   const [rows] = await db.tx(user.id, [[
     `insert into delf50.media_objects (clip_id, object_key, mime_type, size_bytes, course) values ($1, $2, $3, $4, $5)
      on conflict (user_id, course, clip_id) do update set
@@ -50,13 +51,13 @@ async function open(user, course, clipId, type, size) {
   return rows[0];
 }
 
-/** Marks the clip stored once R2 holds exactly the declared bytes in n parts. */
+/** Marks the clip stored once the store holds exactly the declared bytes in n parts. */
 async function seal(user, row, n) {
-  const heads = await Promise.all(Array.from({ length: n }, (_, i) => r2.head(keyOf({ object_key: row.object_key, parts: n }, i))));
+  const heads = await Promise.all(Array.from({ length: n }, (_, i) => storage.head(keyOf({ object_key: row.object_key, parts: n }, i))));
   if (heads.some((h) => !h)) throw new HttpError(409, 'not_uploaded', 'Upload incomplete');
   const total = heads.reduce((a, h) => a + h.size, 0);
   if (total !== Number(row.size_bytes)) {
-    await Promise.all(heads.map((_, i) => r2.del(keyOf({ object_key: row.object_key, parts: n }, i))));
+    await Promise.all(heads.map((_, i) => storage.del(keyOf({ object_key: row.object_key, parts: n }, i))));
     throw new HttpError(422, 'size_mismatch', `Stored ${total} bytes; ${row.size_bytes} were declared`);
   }
   await db.tx(user.id, [[`update delf50.media_objects set status = 'stored', parts = $2, uploaded_at = now() where course = $3 and clip_id = $1`, [row.clip_id, n, row.course]]]);
@@ -73,7 +74,7 @@ async function proxyUpload(req, res, user, course) {
   if (row.status === 'stored') return send(res, 200, { status: 'stored', clipId, size: Number(row.size_bytes) });
   const bytes = await readRaw(req, PART_BYTES);
   if (!bytes.length) throw new HttpError(400, 'empty_body', 'Empty upload');
-  await r2.put(keyOf({ object_key: row.object_key, parts: n }, i), bytes, row.mime_type);
+  await storage.put(keyOf({ object_key: row.object_key, parts: n }, i), bytes, row.mime_type);
   if (n > 1) return send(res, 200, { status: 'part', clipId, part: i, parts: n });
   send(res, 200, await seal(user, row, 1));
 }
@@ -82,7 +83,7 @@ async function uploadUrl(req, res, user, body, course) {
   need();
   const row = await open(user, course, clipOf(body.clipId), body.type, body.size);
   if (row.status === 'stored') return send(res, 200, { status: 'stored', clipId: row.clip_id });
-  send(res, 200, { status: 'pending', clipId: row.clip_id, upload: { method: 'PUT', url: r2.presignPut(row.object_key, 900), headers: { 'Content-Type': row.mime_type } } });
+  send(res, 200, { status: 'pending', clipId: row.clip_id, upload: { method: 'PUT', url: storage.presignPut(row.object_key, 900), headers: { 'Content-Type': row.mime_type } } });
 }
 
 async function complete(req, res, user, body, course) {
@@ -101,7 +102,7 @@ async function stored(user, course, req) {
 
 async function proxyDownload(req, res, user, course) {
   const row = await stored(user, course, req);
-  const obj = await r2.get(keyOf(row, int(req.query.part || 0, 'part', { min: 0, max: row.parts - 1 })));
+  const obj = await storage.get(keyOf(row, int(req.query.part || 0, 'part', { min: 0, max: row.parts - 1 })));
   if (!obj) throw new HttpError(404, 'not_found', 'Object missing from storage');
   send(res, 200, obj.body, { 'Content-Type': row.mime_type, 'X-Parts': String(row.parts) });
 }
@@ -109,7 +110,7 @@ async function proxyDownload(req, res, user, course) {
 async function downloadUrl(req, res, user, course) {
   const row = await stored(user, course, req);
   send(res, 200, { type: row.mime_type, size: Number(row.size_bytes), parts: row.parts,
-    urls: Array.from({ length: row.parts }, (_, i) => r2.presignGet(keyOf(row, i), 900)) });
+    urls: Array.from({ length: row.parts }, (_, i) => storage.presignGet(keyOf(row, i), 900)) });
 }
 
 async function list(req, res, user, course) {
@@ -120,7 +121,7 @@ async function list(req, res, user, course) {
 async function remove(req, res, user, course) {
   need();
   const row = await find(user, course, clipOf(req.query.clipId));
-  await Promise.all(Array.from({ length: row.parts }, (_, i) => r2.del(keyOf(row, i))));
+  await Promise.all(Array.from({ length: row.parts }, (_, i) => storage.del(keyOf(row, i))));
   await db.tx(user.id, [['delete from delf50.media_objects where course = $2 and clip_id = $1', [row.clip_id, course]]]);
   send(res, 200, { ok: true });
 }

@@ -2,7 +2,7 @@
 const joinZh = (xs) => xs.join('、');
 
 export default {
-  'meta.description': 'DELF B1 · B2 · 50 天：语法、阅读、听力、写作、口语与应用，每天固定的学习路线，可随时切换级别。',
+  'meta.description': 'DELF B1 · B2 · DALF C1 · 50 天：语法、阅读、听力、写作、口语与应用，每天固定的学习路线，可随时切换级别。',
   'meta.noscript': 'DELF50 需要启用 JavaScript。',
 
   // modules and their units
@@ -35,7 +35,7 @@ export default {
   // sign-in
   'auth.welcome': '欢迎回来', 'auth.create': '创建账号',
   'auth.leadLogin': '登录后继续你的 50 天课程。',
-  'auth.leadRegister': '注册后即可开始 DELF B1 或 B2 的 50 天课程，可随时切换级别。所有作答、写作和录音都实时保存在你的账号中，换设备登录即可继续。',
+  'auth.leadRegister': '注册后即可开始 DELF B1、B2 或 DALF C1 的 50 天课程，可随时切换级别。所有作答、写作和录音都实时保存在你的账号中，换设备登录即可继续。',
   'auth.login': '登录', 'auth.register': '注册', 'auth.mode': '登录或注册',
   'auth.name': '昵称', 'auth.namePh': '怎么称呼你', 'auth.email': '邮箱', 'auth.password': '密码', 'auth.passwordMin': '（至少 8 位）',
   'auth.submitLogin': '登录', 'auth.submitRegister': '注册并开始学习', 'auth.wait': '请稍候…',
@@ -53,6 +53,7 @@ export default {
   'common.words': ({ n }) => `${n} 词`, 'common.wordUnit': '词',
   'common.correctOf': ({ n, total }) => `${n} / ${total} 正确`, 'common.answeredOf': ({ n, total }) => `${n} / ${total} 已答`,
   'common.playback': '回放', 'common.clipUnavailable': '录音不可用', 'common.timed': '计时练习', 'common.source': '来源',
+  'common.minutes': ({ n }) => `${n} 分钟`, 'dossier.title': ({ n }) => `资料 · ${n} 篇原文`,
   'common.prev': '上一题', 'common.nextQ': '下一题', 'common.prevItem': '上一项', 'common.nextItem': '下一项',
   'common.correct': '回答正确', 'common.toErrors': '已记入错题本', 'common.options': '选项',
   'exam.method': '考试方法', 'exam.grid': '官方评分维度',
@@ -70,7 +71,7 @@ export default {
   'day.canDo': '能做到', 'day.review': '复习', 'day.input': '输入', 'day.output': '输出', 'day.checkpoint': '检查点', 'day.challenge': '挑战',
 
   // grammar
-  'grammar.contrast': '对比', 'grammar.errors': '常见错误', 'grammar.delf': 'DELF 用法', 'grammar.examples': '例句',
+  'grammar.contrast': '对比', 'grammar.errors': '常见错误', 'grammar.delf': '考试用法', 'grammar.examples': '例句',
   'grammar.summary': ({ done, total, answered, right }) => `今日 ${done} / ${total} 题 · 已答 ${answered} 题，正确 ${right} 题`,
   'grammar.remedial': ({ list }) => `今日补练按你 Day 1–30 正确率最低的语法点出题：${list.join(' · ')}。题目接着各语法点题库中未做过的部分。`,
   'grammar.questions': '题目',
@@ -102,13 +103,15 @@ export default {
   'player.idle': '播放录音', 'player.paused': '已暂停', 'player.playing': '正在播放',
   'player.sentence': ({ at, total }) => `第 ${at} / ${total} 句`,
   'player.prev': '上一句', 'player.next': '下一句', 'player.repeat': '重听这一句', 'player.speed': '语速',
+  'player.broadcast': ({ n }) => (n > 1 ? `真实广播录音 · ${n} 位发言人` : '真实广播录音'),
   'player.voices': ({ n }) => (n > 1 ? `对话 · ${n} 个声音` : '单一声音'),
   'player.keys': '空格 播放/暂停 · ← → 上/下一句 · R 重听',
 
   // writing and application
   'write.chunks': '可用表达 · 点击插入', 'write.checklist': '提交前自查', 'write.again': '再写一版', 'write.answer': '你的回答',
   'write.draftSaved': '草稿随输入实时保存',
-  'write.short': ({ min }) => `还不到 ${min} 词。DELF 写作字数不足会扣分，确定先提交这一版吗？`,
+  'write.short': ({ min }) => `还不到 ${min} 词。考试中写作字数不足会扣分，确定先提交这一版吗？`,
+  'write.long': ({ max }) => `超过了 ${max} 词。综述超出规定字数会扣分，确定先提交这一版吗？`, 'write.ideas': '应找出的关键信息',
   'write.submitAnyway': '仍然提交', 'write.submit': '提交', 'write.submitted': '已提交', 'write.versions': ({ n }) => `${n} 版`,
   'write.model': '参考范文', 'write.modelNote': '提交后对照：结构、连接词、语式',
 
@@ -122,6 +125,7 @@ export default {
   'speak.timer': '计时练习（不录音）', 'speak.notesThen': '当时的提纲 / 文字稿',
   'speak.notes': '提纲 / 文字稿', 'speak.notesNote': '随输入实时保存；保存录音或计时练习时会附上这一版',
   'speak.followUps': '考官可能的追问', 'speak.doc': ({ d }) => `先读引子文档 · Jour ${d}`, 'speak.checklist': '评分要点',
+  'speak.subjects': '选题', 'speak.subjectsNote': '和考试一样：两个题目任选其一，准备 1 小时，再做陈述。', 'speak.model': '参考提纲',
   'speak.done': '已完成', 'speak.rounds': ({ n }) => `${n} 轮`,
 
   // chunks

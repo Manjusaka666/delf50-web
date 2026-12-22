@@ -9,7 +9,8 @@
  *            accept lists the elements the answer must contain (each one a list of accepted
  *            wordings); need is how many of them it must contain (all by default).
  *
- * Wordings are compared without case, accents or punctuation, word by word.
+ * Wordings are compared without case, accents or punctuation, word by word; the elements of an
+ * open answer also without their endings (plural, feminine, common verb forms).
  */
 export const fold = (s) => String(s == null ? '' : s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
   .replace(/œ/g, 'oe').replace(/æ/g, 'ae').replace(/[^a-z0-9]+/g, ' ').trim();
@@ -27,10 +28,21 @@ export function quotes(text, cite) {
   return content.length > 0 && content.filter((w) => have.has(w)).length / content.length >= 0.6;
 }
 
+/**
+ * A word without its inflection, so that a learner who writes « exclusifs » or « répètent » is not
+ * marked wrong because the key says « exclusive » or « répéter ». Short words are left alone.
+ */
+export function stem(w) {
+  if (w.length < 5) return w.replace(/s$/, '');
+  const s = w.replace(/[sx]$/, '').replace(/(?:er|ent|ait|aient|ant|ez|ee|e)$/, '').replace(/v$/, 'f');
+  return s.length >= 3 ? s : w;
+}
+
 /** How many of the expected elements a written answer contains. */
 export function elementsFound(text, accept) {
-  const hay = ` ${words(text).join(' ')} `;
-  return accept.filter((alts) => alts.some((alt) => { const w = words(alt).join(' '); return w && hay.includes(` ${w} `); })).length;
+  const line = (s) => ` ${words(s).map(stem).join(' ')} `;
+  const hay = line(text);
+  return accept.filter((alts) => alts.some((alt) => { const w = line(alt); return w.trim() && hay.includes(w); })).length;
 }
 
 export const needed = (q) => (Number.isInteger(q.need) ? q.need : q.accept.length);

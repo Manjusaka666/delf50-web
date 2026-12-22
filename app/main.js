@@ -214,7 +214,7 @@ async function route() {
   navState(path);
   const swap = () => { paint(view, samePage); if (!samePage) { scrollTo(0, 0); app.querySelector('#view').focus({ preventScroll: true }); } };
   // A new page cross-fades in where the browser can (View Transitions); the same page repaints in place.
-  if (!samePage && document.startViewTransition && !reduceMotion.matches && document.visibilityState === 'visible') document.startViewTransition(swap);
+  if (!samePage && document.startViewTransition && !reduceMotion.matches && document.visibilityState === 'visible') document.startViewTransition(swap).ready.catch(() => {}); // skipped when the next page comes first
   else swap();
 }
 
@@ -361,7 +361,7 @@ function authScreen(message, mode = 'login', resume = false) {
     <div class="auth">
       <div class="auth-lang seg" role="radiogroup" aria-label="${t('auth.language')}">${LOCALES.map((l) => html`<button type="button" role="radio" lang="${l.id}" aria-checked="${l.id === getLocale()}" class="${l.id === getLocale() ? 'on' : ''}" data-locale="${l.id}">${l.name}</button>`)}</div>
       <section class="auth-art" aria-hidden="true">
-        <p class="eyebrow light">DELF B1 · B2 · 50 jours</p>
+        <p class="eyebrow light">DELF B1 · B2 · DALF C1 · 50 jours</p>
         <p class="auth-quote"><em>Cinquante jours</em><br>pour parler, lire,<br>écouter et écrire<br>au niveau visé.</p>
         ${matisse(50)}
       </section>

@@ -20,8 +20,12 @@ const BASE = Symbol('canonical');
 const HAN = /[\u3400-\u9fff\uf900-\ufaff]/;
 const isObj = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
 
-/** Whether a string is learner-language text (Chinese) that a translation may replace. */
-export const translatable = (s) => typeof s === 'string' && HAN.test(s);
+/**
+ * Whether a string is learner-language text (Chinese) that a translation may replace. A French
+ * document that quotes a Chinese word is still French: it has far more Latin letters than characters.
+ */
+export const translatable = (s) => typeof s === 'string' && HAN.test(s)
+  && (s.length < 300 || s.match(/[a-zà-ÿœ]/gi).length <= 40 * s.match(/[\u3400-\u9fff\uf900-\ufaff]/g).length);
 
 export function localize(base, tr) {
   if (tr == null) return base;

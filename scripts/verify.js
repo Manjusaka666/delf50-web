@@ -22,9 +22,9 @@ const readJson = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
 
 async function main() {
   out.push('Course data');
-  const ROOTS = { 'delf-b1': 'course', 'delf-b2': 'course/b2' };
+  const ROOTS = { 'delf-b1': 'course', 'delf-b2': 'course/b2', 'dalf-c1': 'course/c1' };
   for (const dir of Object.values(ROOTS)) {
-    const cc = spawnSync(process.execPath, [path.join(__dirname, 'check-course.js'), dir], { encoding: 'utf8' });
+    const cc = spawnSync(process.execPath, [path.join(__dirname, dir === 'course/c1' ? 'check-dalf.js' : 'check-course.js'), dir], { encoding: 'utf8' });
     check(cc.status === 0, (cc.stdout || '').trim() || `check-course ${dir}`, cc.stderr || cc.stdout);
   }
 
@@ -73,6 +73,9 @@ async function main() {
   check(empty.fraction === 0 && !empty.complete && progress.studyDays(S).length === 0, 'a new learner has no progress');
 
   const r = p16.reading[0];
+  { const q = { open: true, accept: [['exclusif'], ['répéter', 'sans cesse']] };
+    check(answers.isCorrect(q, 'Ces liens exclusifs se répètent.') && answers.isCorrect(q, 'Exclusives, SANS CESSE !') && !answers.isCorrect(q, 'Ces liens se répètent.'),
+      'an open answer is right whatever the endings of its words, and wrong without every element'); }
   check(state.answerChoice(S, 'reading', 16, state.recordId(r), 0, answers.expected(r.questions[0])) && !state.answerChoice(S, 'reading', 16, state.recordId(r), 0, 0)
     && answers.isCorrect(r.questions[0], S.reading[state.answerKey(16, state.recordId(r), 0)]), 'a reading answer is final once given');
   check(!progress.itemState(S, 'reading', 16, r).done && progress.dayProgress(S, d16, p16).modules.reading.done === 0, 'a partly answered text is not done');
@@ -276,24 +279,26 @@ async function main() {
   check(none && said.length === 0 && speech.tts.error === 'voice' && !speech.hasFrench(), 'no French voice from France: nothing is read, and the player says why', { said, error: speech.tts.error });
 
   out.push('\nListening recordings');
-  // Every listening script of both courses has its recording (native French voices, scripts/listening-audio.py),
+  // Every listening script of every course has its recording (B1, B2: native French voices, scripts/listening-audio.py;
+  // C1: excerpts of real radio programmes, each naming its original recording),
   // timed sentence by sentence on exactly the sentences the transcript shows.
   const NATIVE = new Set(['pierre', 'jessica', 'siwis', 'pierre-low']);
   const unrecorded = [], misaligned = [], voiced = [];
-  for (const [level, dir] of [['b1', 'course/days'], ['b2', 'course/b2/days']]) {
+  for (const [level, dir] of [['b1', 'course/days'], ['b2', 'course/b2/days'], ['c1', 'course/c1/days']]) {
     for (const f of fs.readdirSync(path.join(ROOT, dir)).filter((x) => /^\d+\.json$/.test(x))) {
       for (const it of JSON.parse(fs.readFileSync(path.join(ROOT, dir, f), 'utf8')).items.listening) {
         const base = path.join(ROOT, 'audio', level, it.id);
         if (!fs.existsSync(base + '.mp3') || !fs.existsSync(base + '.json') || fs.statSync(base + '.mp3').size < 2000) { unrecorded.push(`${level}:${it.id}`); continue; }
         const j = JSON.parse(fs.readFileSync(base + '.json', 'utf8')), texts = speech.segments(it.script).map((x) => x.text);
         if (JSON.stringify(j.texts) !== JSON.stringify(texts) || j.t.length !== texts.length || j.t.some((x, i) => i && x <= j.t[i - 1]) || !(j.d > j.t[j.t.length - 1])) misaligned.push(`${level}:${it.id}`);
+        if (level === 'c1') { if (JSON.stringify(j.voices) !== '["radio"]' || !/^https:\/\//.test((j.source || {}).url || '')) voiced.push(`${level}:${it.id} ${j.voices}`); continue; }
         if (!j.voices.length || j.voices.some((v) => !NATIVE.has(v))) voiced.push(`${level}:${it.id} ${j.voices}`);
       }
     }
   }
-  check(!unrecorded.length, 'every listening script of B1 and B2 has its recording (audio/<level>/<id>.mp3 and .json)', unrecorded.slice(0, 5));
+  check(!unrecorded.length, 'every listening script has its recording (audio/<level>/<id>.mp3 and .json)', unrecorded.slice(0, 5));
   check(!misaligned.length, 'each recording is timed on exactly the transcript’s sentences, in order', misaligned.slice(0, 5));
-  check(!voiced.length, 'each recording is read only by native French (France) voices: Pierre, Jessica, Siwis', voiced.slice(0, 5));
+  check(!voiced.length, 'B1 and B2 are read only by native French (France) voices (Pierre, Jessica, Siwis); C1 is real radio, with its source', voiced.slice(0, 5));
 
   out.push('\nFrench typography');
   const NN = ' ';
