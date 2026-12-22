@@ -22,7 +22,7 @@
  *   GET|POST|DELETE vocab · POST vocab/review
  */
 const db = require('./_lib/db');
-const r2 = require('./_lib/r2');
+const storage = require('./_lib/storage');
 const session = require('./_lib/session');
 const records = require('./_lib/records');
 const media = require('./_lib/media');
@@ -48,10 +48,10 @@ async function dispatch(req, res) {
     let ok = false;
     try { ok = (await db.query('select 1 as ok'))[0].ok === 1; } catch (e) { ok = false; }
     let r2ok = null;
-    if (r2.configured() && req.query.deep === '1') {
-      try { await r2.head('_healthcheck/ping'); r2ok = true; } catch (e) { r2ok = false; }
+    if (storage.configured() && req.query.deep === '1') {
+      try { await storage.head(storage.newKey('_healthcheck/ping')); r2ok = true; } catch (e) { r2ok = false; }
     }
-    return send(res, ok ? 200 : 503, { ok, db: ok, auth: Boolean(process.env.NEON_AUTH_BASE_URL), r2: r2.configured(), r2Reachable: r2ok, api: 1 });
+    return send(res, ok ? 200 : 503, { ok, db: ok, auth: Boolean(process.env.NEON_AUTH_BASE_URL), storage: storage.primary(), r2: storage.configured(), r2Reachable: r2ok, api: 1 });
   }
 
   const user = await session.requireUser(req);

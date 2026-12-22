@@ -5,7 +5,7 @@ import { answerReview, spelledRight } from '../state.js';
 import { html, icon, pad2, frText, LETTERS, moduleName } from '../ui.js';
 import { t } from '../i18n.js';
 import * as speech from '../speech.js';
-import { dayContext, crumbs, recallCard, mountRecall, insertAccent, chunkGap, plainExample } from './common.js';
+import { dayContext, crumbs, recallCard, mountRecall, insertAccent, chunkGap, typedGaps, plainExample } from './common.js';
 
 export async function spacedView(d) {
   const ctx = await dayContext(d);
@@ -66,7 +66,7 @@ export async function spacedView(d) {
     render,
     mount: (root) => mountRecall(root, check),
     unmount: () => speech.stop(),
-    inputs: { typed: (el) => { typed = el.value; } },
+    inputs: { typed: (el) => { typed = typedGaps(el); } },
     actions: {
       answer: (el) => answer(Number(el.dataset.i)),
       check,

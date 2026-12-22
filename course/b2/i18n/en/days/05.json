@@ -1,8 +1,8 @@
 {
  "canDo": "Can explain the causes of an environmental phenomenon with a range of cause expressions (parce que, puisque, comme at the start of a sentence, étant donné que, vu que, du fait de, en raison de, faute de, grâce à / à cause de, sous prétexte que, d’autant que), telling neutral, positive, negative and doubtful causes apart.",
  "review": "Following on from day 4’s relative pronouns: describe a phenomenon precisely with relative clauses (les zones dans lesquelles…, les insectes dont…), then explain its causes with cause connectors; review the B1 parce que / car / à cause de.",
- "input": "Read: a report explaining why the tiger mosquito is spreading, an editorial against looking for scapegoats in a drought and a notice banning swimming in a lake; listen: an ecologist on the decline of insects, a segment on coastal erosion and an ozone pollution news flash. Strategy: sort each cause expression (introduces a noun / a clause; neutral / positive / negative / doubtful).",
- "output": "Write: a forum post explaining “why so many people drive even for short trips”, with suggestions (180+ words); speak: a 3-minute monologue on “switching off street lights at night”, then a debate on “do individual green actions make a difference?”.",
+ "input": "Read: the informative article « Sécheresse : l’eau, une ressource qu’il faut désormais partager », the opinion piece « Les « petits gestes » sauveront-ils la planète ? » and the three-voice forum « Interdire les vols intérieurs courts ? » — questions first, then the text, finding the evidence for each answer; listen: « La Terre en questions : où sont passés les insectes ? » and « Comprendre la planète : pourquoi les plages reculent » twice each, then three short recordings once each.",
+ "output": "Write: a forum post explaining “why so many people drive even for short trips”, with suggestions (250+ words); speak: a 3-minute monologue on “switching off street lights at night”, then a debate on “do individual green actions make a difference?”.",
  "checkpoint": "Reading and listening accuracy ≥80%; at least 5 different cause expressions in the essay, correctly structured (faute de + noun/infinitive, étant donné que + indicative, comme at the start); a 3-minute monologue clearly stating at least three causes.",
  "challenge": "Today’s challenge: find a news item on RFI’s « Journal en français facile » or TV5MONDE about drought, a heatwave, pollution or biodiversity, and write 1 sentence each with étant donné que, faute de, grâce à and comme (at the start) explaining the causes; then record 1 minute of audio explaining the phenomenon to a friend.",
  "items": {
@@ -10,57 +10,50 @@
    "R05-1": {
     "questions": [
      {
-      "why": "The first paragraph asks « Comment expliquer qu’il ait gagné autant de terrain… ? », and the rest analyses three main causes in turn: trade, climate and human behaviour. B: dengue is only mentioned in passing; C: the text says the health authorities « suivent la situation de près », with no criticism."
+      "why": "« la question n’est plus seulement de l’économiser, mais de savoir qui y a droit en priorité » — the article is about sharing a scarce resource; it neither claims reserves are sufficient nor calls for ending irrigation."
      },
      {
-      "why": "The text says: « a voyagé à travers le monde grâce au commerce des pneus usagés, dans lesquels l’eau de pluie stagne ». Neither A nor C is mentioned."
+      "why": "« ces épisodes, autrefois exceptionnels, deviendront la norme » — flows may fall 10–40 %, not half; ninety departments refers to the last drought only."
      },
      {
-      "why": "The text says: « il lui arrive de monter dans un véhicule et d’en descendre des centaines de kilomètres plus loin », hence « ce n’est donc pas un hasard si… ». A and B are invented causes."
+      "why": "« cette consommation se concentre sur les trois mois d’été, au moment précis où les nappes sont au plus bas » — the 60 % concerns water consumed, not drinking water; yearly growth is not mentioned."
      },
      {
-      "why": "The text says: « Le réchauffement ne l’a pas fait venir, mais il lui a permis de s’installer durablement plus au nord ». B contradicts the first half; C contradicts the second half."
+      "why": "« Sans irrigation, je perds ma récolte une année sur trois. Je n’ai aucune envie de vider les rivières ; je veux simplement pouvoir continuer à produire » — he answers the charge of grabbing the water. Public funding is raised by opponents, not requested by him, and harm to aquifers is the opponents' argument. (figures: 70)"
      },
      {
-      "why": "The text says: « Puisque ces gîtes larvaires se trouvent surtout dans les jardins et sur les balcons, les traitements à grande échelle sont peu efficaces ». A and C have no basis in the text."
+      "why": "« ces ouvrages, financés à 70 % par de l’argent public, profitent à une minorité d’exploitations » — the second option reverses who pays; no sale of water is mentioned."
      },
      {
-      "why": "The text goes on to explain that plant-pot saucers, forgotten watering cans and blocked gutters all become breeding sites — i.e. humans help it without meaning to. A is wrong in saying “deliberately”; B has nothing to do with the “ally” metaphor."
+      "why": "« la seule vraie solution : cultiver autrement » … « le maïs … pourrait céder la place à des cultures moins gourmandes » — evaporation is an argument against reservoirs, not for better ones."
+     },
+     {
+      "why": "« agriculteurs, élus, pêcheurs et associations se réunissent … pour fixer, chaque année, le volume que chacun peut prélever » — the state does not decide alone, and farmers still irrigate."
+     },
+     {
+      "why": "« Il n’existe pas de solution technique à un problème de partage » … « il faudra bien décider ensemble de ce à quoi elle doit servir » — she rejects technical fixes and calls for joint decisions, not despair."
      }
     ]
    },
    "R05-2": {
     "questions": [
      {
-      "why": "The author criticises « Cette recherche d’un bouc émissaire… est pourtant stérile » and argues that « c’est collectivement qu’il faut décider ». A is one of the accusations the author criticises; C: the author only says watering golf courses can be questioned, not that it should be banned."
+      "why": "« Faut-il pour autant jeter sa gourde ? Certainement pas » … « Ce que je conteste, c’est qu’on s’arrête là. » — he rejects both the idea that small gestures suffice and the mockery of them."
      },
      {
-      "why": "The text says: « puisqu’il est toujours plus confortable de penser que la solution dépend des autres » (puisque introduces a cause the reader can also accept). B and C aren’t said in the text."
+      "why": "« Son empreinte carbone diminuerait d’environ un quart » … « l’objectif … suppose une baisse de 80 % » — a hypothetical; a quarter is far from 80 %."
      },
      {
-      "why": "The text says: « c’est d’abord parce que les pluies d’hiver sont devenues plus irrégulières et que des sols imperméabilisés laissent l’eau ruisseler ». A and B are about “water use”, which the author says only « ne font qu’aggraver »."
+      "why": "« la manière dont on produit l’électricité, dont on isole les bâtiments, dont on organise les transports » — diet and waste are exactly what individuals can change."
      },
+     null,
      {
-      "why": "« Certes, tous les usages ne se valent pas… Mais opposer les agriculteurs aux citadins ne fera pas tomber une goutte de pluie »: concede first, then return to the argument. B: he doesn’t change position; C contradicts « tous les usages ne se valent pas »."
+      "why": "« Ce n’est pas un hasard si la notion … a été popularisée … par la campagne publicitaire d’une grande compagnie pétrolière » — the hint points to vested interests; he does not call the notion scientifically false."
      },
+     null,
+     null,
      {
-      "why": "This is a vivid way of saying that blaming each other won’t solve the root problem of water shortage. A and C are literal misreadings."
-     }
-    ]
-   },
-   "R05-3": {
-    "questions": [
-     {
-      "why": "The first sentence says it: « En raison de la présence de cyanobactéries, la baignade est interdite », and the rest explains the causes and the measures. A only mentions that pedalos are still allowed; C isn’t mentioned."
-     },
-     {
-      "why": "The text says: « du fait des fortes chaleurs et du faible niveau de l’eau. Comme le lac reçoit également… des eaux chargées en engrais ». B and C aren’t listed as causes."
-     },
-     {
-      "why": "The text says: « Les activités nautiques sans contact avec l’eau, comme le pédalo, sont maintenues ». A is banned; B: « il est vivement déconseillé de consommer les poissons »."
-     },
-     {
-      "why": "The text says: « Faute d’amélioration rapide, la mairie étudiera avec les agriculteurs voisins des solutions » (faute de = failing, in the absence of). A and C aren’t in the text."
+      "why": "« C’est de voter, de s’informer, de s’associer, bref de peser sur les décisions qui engagent tout le monde. » — the “pipes” stand for collective choices, not plumbing."
      }
     ]
    }
@@ -69,51 +62,72 @@
    "L05-1": {
     "questions": [
      {
-      "why": "The presenter starts with insects on windscreens, « Pour comprendre pourquoi », and the interview covers the causes of insect decline and what to do about it. B and C are only elements of the topic."
+      "why": "« Il n’y en a pas une seule, et c’est justement ce qui rend le problème difficile. » — habitat loss, pesticides, lighting and climate combine. Pesticides and lighting are only some of the causes; habitat loss comes first."
      },
      {
-      "why": "The recording says: « C’est une observation anecdotique, mais elle va dans le même sens que de nombreuses études scientifiques ». A goes too far in denying it; C: he says explicitly it is only an “anecdotal observation”."
+      "why": "« C’est une observation anecdotique, mais elle va dans le même sens que de nombreuses études scientifiques » — not a legend, but not proof on its own."
      },
      {
-      "why": "The recording says: « les insectes ont perdu les endroits où ils se nourrissaient et se reproduisaient ». The recording doesn’t establish the causal links in A or B."
+      "why": "« Eh bien, la première, c’est la disparition des habitats. Comme les haies ont été arrachées et que les prairies ont été remplacées par de grandes cultures » — the first cause is habitat loss. Pesticides come next, and the mismatch with flowers is due to climate."
      },
      {
-      "why": "The recording says: « ils touchent aussi des espèces utiles, comme les pollinisateurs ». Neither B nor C is what he says."
+      "why": "« ils touchent aussi des espèces utiles, comme les pollinisateurs » — he says nothing about inefficiency or cost."
      },
      {
-      "why": "The recording says: « s’orientent la nuit grâce à la lune. Attirés par les lampadaires, ils tournent autour jusqu’à l’épuisement, ou ils deviennent des proies faciles ». A and C aren’t mentioned."
+      "why": "« Il aggrave tout le reste. » — it worsens the other causes; he says the first cause is habitat loss."
+     },
+     null,
+     {
+      "why": "« Grâce à eux, nous disposons de données qu’aucun laboratoire ne pourrait collecter seul. » — citizen science, not a comparison of gardens or a complaint about funding."
      },
      {
-      "why": "The recording says: « on observe parfois le retour de certaines espèces en deux ou trois ans seulement. Et chacun peut agir ». A contradicts « c’est la bonne nouvelle »; B contradicts « chacun peut agir »."
+      "why": "« on observe parfois le retour de certaines espèces en deux ou trois ans seulement. Et chacun peut agir » — good news, and everyone can act."
      }
     ]
    },
    "L05-2": {
     "questions": [
      {
-      "why": "The recording says: « certaines plages reculent parfois de plusieurs mètres par an. Pourquoi ? ». A: the recording talks about winter storms; C isn’t mentioned."
+      "why": "« Mais il y a aussi des causes humaines, moins connues. Les barrages construits sur les fleuves retiennent une partie du sable » … « Le problème, c’est qu’elles déplacent souvent l’érosion un peu plus loin. » — natural and human causes combine. Dykes only shift erosion, and threatened buildings include 1960s blocks and old family homes."
+     },
+     null,
+     {
+      "why": "« l’érosion n’est pas considérée comme une catastrophe naturelle : contrairement à une inondation, elle est prévisible » — contracts or refusal to leave are not mentioned."
+     },
+     null,
+     {
+      "why": "« la dune s’est reconstituée en trois hivers. Autrement dit, la nature peut réparer une partie des dégâts, à condition qu’on lui laisse la place. » — it took ten years to convince people, and the shopkeepers’ fears are not confirmed."
      },
      {
-      "why": "The recording says: « Les barrages construits sur les fleuves retiennent une partie du sable ». B and C aren’t mentioned."
+      "why": "« elles déplacent souvent l’érosion un peu plus loin » — cost and destruction are not mentioned."
      },
      {
-      "why": "The recording says: « elles déplacent souvent l’érosion un peu plus loin ». A and B aren’t said in the recording."
-     },
-     {
-      "why": "The recording says: « puisqu’il s’agit parfois de maisons où des familles vivent depuis des générations ». B and C have no basis."
+      "why": "« il s’agit parfois de maisons où des familles vivent depuis des générations » — no legal ban or faster erosion is mentioned."
      }
     ]
    },
    "L05-3": {
     "questions": [
      {
-      "why": "The recording says: « la combinaison de trois facteurs : de fortes chaleurs, un ensoleillement intense et l’absence de vent ». A and C aren’t mentioned."
+      "why": "« il s’explique par la combinaison de trois facteurs : de fortes chaleurs, un ensoleillement intense et l’absence de vent » — the weather is the cause; the speed limit is a response, not a cause, and industry is not mentioned."
      },
      {
-      "why": "The recording says: « a abaissé de 20 km/h la vitesse maximale autorisée ». B and C aren’t mentioned."
+      "why": "« Les concentrations sont généralement les plus fortes entre treize et dix-neuf heures, et elles retombent pendant la nuit » — so a morning outing means less exposure; levels fall at night, and readings are published twice a day."
      },
      {
-      "why": "The recording says: « sont invitées à éviter les efforts physiques en plein air ». A is exaggerated; B is the opposite — public transport is free."
+      "why": "« ce qui abîme les poumons, ce ne sont pas tant les pics que la pollution ordinaire » — he grants the advice is « utile » for fragile people, and never says peaks are getting more frequent."
+     },
+     {
+      "why": "« c’est spectaculaire, cela montre qu’on agit » — such measures do little (« Elles servent à peu de chose ») and are mostly for show; he does not call for a year-round limit."
+     },
+     {
+      "why": "« Elles sont moins visibles, plus coûteuses, et leurs effets se mesurent en années. C’est sans doute pour cela qu’on les repousse » — costly and slow to show results; public understanding or outside decisions are not mentioned."
+     },
+     {
+      "why": "« Je comprends cette colère, je l’ai partagée. Et pourtant. » — he once opposed it, then accepted booking because trails are damaged and animals leave; controls are not discussed."
+     },
+     {
+      "why": "« ce n’est pas d’y aller quand on veut ; c’est que chacun puisse y aller » — hence his worry about paid booking; going whenever one likes is exactly the definition he rejects."
      }
     ]
    }

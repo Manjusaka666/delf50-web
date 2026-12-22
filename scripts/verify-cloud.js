@@ -91,7 +91,7 @@ function sampleState() {
 
 function unitTests() {
   section('Units');
-  const r2 = require(path.join(ROOT, 'api/_lib/r2.js'));
+  const r2 = require(path.join(ROOT, 'api/_lib/storage.js'));
   const K = { accessKeyId: 'AKIAIOSFODNN7EXAMPLE', secretAccessKey: 'wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY', region: 'us-east-1', now: new Date(Date.UTC(2013, 4, 24)) };
   const url = r2.presign(Object.assign({ method: 'GET', host: 'examplebucket.s3.amazonaws.com', path: '/test.txt', expires: 86400 }, K));
   check(url.endsWith('X-Amz-Signature=aeeed9bbccd4d02ee5c0109b86d86835f995330da4c265957d157751f604d404'), 'SigV4 presigned URL matches the AWS test vector');
@@ -226,9 +226,9 @@ function makeCert(dir) {
 
 /** An S3 endpoint that stores objects in memory and rejects bad signatures. */
 function startS3Mock(tls, creds) {
-  const r2 = require(path.join(ROOT, 'api/_lib/r2.js'));
+  const r2 = require(path.join(ROOT, 'api/_lib/storage.js'));
   const objects = new Map();
-  const stats = { badSig: 0, puts: 0 };
+  const stats = { badSig: 0, puts: 0, regions: new Set() };
   const server = https.createServer(tls, (req, res) => {
     const chunks = [];
     req.on('data', (c) => chunks.push(c));
@@ -238,13 +238,15 @@ function startS3Mock(tls, creds) {
       const pth = decodeURIComponent(u.pathname);
       const t = req.headers['x-amz-date'] || u.searchParams.get('X-Amz-Date') || '';
       const when = new Date(Date.UTC(+t.slice(0, 4), +t.slice(4, 6) - 1, +t.slice(6, 8), +t.slice(9, 11), +t.slice(11, 13), +t.slice(13, 15)));
+      const scope = /\/\d{8}\/([^/]+)\/s3\//.exec(req.headers.authorization || u.searchParams.get('X-Amz-Credential') || ''), region = scope ? scope[1] : 'auto';
+      stats.regions.add(region);
       let ok = false;
       if (u.searchParams.get('X-Amz-Signature')) {
-        const expect = r2.presign({ method: req.method, host: req.headers.host, path: pth, accessKeyId: creds.id, secretAccessKey: creds.secret, expires: Number(u.searchParams.get('X-Amz-Expires')), now: when });
+        const expect = r2.presign({ method: req.method, host: req.headers.host, path: pth, region, accessKeyId: creds.id, secretAccessKey: creds.secret, expires: Number(u.searchParams.get('X-Amz-Expires')), now: when });
         ok = new URL(expect).searchParams.get('X-Amz-Signature') === u.searchParams.get('X-Amz-Signature');
       } else if (req.headers.authorization) {
         const hdrs = req.headers['content-type'] ? { 'content-type': req.headers['content-type'] } : {};
-        const expect = r2.signHeaders({ method: req.method, host: req.headers.host, path: pth, headers: hdrs, payloadHash: req.headers['x-amz-content-sha256'], accessKeyId: creds.id, secretAccessKey: creds.secret, now: when });
+        const expect = r2.signHeaders({ method: req.method, host: req.headers.host, path: pth, region, headers: hdrs, payloadHash: req.headers['x-amz-content-sha256'], accessKeyId: creds.id, secretAccessKey: creds.secret, now: when });
         ok = expect.authorization === req.headers.authorization && (req.method !== 'PUT' || sha256hex(body) === req.headers['x-amz-content-sha256']);
       }
       if (!ok) { stats.badSig++; res.writeHead(403); res.end('SignatureDoesNotMatch'); return; }
@@ -260,7 +262,7 @@ function startS3Mock(tls, creds) {
   return new Promise((resolve) => server.listen(0, '127.0.0.1', () => resolve({ server, objects, stats, port: server.address().port })));
 }
 
-const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json', '.woff2': 'font/woff2' };
+const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json', '.woff2': 'font/woff2', '.mp3': 'audio/mpeg' };
 
 /** Serves the repository like Vercel: static files, /api/v1/* rewritten to the one function. */
 function startApp() {
@@ -276,7 +278,7 @@ function startApp() {
     }
     const rel = u.pathname === '/' ? 'index.html' : decodeURIComponent(u.pathname).replace(/^\/+/, '');
     const file = path.join(ROOT, rel);
-    if (!/^(index\.html|app\/|course\/|fonts\/)/.test(rel) || !file.startsWith(ROOT + path.sep) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); res.end(); return; }
+    if (!/^(index\.html|app\/|course\/|fonts\/|audio\/)/.test(rel) || !file.startsWith(ROOT + path.sep) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); res.end(); return; }
     res.writeHead(200, { 'Content-Type': MIME[path.extname(file)] || 'application/octet-stream', 'Cache-Control': 'no-cache' });
     fs.createReadStream(file).pipe(res);
   });
@@ -486,7 +488,18 @@ async function apiTests(base, owner, auth, s3) {
   const m2 = await A.req('GET', '/media/raw?course=delf-b2-test&clipId=clip-a', { raw: true });
   check(r.data.status === 'stored' && Buffer.compare(m1.data, clip) === 0 && Buffer.compare(m2.data, clip2) === 0
     && [...s3.objects.keys()].some((k) => k.includes('/delf-b2-test/speaking/clip-a')), 'recordings are stored per course (u/<user>/<course>/…)');
-  check(s3.stats.badSig === 0, 'every R2 request was correctly signed');
+
+  // A second store becomes the primary by configuration alone; what R2 holds stays readable.
+  Object.assign(process.env, { STORAGE_B2_ENDPOINT: `${process.env.R2_ENDPOINT}/storage/v1/s3`, STORAGE_B2_BUCKET: 'second', STORAGE_B2_REGION: 'eu-central-003',
+    STORAGE_B2_ACCESS_KEY_ID: process.env.R2_ACCESS_KEY_ID, STORAGE_B2_SECRET_ACCESS_KEY: process.env.R2_SECRET_ACCESS_KEY, STORAGE_PRIMARY: 'b2' });
+  const clip3 = crypto.randomBytes(2000);
+  r = await A.req('PUT', `/media/raw?clipId=clip-b2&type=audio%2Fwebm&size=${clip3.length}`, { body: clip3, headers: { 'Content-Type': 'application/octet-stream' } });
+  const n1 = await A.req('GET', '/media/raw?clipId=clip-b2', { raw: true }), n2 = await A.req('GET', '/media/raw?clipId=clip-a', { raw: true });
+  const u3 = await fetch((await A.req('GET', '/media/url?clipId=clip-b2')).data.urls[0]);
+  check(r.data.status === 'stored' && Buffer.compare(n1.data, clip3) === 0 && Buffer.compare(Buffer.from(await u3.arrayBuffer()), clip3) === 0 && Buffer.compare(n2.data, clip) === 0
+    && [...s3.objects.keys()].some((k) => k.startsWith('v1/s3/second/u/') && k.endsWith('/clip-b2.webm')) && s3.stats.regions.has('eu-central-003'), 'STORAGE_PRIMARY sends new recordings to another S3 store; earlier ones stay readable in R2');
+  for (const k of Object.keys(process.env).filter((x) => x.startsWith('STORAGE_'))) delete process.env[k];
+  check(s3.stats.badSig === 0, 'every storage request was correctly signed');
 
   // Vocabulary.
   r = await A.req('POST', '/vocab', { json: { lemma: 'néanmoins', definition: 'nevertheless', partOfSpeech: 'adv', level: 'B2' } });
@@ -526,6 +539,7 @@ async function browserTests(base, owner, s3) {
   const pw = loadPlaywright();
   if (!pw) { results.push('  skip: Playwright is not installed (NODE_PATH)'); return; }
   const day = (d) => JSON.parse(fs.readFileSync(path.join(ROOT, `course/days/${String(d).padStart(2, '0')}.json`), 'utf8'));
+  const recordId = (item) => (item.rev ? `${item.id}.${item.rev}` : item.id); // app/state.js
   const D1 = day(1), course = JSON.parse(fs.readFileSync(path.join(ROOT, 'course/course.json'), 'utf8'));
   const question = (id) => JSON.parse(fs.readFileSync(path.join(ROOT, 'course/questions', id.replace(/-\d+$/, '') + '.json'), 'utf8')).find((q) => q.id === id);
   const browser = await pw.chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream'] });
@@ -534,7 +548,7 @@ async function browserTests(base, owner, s3) {
     const ctx = await browser.newContext(Object.assign({ viewport: { width: 1280, height: 900 }, locale: 'zh-CN' }, opts));
     const page = await ctx.newPage();
     page.on('pageerror', (e) => errors.push(e.message));
-    page.on('console', (m) => { if (m.type() === 'error' && !/status of 401/.test(m.text())) errors.push(m.text()); });
+    page.on('console', (m) => { if (m.type() === 'error' && !/status of 401/.test(m.text())) errors.push(`${m.text()} ${m.location().url}`); });
     return { ctx, page };
   };
   const settled = (page) => page.waitForFunction(() => window.__delf50 && window.__delf50.saving().status === 'saved' && !window.__delf50.saving().pending, null, { timeout: 15000 });
@@ -594,7 +608,7 @@ async function browserTests(base, owner, s3) {
   await A.waitForSelector('.pager-item.on.done');
   await settled(A);
   const ra = await one(`select count(*)::int n, min(content_id) c, min(day) d from delf50.reading_answers`);
-  check(ra.n === D1.items.reading[0].questions.length && ra.c === 'R01-1' && ra.d === 1, 'reading answers are saved under the item id', ra);
+  check(ra.n === D1.items.reading[0].questions.length && ra.c === recordId(D1.items.reading[0]) && ra.d === 1, 'reading answers are saved under the item id', ra);
   check(await A.$$eval('.opt:disabled', (xs) => xs.length) === D1.items.reading[0].questions.reduce((n, q) => n + q.options.length, 0), 'answered questions are locked');
 
   // Writing: the draft is saved while typing and survives a reload; submitting moves it into the submissions.
@@ -603,7 +617,7 @@ async function browserTests(base, owner, s3) {
   await A.type('.ed', 'Bonjour, je m’appelle Camille et je travaille à Lausanne.', { delay: 5 });
   await settled(A);
   const dr = await one(`select count(*)::int n, min(draft_key) k from delf50.drafts where kind = 'writing'`);
-  check(dr.n === 1 && dr.k === '1:W01-1', 'the draft is saved as it is typed', dr);
+  check(dr.n === 1 && dr.k === `1:${recordId(D1.items.writing[0])}`, 'the draft is saved as it is typed', dr);
   await A.reload();
   await A.waitForSelector('.ed');
   check(/Camille/.test(await A.inputValue('.ed')), 'after a reload the draft is back');
@@ -613,7 +627,7 @@ async function browserTests(base, owner, s3) {
   await A.waitForSelector('.versions');
   await settled(A);
   const w = await one(`select count(*)::int n, min(word_count) wc, min(content_id) c, (select count(*)::int from delf50.drafts where kind = 'writing') drafts from delf50.writing_submissions`);
-  check(w.n === 1 && w.wc === 9 && w.c === 'W01-1' && w.drafts === 0, 'a short text asks for confirmation, then is submitted with its word count', w);
+  check(w.n === 1 && w.wc === 9 && w.c === recordId(D1.items.writing[0]) && w.drafts === 0, 'a short text asks for confirmation, then is submitted with its word count', w);
 
   // Speaking: the typed plan is saved as it is typed; a recording goes to R2, then its round is saved with the plan.
   await A.goto(base + '/#/day/1/speaking/1');

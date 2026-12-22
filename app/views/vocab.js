@@ -5,7 +5,7 @@ import { markChunk, spelledRight } from '../state.js';
 import { html, icon, pad2, frText, moduleName } from '../ui.js';
 import { t } from '../i18n.js';
 import * as speech from '../speech.js';
-import { dayContext, crumbs, recallCard, mountRecall, insertAccent, chunkGap, plainExample } from './common.js';
+import { dayContext, crumbs, recallCard, mountRecall, insertAccent, chunkGap, typedGaps, plainExample } from './common.js';
 
 export async function vocabView(d) {
   const ctx = await dayContext(d);
@@ -33,7 +33,7 @@ export async function vocabView(d) {
         <p class="muted">${t('vocab.summary', { done: m.done, total: m.total, known, again })}${t('vocab.how')}</p>
       </header>
       <div class="split">
-        <div>${c ? recallCard(c, { meta: `${c.id.slice(-2)} / ${pad2(all.length)}${all.indexOf(c) >= due() ? ` · ${t('common.optional')}` : ''}`, typed, result })
+        <div>${c ? recallCard(c, { meta: `${pad2(all.indexOf(c) + 1)} / ${pad2(all.length)}${all.indexOf(c) >= due() ? ` · ${t('common.optional')}` : ''}`, typed, result })
           : html`<section class="qcard done-card"><p class="display-xs">${t('vocab.allDone')}</p><p class="muted">${t('vocab.allDoneNote')}</p>
             <div class="qnav end"><a class="btn" href="#/day/${d}">${t('common.backToday')} ${icon('right')}</a></div></section>`}</div>
         <aside class="side">
@@ -63,7 +63,7 @@ export async function vocabView(d) {
     render,
     mount: (root) => mountRecall(root, check),
     unmount: () => speech.stop(),
-    inputs: { typed: (el) => { typed = el.value; } },
+    inputs: { typed: (el) => { typed = typedGaps(el); } },
     actions: {
       check,
       'give-up': () => settle(false),

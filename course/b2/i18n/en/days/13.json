@@ -1,8 +1,8 @@
 {
  "canDo": "Can present the principle, advantages and limits of a technological innovation objectively, using the passive in various tenses, se faire + infinitive and impersonal structures (il s’agit de, il est + adj. + de/que, il reste, il manque).",
  "review": "Review day 12’s indirect speech (the researcher a expliqué que…) and day 9’s hypotheses; watch the agreement of the past participle with the subject in the passive (les images sont analysées, la piste a été inaugurée).",
- "input": "Read: a popular-science report on self-healing concrete, an opinion piece against “technological solutionism” and a press release on a citizen science project (mark être + past participle and the agent introduced by par); listen: an interview on AI-assisted diagnosis in a hospital, a segment on how science news gets distorted and a news flash on a heated cycle lane (note “who did what / what was done”).",
- "output": "Write: a press article (≥220 words) objectively presenting an everyday innovation and assessing its prospects; speak: a 3-minute monologue on companion robots in care homes, then a debate on “drone deliveries in cities”.",
+ "input": "Read: the informative article « Des organes fabriqués à la demande ? », the opinion piece « La science doit-elle tout promettre ? » and the three-voice forum « Faut-il continuer à envoyer des humains dans l’espace ? » — questions first, then the text, finding the evidence for each answer; listen: « L’intelligence artificielle au service des radiologues » and « Comment une étude devient une fausse nouvelle » twice each, then three short recordings once each.",
+ "output": "Write: a press article (≥250 words) objectively presenting an everyday innovation and assessing its prospects; speak: a 3-minute monologue on companion robots in care homes, then a debate on “drone deliveries in cities”.",
  "checkpoint": "Reading and listening accuracy ≥80%; at least 6 passive or impersonal structures in the article with correct participle agreement, distinguishing statements of fact from personal opinion; a 3-minute monologue without breaking off.",
  "challenge": "Today’s challenge: find a science or medical news item on RFI’s « Journal en français facile » or TV5MONDE, rewrite 3 of its active sentences as passive or impersonal ones (« Un nouveau traitement a été mis au point… », « Il s’agit de… »), then record 1 minute presenting the innovation objectively and naming one limitation.",
  "items": {
@@ -10,57 +10,36 @@
    "R13-1": {
     "questions": [
      {
-      "why": "The headline and first paragraph: « un prototype de béton « autoréparant » a été testé ». B: the bacteria in the text are beneficial; C: the footbridge is just the test site."
+      "why": "« Face à cette pénurie, que les campagnes en faveur du don ne suffisent pas à combler, des équipes de recherche explorent une voie qui aurait relevé de la science-fiction » — since donation campaigns fall short, a radically different route is explored. No blame on donors and no new campaign is announced."
      },
      {
-      "why": "« Des bactéries… sont mélangées au béton au moment de sa fabrication… Lorsqu’une fissure apparaît et que l’eau s’y infiltre, elles sont réveillées et se mettent à produire du calcaire ». A: no manual injection is needed; C: the cracks are filled afterwards, not prevented by a coating."
+      "why": "« Ces cellules sont déposées couche après couche par une machine, selon un modèle numérique, au sein d’un gel qui leur sert de support. Elles s’organisent ensuite d’elles-mêmes pour former un tissu. » — the machine places cells; they form tissue by themselves. Multiplication happens in culture, and whole organs cannot yet be made."
      },
      {
-      "why": "cicatrisation = wound healing, and en quelque sorte = in a way — it’s an analogy: the concrete “heals” like skin. A is a literal misreading; B: the text doesn’t say the technique comes from medicine."
+      "why": "« Puisqu’elles proviennent du malade, le risque de rejet, principal obstacle des greffes classiques, est en théorie écarté. » — “in theory” means it is reasoned, not yet proven. No trials are said to guarantee it, nor is it limited to skin."
      },
      {
-      "why": "« seules les fissures fines, de moins d’un millimètre, peuvent être réparées de cette façon ». A: water is actually needed to wake the bacteria; C contradicts « en moins de trois mois »."
+      "why": "« Ailleurs, une oreille, un fragment de cornée, un morceau de cartilage ont été reconstruits et greffés avec succès. » — successes concern thin or small tissues. Animal testing was reduced, not ended, and vital organs remain far off."
      },
      {
-      "why": "« Il ne faut pas comparer le prix à l’achat, mais le coût sur toute la durée de vie de l’ouvrage ». A isn’t her view; B contradicts “twice as expensive”."
+      "why": "« Une peau est un tissu mince, que les cellules peuvent nourrir par simple contact » … « Un organe épais doit être parcouru par des milliers de vaisseaux sanguins, jusqu’aux plus fins. » — thickness requires a vascular network that skin does without. Cell culture and gel strength are not the issue."
      },
+     null,
      {
-      "why": "« Certains experts restent prudents… n’a pas encore été vérifiée… il manque des études ». B is too absolute; C is the opposite of “there is still a lot of work to do”."
+      "why": "« elles sont accusées de susciter de faux espoirs » (French in the passage: accusées, jugées)"
      }
     ]
    },
    "R13-2": {
     "questions": [
+     null,
+     null,
+     null,
      {
-      "why": "The author signs the piece and takes a position: « une invention n’est pas une solution tant qu’elle n’a pas été produite… ». A: the innovations listed are what he criticises; C: the author explicitly supports research funding."
+      "why": "« À chaque étape, les précautions sont retranchées et l’enthousiasme est ajouté. » — distortion through successive small steps."
      },
      {
-      "why": "The quotation marks around « révolution » and « Il suffirait donc d’attendre : la science s’occupera de tout » (the conditional signalling disagreement) show irony. Neither B nor C fits."
-     },
-     {
-      "why": "« Je ne peux donc pas être soupçonné d’hostilité envers l’innovation. » A and B have no basis in the text."
-     },
-     {
-      "why": "« des choix plus modestes, mais immédiatement disponibles, sont négligés ». Neither A nor C is mentioned."
-     },
-     {
-      "why": "« C’est en partie vrai : des maladies ont été vaincues, des famines ont été évitées ». B contradicts « La technique seule n’a jamais suffi »; C is the opposite of the concession."
-     }
-    ]
-   },
-   "R13-3": {
-    "questions": [
-     {
-      "why": "The headline is « appel à volontaires », the text says « 300 volontaires mesureront la qualité de l’air », and it ends with the registration deadline. A: the sensors are provided free; C: this is recruitment for the second phase."
-     },
-     {
-      "why": "« Il est simplement demandé aux volontaires de laisser l’appareil branché en permanence et de signaler toute panne. » A: it is provided free; B: there is only online training, and installation takes about ten minutes."
-     },
-     {
-      "why": "« seront analysées par une équipe de chercheurs bénévoles, puis rendues publiques sous la forme d’une carte interactive ». B and C contradict “made public”."
-     },
-     {
-      "why": "« repérer plusieurs rues où la pollution était nettement plus élevée que ne l’indiquaient les estimations officielles ». A: it was only a finding, not a reduction in pollution; C isn’t mentioned."
+      "why": "« L’argument se défend » — fussent-elles prématurées = même si elles sont prématurées (imperfect subjunctive, a literary concession)."
      }
     ]
    }
@@ -69,51 +48,59 @@
    "L13-1": {
     "questions": [
      {
-      "why": "« un logiciel d’aide au diagnostic est utilisé depuis deux ans », and the whole interview discusses its role, advantages and limits. B is a colleague’s worry she doesn’t share; C isn’t mentioned."
+      "why": "« Le logiciel ne remplace pas le médecin : il attire son attention. » … « C’est pour ça qu’il faut absolument garder un regard humain. » — useful but requiring constant vigilance. She does not fear for her job, and rare cases are precisely where it may fail."
      },
      {
-      "why": "« Les radios… sont d’abord analysées par le logiciel, qui signale les zones suspectes. Ensuite, chaque image est examinée par un radiologue, qui garde le dernier mot. » A and C contradict “the doctor keeps the final say”."
+      "why": "« Ensuite, chaque image est examinée par un radiologue, qui garde le dernier mot. Le logiciel ne remplace pas le médecin : il attire son attention. » — the doctor has the final say. The software may miss rare cases, and most patients do not even know it is used."
+     },
+     null,
+     {
+      "why": "« Il lui arrive de signaler une anomalie qui n’existe pas. » … « mais si un cas est très rare, il peut tout simplement ne pas le reconnaître » — false alarms and missed rare cases. Fatigue affects doctors, not the software, and lost files are not mentioned."
      },
      {
-      "why": "« Les examens urgents sont repérés plus vite… Le logiciel, lui, ne se fatigue pas. » A isn’t mentioned; B: she says the software makes mistakes too."
-     },
-     {
-      "why": "« Le logiciel se trompe… si un cas est très rare, il peut tout simplement ne pas le reconnaître. » B: no law is mentioned; C: most patients don’t know."
-     },
-     {
-      "why": "« les images sont rendues anonymes avant d’être traitées, et elles ne quittent pas l’hôpital ». A is the opposite of the recording; C: she answers very clearly."
-     },
-     {
-      "why": "« Le métier va changer… moins de temps sur les cas simples et plus de temps sur les cas compliqués, et aussi avec les patients ». A: she is « Pas vraiment » worried; B contradicts « va changer »."
-     }
-    ]
-   },
-   "L13-2": {
-    "questions": [
-     {
-      "why": "« on parle aujourd’hui d’un phénomène bien connu des chercheurs : la déformation des résultats scientifiques ». A is the example of distortion; C isn’t the point."
-     },
-     {
-      "why": "« les souris avaient disparu, et la substance était devenue une tablette de chocolat ». B isn’t mentioned; C: the memory aspect was kept and exaggerated."
-     },
-     {
-      "why": "« l’étude elle-même n’a pas été lue… ce communiqué est résumé, puis le résumé est résumé à son tour ». A and C aren’t said in the recording."
-     },
-     {
-      "why": "« Trois : vérifier si les résultats ont été confirmés par d’autres équipes. » A is too absolute; B is precisely where the problem comes from."
+      "why": "« Bon, la plupart ne le savent pas, ou ne se posent pas la question. Ceux qui sont informés posent souvent la même » — only informed patients ask. Most do not know, and the hospital did not restrict the software."
      }
     ]
    },
    "L13-3": {
     "questions": [
      {
-      "why": "« la première piste cyclable chauffante… des câbles alimentés par des panneaux solaires ». Neither B nor C is mentioned."
+      "why": "« Ses performances seront évaluées pendant deux hivers avant qu’une éventuelle extension ne soit décidée » — no extension is decided; bridges and slopes are only priorities « si l’expérience est concluante »."
      },
      {
-      "why": "« Ses performances seront évaluées pendant deux hivers avant qu’une éventuelle extension ne soit décidée. » A: 500 metres is its current length, and extending it hasn’t been decided; C isn’t mentioned."
+      "why": "« Le coût d’installation, environ deux cents euros par mètre, reste toutefois élevé : une piste classique coûte dix fois moins cher » — the town says running costs are « très faible »; usage is not mentioned."
      },
      {
-      "why": "« Les usagers sont invités à donner leur avis sur une plateforme en ligne ». A: the region pays for it; B isn’t mentioned."
+      "why": "« D’autres villes européennes ont déjà testé des solutions comparables, avec des résultats variables » — mixed results, so success is not guaranteed; nothing says it is profitable or widespread."
+     },
+     {
+      "why": "« sur un très grand nombre, les erreurs se compensent » — she admits single records are unreliable but does not say each is checked or that only experienced amateurs count."
+     },
+     {
+      "why": "« Ceux qui comptent les oiseaux pendant trois ans se mettent à planter des haies, à renoncer aux pesticides » — they become « les meilleurs défenseurs de ce qu’ils observent »; no boredom or scientific career is mentioned."
+     },
+     {
+      "why": "« Ce n’est pas la technique que je mets en cause ; il faut bien essayer pour savoir. C’est notre goût de la nouveauté, qui fait financer l’inauguration et jamais l’entretien » — he explicitly does not blame the technology and supports trying."
+     },
+     {
+      "why": "« Trois inventions ingénieuses, trois inaugurations avec ruban et discours » — the repetition and the closing « Il n’y a eu ni ruban ni discours » mock the ceremony with weary irony, not anger or enthusiasm."
+     },
+     {
+      "why": "« l’innovation la plus utile de ma commune a été de repeindre les passages piétons et d’allonger de dix secondes le feu devant l’école » — the simplest change was the most useful; budgets and absent officials are not mentioned."
+     }
+    ]
+   },
+   "L13-2": {
+    "questions": [
+     {
+      "why": "« Les chercheurs eux-mêmes ne sont pas toujours innocents. » … « À chaque étape, on perd une précaution » — every link in the chain shares responsibility. Journalists are short of time rather than dishonest, and study quality is not blamed."
+     },
+     {
+      "why": "« Entre-temps, les souris avaient disparu, et la substance était devenue une tablette de chocolat. » — mice became humans and a compound became chocolate bars. The effect was not reversed, nor credited to another team."
+     },
+     null,
+     {
+      "why": "« Deux : regarder combien de personnes ont été étudiées. Vingt, ce n’est pas dix mille. » — beware of small samples. Ten thousand is not a literal requirement, and replication is her third, separate tip."
      }
     ]
    }

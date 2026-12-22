@@ -4,6 +4,7 @@ import { html, icon, frText, moduleName, moduleFr, unit } from '../ui.js';
 import { t } from '../i18n.js';
 import { levelLabel } from './common.js';
 
+/** What a day is made of; the workshop only exists in a long course. */
 const METHOD = ['grammar', 'production', 'reading', 'listening', 'writing', 'speaking', 'application', 'vocab', 'review'];
 
 export async function guideView() {
@@ -22,13 +23,13 @@ export async function guideView() {
         <div class="levels">${Object.keys(course.levels).map((k) => {
           const q = course.quotas[k];
           return html`<div class="level"><p class="level-name">${levelLabel(k)}</p>
-            <p class="muted small">${METHOD.map((m) => `${moduleName(m)} ${q[m]} ${unit(m, q[m])}`).join(' · ')}</p></div>`;
+            <p class="muted small">${course.weeks ? course.levels[k].about : METHOD.map((m) => `${moduleName(m)} ${q[m]} ${unit(m, q[m])}`).join(' · ')}</p></div>`;
         })}</div>
       </section>
 
       <section>
         <h2 class="section-title"><span>Méthode</span>${t('guide.method')}</h2>
-        <ul class="method">${METHOD.map((k) => html`<li><span class="mod-icon">${icon(k)}</span><div><p><b>${moduleName(k)}</b> <span class="muted" lang="fr">${moduleFr(k)}</span></p><p class="muted">${t(`guide.m.${k}`)}</p></div></li>`)}</ul>
+        <ul class="method">${METHOD.flatMap((k) => (k === 'listening' && course.weeks ? [k, 'atelier'] : [k])).map((k) => html`<li><span class="mod-icon">${icon(k)}</span><div><p><b>${moduleName(k)}</b> <span class="muted" lang="fr">${moduleFr(k)}</span></p><p class="muted">${t(course.weeks && ['grammar', 'review'].includes(k) ? `guide.m.${k}Long` : `guide.m.${k}`)}</p></div></li>`)}</ul>
       </section>
 
       ${course.exam ? html`<section>

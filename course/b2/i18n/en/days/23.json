@@ -1,8 +1,8 @@
 {
  "canDo": "Can build a clearly structured argumentative essay with d’abord/ensuite/enfin, d’une part… d’autre part, en outre/par ailleurs, quant à, certes… mais, en revanche, autrement dit, bref/en définitive, and use connectors to predict where an argument is going when reading and listening.",
  "review": "Review day 7’s concessions (bien que, même si, pourtant), day 6’s consequence expressions and day 5’s cause expressions; today, fit them into a “text skeleton”: introduction – argument – concession – rebuttal – conclusion.",
- "input": "Read: an article assessing digital tools in schools, a column against a “blanket” phone ban and a notice of a school’s digital charter — mark the connectors in each paragraph and write an outline of the whole text; listen: a debate on coding in primary school, a segment defending handwriting and a news flash about handing out refurbished computers — when you hear certes, en revanche or quant à, predict where the next sentence is going.",
- "output": "Write: an argumentative article for a school magazine, “AI in schools: threat or ally?” (≥220 words), with at least one text connector per paragraph; speak: a 4-minute structured monologue on “parents seeing grades in real time”, then a debate on “replacing paper textbooks entirely with digital ones”.",
+ "input": "Read: the informative article « Tablettes à l’école : le grand retour en arrière », the opinion piece « Faut-il apprendre à coder à l’école ? » and the three-voice forum « Interdire les devoirs faits par l’intelligence artificielle ? » — questions first, then the text, finding the evidence for each answer; listen: « Coder dès l’école primaire ? » and « Chronique : éloge du stylo » twice each, then three short recordings once each.",
+ "output": "Write: an argumentative article for a school magazine, “AI in schools: threat or ally?” (≥250 words), with at least one text connector per paragraph; speak: a 4-minute structured monologue on “parents seeing grades in real time”, then a debate on “replacing paper textbooks entirely with digital ones”.",
  "checkpoint": "Reading + listening accuracy ≥80%; at least 6 different connectors used correctly in the article (certes must be followed by mais/toutefois); in the first 30 seconds of the monologue, clearly announce a two- or three-part outline.",
  "challenge": "Today’s challenge: find a news item on TV5MONDE or RFI’s « Journal en français facile » about schools, screens or AI, and write 3 sentences of comment with « Certes…, mais… », « D’une part…, d’autre part… » and « Quant à… »; then record 1 minute of audio, starting by announcing your two-point outline.",
  "items": {
@@ -10,71 +10,77 @@
    "R23-1": {
     "questions": [
      {
-      "why": "« La réalité est plus nuancée, et elle mérite d’être examinée point par point », and the whole text assesses each point in turn with d’abord / ensuite / quant à / en définitive. B is too absolute — the author is against “throwing it all out”; C isn’t mentioned."
-     },
-     {
-      "why": "« Sur le second point [individualiser], les résultats sont plutôt encourageants »; as for motivation, « en revanche, l’effet s’est vite dissipé » (A is wrong)."
-     },
-     {
-      "why": "Certes first concedes that “it’s hard to blame school screens for everything”, then Mais argues that schools may still have reinforced fragmented reading — a classic concessive structure."
+      "why": "« Ce revirement, observé de près dans toute l’Europe, relance un débat que l’on croyait tranché. » — digital schooling seemed settled. Sweden was a pioneer, and Europe is watching rather than rejecting."
      },
      null,
      {
-      "why": "ne… que par = only depends on: a tool’s value depends entirely on how it is used in teaching. B takes valoir to mean price; C over-negates."
-     }
-    ]
-   },
-   "R23-2": {
-    "questions": [
-     {
-      "why": "« Plutôt qu’une interdiction, une éducation. » C is wrong: he grants that notifications disrupt lessons and that social media fuel bullying."
+      "why": "« la page imprimée offre des repères physiques, l’épaisseur du livre, la position d’un passage, qui aident la mémoire. » — physical cues help memory. Reading speed is not claimed, and handwriting is a separate point."
      },
      {
-      "why": "Certes introduces the ban supporters’ reasons (disrupted lessons, bullying), which Mais then rebuts."
+      "why": "« des observations menées en classe indiquent que les élèves équipés d’un ordinateur passent jusqu’à un tiers du temps sur des activités sans rapport avec le cours. » — it quantifies distraction. It says nothing about lesson length or software skills."
      },
      null,
      {
-      "why": "« ils n’ont pas vocation à jouer les policiers » — it isn’t their job."
+      "why": "« Les élèves dyslexiques ou malvoyants bénéficient de logiciels qui lisent les textes à voix haute ou grossissent les caractères. » — texts become accessible. No distance learning or exemption from handwriting."
      },
-     {
-      "why": "This is a rhetorical question; the previous sentence, « les adultes devraient être cohérents », shows adults can’t manage it themselves."
-     }
-    ]
-   },
-   "R23-3": {
-    "questions": [
-     null,
-     null,
      null,
      {
-      "why": "« Quant aux élèves qui ne disposent pas d’un ordinateur… ils pourront en emprunter un » — a measure addressing unequal access to devices at home."
+      "why": "« on demande à l’école de suivre les modes, alors qu’elle a besoin de stabilité »"
      }
     ]
    }
   },
   "listening": {
-   "L23-1": {
+   "L23-3": {
     "questions": [
-     null,
      {
-      "why": "« décomposer le problème en étapes, anticiper, corriger ses erreurs… il fait des mathématiques et de la logique ». B is exactly the argument Nadia rebuts."
+      "why": "« la mesure doit réduire les inégalités d’équipement entre les familles » — schooling should not depend on home equipment. Phones and teachers' practices are not mentioned."
      },
      {
-      "why": "« je conteste l’argument… selon lequel il faudrait coder tôt pour trouver un emploi plus tard »; B is something she actually « reconnais volontiers »."
+      "why": "« Les syndicats d’enseignants saluent l’initiative, mais rappellent qu’un ordinateur ne remplace pas un professeur » — parents want guarantees on data; support, with reservations."
+     },
+     {
+      "why": "« Je me méfie des retours de balancier » — he backs neither a full return to paper nor tablets everywhere; both discourses only discuss the tool."
+     },
+     {
+      "why": "« la tablette est excellente pour certaines tâches et désastreuse pour d’autres » — very effective for arithmetic drills, worse for long texts; both distractors reverse the facts."
+     },
+     {
+      "why": "« on a acheté le matériel d’abord, et réfléchi ensuite. Je crains qu’on ne le range aujourd’hui de la même façon » — he wants teachers to choose activity by activity; money is not mentioned."
+     },
+     {
+      "why": "« Ici, elle était une étape normale, et même intéressante » — she doubts the “digital jobs of tomorrow” argument, and nobody asked about marks (« personne n’a demandé si c’était noté »)."
+     },
+     {
+      "why": "« Un professeur de mathématiques ou de français pourrait faire de l’erreur le même usage, si on lui en laissait le temps » — she regrets that it takes a robot to teach this."
+     }
+    ]
+   },
+   "L23-1": {
+    "questions": [
+     {
+      "why": "« Plus réservée, oui, mais pas opposée. » … « Sur l’essentiel, je crois » … « Je signe des deux mains. » — they converge on the essentials. The tone never hardens, and both make concessions."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« dans ma classe, le codage n’est pas une matière en plus : il sert les autres disciplines. » … « Bref, ils travaillent les fondamentaux. » — coding serves the basics. It neither replaces lessons nor happens after school."
      }
     ]
    },
    "L23-2": {
     "questions": [
-     {
-      "why": "« renoncer à l’écriture manuscrite serait une erreur ». B is the opposite; C isn’t mentioned."
-     },
-     {
-      "why": "« on ne peut pas tout recopier : on est obligé de reformuler, de choisir l’essentiel »; B is the opposite."
-     },
      null,
      {
-      "why": "« apprenons les deux, mais dans le bon ordre : le stylo d’abord, le clavier ensuite »; A is rejected with « Pas du tout ! »."
+      "why": "« Avec un clavier, en revanche, on a tendance à tout taper mécaniquement, sans vraiment réfléchir. » — it encourages mindless transcription. Slowness and eye strain are not mentioned."
+     },
+     null,
+     null,
+     null,
+     null,
+     {
+      "why": "« Certains pays nordiques, qui avaient fortement réduit l’écriture manuscrite à l’école, ont d’ailleurs fait marche arrière ces dernières années, après avoir constaté une baisse de la compréhension en lecture. » — it may have harmed reading comprehension. Typing speed and private schools are not mentioned."
      }
     ]
    }

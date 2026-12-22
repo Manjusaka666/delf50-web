@@ -1,8 +1,8 @@
 {
  "canDo": "Can qualify statements precisely and challenge stereotypes with ni… ni…, ne… guère, ne… nullement/aucunement, aucun(e) + noun, personne/rien as subject, ne… que, sans + infinitive / sans que + subjunctive, and disagree politely but firmly in a formal letter.",
  "review": "Review day 7’s concessions (certes… mais) and day 23’s text connectors; today, turn “negation” into a tool for rebuttal: concede first, then negate the other side’s argument precisely with nullement / aucun / ne… guère.",
- "input": "Read: a report on a four-day-week trial, a column rebutting the idea that “apprenticeships are a dead end” and a forum post on the “right to disconnect” — find every negative structure and judge how strong it is; listen: an interview on older workers’ employment, a segment on “meeting-itis” and a vox pop on remote work — note that ne is often dropped in speech, but personne, rien, aucun and guère remain key signals.",
- "output": "Write: a formal letter (≥220 words) to the managing director on behalf of colleagues, rebutting the decision to end remote work, using at least 5 different negative structures; speak: a 4-minute monologue on “anonymous CVs”, then a debate on “banning work emails after 7 p.m.”.",
+ "input": "Read: the informative article « Ces métiers dont plus personne ne veut », the opinion piece « La fin du travail n’aura pas lieu » and the three-voice forum « Un revenu versé à tous, sans condition ? » — questions first, then the text, finding the evidence for each answer; listen: « Les seniors au travail : en finir avec les clichés » and « Chronique « Au bureau » : la réunionite » twice each, then three short recordings once each.",
+ "output": "Write: a formal letter (≥250 words) to the managing director on behalf of colleagues, rebutting the decision to end remote work, using at least 5 different negative structures; speak: a 4-minute monologue on “anonymous CVs”, then a debate on “banning work emails after 7 p.m.”.",
  "checkpoint": "Reading + listening accuracy ≥80%; articles after ni… ni…, sans que + subjunctive and agreement of aucun all correct in the letter; in the debate, rebut at least 3 times with « Ce n’est nullement… », « Personne ne prétend que… ».",
  "challenge": "Today’s challenge: find a news item on RFI’s « Journal en français facile » or TV5MONDE about work (remote work, the four-day week, retirement, recruitment), write down a common stereotype from the story, then write 3 sentences rebutting it with ni… ni…, ne… guère and aucun, and record 1 minute of audio reading out your rebuttal.",
  "items": {
@@ -10,89 +10,107 @@
    "R24-1": {
     "questions": [
      {
-      "why": "The whole text presents how Arvéa trialled the four-day week, its results and its problems. Neither A nor B is the main idea."
+      "why": "« Sur les chantiers, dans les abattoirs, au volant des camions, la même pénurie se répète. » — a concrete face for a shortage across many sectors. It is not about bad management or Normandy specifically."
+     },
+     {
+      "why": "« L’explication la plus répandue consiste à incriminer les chômeurs, qui ne voudraient plus travailler. Les études ne la confirment guère. » — a widespread cliché poorly supported by evidence. The public survey contradicts it, and unions are not mentioned."
+     },
+     {
+      "why": "« dans la grande majorité des cas, des candidats s’étaient présentés, mais sans que l’employeur et le postulant parviennent à s’entendre. » — candidates came but no agreement was reached. Not too few replies or late applicants."
      },
      null,
-     {
-      "why": "« Les réunions ne durent plus que trente minutes »; B contradicts « aucun salaire n’a été réduit »; C isn’t mentioned."
-     },
-     {
-      "why": "ne… guère = hardly, scarcely: productivity barely fell."
-     },
+     null,
      null,
      {
-      "why": "« Rien ne permet de l’affirmer » denies that it applies everywhere, but « on ne gagne pas en efficacité sans repenser la manière dont on travaille » draws the lesson."
+      "why": "« Régis Lamotte a fini par augmenter les salaires de 15 %, supprimer la coupure et garantir deux jours de repos consécutifs. » … « Depuis, j’ai recruté quatre personnes, et aucune n’est partie. » — better conditions attract and retain staff. His small restaurant did raise pay, and no public aid is mentioned."
      }
     ]
    },
    "R24-2": {
     "questions": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
      {
-      "why": "« Cette idée reçue ne repose pourtant sur aucune donnée sérieuse, et je voudrais ici la réfuter. » A: the text doesn’t discuss recruitment difficulties; C is too absolute: she argues for apprenticeship as « un choix parmi d’autres »."
-     },
-     {
-      "why": "« ce n’est nullement son niveau, mais sa façon d’apprendre : par la pratique plutôt que par l’abstraction »; A is explicitly denied by nullement; B contradicts « préparent des diplômes reconnus »."
-     },
-     {
-      "why": "« l’apprenti perçoit un salaire pour apprendre son futur métier… il dispose de… de l’expérience ». B contradicts paragraph 2, « suivent des cours exigeants »; C (odd jobs) describes the university students she compares them with."
-     },
-     {
-      "why": "« On m’objectera que… C’est vrai… Mais personne ne songe à fermer les universités parce que certains stages se passent mal » — concede first, then weaken the opposing argument with an analogy. A: the text gives no figures; B: she holds her position."
-     },
-     {
-      "why": "voie de garage originally means a railway “siding”, and figuratively “a dead end where people are shunted”; the last paragraph’s « et non comme une solution par défaut » echoes this. B is a literal misreading; C means the opposite."
+      "why": "« Leurs travailleurs n’ont ni salaire fixe, ni congés, ni protection en cas d’accident. On appelle cela l’indépendance. Je n’y vois guère qu’une dépendance sans contrepartie. » — a flattering word hides the lack of protection. He does not praise this freedom or say workers refuse contracts."
      }
     ]
    },
    "R24-3": {
     "questions": [
-     {
-      "why": "She describes her own situation and ends by asking « Avez-vous vécu la même chose ? Comment avez-vous réagi ? »."
-     },
+     null,
+     null,
+     null,
+     null,
+     null,
      null,
      {
-      "why": "« ce n’est pas tant les messages eux-mêmes que la pression implicite »; C is wrong: « Personne ne nous oblige à répondre »."
-     },
-     {
-      "why": "ne… plus que = now there is only: her only thought now is to change companies."
+      "why": "« On discute de chiffres sans jamais poser la question de fond : que deviendrait le travail ? » — Tiphaine says the cost debate hides the real question. Sosthène is the one doing the sums; Raymonde talks about stigma and checks."
      }
     ]
    }
   },
   "listening": {
+   "L24-3": {
+    "questions": [
+     {
+      "why": "« Ce qui m’agace, c’est qu’on parle du télétravail comme si tout le monde y avait droit » — her job « ne se fait pas à distance »; transport and health are not her complaint."
+     },
+     {
+      "why": "« les jeunes recrues, elles, n’ont personne à qui poser leurs questions quand elles sont seules chez elles » — late-night e-mails are the fourth speaker’s own experience."
+     },
+     {
+      "why": "« Chez moi, je n’arrivais plus à séparer le travail de la vie de famille » — it was his own choice (« j’ai choisi »), not his employer’s demand."
+     },
+     {
+      "why": "« Elle récompense le travail vu » — their output is « même légèrement supérieure »; ambition is not mentioned."
+     },
+     {
+      "why": "« Une mesure présentée comme favorable à l’égalité risque donc de la faire reculer » — women « choisissent plus souvent le télétravail », the opposite of the first distractor."
+     },
+     {
+      "why": "« que les jours de présence soient les mêmes pour toute l’équipe, direction comprise » — plus evaluation on measured results; he proposes no cap."
+     },
+     {
+      "why": "« Ce qu’ils cherchent n’est pas une connexion : ils en ont une. C’est une raison de sortir de chez eux, et quelqu’un à qui dire bonjour » — the meeting room, « toujours vide », was removed."
+     },
+     {
+      "why": "« Le lieu ne rapporte pas d’argent à la commune, reconnaît le maire. Mais le café d’en face a rouvert, et il n’est plus question de fermer la gare » — no income, but it has revived village life."
+     }
+    ]
+   },
    "L24-1": {
     "questions": [
      {
-      "why": "It discusses stereotypes about employees over 55 (too costly, not adapting to new technology, no discrimination) and rebuts them with research findings."
+      "why": "« Ces idées sont très répandues, mais notre étude ne les confirme nullement. » … « Il ne s’agit pas de faire des cadeaux aux seniors » — he uses data to refute clichés about older workers. He explicitly asks for no special favours and does not promote early retirement."
      },
      null,
      null,
      {
-      "why": "« trois fois moins de réponses… avec un CV équivalent »; A contradicts « Personne ne dira ouvertement »."
-     },
-     {
-      "why": "The second half, « mais de ne pas se passer de leurs compétences », shows the aim is to make use of their skills, not to give them special treatment."
+      "why": "« Le jeune apprend des gestes qu’aucun manuel ne décrit, et le senior se sent utile jusqu’au bout. » — both benefit. No training-cost savings are mentioned, and not only the young gain."
      }
     ]
    },
    "L24-2": {
     "questions": [
      {
-      "why": "« La réunionite »: meeting-itis, i.e. too many meetings."
+      "why": "« on se réunit le lundi pour préparer la réunion du mardi, et le mardi, on décide… de se revoir jeudi. » … « Si, bien entendu, et je ne voudrais pas qu’on me fasse dire le contraire. » — mocking, yet he admits some meetings are useful. He wants no ban and is not merely neutral."
      },
-     {
-      "why": "« elle donne l’impression d’agir sans qu’on ait besoin de décider quoi que ce soit »; C contradicts « Les participants s’ennuient »."
-     },
-     {
-      "why": "« Aucune réunion sans ordre du jour envoyé à l’avance »; C is the opposite of « Pas plus de six participants »."
-     }
-    ]
-   },
-   "L24-3": {
-    "questions": [
+     null,
      null,
      {
-      "why": "« mon métier ne se fait pas à distance… comme si tout le monde y avait droit ». B is the third interviewee’s view."
+      "why": "« Une réunion est irremplaçable dès qu’il faut trancher, négocier ou se comprendre. » — to settle, negotiate or reach understanding. Simple information needs only a document, and habit-driven meetings are what he criticises."
+     },
+     null,
+     null,
+     {
+      "why": "« Et une règle que j’adore : ceux qui n’ont rien à dire peuvent partir, sans avoir à se justifier. » — people with nothing to add may leave. No fifteen-minute limit or youngest-chairs rule."
+     },
+     {
+      "why": "« Une société lyonnaise a même supprimé toutes les réunions le mercredi. Ni la production ni l’ambiance n’en ont souffert, bien au contraire. » — the meetings were not needed. No email flood, and no sign staff liked them."
      }
     ]
    }

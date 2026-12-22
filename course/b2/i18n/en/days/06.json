@@ -1,8 +1,8 @@
 {
  "canDo": "Can clearly analyse the direct and indirect consequences of a consumer trend using structures such as si bien que, de sorte que, tellement/si… que, d’où, au point que, distinguishing short-term effects from long-term impacts.",
  "review": "Review day 5’s cause expressions (puisque, étant donné que, faute de, en raison de): first state the cause, then use today’s consequence connectors to draw the result, forming a complete “cause → phenomenon → consequence” chain.",
- "input": "Read: an analysis of the second-hand boom, an opinion column on Black Friday and a reader’s letter (circle every connector of consequence and mark the “cause” and “result” it links); listen: a radio interview on “free delivery”, a segment on the subscription economy and a local news item (note the “phenomenon → consequence” pairs as you listen).",
- "output": "Write: a 180+-word opinion post on a consumer forum analysing the positive and negative consequences of second-hand buying; speak: a 3-minute monologue (should fast fashion be taxed?) + a debate with the examiner on “buy now, pay later”, using at least one consequence structure per argument.",
+ "input": "Read: the informative article « La mode jetable dans le viseur du législateur », the opinion piece « Consommer moins : un luxe de riches ? » and the three-voice forum « Les soldes ont-ils encore un sens ? » — questions first, then the text, finding the evidence for each answer; listen: « Livraison gratuite : qui paie vraiment ? » and « La chronique conso : l’empilement des abonnements » twice each, then three short recordings once each.",
+ "output": "Write: a 250+-word opinion post on a consumer forum analysing the positive and negative consequences of second-hand buying; speak: a 3-minute monologue (should fast fashion be taxed?) + a debate with the examiner on “buy now, pay later”, using at least one consequence structure per argument.",
  "checkpoint": "Reading and listening accuracy ≥80%; at least 4 different consequence expressions used correctly in the forum post (including de sorte que + indicative, tellement/si… que, d’où + noun); a 3-minute monologue without breaking off, with a clear conclusion.",
  "challenge": "Today’s challenge: find a news item on RFI’s « Journal en français facile » or TV5MONDE about consumption, prices or shopping habits, and write 1 sentence each with si bien que, d’où and au point que on the consequences of the trend; then record a 1-minute voice message on how it might affect your own shopping habits.",
  "items": {
@@ -10,57 +10,38 @@
    "R06-1": {
     "questions": [
      {
-      "why": "The article first describes the rise of second-hand buying (« la seconde main est devenue un réflexe »), then analyses its causes, its impact on traditional retail and its limits (« Les spécialistes restent prudents ») — an analytical article. A: it doesn’t urge readers to resell; C: shops are mentioned only to show the impact, not to condemn them."
+      "why": "« Là où une enseigne traditionnelle propose quelques milliers de références par an, la plus connue de ces plateformes met en ligne jusqu’à sept mille nouveaux modèles par jour. » — a few thousand a year versus seven thousand a day conveys the staggering pace. It says nothing about traditional shops resisting or about how prices stay low."
+     },
+     null,
+     null,
+     {
+      "why": "« La première est un malus, c’est-à-dire une pénalité financière ajoutée au prix de chaque article » … « les sommes collectées serviraient à soutenir les fabricants de vêtements durables » — it penalises throwaway fashion and funds durable makers. Shop closures are not compensated, and the influencer ban is the second measure."
      },
      {
-      "why": "The text first says « Le premier facteur est économique », then « Mais l’argument écologique pèse lui aussi » — both economic and environmental reasons. In B, uniquement contradicts « lui aussi »; in A, second-hand shops moving into town centres is a description of the trend, not a reason given in the second paragraph."
+      "why": "« en ne visant que les acteurs dont les volumes sont les plus extravagants, la loi épargnerait les grandes chaînes européennes » … « On montre du doigt le plus mauvais élève pour faire oublier le reste de la classe » — singling out the worst distracts from the others. She does not find the law too harsh, nor want consumers targeted."
+     },
+     null,
+     {
+      "why": "« Les parlementaires répondent que le vêtement bon marché coûte cher à l’usage, puisqu’il faut le remplacer sans cesse. » — they dispute that cheap clothes are really cheap over time. No exemption is mentioned, and malus revenue goes to durable manufacturers, not poor households."
      },
      {
-      "why": "« changer la donne » means “to change the game”, and the text explains: « la valeur d’un produit ne se mesure plus seulement à son prix de départ » — the market logic has fundamentally changed. B and C are specific consequences not mentioned in the text."
-     },
-     {
-      "why": "The text says: « revendre est devenu tellement simple que certains utilisateurs achètent davantage, en se disant qu’ils pourront toujours se débarrasser de l’article plus tard. Ce phénomène… “effet rebond” ». Neither A nor C appears in the text."
-     },
-     {
-      "why": "She says « La seconde main est une excellente nouvelle si elle remplace un achat neuf. Si elle s’y ajoute, on ne fait que déplacer le problème » — what matters is how much is bought, not the channel. B: she doesn’t predict second-hand buying will disappear; C: she doesn’t propose restricting online resale."
-     },
-     {
-      "why": "« Une chose est sûre : la seconde main n’est plus marginale. Reste à savoir si… ou si… » — the author confirms the change but uses « Reste à savoir » to leave the outcome open, a cautious tone. A is too optimistic and B too pessimistic; neither matches the text."
+      "why": "« Reste à savoir si le texte sera applicable. Les plateformes visées, établies hors d’Europe, ont déjà annoncé qu’elles le contesteraient devant les tribunaux. » — whether the law bites depends on the courts. Parliament is not said to reconsider, and the platforms announced lawsuits, not new practices."
      }
     ]
    },
    "R06-2": {
     "questions": [
      {
-      "why": "The author criticises sales tactics and finally calls for « que nous reprenions la main », i.e. staying rational and critical. C directly contradicts « Je ne plaide pas pour l’interdiction »; A is the opposite of the whole text’s position."
+      "why": "« ceux qui prêchent le dépouillement ont rarement connu le manque » … « Est-ce à dire qu’il faille continuer à tout acheter ? Évidemment non » — he criticises who the message targets, not sobriety itself."
      },
+     null,
      {
-      "why": "« L’argument mérite d’être entendu » (concession), « Mais il résiste mal à l’examen » (rebuttal) — a typical concede-and-rebut structure. B ignores the concession; C is the opposite of the author’s critical stance."
+      "why": "« ces trois objets coûtent plus cher que les trente » (French in the passage: épuré)"
      },
+     null,
+     null,
      {
-      "why": "« tellement vite que nous n’avons plus le temps de nous demander si l’achat est utile. D’où ces placards remplis de gadgets jamais utilisés ». A isn’t mentioned; B is the opposite — small shops are « incapables de suivre les rabais »."
-     },
-     {
-      "why": "The examples that follow are all personal actions (« Noter ce dont on a réellement besoin… comparer les prix… accepter de ne rien acheter »), showing that « reprendre la main » means “taking back control of your own spending decisions”. Neither B nor C is what the author proposes."
-     },
-     {
-      "why": "« la meilleure affaire, finalement, c’est souvent celle qu’on ne fait pas » uses irony: not buying what you don’t need is the real “bargain”. A and C aren’t in the text."
-     }
-    ]
-   },
-   "R06-3": {
-    "questions": [
-     {
-      "why": "He first agrees with the article (« je partage entièrement votre constat »), then points out « Votre article laisse pourtant de côté un obstacle majeur » — his aim is to add something. A: he isn’t complaining about a personal experience; B: the repair café is only background on who he is."
-     },
-     {
-      "why": "« elles sont si chères que la réparation coûte presque autant qu’un modèle neuf ». A: the repair café is run by volunteers, and the text doesn’t mention price rises; C reverses the text’s logic."
-     },
-     {
-      "why": "« jeter l’éponge » is a set phrase meaning “to give up, to throw in the towel”, followed by « et racheter », showing people give up on repairing and buy again. B and C are literal misreadings."
-     },
-     {
-      "why": "« Le problème ne vient donc pas seulement de la bonne volonté des consommateurs, sur laquelle votre dossier insiste beaucoup », and he asks for an article specifically on « la responsabilité des fabricants ». A and C don’t match the reader’s view."
+      "why": "« les classes aisées s’empressent de le déclarer vulgaire et de se distinguer autrement » — distinction; the third option reverses the direction."
      }
     ]
    }
@@ -69,51 +50,73 @@
    "L06-1": {
     "questions": [
      {
-      "why": "The whole interview is about the hidden consequences of « la livraison gratuite », and it ends: « Le coût est simplement caché ». B: returns are only one aspect, and no “new rule” is mentioned; C: the websites’ finances aren’t discussed."
+      "why": "« quand un site annonce que la livraison est offerte, ce coût ne disparaît pas, il se répercute ailleurs » … « À court terme, oui. Mais regardez les comportements. » — the cost is shifted, not removed. Websites are not said to be ruined, and the benefit to consumers is only short-term."
+     },
+     null,
+     {
+      "why": "« Les camionnettes font donc beaucoup plus de trajets pour transporter beaucoup moins de marchandises, d’où une hausse importante de la circulation en ville et des émissions de CO2. » — more trips with lighter loads. Shoppers driving to stores are not mentioned, and fast driving concerns road safety, not pollution."
      },
      {
-      "why": "« il se répercute ailleurs, en général sur le prix des produits. Si bien que… tout le monde paie la livraison, y compris ceux qui viennent chercher leur commande en magasin ». A contradicts « tout le monde »; C confuses this with the later point about pressure on couriers."
+      "why": "« d’autres coûtent si peu cher à produire qu’il est plus rentable pour l’entreprise de les écouler en lots à bas prix que de les vérifier un par un » — only some are damaged; no law is mentioned."
      },
+     null,
+     null,
+     null,
      {
-      "why": "« on commande plus souvent, et en plus petites quantités ». A is in fact the improvement she suggests later, not the current situation; B isn’t mentioned."
-     },
-     {
-      "why": "« d’autres coûtent si peu cher à produire qu’il est plus rentable… de les écouler en lots à bas prix que de les vérifier un par un ». B: no law is mentioned; in C, toujours is too absolute — the recording only says « Certains sont abîmés »."
-     },
-     {
-      "why": "« des indépendants payés au colis. Plus ils livrent vite, plus ils gagnent », which leads to problems with working conditions and road safety. A is the opposite of the recording; C isn’t mentioned."
-     },
-     {
-      "why": "« afficher clairement le coût réel de la livraison, ou encourager le regroupement des commandes ». A is something she explicitly rejects (« Pas forcément de manière brutale »); B isn’t one of her suggestions."
+      "why": "« tout le monde paie la livraison, y compris ceux qui viennent chercher leur commande en magasin » … « Vous imaginez les conséquences sur leurs conditions de travail » — store pick-up customers and couriers bear the cost. The cycling shopkeepers are the transparent counter-example, and firms pass the cost on rather than absorbing it."
      }
     ]
    },
    "L06-2": {
     "questions": [
      {
-      "why": "« on s’abonne. Et c’est tellement facile qu’on finit par ne plus savoir combien on dépense » — the topic is subscriptions piling up until you lose track. A and C are only examples from the list, not the topic."
+      "why": "« Bref, on ne possède plus, on loue l’usage. » — consumption where access replaces ownership. Not the difficulty of cancelling, nor young families' falling purchasing power."
      },
      {
-      "why": "« pris séparément, aucun montant ne paraît inquiétant », yet added together they come to more than 80 euros a month. Neither A nor B is mentioned."
+      "why": "« un objet loué par plusieurs foyers successifs sert bien davantage qu’un objet qui dort dans un placard. Une perceuse achetée par un particulier, rappelons-le, ne fonctionne en moyenne qu’une douzaine de minutes dans toute sa vie. » — many purchased items sit idle almost all the time. Price is not the point; the pushchair is just another example."
      },
      {
-      "why": "« près d’un tiers des personnes interrogées reconnaissent payer au moins un service qu’elles n’utilisent plus ». C confuses this with the figure of “7 subscriptions on average”."
+      "why": "« c’est qu’on dépend du bon vouloir de celui qui loue. Vous avez peut-être vu votre film préféré disparaître d’un catalogue du jour au lendemain » — the user depends on the provider's goodwill. The DVD illustrates ownership, not picture quality; no price rises are mentioned."
      },
      {
-      "why": "« les entreprises rendent souvent la résiliation plus compliquée que l’inscription ». Neither A nor C comes up in the programme."
+      "why": "« Parce que notre cerveau traite mal les petites sommes répétées. » … « douze euros par mois, on range ça dans la case » — small repeated sums feel negligible. Prices are not said to be inaccurate, and forgetting services is not the point."
+     },
+     {
+      "why": "« Les entreprises le savent bien, d’ailleurs : elles affichent toujours le prix mensuel, rarement le total. » — they show the monthly price, not the total. No discounts or hidden price rises."
+     },
+     {
+      "why": "« Les plateformes ont longtemps fermé les yeux, parce que cela leur amenait des habitués. Maintenant qu’elles veulent les rentabiliser, elles font payer chaque foyer supplémentaire. » … « le partage était toléré tant qu’il servait à nous rendre dépendants. » — sharing was tolerated to create dependence, then monetised. The platforms did not always fight it, and they were not endangered."
+     },
+     {
+      "why": "« divisez ce que vous payez par le nombre de fois où vous vous en êtes réellement servi » … « L’idée n’est pas de tout supprimer, mais de garder ce qui vaut son prix. » — keep only what is worth its price. Not cutting everything, not comparing providers."
      }
     ]
    },
    "L06-3": {
     "questions": [
      {
-      "why": "« l’expérimentation “Oui Pub” est prolongée d’un an ». A is too absolute: residents who want ads can still receive them; C isn’t mentioned."
+      "why": "« seuls 12 % des foyers ont fait cette démarche, si bien que la quantité de papier distribuée a baissé de près de 80 % » — only a few households asked for leaflets; nothing says the sticker is unknown, and paper fell by nearly 80%, not 12%."
      },
      {
-      "why": "« seuls 12 % des foyers ont fait cette démarche, si bien que la quantité de papier distribuée a baissé de près de 80 % ». C contradicts « Les commerçants… sont partagés »."
+      "why": "« Les commerçants, eux, sont partagés » … « une entreprise locale de distribution a supprimé une dizaine de postes » — some shops lost customers, others are satisfied, the distributor cut jobs; distributors did not benefit."
      },
      {
-      "why": "« Certains disent avoir perdu des clients ; d’autres ont reporté leur budget… au point de ne plus vouloir revenir en arrière ». A doesn’t fit “divided opinions”; B: the review in June is the town hall’s plan, not the shopkeepers’ attitude."
+      "why": "« D’autres villes de la région suivent l’expérience de près avant de se décider » — the one-year extension is decided and cleaner streets are already visible."
+     },
+     {
+      "why": "« Ce sont donc les industriels, plus que les clients, que l’étiquette a fait bouger » — the effect on shoppers is only slight (« un peu »); prices are not mentioned."
+     },
+     {
+      "why": "« La note compare des produits d’une même famille ; elle ne dit pas qu’une boisson light classée B est meilleure pour la santé qu’une poignée de noix classée C » — consumers compare across categories anyway; graders and prices are not mentioned."
+     },
+     {
+      "why": "« pour une question banale, suivre un colis, changer une adresse, le robot fait très bien l’affaire » … « Il commence quand votre situation ne rentre dans aucune case » — she does not say robots beat staff overall, and losing customers is not the consequence she names."
+     },
+     {
+      "why": "« un appel traité par une personne coûte dix fois plus cher » … « renoncent parfois à un remboursement auquel ils avaient droit » — the first saving is staff costs, the second the refunds never paid."
+     },
+     {
+      "why": "« Je ne crois pas que ce soit calculé, mais personne n’a vraiment intérêt à y remédier » — she explicitly denies it is deliberate; elderly customers are not specifically mentioned."
      }
     ]
    }

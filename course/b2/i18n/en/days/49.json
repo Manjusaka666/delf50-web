@@ -1,7 +1,7 @@
 {
  "canDo": "Can score ≥ 15/25 on each of the four parts of a full DELF B2 mock exam (total ≥ 60/100): follow details and views in a long interview, read between the lines of informative and opinion texts, write a forum post of ≥ 250 words, and complete a 6-minute monologue and a 4–5-minute debate.",
  "review": "Comprehensive review: cause and consequence (days 5–6), concession (day 7), hypothesis and the conditional (days 9–10), reported speech and speculation (days 12 and 19); check your error records from the mock exams on days 41, 43, 45 and 47, and leave the two question types you get wrong most often for a final check at the end.",
- "input": "Read: R49-1 on family cargo bikes (informative), R49-2 “let children walk to school alone” (column) and R49-3, a music festival press release, all in one go within 60 minutes; listen: the geographer interview L49-1 twice, the school choir interview L49-2 and the news flash on lack of exercise among middle school students L49-3 once each, keeping the total to 30 minutes.",
+ "input": "Read: the informative article « Langues régionales : un renouveau fragile », the opinion piece « La machine traduit : pourquoi apprendre encore les langues ? » and the three-voice forum « L’anglais dès la maternelle : une bonne idée ? » — questions first, then the text, finding the evidence for each answer; listen: « Quitter la ville : mythe ou réalité ? » and « Chanter ensemble à l’école » twice each, then three short recordings once each.",
  "output": "Write: W49-1, a forum post (should students rate their teachers?), ≥ 250 words in 60 minutes; speak: S49-1, a 6-minute monologue (replacing fireworks with drone shows), and S49-2, a 4–5-minute debate.",
  "checkpoint": "Self-assess against the official marking grid: each part ≥ 15/25, total ≥ 60/100 (pass mark 50, with no part below 5); every question answered; writing has an introduction, development and conclusion; monologue delivered without reading from notes.",
  "challenge": "Today’s challenge: ask a friend or language partner to play the examiner and hold the 5-minute S49-2 debate with their follow-up questions, recording it; when you listen back, note just 3 expressions that could be more precise, then find more idiomatic wording in a TV5MONDE or RFI programme on the same topic and swap them in.",
@@ -10,110 +10,103 @@
    "R49-1": {
     "questions": [
      {
-      "why": "Paragraphs 1–2 describe families taking to cargo bikes, paragraph 3 the obstacles, paragraph 4 public policy and paragraph 5 attitudes. A: manufacturing isn’t discussed; C isn’t mentioned."
+      "why": "« jamais ces langues n’ont été aussi peu parlées, et jamais elles n’ont été aussi aimées. » — fewer speakers than ever, yet more loved than ever. Not many speakers, and they have not replaced French."
      },
      {
-      "why": "« Mes clients ne viennent pas acheter un vélo : ils viennent changer d’organisation ». A isn’t mentioned; B doesn’t fit paragraph 3’s point that the price is close to that of a used car."
+      "why": "« L’école de la République, qui punissait les élèves surpris à les employer, puis l’exode rural et la télévision, ont presque eu raison d’elles. » — a punitive school system, rural exodus and television. UNESCO only lists them as endangered; singers help the revival."
      },
      {
-      "why": "« dans les immeubles anciens, sans local à vélos, il est presque impossible de ranger un engin de deux mètres et demi de long ». B is about price and C about safety; neither concerns housing."
-     },
-     {
-      "why": "se faire rare = to become scarce. Neither A nor C is what the expression means."
-     },
-     {
-      "why": "« le plus souvent par crainte du prix ou de la circulation ». A contradicts “almost half find it practical”; B isn’t mentioned."
-     },
-     {
-      "why": "The idea that “car = freedom” needs to change even more than the practical obstacles (« plus encore que les obstacles matériels »). B is wrong: « plus encore que » is just a comparison and doesn’t say the obstacles have been solved; C over-interprets."
+      "why": "« où tous les cours sont donnés dans la langue régionale jusqu’à l’introduction progressive du français » — all lessons in the regional language at first, French introduced gradually. Not an extra hour; pupils, not adults."
      }
     ]
    },
    "R49-2": {
     "questions": [
+     null,
      {
-      "why": "The title, « Laissez-les aller à l’école seuls », and the ending, « leur rendre, pas à pas, un peu de cette liberté ». A is just the opening scene; B isn’t mentioned."
+      "why": "« j’ai regardé la scène avec un mélange d’émerveillement et d’inquiétude. » — both wonder and unease. Neither anger nor unmixed joy."
      },
      {
-      "why": "par miracle = miraculously, stressing how rare this has become nowadays, in contrast with the queue of cars dropping children off described before. B and C misread the sentence."
-     },
-     {
-      "why": "« Ce qui a changé, c’est notre perception du danger » (a cleft sentence). A contradicts « on y comptait même davantage d’accidents »; C isn’t mentioned."
-     },
-     {
-      "why": "« Je ne plaide pas pour l’insouciance. Un enfant doit apprendre le trajet avec un adulte… Mais en voulant tout sécuriser, nous le privons… »: concession, then criticism. B contradicts the first sentence; C isn’t mentioned."
-     },
-     {
-      "why": "ouvrir des horizons = to broaden one’s horizons: walking lets children notice the seasons and get to know the neighbourhood and its shopkeepers, which isn’t possible from the back seat of a car. A and C are literal misreadings."
+      "why": "« Pour une grande partie des usages, la traduction automatique suffit, et c’est une excellente nouvelle. » … « Si l’enseignement des langues n’avait pour but que de permettre ces transactions, il serait en effet condamné. » — machine translation is enough for most practical needs. “Doomed” is only hypothetical; she argues teaching is not threatened."
      }
     ]
    },
    "R49-3": {
     "questions": [
+     null,
+     null,
+     null,
      {
-      "why": "« franchit cette année un nouveau cap dans sa démarche responsable », followed by the plastics ban, local food, reduced-price tickets and a free shuttle. A: no performances are mentioned; C: there is no price rise in the text."
+      "why": "« Qui assurera cette heure ? Mes collègues n’ont pas été formées pour cela » — Côme says his colleagues are not trained for it. Bérénice talks about children's hearing; Domitille about home languages."
      },
      {
-      "why": "« un gobelet consigné et pourra remplir gratuitement sa gourde aux douze fontaines ». B contradicts « bouteilles en plastique seront totalement bannies »; C contradicts being able to refill your own water bottle."
-     },
-     {
-      "why": "« sur simple justificatif, aux étudiants, aux demandeurs d’emploi et aux bénéficiaires des minima sociaux ». Neither A nor B is a condition in the text."
-     },
-     {
-      "why": "« limité à 800 places cette année, à la demande de la commune ». A and C are guesses not found in the text."
+      "why": "« Et non, deux langues n’embrouillent pas un petit : toutes les études sur les familles bilingues le confirment. » — Bérénice states that two languages do not confuse young children. Domitille only notes that some pupils are already bilingual; Côme worries about staff and inequality."
      }
     ]
    }
   },
   "listening": {
+   "L49-3": {
+    "questions": [
+     {
+      "why": "« Seul un sur cinq pratiquerait au moins une heure d’activité physique par jour » — only about one in five. “Nearly half” is the share driven to school; boys are not a majority either."
+     },
+     {
+      "why": "« appelle les établissements à proposer davantage d’activités sportives à l’heure du déjeuner. » — more sport at lunchtime. Screens are a cause, but no ban is requested."
+     },
+     {
+      "why": "« Chacun accompagne son enfant en voiture parce que la rue est dangereuse, et la rue est dangereuse parce que chacun l’accompagne en voiture » — a vicious circle; neither children nor crossings are blamed."
+     },
+     {
+      "why": "« Pas par des conseils. Les villes qui ont réussi ont fermé la rue de l’école aux voitures, un quart d’heure matin et soir. » — closing the school street to cars at drop-off and pick-up. Not advice, not buses."
+     },
+     {
+      "why": "« les élèves arrivés à pied sont plus attentifs pendant la première heure de classe » — lateness and parents are not mentioned."
+     },
+     {
+      "why": "« Chaque élève a bougé, réellement, trente et une minutes » — most of the two hours goes on walking, changing, explanations and tidying."
+     },
+     {
+      "why": "« Les élèves en difficulté, ceux qu’on prenait toujours en dernier, participent davantage » — their results « n’ont guère progressé »."
+     },
+     {
+      "why": "« Mais ils ne « oublient » plus leur tenue » — the quotation marks show that “forgetting” was an excuse to skip PE."
+     }
+    ]
+   },
    "L49-1": {
     "questions": [
      {
-      "why": "It opens with « Phénomène réel ou effet de mode ? », then covers the scale, the types of newcomers, how they are received, public services and advice. B and C are only points mentioned in passing."
+      "why": "« Phénomène réel ou effet de mode ? » … « il n’y a pas eu de départ massif des grandes villes vers les villages, contrairement à ce qu’on a pu lire. » — the real scale of city dwellers moving to the countryside. Farming and remote work are side issues."
+     },
+     null,
+     null,
+     null,
+     {
+      "why": "« En fait, il faut aussi des médecins, des écoles, des transports. Sans eux, beaucoup de nouveaux habitants repartent au bout de quelques années, découragés. » — when basic services are missing. The welcome is mostly good; rising prices hurt local youth."
      },
      {
-      "why": "« les petites villes et les bourgs situés à une heure ou deux d’une métropole gagnent des habitants, tandis que les zones les plus isolées continuent… à en perdre ». A contradicts « pas eu de départ massif »; B is the opposite."
-     },
-     {
-      "why": "« une catégorie dont on parle moins : des jeunes qui se lancent dans l’agriculture ou l’artisanat sans être issus du milieu ». A and C are the more common groups he lists first."
-     },
-     {
-      "why": "« une image idéalisée de la campagne » (crowing cocks, tractors, church bells) and « fait grimper les prix de l’immobilier, au détriment des jeunes du coin ». B contradicts « Les maires sont souvent ravis »; C isn’t mentioned."
-     },
-     {
-      "why": "« Sans eux, beaucoup de nouveaux habitants repartent au bout de quelques années »; eux refers to internet, doctors, schools and transport. A and B aren’t the factors he stresses in answering this question."
-     },
-     {
-      "why": "« De louer avant d’acheter, et d’y passer au moins un hiver ». A is the opposite of “rent first”; C: he actually mentions housing price problems in tourist areas."
+      "why": "« La campagne en juillet et la campagne en janvier, ce n’est pas tout à fait la même chose ! » — the countryside is very different out of season. Nothing about rents or school enrolment."
      }
     ]
    },
    "L49-2": {
     "questions": [
      {
-      "why": "« qui a créé une chorale de quatre-vingts élèves… les élèves volontaires me rejoignent ». A contradicts “no selection”; C: the choir is voluntary."
+      "why": "« Tous les jeudis, à l’heure du déjeuner, les élèves volontaires me rejoignent dans la grande salle. » — a school choir open to all volunteers. Not compulsory, not for the gifted only."
      },
      {
-      "why": "« Personne ne passe d’audition : la seule règle, c’est de venir régulièrement », and he explicitly denies it is « réservée aux bons musiciens ». A is the opposite; B isn’t mentioned."
+      "why": "« Personne ne passe d’audition : la seule règle, c’est de venir régulièrement. » — regular attendance only. No audition, no academic requirement."
      },
      {
-      "why": "« Certains élèves en difficulté en classe se révèlent dans la chorale : ils prennent de l’assurance ». Neither B nor C is mentioned."
+      "why": "« Certains élèves en difficulté en classe se révèlent dans la chorale : ils prennent de l’assurance, ils osent chanter seuls devant les autres. » — they gain confidence and even sing solo."
      },
+     null,
+     null,
+     null,
+     null,
      {
-      "why": "« Au début, quelques-uns s’inquiétaient… Depuis, ce sont souvent eux qui me demandent d’organiser plus de concerts ». A and C contradict this."
-     }
-    ]
-   },
-   "L49-3": {
-    "questions": [
-     {
-      "why": "« Les collégiens ne bougent pas assez », and all the figures that follow are about too little exercise. A isn’t mentioned; B: screens are only one cause, and eyesight isn’t discussed."
-     },
-     {
-      "why": "« Seul un sur cinq pratiquerait au moins une heure d’activité physique par jour ». B is the proportion who are driven to school; keep the two figures apart."
-     },
-     {
-      "why": "« La fédération recommande aux familles de privilégier la marche ou le vélo pour aller au collège ». Neither A nor C is the advice in the report."
+      "why": "« Cela change tout : un projet qui repose sur une seule personne disparaît le jour où elle s’en va. » — the project can outlast its founder. No national award, no compulsory singing."
      }
     ]
    }

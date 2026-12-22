@@ -22,9 +22,9 @@ const readJson = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
 
 async function main() {
   out.push('Course data');
-  const ROOTS = { 'delf-b1': 'course', 'delf-b2': 'course/b2' };
+  const ROOTS = { 'delf-b1': 'course', 'delf-b2': 'course/b2', 'dalf-c1': 'course/c1' };
   for (const dir of Object.values(ROOTS)) {
-    const cc = spawnSync(process.execPath, [path.join(__dirname, 'check-course.js'), dir], { encoding: 'utf8' });
+    const cc = spawnSync(process.execPath, [path.join(__dirname, dir === 'course/c1' ? 'check-dalf.js' : 'check-course.js'), dir], { encoding: 'utf8' });
     check(cc.status === 0, (cc.stdout || '').trim() || `check-course ${dir}`, cc.stderr || cc.stdout);
   }
 
@@ -34,7 +34,7 @@ async function main() {
   // The app's modules, loaded as the browser loads them (fetch serves course/ from disk).
   globalThis.fetch = async (url) => ({ ok: true, status: 200, json: async () => readJson(String(url).replace(/^\//, '')) });
   const imp = (p) => import(path.join(ROOT, 'app', p));
-  const [course, state, progress, ui] = await Promise.all([imp('course.js'), imp('state.js'), imp('progress.js'), imp('ui.js')]);
+  const [course, state, progress, ui, answers] = await Promise.all([imp('course.js'), imp('state.js'), imp('progress.js'), imp('ui.js'), imp('answers.js')]);
 
   const order = ['light', 'standard', 'high'];
   // Plans in every interface language: a translation may relabel a day, never reshape it.
@@ -47,10 +47,16 @@ async function main() {
       const plans = order.map((k) => course.plan(day, k, state.blank()));
       order.forEach((k, i) => {
         const q = K.quotas[k], p = plans[i];
-        for (const m of course.MODULES) if (p[m].length !== q[m]) planErrors.push(`${d} ${k} ${m}: ${p[m].length} ≠ ${q[m]}`);
+        for (const m of course.MODULES) if (!K.weeks && p[m].length !== (q[m] || 0)) planErrors.push(`${d} ${k} ${m}: ${p[m].length} ≠ ${q[m] || 0}`);
         const prompts = p.production.reduce((n, x) => n + x.prompts.length, 0);
-        if (prompts !== (day.remedial ? 3 : day.focus.length) * Math.ceil(q.production / 2)) planErrors.push(`${d} ${k} production prompts ${prompts}`);
-        if (p.vocab.length !== q.vocab) planErrors.push(`${d} ${k} vocab ${p.vocab.length}`);
+        if (K.weeks) {
+          if (course.MODULES.some((m) => m !== 'grammar' && p[m].some((x) => x.tier > q.tier))) planErrors.push(`${d} ${k}: an item above the intensity`);
+          if (p.grammar.length !== (day.remedial ? q.remedial : Math.min(q.grammar, day.grammar.length))) planErrors.push(`${d} ${k}: ${p.grammar.length} grammar questions`);
+          if (!p.atelier.length) planErrors.push(`${d} ${k}: no workshop`);
+          if (day.focus && !day.focus.length && p.production.length) planErrors.push(`${d} ${k}: production without a focus`);
+        }
+        if (!p.production.every((x) => x.prompts.every(Boolean)) || prompts !== (day.remedial ? 3 : day.focus.length) * Math.ceil(q.production / 2)) planErrors.push(`${d} ${k} production prompts ${prompts}`);
+        if (p.vocab.length !== Math.min(q.vocab, day.vocab.length)) planErrors.push(`${d} ${k} vocab ${p.vocab.length}`);
         if (p.production.some((x) => !x.node)) planErrors.push(`${d} ${k}: focus node missing`);
         if (i) for (const m of course.MODULES) if (plans[i - 1][m].some((x, j) => x !== p[m][j])) planErrors.push(`${d} ${k} ${m}: not an extension of ${order[i - 1]}`);
       });
@@ -60,7 +66,7 @@ async function main() {
     const R = state.blank(), last = await course.loadDay(K.days);
     state.setRemedial(R, K.days, course.weakestNodes(R));
     const ids = course.grammarIds(last, R);
-    check(ids.length === K.quotas.high.grammar && (await course.loadQuestions(ids)).size === ids.length, `Day ${K.days}: remediation questions exist in the banks`, ids);
+    check(ids.length === (K.remedialQuestions || K.quotas.high.grammar) && (await course.loadQuestions(ids)).size === ids.length, `Day ${K.days}: remediation questions exist in the banks`, ids);
   }
   check(course.LEVELS.every((l) => (l.root ? ROOTS[l.id] === l.root.slice(1) : !ROOTS[l.id])), 'every open level of the switcher is a checked course root');
   const C = await course.loadCourse('delf-b1', 'zh-CN');
@@ -73,9 +79,14 @@ async function main() {
   check(empty.fraction === 0 && !empty.complete && progress.studyDays(S).length === 0, 'a new learner has no progress');
 
   const r = p16.reading[0];
-  check(state.answerChoice(S, 'reading', 16, r.id, 0, r.questions[0].answer) && !state.answerChoice(S, 'reading', 16, r.id, 0, 0)
-    && S.reading[state.answerKey(16, r.id, 0)] === r.questions[0].answer, 'a reading answer is final once given');
+  { const q = { open: true, accept: [['exclusif'], ['répéter', 'sans cesse']] };
+    check(answers.isCorrect(q, 'Ces liens exclusifs se répètent.') && answers.isCorrect(q, 'Exclusives, SANS CESSE !') && !answers.isCorrect(q, 'Ces liens se répètent.'),
+      'an open answer is right whatever the endings of its words, and wrong without every element'); }
+  check(state.answerChoice(S, 'reading', 16, state.recordId(r), 0, answers.expected(r.questions[0])) && !state.answerChoice(S, 'reading', 16, state.recordId(r), 0, 0)
+    && answers.isCorrect(r.questions[0], S.reading[state.answerKey(16, state.recordId(r), 0)]), 'a reading answer is final once given');
   check(!progress.itemState(S, 'reading', 16, r).done && progress.dayProgress(S, d16, p16).modules.reading.done === 0, 'a partly answered text is not done');
+  { const old = state.blank(); r.questions.forEach((q, i) => state.answerChoice(old, 'reading', 16, r.id, i, answers.expected(q)));
+    check(r.rev > 1 && state.recordId(r) !== r.id && progress.itemState(old, 'reading', 16, r).answered === 0, 'answers given to an earlier version of a text do not answer the text that replaced it'); }
 
   const wrong = q16[0], wi = (wrong.answer + 1) % wrong.options.length;
   state.answerGrammar(S, 16, wrong, course.node(wrong.node), wi);
@@ -84,8 +95,8 @@ async function main() {
 
   // Do the whole standard plan.
   for (const q of q16.slice(1)) state.answerGrammar(S, 16, q, course.node(q.node), q.answer);
-  for (const m of ['reading', 'listening']) for (const it of p16[m]) it.questions.forEach((q, i) => state.answerChoice(S, m, 16, it.id, i, q.answer));
-  for (const it of p16.writing) { state.saveDraft(S, 'writing', 16, it.id, 'Un brouillon.'); state.submitText(S, 'writing', 16, it, 'Je pense que l’air de la ville est pollué.'); }
+  for (const m of ['reading', 'listening']) for (const it of p16[m]) it.questions.forEach((q, i) => state.answerChoice(S, m, 16, state.recordId(it), i, answers.expected(q)));
+  for (const it of p16.writing) { state.saveDraft(S, 'writing', 16, state.recordId(it), 'Un brouillon.'); state.submitText(S, 'writing', 16, it, 'Je pense que l’air de la ville est pollué.'); }
   for (const it of p16.application) state.submitText(S, 'application', 16, it, 'Je voudrais savoir…');
   for (const it of p16.speaking) state.addSpeaking(S, 16, it, null, 95.4);
   const half = p16.production.map((x) => x.prompts.length).reduce((a, b) => a + b, 0);
@@ -108,7 +119,7 @@ async function main() {
   state.saveProduction(S, 16, n0, 0, '  ');
   check(S.production[k0] === true && !(k0 in S.drafts.production), 'clearing the sentences removes the text, not the done mark');
   const sp0 = p16.speaking[0];
-  state.saveDraft(S, 'speaking', 16, sp0.id, 'Plan : 1. constat 2. causes ');
+  state.saveDraft(S, 'speaking', 16, state.recordId(sp0), 'Plan : 1. constat 2. causes ');
   state.addSpeaking(S, 16, sp0, null, 60);
   check(S.speaking[S.speaking.length - 1].notes === 'Plan : 1. constat 2. causes' && S.drafts.speaking[state.draftKey(16, sp0.id)], 'a speaking round keeps the typed plan, which stays for the next round');
   state.markChunk(S, 16, p16.vocab[0].id, 'known');
@@ -148,7 +159,19 @@ async function main() {
   const ids42 = course.grammarIds(await course.loadDay(42), R);
   check(ids42[0] === `subjonctif-${String(n41.taught + 7).padStart(2, '0')}` && (await course.loadQuestions(ids42)).size === 12, 'the next remediation day continues each bank where the previous one stopped', ids42.slice(0, 3));
 
-  const N = state.normalize({ day: 99, intensity: 'max', startedAt: 5, onboarded: 'yes', reading: [], writing: {}, junk: 1, drafts: { writing: { a: 'b' } } });
+  out.push('\nWorkshop answers');
+  const X = answers, unsound = [];
+  const say = (ok, what) => { if (!ok) unsound.push(what); };
+  { const q = { kind: 'multi', options: ['a', 'b', 'c', 'd'], key: [0, 2] }; say(X.isCorrect(q, [2, 0]) && !X.isCorrect(q, [0]) && !X.isCorrect(q, [0, 2, 3]), 'multi'); }
+  { const q = { kind: 'order', stem: 's', lines: ['a', 'b', 'c', 'd'] }, sh = X.shuffled(q); say(X.isCorrect(q, [0, 1, 2, 3]) && !X.isCorrect(q, sh) && [...sh].sort().join('') === '0123' && X.shuffled(q).join() === sh.join(), 'order'); }
+  { const q = { kind: 'match', left: ['a', 'b', 'c'], right: ['x', 'y'], key: [0, 1, 0] }; say(X.isCorrect(q, [0, 1, 0]) && !X.isCorrect(q, [0, 1, 1]) && X.parts(q, [0, 1, 1]).right === 2, 'match'); }
+  { const q = { kind: 'cloze', text: 'Je [[partirai|pars]] à l’[[aube]].' }; say(X.isCorrect(q, ['PARS', ' aube ']) && !X.isCorrect(q, ['partirai', 'aubes']) && !X.isCorrect(q, ['', 'aube']) && X.isCorrect({ ...q, free: true }, ['x', 'y']), 'cloze'); }
+  { const q = { kind: 'dictee', text: 'Un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix.' }; say(X.isCorrect(q, 'un deux trois quatre cinq six sept huit neuf') && !X.isCorrect(q, 'un deux trois quatre cinq six sept huit'), 'dictee'); }
+  { const q = { options: ['Vrai', 'Faux'], answer: 0, cite: 'il pleuvait sur la ville endormie', cites: ['les pavés luisaient sous les réverbères'] }; say([q.cite, ...q.cites].every((j) => X.isCorrect(q, { c: 0, j })) && !X.isCorrect(q, { c: 1, j: q.cite }) && !X.isCorrect(q, { c: 0, j: 'il faisait beau ce jour-là' }), 'a second passage that proves the answer'); }
+  say(['plural', 'write', 'rewrite'].every((kind) => X.isCorrect({ kind }, 'x') && !X.graded({ kind })), 'plural, write and rewrite have no wrong answer');
+  check(!unsound.length, 'each kind of exercise marks right its key, and wrong what is not', unsound);
+
+  const N = state.normalize({ day: 999, intensity: 'max', startedAt: 5, onboarded: 'yes', reading: [], writing: {}, junk: 1, drafts: { writing: { a: 'b' } } });
   check(N.day === 1 && N.intensity === 'standard' && N.startedAt === null && N.onboarded === false && !('junk' in N)
     && Array.isArray(N.writing) && !Array.isArray(N.reading) && N.drafts.writing.a === 'b' && ['application', 'speaking', 'production'].every((k) => typeof N.drafts[k] === 'object'), 'a stored state is reduced to the known shape', N);
   check(state.countWords('Aujourd’hui, l’air est-il pollué ? 85 % oui.') === 6, 'words are counted like DELF counts them');
@@ -274,24 +297,26 @@ async function main() {
   check(none && said.length === 0 && speech.tts.error === 'voice' && !speech.hasFrench(), 'no French voice from France: nothing is read, and the player says why', { said, error: speech.tts.error });
 
   out.push('\nListening recordings');
-  // Every listening script of both courses has its recording (native French voices, scripts/listening-audio.py),
+  // Every listening script of every course has its recording (B1, B2: native French voices, scripts/listening-audio.py;
+  // C1: excerpts of real radio programmes, each naming its original recording),
   // timed sentence by sentence on exactly the sentences the transcript shows.
   const NATIVE = new Set(['pierre', 'jessica', 'siwis', 'pierre-low']);
   const unrecorded = [], misaligned = [], voiced = [];
-  for (const [level, dir] of [['b1', 'course/days'], ['b2', 'course/b2/days']]) {
+  for (const [level, dir] of [['b1', 'course/days'], ['b2', 'course/b2/days'], ['c1', 'course/c1/days']]) {
     for (const f of fs.readdirSync(path.join(ROOT, dir)).filter((x) => /^\d+\.json$/.test(x))) {
       for (const it of JSON.parse(fs.readFileSync(path.join(ROOT, dir, f), 'utf8')).items.listening) {
         const base = path.join(ROOT, 'audio', level, it.id);
         if (!fs.existsSync(base + '.mp3') || !fs.existsSync(base + '.json') || fs.statSync(base + '.mp3').size < 2000) { unrecorded.push(`${level}:${it.id}`); continue; }
         const j = JSON.parse(fs.readFileSync(base + '.json', 'utf8')), texts = speech.segments(it.script).map((x) => x.text);
         if (JSON.stringify(j.texts) !== JSON.stringify(texts) || j.t.length !== texts.length || j.t.some((x, i) => i && x <= j.t[i - 1]) || !(j.d > j.t[j.t.length - 1])) misaligned.push(`${level}:${it.id}`);
+        if (level === 'c1') { if (JSON.stringify(j.voices) !== '["radio"]' || !/^https:\/\//.test((j.source || {}).url || '')) voiced.push(`${level}:${it.id} ${j.voices}`); continue; }
         if (!j.voices.length || j.voices.some((v) => !NATIVE.has(v))) voiced.push(`${level}:${it.id} ${j.voices}`);
       }
     }
   }
-  check(!unrecorded.length, 'every listening script of B1 and B2 has its recording (audio/<level>/<id>.mp3 and .json)', unrecorded.slice(0, 5));
+  check(!unrecorded.length, 'every listening script has its recording (audio/<level>/<id>.mp3 and .json)', unrecorded.slice(0, 5));
   check(!misaligned.length, 'each recording is timed on exactly the transcript’s sentences, in order', misaligned.slice(0, 5));
-  check(!voiced.length, 'each recording is read only by native French (France) voices: Pierre, Jessica, Siwis', voiced.slice(0, 5));
+  check(!voiced.length, 'B1 and B2 are read only by native French (France) voices (Pierre, Jessica, Siwis); C1 is real radio, with its source', voiced.slice(0, 5));
 
   out.push('\nFrench typography');
   const NN = ' ';

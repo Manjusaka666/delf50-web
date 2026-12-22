@@ -17,7 +17,7 @@ export const levelLabel = (k) => t('intensity.hours', { h: getCourse().levels[k]
  */
 export async function dayContext(d) {
   const day = await loadDay(d);
-  if (day.remedial && !store.S.remedial[String(d)]) commit((S) => setRemedial(S, d, weakestNodes(S)), { quiet: true });
+  if (day.remedial && !store.S.remedial[String(d)]) commit((S) => setRemedial(S, d, weakestNodes(S, d)), { quiet: true });
   // Days 41–50 add optional B1→B2 bridge questions after the remediation.
   const ids = [...grammarIds(day, store.S), ...(day.bridge || [])], questions = await loadQuestions(ids);
   return {
@@ -41,10 +41,34 @@ export async function studiedProgress(extra = []) {
 export const triggerDoc = (doc) => (doc ? html`<figure class="trigger" lang="fr"><figcaption>${frText(doc.title)}</figcaption>
   <div class="prose small">${doc.text.map((p) => html`<p>${frText(p)}</p>`)}</div></figure>` : '');
 
+/**
+ * A document's paragraphs: "## " opens a section heading, "• " a list line, "[…]" marks a cut and "[résumé]" tells what was cut;
+ * a line break inside one is kept (verse); "NOM. — " opens a line of a play.
+ */
+export const paragraphs = (text) => text.map((p) => (p.startsWith('## ') ? html`<h3 class="doc-h">${frText(p.slice(3))}</h3>`
+  : p.startsWith('• ') ? html`<p class="doc-li">${frText(p)}</p>`
+  : /^\[[^\]]*\]$/.test(p) ? html`<p class="doc-cut">${frText(p)}</p>` : html`<p>${lines(p)}</p>`));
+const lines = (p) => {
+  const role = /^([\p{Lu}][\p{Lu}’' -]+)(,[^—]*)?\. — /u.exec(p);
+  if (role) return html`<b class="role">${role[1]}</b>${role[2] ? html`<i>${role[2]}</i>` : ''}. — ${frText(p.slice(role[0].length))}`;
+  return p.split('\n').map((l, i) => html`${i ? html`<br>` : ''}${frText(l)}`);
+};
+
+/**
+ * A dossier: the authentic documents a C1 task is built on (the synthèse and
+ * the exposé start from two of them), each with its author, date and link.
+ */
+export const dossier = (docs) => (docs && docs.length ? html`<div class="dossier" lang="fr">
+  <p class="label">${t('dossier.title', { n: docs.length })} · Dossier</p>
+  ${docs.map((doc, i) => html`<details class="dossier-doc" ${i === 0 ? 'open' : ''}><summary><small>Document ${i + 1}</small><span>${frText(doc.title)}</span></summary>
+    <div class="prose small">${paragraphs(doc.text)}</div>
+    <p class="source">${doc.author}${doc.date ? `, ${doc.date}` : ''} · <a href="${doc.source.url}" target="_blank" rel="noopener">${doc.source.label}</a></p></details>`)}
+</div>` : '');
+
 /** The course's method (official advice) and evaluation criteria for a skill, folded away. */
 export function examNotes(module) {
   const c = getCourse(), tips = (c.methods || {})[module], grid = (c.rubrics || {})[module];
-  return html`${tips ? html`<details class="checklist method"><summary class="label">${t('exam.method')} · Méthode DELF ${c.exam ? c.exam.name.split(' ')[1] : ''}</summary><ul>${tips.map((tip) => html`<li>${tip}</li>`)}</ul></details>` : ''}
+  return html`${tips ? html`<details class="checklist method"><summary class="label">${t('exam.method')} · Méthode ${c.exam ? c.exam.name.split(' ').slice(0, 2).join(' ') : 'DELF'}</summary><ul>${tips.map((tip) => html`<li>${tip}</li>`)}</ul></details>` : ''}
     ${grid ? html`<details class="checklist method"><summary class="label">${t('exam.grid')} · Grille</summary><dl class="grid-dl">${grid.map(([k, v]) => html`<dt lang="fr">${frText(k)}</dt><dd>${v}</dd>`)}</dl></details>` : ''}`;
 }
 
@@ -58,6 +82,7 @@ export function crumbs(d, label, sub = '') {
 
 /** Numbered pager across the items of a module; items beyond the plan are optional. */
 export function pager(d, module, items, n, due, stateOf) {
+  if (items.length < 2) return '';
   return html`<nav class="pager" aria-label="${moduleName(module)}">
     ${items.map((it, i) => {
       const st = stateOf(it);
@@ -90,17 +115,26 @@ export const listenAction = (players) => async (el) => {
   } catch (e) { el.disabled = false; }
 };
 
-/** What the learner types for a chunk: the marked part of its example. */
-export const chunkGap = (ex) => (/\[\[(.+?)\]\]/.exec(ex) || [])[1] || '';
+/** What the learner types for a chunk: the marked parts of its example (several when other words come between them). */
+const GAP = ' … ';
+export const chunkGap = (ex) => [...ex.matchAll(/\[\[(.+?)\]\]/g)].map((m) => m[1]).join(GAP);
+/** The answer typed so far, from any of the card's inputs. */
+export const typedGaps = (el) => {
+  const all = [...el.closest('.recall-ex').querySelectorAll('.gap-input')].map((i) => i.value);
+  return all.some((v) => v.trim()) ? all.join(GAP) : '';
+};
 export const plainExample = (ex) => ex.replace(/\[\[|\]\]/g, '');
 
 /** A chunk's example with the chunk shown, or with an input in its place. */
 function chunkExample(ex, reveal, typed) {
-  const m = /\[\[(.+?)\]\]/.exec(ex);
-  if (!m) return frText(ex);
-  const before = ex.slice(0, m.index), after = ex.slice(m.index + m[0].length);
-  return html`${frText(before)}${reveal ? html`<mark class="chunk-hit">${frText(m[1])}</mark>`
-    : html`<input class="gap-input" data-input="typed" value="${typed}" style="--w:${Math.min(28, Math.max(6, m[1].length + 2))}ch" lang="fr" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="${t('recall.inputLabel')}">`}${frText(after)}`;
+  const values = typed.split(GAP);
+  let n = 0;
+  return html`${ex.split(/(\[\[.+?\]\])/).map((x) => {
+    const m = /^\[\[(.+)\]\]$/.exec(x);
+    if (!m) return frText(x);
+    return reveal ? html`<mark class="chunk-hit">${frText(m[1])}</mark>`
+      : html`<input class="gap-input" data-input="typed" value="${values[n++] || ''}" style="--w:${Math.min(28, Math.max(6, m[1].length + 2))}ch" lang="fr" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="${t('recall.inputLabel')}">`;
+  })}`;
 }
 
 const SRC = { R: 'reading', L: 'listening', W: 'writing', S: 'speaking', A: 'application' };
@@ -134,26 +168,39 @@ export function recallCard(c, card) {
         <p class="feedback-head">${r.ok ? t('recall.ok') : r.typed ? t('recall.bad') : t('recall.shown')}</p>
         ${!r.ok && r.typed ? diffLine(r.typed.trim(), gap) : ''}
         <p class="recall-fr" lang="fr">${frText(c.fr)}<button class="icon-btn" data-act="say" aria-label="${t('recall.say')}">${icon('play')}</button></p>
-        <p class="muted">${c.exZh}</p>
+        ${c.exZh ? html`<p class="muted">${c.exZh}</p>` : ''}
       </div>
       <div class="qnav end"><button class="btn" data-act="next-chunk">${t('recall.next')} <kbd>Enter</kbd></button></div>`
-    : html`<p class="hint">${t('recall.first')} <b lang="fr">${gap.trim()[0] || ''}</b> · ${t('recall.words', { n: gap.trim().split(/\s+/).length })}${t('punct.stop')}${t('recall.rule')}</p>
+    : html`<p class="hint">${t('recall.first')} <b lang="fr">${gap.split(GAP).map((g) => g.trim()[0]).join(GAP)}</b> · ${t('recall.words', { n: gap.replace(/…/g, ' ').trim().split(/\s+/).length })}${t('punct.stop')}${t('recall.rule')}</p>
       <div class="accents" aria-label="${t('recall.accents')}">${ACCENTS.map((a) => html`<button type="button" class="chip fr" data-act="accent" data-c="${a}" lang="fr">${a}</button>`)}</div>
       <div class="qnav"><button class="btn ghost" data-act="give-up">${t('recall.giveUp')}</button><button class="btn" data-act="check">${t('recall.check')} <kbd>Enter</kbd></button></div>`}
   </section>`;
 }
 
-/** Wires the card's input after each paint: focus, and Enter to check. */
+/** Wires the card's inputs after each paint: focus, and Enter to go to the next empty gap or check. */
+let caret = null;
 export function mountRecall(root, check) {
-  const i = root.querySelector('.gap-input');
-  if (!i) return;
-  i.onkeydown = (e) => { if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); check(); } };
-  if (document.activeElement !== i) { i.focus({ preventScroll: true }); i.setSelectionRange(i.value.length, i.value.length); }
+  const all = [...root.querySelectorAll('.gap-input')];
+  caret = null;
+  if (!all.length) return;
+  all.forEach((i) => {
+    i.onfocus = () => { caret = i; };
+    i.onkeydown = (e) => {
+      if (e.key !== 'Enter') return;
+      e.preventDefault(); e.stopPropagation();
+      const empty = all.find((x) => !x.value.trim());
+      if (empty && empty !== i && i.value.trim()) empty.focus(); else check();
+    };
+  });
+  const on = all.find((i) => i === document.activeElement);
+  if (on) { caret = on; return; }
+  const i = all.find((x) => !x.value.trim()) || all[all.length - 1];
+  i.focus({ preventScroll: true }); i.setSelectionRange(i.value.length, i.value.length); caret = i;
 }
 
 /** Inserts an accented letter at the caret of the card's input. */
 export function insertAccent(el) {
-  const i = document.querySelector('.gap-input');
+  const i = caret && caret.isConnected ? caret : document.querySelector('.gap-input');
   if (!i) return;
   i.setRangeText(el.dataset.c, i.selectionStart, i.selectionEnd, 'end');
   i.focus();

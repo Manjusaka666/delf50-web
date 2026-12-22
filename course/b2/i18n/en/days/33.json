@@ -1,7 +1,7 @@
 {
  "canDo": "Can write a forum contribution of 250+ words with a clear position on a controversial topic: respond to the previous contributor, concede before rebutting, organise 2–3 arguments with connectors and give concrete examples.",
  "review": "Review discourse connectors (d’abord / ensuite / enfin, d’une part… d’autre part, quant à, en définitive) and concession (certes… mais, bien que + subjunctive, même si, sans pour autant); build on day 32’s “identify the author’s position” reading practice: today you state your own.",
- "input": "Read: an analysis of “digital detox”, a column arguing “stop making users feel guilty” and a forum post in which parents share a “no smartphone before the end of middle school” pact; listen: a radio debate on a minimum age for social media, an interview about a company blocking emails in the evening and an announcement for a media library’s digital workshops.",
+ "input": "Read: the informative article « Nos données personnelles, une matière première très convoitée », the opinion piece « Faut-il lever l’anonymat sur Internet ? » and the three-voice forum « Faut-il interdire les écrans aux enfants de moins de trois ans ? » — questions first, then the text, finding the evidence for each answer; listen: « Réseaux sociaux : faut-il un âge minimum ? » and « Pas de courriels après vingt heures » twice each, then three short recordings once each.",
  "output": "Write: a forum contribution of 250+ words on “Should under-16s be banned from social media?” (respond at the start, concede then rebut, at least 5 different connectors, a summing-up at the end); speak: a 6-minute monologue on “a screen-free week at secondary school”, then debate “fully digital administrative procedures” with the examiner.",
  "checkpoint": "The forum contribution reaches 250 words, with a clear position statement, 1 response to someone else’s view, 2 concessive structures and 5+ different connectors; self-check against the 6 criteria of the official marking grid with no obvious gaps.",
  "challenge": "Today’s challenge: find a news item about screens, social media or artificial intelligence on TV5MONDE or RFI’s « Journal en français facile » and write 5 sentences as if replying on a forum: concede first with « Certes… », then state your position with « Toutefois / Quant à… / En définitive… ».",
@@ -10,110 +10,80 @@
    "R33-1": {
     "questions": [
      {
-      "why": "The question at the end of the first paragraph, « Faut-il y voir une mode passagère ou le signe d’un malaise plus profond ? », is the thread of the whole text; it then analyses causes, effects, and the effects and limits of detox. A: nothing is being sold; C is too definite: the third paragraph says researchers are cautious and causality is unclear."
+      "why": "« Chaque recherche, chaque achat, chaque déplacement enregistré par un téléphone alimente des profils d’une précision insoupçonnée, qui sont ensuite monnayés. » … « Le bilan est pourtant mitigé. » — data trading thrives despite weak protection. No prediction of paid services; the EU rules did not end the trade."
      },
      {
-      "why": "« Ce réflexe n’est pas le fruit du hasard : de nombreuses applications sont conçues pour retenir l’utilisateur ». B contradicts « souvent sans raison précise »; C is the “individual responsibility” view the article questions at the end."
+      "why": "« Si c’est gratuit, c’est vous le produit. » — the price is the use of what users reveal. Not a step towards paying, and users do not sell their own data."
      },
      {
-      "why": "The text explains it straight after: « plus nous restons connectés, plus les plateformes vendent d’espaces publicitaires ». A and B both misread économie literally as “saving”."
+      "why": "« achètent, croisent et revendent des informations issues d’applications, de cartes de fidélité, de registres publics. » — they compile and sell profiles. They neither enforce rules nor protect public registers."
      },
+     null,
+     null,
      {
-      "why": "« il est difficile de savoir si les écrans provoquent ces troubles ou si les personnes déjà fragiles s’y réfugient davantage »: the direction of causality is unclear. Neither A nor C is mentioned."
-     },
-     {
-      "why": "« mieux vaut modifier durablement quelques usages… que viser une abstinence totale ». B: he thinks a week without a phone « ne change rien »; C is the “total abstinence” he rejects."
-     },
-     {
-      "why": "Enfin introduces a criticism of the very idea of “detox”, and En définitive shifts the issue to “designing tools that serve us”. A is wrong: the testimonies come earlier; C: there is no ban in the text."
+      "why": "« chacun a le droit de consulter ce qu’une entreprise sait de lui, de le faire corriger ou effacer » — the right to have data erased. Citizens get no share of fines and no payment for data."
      }
     ]
    },
    "R33-2": {
     "questions": [
+     null,
      {
-      "why": "« c’est bien la conception des outils qu’il faudrait encadrer » and the ending, « exiger des outils qui ne nous intoxiquent pas ». A is exactly the line the author criticises; B: he only proposes banning “infinite scroll” for minors, not phones."
-     },
-     {
-      "why": "A tired individual will versus design by teams of engineers: « lutter seul contre le courant » is a metaphor for an uneven fight. B is a literal misreading; C is the opposite of what the metaphor means."
-     },
-     {
-      "why": "« D’autre part, et c’est plus grave, il détourne le regard des vrais responsables »; d’une part… d’autre part lists two points, and c’est plus grave marks the more serious one. A and C have no basis."
-     },
-     {
-      "why": "« imposer la ceinture de sécurité… sans pour autant interdire la voiture », used to rebut « la loi ne peut pas tout ». B is the view the author concedes and then overturns; A: no comparison is intended."
-     },
-     {
-      "why": "détox / intoxiquent is a play on words, and the imperative commençons par exiger makes a forceful ending. B and C don’t fit the author’s combative stance."
-     }
-    ]
-   },
-   "R33-3": {
-    "questions": [
-     {
-      "why": "Signed Fabien_P, written in the first person (« un bilan : le voici ») and ending with an invitation to ask questions, it is a parent sharing a group initiative on a forum. B and C don’t fit the genre."
-     },
-     {
-      "why": "« Chaque parent finissait par céder parce que “tous les autres en ont un”… En nous engageant ensemble… personne n’est le seul à dire non ». A isn’t mentioned; C contradicts the fact that his daughter was angry at first."
-     },
-     {
-      "why": "« reconnaît aujourd’hui qu’elle ne se sent pas exclue, puisque ses amies sont dans le même cas ». A: it was two families who dropped out; B contrasts with « au début », showing things have changed."
-     },
-     {
-      "why": "« sans messagerie de groupe, organiser un après-midi au parc demande plusieurs coups de fil ». Neither B nor C is mentioned."
+      "why": "« Magistrate pendant vingt ans, spécialisée dans les affaires de cyberharcèlement, je le crois à la fois inexact et dangereux. » — long judicial experience. She was not a victim, and the Korean case is cited, not her own study."
      }
     ]
    }
   },
   "listening": {
+   "L33-3": {
+    "questions": [
+     {
+      "why": "« Vous êtes mal à l’aise avec Internet ? » — volunteers are only recruited on the side, and equipment is lent on site."
+     },
+     {
+      "why": "« en petits groupes de six personnes au maximum » … « du matériel sera prêté sur place » — Saturday morning is for one-to-one help by appointment."
+     },
+     {
+      "why": "« il fonctionnait pendant les pannes d’électricité » — fibre is « plus rapide, plus économe »."
+     },
+     {
+      "why": "« pensez à une personne âgée, en zone mal couverte, dont l’alarme de téléassistance passe par cette ligne » — for mobile users it hardly matters (« peu importe »)."
+     },
+     {
+      "why": "« en modernisant, on supprime parfois une sécurité dont personne ne se souvenait » — he says « Je ne plaide pas pour conserver le cuivre »; operators offer backup batteries, nothing is hidden."
+     },
+     {
+      "why": "« la batterie tenait moins longtemps, ou qu’une mise à jour les avait ralentis » — a sixty-euro battery adds two years; the phones « fonctionnent encore »."
+     },
+     {
+      "why": "« l’essentiel de la pollution a lieu à la fabrication, bien avant » — she says only « une petite partie » of the metals is recovered, not that it is impossible."
+     }
+    ]
+   },
    "L33-1": {
     "questions": [
      {
-      "why": "The host opens with: « interdire les réseaux sociaux aux moins de quinze ans. Bonne idée ou fausse solution ? ». A confuses it with “banning phones at school”; C is proposed by no one."
+      "why": "« Plusieurs pays envisagent d’interdire les réseaux sociaux aux moins de quinze ans. Bonne idée ou fausse solution ? » — two ways to protect teenagers. Not funding or phones in class."
      },
      {
-      "why": "« des conflits qui ont commencé en ligne… ils continuent le soir, la nuit, le week-end ». B and C aren’t mentioned."
-     },
-     {
-      "why": "« Ensuite, pour la rendre efficace, il faudrait vérifier l’identité de tous les utilisateurs… Cela porterait gravement atteinte à la vie privée ». “Easy to get round” is his first argument."
-     },
-     {
-      "why": "« on ne renonce pas à une règle simplement parce qu’elle sera parfois contournée. L’alcool est interdit aux mineurs, et pourtant certains en boivent »: it rebuts the “easy to get round” argument."
-     },
-     {
-      "why": "« Elle a raison, la loi peut aider les parents, je l’admets ». B is exactly the logic he criticises (« ne devient pas inoffensif le jour des quinze ans »); C: he is actually calling for more media education."
-     },
-     {
-      "why": "« qu’on impose aux plateformes des règles strictes pour tous les mineurs, et qu’on développe l’éducation aux médias à l’école ». Neither A nor C is what he proposes."
+      "why": "« Et ces conflits ne s’arrêtent plus à la porte du collège : ils continuent le soir, la nuit, le week-end. » — they follow pupils beyond school hours. They are between pupils, and parents are not discussed here."
      }
     ]
    },
    "L33-2": {
     "questions": [
      {
-      "why": "« les courriels ne sont plus distribués entre vingt heures et sept heures du matin ». B goes too far; C: it’s an internal company measure, not a law."
+      "why": "« depuis un an, chez vous, les courriels ne sont plus distribués entre vingt heures et sept heures du matin. » — emails are held overnight. Working from home is not banned, and emails are not abolished."
      },
+     null,
+     null,
      {
-      "why": "« beaucoup se sentaient obligés de répondre immédiatement, de peur de passer pour peu motivés ». A and C aren’t mentioned."
+      "why": "« S’il y a un problème grave, une panne dans un entrepôt par exemple, on téléphone. Chaque service a un cadre d’astreinte » — call the manager on duty. Not a priority email, nor waiting until morning."
      },
+     null,
+     null,
      {
-      "why": "« avaient l’impression d’être infantilisés… des parents qui préfèrent partir tôt… et terminer leur travail le soir »: they lost the freedom to organise their own time. A is the opposite of how it works (emails are still delivered in the morning)."
-     },
-     {
-      "why": "Sick leave fell “slightly”, but « il est difficile d’affirmer que c’est uniquement grâce à cette mesure », and « la technique ne règle pas tout ». A ignores the reservation; C contradicts the data."
-     }
-    ]
-   },
-   "L33-3": {
-    "questions": [
-     {
-      "why": "The opening questions, « Vous êtes mal à l’aise avec Internet ? Vous avez du mal à faire vos démarches en ligne… ? », make the target audience clear. B is mentioned only at the end, as potential volunteers."
-     },
-     {
-      "why": "« en petits groupes de six personnes au maximum » and « Inutile d’avoir un ordinateur : du matériel sera prêté sur place ». A is the opposite; C: there are only Tuesday and Thursday sessions (plus Saturdays by appointment)."
-     },
-     {
-      "why": "« pourquoi ne pas devenir bénévole ? L’équipe recherche des volontaires ». A: the workshops are free; B isn’t said."
+      "why": "« Ainsi, ils gardent leur souplesse, et leurs collègues ne reçoivent pas de messages en pleine nuit. » — flexibility without disturbing colleagues at night. Messages still leave at seven; the later start applies to the Asia teams."
      }
     ]
    }

@@ -1,6 +1,6 @@
 /** Grammar: the day's questions one at a time, the guide of each node, and output practice. */
 import { store, commit } from '../store.js';
-import { node, remedialNodes, LEVELS, currentLevel } from '../course.js';
+import { node, remedialNodes, LEVELS, currentLevel, getCourse } from '../course.js';
 import { grammarAnswer } from '../progress.js';
 import { answerGrammar, setProduction, saveProduction, productionKey } from '../state.js';
 import { html, icon, pad2, frText, LETTERS, moduleName } from '../ui.js';
@@ -59,9 +59,9 @@ export async function grammarView(d, n) {
       ${crumbs(d, moduleName('grammar'))}
       <header class="page-head">
         <p class="eyebrow">Grammaire · ${ctx.day.grammarFocus}</p>
-        <h1 class="display-s">${ctx.day.title}</h1>
+        <h1 class="display-s">${frText(ctx.day.title)}</h1>
         <p class="muted">${t('grammar.summary', { done: m.done, total: m.total, answered: answered.length, right })}</p>
-        ${ctx.day.remedial ? html`<p class="notice">${t('grammar.remedial', { list: remedialNodes(store.S, d).map((id) => node(id).name) })}</p>` : ''}
+        ${ctx.day.remedial ? html`<p class="notice">${t(getCourse().weeks ? 'grammar.remedialLong' : 'grammar.remedial', { list: remedialNodes(store.S, d).map((id) => node(id).name) })}</p>` : ''}
       </header>
       <nav class="dots" aria-label="${t('grammar.questions')}">
         ${qs.map((x, i) => {
@@ -81,7 +81,7 @@ export async function grammarView(d, n) {
                 ${a && i === q.answer ? icon('check', 'opt-mark') : a && i === a.selectedIndex ? icon('cross', 'opt-mark') : ''}</button>`;
             })}
           </div>
-          ${a ? html`<div class="feedback"><p class="feedback-head">${a.correct ? t('common.correct') : t('common.toErrors')}</p>${q.why ? html`<p>${frText(q.why)}</p>` : ''}</div>` : html`<p class="hint">${t('grammar.hint', { keys: LETTERS.slice(0, q.options.length).join(' / ') })}</p>`}
+          ${a ? html`<div class="feedback"><p class="feedback-head">${a.correct ? t('common.correct') : t('common.toErrors')}</p>${q.why ? html`<p>${frText(q.why)}</p>` : ''}${q.src ? html`<p class="q-src" lang="fr">Phrase authentique · ${q.src}</p>` : ''}</div>` : html`<p class="hint">${t('grammar.hint', { keys: LETTERS.slice(0, q.options.length).join(' / ') })}</p>`}
           <div class="qnav">
             <button class="btn ghost" data-act="prev" ${n > 1 ? '' : 'disabled'}>${icon('left')} ${t('common.prev')}</button>
             ${n < qs.length ? html`<button class="btn ${a ? '' : 'ghost'}" data-act="next">${t('common.nextQ')} ${icon('right')}</button>` : html`<button class="btn" data-act="toProd">${moduleName('production')} ${icon('right')}</button>`}

@@ -14,7 +14,7 @@ export async function progressView() {
     const S = store.S, sd = studyDays(S);
     if (sd.some((x) => !data.progress.has(x.day))) studiedProgress([S.day]).then((x) => { data = x; refresh(); }, () => {});
     const done = [...data.progress.values()].filter((p) => p.complete).length;
-    const g = grammarAccuracy(S), r = choiceAccuracy(S, 'reading', data.days), l = choiceAccuracy(S, 'listening', data.days);
+    const g = grammarAccuracy(S), r = choiceAccuracy(S, 'reading', data.days), l = choiceAccuracy(S, 'listening', data.days), w = choiceAccuracy(S, 'atelier', data.days);
     const words = S.writing.reduce((n, x) => n + (x.words || 0), 0);
     const speakSec = S.speaking.reduce((n, x) => n + (x.sec || 0), 0);
     const mastery = nodeMastery(S);
@@ -36,16 +36,16 @@ export async function progressView() {
         <div class="stat"><b>${Object.keys(S.production).length * 2}</b>${t('progress.sentenceUnit') ? html`<span>${t('progress.sentenceUnit')}</span>` : ''}<p>${t('progress.production')}</p></div>
         <div class="stat"><b>${S.errors.length}</b><p>${t('progress.errors')}</p></div>
       </section>
-      <section class="accs" aria-label="${t('progress.accuracy')}">${acc(moduleName('grammar'), g)}${acc(moduleName('reading'), r)}${acc(moduleName('listening'), l)}</section>
+      <section class="accs" aria-label="${t('progress.accuracy')}">${acc(moduleName('grammar'), g)}${acc(moduleName('reading'), r)}${acc(moduleName('listening'), l)}${course.weeks ? acc(moduleName('atelier'), w) : ''}</section>
       ${mastery.length ? html`<section>
         <h2 class="section-title"><span>Points de grammaire</span>${t('progress.mastery')} <small>${t('progress.weakestFirst')}</small></h2>
-        <p class="muted small">${t('progress.remedial', { list: weakestNodes(S).map((id) => node(id).name) })}</p>
+        <p class="muted small">${t(course.weeks ? 'progress.remedialLong' : 'progress.remedial', { list: weakestNodes(S).map((id) => node(id).name) })}</p>
         <ul class="mastery">${mastery.map((x) => html`<li style="--f:${x.correct / x.answered}"><span class="m-name" lang="fr">${node(x.id) ? node(x.id).name : x.id}</span>
           <span class="m-bar"><i></i></span><span class="m-n">${pct(x.correct, x.answered)}%<small> · ${x.correct}/${x.answered}</small></span></li>`)}</ul>
       </section>` : ''}
       <section>
-        <h2 class="section-title"><span>Cinquante jours</span>${t('progress.fifty')}</h2>
-        <div class="heat">${course.map.map((m) => {
+        <h2 class="section-title"><span>${course.weeks ? 'Soixante-quinze jours' : 'Cinquante jours'}</span>${t('progress.allDays', { n: course.days })}</h2>
+        <div class="heat ${course.weeks ? 'weeks' : ''}">${course.map.map((m) => {
           const p = data.progress.get(m.day), f = p ? p.fraction : 0;
           return html`<a href="#/day/${m.day}" class="heat-cell ${p && p.complete ? 'done' : ''} ${m.day === S.day ? 'now' : ''}" style="--f:${f}" title="Jour ${m.day} · ${m.title} · ${Math.round(f * 100)}%"><span>${m.day}</span></a>`;
         })}</div>

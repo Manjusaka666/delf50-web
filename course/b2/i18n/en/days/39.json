@@ -1,7 +1,7 @@
 {
  "canDo": "Can complete a timed mini B2 mock exam: listening 30 minutes, reading 60 minutes, writing 60 minutes, speaking 30 minutes’ preparation + 20 minutes’ performance, staying within time on each part while keeping your language accurate.",
  "review": "Review day 2’s subjunctive (vouloir que, regretter que, douter que, il faut que, craindre que… ne) and day 6’s expressions of result (si bien que, de sorte que, au point que, tellement… que, d’où), drawing on the listening/reading strategies and writing/speaking frameworks from days 29–38.",
- "input": "Read (60 minutes): a long article on sleep deprivation, an editorial against secondary school league tables and a forum post about a “tool library” in Lausanne, Switzerland; listen (30 minutes): an interview on how volunteering is changing (twice), an interview on the urban heat island effect (twice) and a local news flash on a municipal bike repair grant (once). Follow the real exam order: listening first, then reading.",
+ "input": "Read: the informative article « Bénévolat : les Français donnent moins de temps, mais autrement », the opinion piece « L’ennui est-il notre ennemi ? » and the three-voice forum « Faut-il limiter le nombre de touristes dans les musées ? » — questions first, then the text, finding the evidence for each answer; listen: « Le bénévolat change de visage » and « Villes : comment lutter contre les îlots de chaleur ? » twice each, then three short recordings once each.",
  "output": "Write (60 minutes): a forum post giving your view on “should employees be allowed to bring their dogs to work?” (≥250 words); speak (30 minutes’ preparation): a 6-minute monologue on a document about “street advertising”, then a 5-minute debate with the examiner on “a law banning screens for children under three”.",
  "checkpoint": "Combined listening + reading accuracy ≥75% (i.e. ≥37 out of 50); essay finished within 60 minutes, ≥250 words, with 5 minutes left for checking; monologue at least 5 minutes; no part overruns. Record the time spent and the points lost on each part for the day 40 review.",
  "challenge": "Today’s challenge: pick any society news item on RFI’s « Journal en français facile » and give yourself 10 minutes: listen once, write down 3 key points, then write one comment of your own with « si bien que » and one with « il faut que »; keep it with today’s mock-exam timesheet.",
@@ -10,110 +10,100 @@
    "R39-1": {
     "questions": [
      {
-      "why": "The article gives sleep-deprivation data first (paragraph 1), then consequences (paragraph 2), causes (paragraph 3), remedies (paragraph 4) and obstacles (paragraph 5). Neither A nor C is covered."
+      "why": "« Pourtant, les responsables associatifs s’inquiètent. Derrière un nombre de bénévoles resté à peu près stable, la manière de s’engager a profondément changé. » — changing forms of commitment behind stable numbers. No collapse, no rejection of young people."
      },
+     null,
      {
-      "why": "« À court terme, la concentration baisse… si bien que les erreurs se multiplient ». B is a “long-term” risk; C is the opposite of « l’humeur se dégrade »."
+      "why": "« Celui d’aujourd’hui préfère des missions courtes et précises : une collecte un samedi, un chantier pendant ses vacances, trois heures de compétence offertes à distance. » — short, well-defined missions. No pay is asked, and leadership posts go unfilled."
      },
+     null,
+     null,
      {
-      "why": "« refuse qu’on en fasse le seul bouc émissaire : « Il faut que l’on regarde aussi l’organisation du travail » ». A is exactly what she objects to; B: she doesn’t deny that screens have an effect."
-     },
-     {
-      "why": "The day is taken up by work and commuting, so the evening is the only time “that belongs to them”, which is why they don’t want to go to bed early. A is the opposite of the context; C reads appartenir too literally."
-     },
-     {
-      "why": "« autorisent de courtes siestes… au point que des salles de repos font leur apparition dans les bureaux ». B and C aren’t mentioned, and C even contradicts the text."
-     },
-     {
-      "why": "« dormir peu passe encore pour une preuve d’énergie, voire de réussite. Tant que cette idée persistera, il est peu probable que les comportements changent ». Neither A nor B is mentioned."
+      "why": "« Le bénévolat est d’autant plus fréquent que l’on est diplômé et que l’on dispose de revenus confortables : un cadre sur deux s’engage, contre un ouvrier sur cinq. » — the educated and well-off volunteer more. No subsidies or gender gap are discussed."
      }
     ]
    },
    "R39-2": {
     "questions": [
+     null,
      {
-      "why": "« Je souhaite simplement qu’on les présente autrement… », ending with « Il est temps que l’on cesse de confondre… ». A is explicitly rejected: « Je ne demande pas qu’on cache les résultats »; C goes against the whole text’s position."
+      "why": "« Puis, au bout d’un quart d’heure d’agacement, mon esprit s’est mis à vagabonder » … « Je suis sorti de là presque reposé. » — after irritation, his mind was freed. He only planned to write, and he did not stay exasperated."
      },
+     null,
+     null,
+     null,
      {
-      "why": "« ils mesurent surtout le profil des élèves qui entrent dans un lycée, et non ce que le lycée leur apporte ». Neither B nor C is mentioned."
-     },
-     {
-      "why": "« Je ne doute pas que cette demande soit légitime. Mais je doute fort qu’un rang dans un tableau les informe vraiment »: a partial concession followed by a rebuttal (note douter que + subjunctive). A: he doesn’t fully accept it; B: he explicitly quotes the other side’s argument."
-     },
-     {
-      "why": "« si bien que les écarts se creusent d’année en année » (si bien que introduces a result). Neither A nor C is mentioned."
-     },
-     {
-      "why": "« Il est temps que l’on cesse de… » is a clear call to action, and it describes the benefits of reform: the tone argues for change. There is no resignation (A) and no irony (B)."
-     }
-    ]
-   },
-   "R39-3": {
-    "questions": [
-     {
-      "why": "« Je voulais partager une belle découverte », ending with a suggestion that readers donate their unused tools: she is recommending the tool library. Neither B nor C is why she is writing."
-     },
-     {
-      "why": "« J’avais peur qu’on me prenne pour une incapable, car je n’avais jamais tenu une perceuse » (avoir peur que + subjunctive). A: the annual fee is only twenty francs; C isn’t mentioned."
-     },
-     {
-      "why": "« certains outils très demandés, comme la ponceuse, sont réservés des semaines à l’avance ». A contradicts the help from a “former carpenter”; B contradicts « chacun rapporte l’outil propre et vérifié »."
-     },
-     {
-      "why": "« Si vous en avez une qui dort dans un placard, pensez à la donner : elle sera bien plus utile là-bas »; là-bas refers to the tool library. Neither A nor C is mentioned."
+      "why": "« Il existe un ennui sans issue, celui du prisonnier, du chômeur de longue durée, de l’adolescent d’un quartier où il n’y a rien : celui-là ne rend pas créatif, il détruit. » … « Je parle de l’ennui ordinaire » — he limits his praise to ordinary boredom. Prolonged boredom destroys rather than inspires."
      }
     ]
    }
   },
   "listening": {
+   "L39-3": {
+    "questions": [
+     {
+      "why": "« près d’un vélo sur trois reste au garage faute d’entretien » — so many residents drive even for short trips; repair prices and crowded lanes are not mentioned."
+     },
+     {
+      "why": "« elle aurait préféré que cet argent serve à sécuriser les pistes cyclables » — it doubts the bonus will change habits and would spend the money on safer lanes."
+     },
+     {
+      "why": "« L’opposition, elle, doute que cette prime suffise à changer les habitudes » … « un premier bilan sera présenté en septembre » — the measure is voted and workshops promised stable prices."
+     },
+     {
+      "why": "« Ce ne sont pas deux tribus : sept cyclistes sur dix possèdent aussi une voiture » — the same person curses bikes on Monday and cars on Tuesday."
+     },
+     {
+      "why": "« Là où l’on a peint une simple ligne, chacun estime que l’autre empiète sur son espace » — he grants cyclists’ incivility « existe », but many offences respond to danger."
+     },
+     {
+      "why": "« Nous préférons parler de morale, parce que c’est gratuit. Refaire un carrefour coûte un million » — redesigning streets is what works."
+     },
+     {
+      "why": "« elle était repoussée au profit d’un projet plus visible : une médiathèque, un rond-point fleuri, un stade » — cracks were reported eleven years ago, when repairs were cheap."
+     },
+     {
+      "why": "« nous votons pour ceux qui construisent, rarement pour ceux qui entretiennent » — he says « Je ne jette pas la pierre aux élus » and points to voters too."
+     }
+    ]
+   },
    "L39-1": {
     "questions": [
      {
-      "why": "« le bénévolat ne disparaît pas, il change de visage »: the whole interview is about how people take part differently. A isn’t mentioned; C: grant applications are only mentioned in passing."
+      "why": "« Eh bien, je dirais que le bénévolat ne disparaît pas, il change de visage. » — how volunteering is changing. Not public funding or sports clubs."
      },
      {
-      "why": "« Le nombre de bénévoles reste à peu près stable ». B is the popular belief mentioned at the start, which he corrects; C has no basis."
+      "why": "« Le nombre de bénévoles reste à peu près stable, mais leur façon de s’engager a profondément évolué. » — stable numbers, changing commitment. Not more volunteers, and no renaming."
      },
      {
-      "why": "« des emplois du temps plus morcelés, ils déménagent plus souvent, si bien qu’il leur est difficile de promettre une présence régulière ». Neither A nor B has any basis."
+      "why": "« Les gens ont des emplois du temps plus morcelés, ils déménagent plus souvent, si bien qu’il leur est difficile de promettre une présence régulière pendant des années. » — long-term presence is hard to promise. Not less generosity or distrust."
+     },
+     null,
+     null,
+     {
+      "why": "« Nous avons créé un service commun qui s’occupe de la comptabilité de vingt associations, de sorte que leurs bénévoles peuvent se consacrer à l’essentiel. » — it handles bookkeeping. Not recruitment or meal distribution."
      },
      {
-      "why": "« certaines petites associations ont dû fermer, faute de président. Je crains que ce phénomène ne s’accentue ». B: he sees it as an opportunity; C isn’t mentioned."
-     },
-     {
-      "why": "« c’est aussi une porte d’entrée : un jeune qui vient aider une fois peut revenir, et peut-être prendre des responsabilités plus tard ». A is the opposite of his view; C isn’t mentioned."
-     },
-     {
-      "why": "« un service commun qui s’occupe de la comptabilité de vingt associations, de sorte que leurs bénévoles peuvent se consacrer à l’essentiel ». Neither A nor B is what the service does."
+      "why": "« n’attendez pas d’avoir beaucoup de temps libre. Alors, une heure par semaine, c’est déjà précieux. » — even a little time counts. No full day needed, no waiting for retirement."
      }
     ]
    },
    "L39-2": {
     "questions": [
      {
-      "why": "« absorbent la chaleur pendant la journée et la restituent la nuit, si bien que la ville ne se refroidit presque plus ». B gets the direction backwards; C has nothing to do with the concept."
+      "why": "« le béton, le bitume, les toits sombres absorbent la chaleur pendant la journée et la restituent la nuit, si bien que la ville ne se refroidit presque plus. » — materials store heat and release it at night. Air conditioning only adds to it; population is not her explanation."
      },
      {
-      "why": "« ce sont souvent les quartiers les plus denses et les plus pauvres qui souffrent le plus ». A is the opposite; C isn’t mentioned."
+      "why": "« ce sont souvent les quartiers les plus denses et les plus pauvres qui souffrent le plus, parce qu’ils ont peu d’arbres et des logements mal isolés. » — poor districts suffer most. No one is said to oppose tree planting."
      },
      {
-      "why": "« remplacer le bitume des cours d’école par de la terre et de la végétation ». Neither A nor B is mentioned."
+      "why": "« parce qu’un arbre met vingt ans à donner de l’ombre. Il ne faut pas qu’on attende la prochaine canicule pour agir. » — trees take twenty years to give shade. No price rise or new law."
      },
+     null,
+     null,
+     null,
      {
-      "why": "« parce qu’un arbre met vingt ans à donner de l’ombre ». Neither B nor C has any basis."
-     }
-    ]
-   },
-   "L39-3": {
-    "questions": [
-     {
-      "why": "« a voté hier soir la création d’une prime à la réparation des vélos », covering half the repair cost. A isn’t mentioned; C is what the opposition wanted the money for, not what was decided."
-     },
-     {
-      "why": "« près d’un vélo sur trois reste au garage faute d’entretien, si bien que de nombreux habitants reprennent leur voiture ». B: there are twelve partner repair shops; C isn’t mentioned."
-     },
-     {
-      "why": "« elle aurait préféré que cet argent serve à sécuriser les pistes cyclables » (aurait préféré que + subjunctive). Neither A nor B is mentioned."
+      "why": "« Et ces cours restent ouvertes aux habitants du quartier le soir et le week-end, de sorte qu’ils disposent d’un refuge à quatre… non, cinq minutes de chez eux. » — a refuge for residents outside school hours. No air conditioning, not pupils only, no cost comparison."
      }
     ]
    }

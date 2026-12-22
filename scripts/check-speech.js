@@ -81,7 +81,7 @@ async function session(browser, base, level, day, item) {
   await ctx.route('**/api/v1/**', (route) => {
     const p = new URL(route.request().url()).pathname.replace('/api/v1/', '');
     const json = (b) => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(b) });
-    if (p === 'bootstrap') return json({ user: { id: 'u', email: 'learner@example.com', name: 'Learner' }, course: level === 'b2' ? 'delf-b2' : 'delf-b1', collections: records.collections(), state: { day: 1, intensity: 'high', onboarded: true }, rev: 1, positions: {}, keys: {} });
+    if (p === 'bootstrap') return json({ user: { id: 'u', email: 'learner@example.com', name: 'Learner' }, course: { b2: 'delf-b2', c1: 'dalf-c1' }[level] || 'delf-b1', collections: records.collections(), state: { day: 1, intensity: 'high', onboarded: true }, rev: 1, positions: {}, keys: {} });
     if (p === 'settings') return json({ available: true, prefs: { locale: 'zh-CN' } });
     if (p === 'sync') return json({ rev: 2 });
     if (p === 'rev') return json({ rev: 1 });
@@ -113,7 +113,7 @@ async function run(name, browser, base) {
   await s.page.waitForFunction(() => window.__media && window.__media.currentTime > 0.05, null, { timeout: 4000 }).catch(() => {});
   const latency = Date.now() - t0;
   check(latency < 4000 && await s.advancing(), `the recording is playing (heard ${latency} ms after the tap; its time moves on)`, await s.media());
-  const done = await s.page.waitForFunction(() => document.querySelector('.player').classList.contains('idle'), null, { timeout: 30000 }).then(() => true, () => false);
+  const done = await s.page.waitForFunction(() => document.querySelector('.player').classList.contains('idle'), null, { timeout: 240000 }).then(() => true, () => false);
   const ended = (await s.page.evaluate(() => window.__ev)).some((x) => x.kind === 'ended');
   check(done && ended && (await s.media()).t < 0.5, 'it plays to the end, and the player is back at the start', await s.ui());
   await s.tap('toggle');
@@ -154,7 +154,7 @@ async function run(name, browser, base) {
   // The browser cuts every script into the same sentences as its recording was timed on (Intl.Segmenter differs
   // between engines; a different cut would highlight the wrong sentence).
   const all = [];
-  for (const [level, dir] of [['b1', 'course/days'], ['b2', 'course/b2/days']]) {
+  for (const [level, dir] of [['b1', 'course/days'], ['b2', 'course/b2/days'], ['c1', 'course/c1/days']]) {
     for (const f of fs.readdirSync(path.join(ROOT, dir)).filter((x) => /^\d+\.json$/.test(x))) {
       for (const it of JSON.parse(fs.readFileSync(path.join(ROOT, dir, f), 'utf8')).items.listening) {
         const j = path.join(ROOT, 'audio', level, it.id + '.json');
@@ -167,7 +167,7 @@ async function run(name, browser, base) {
     const { segments } = await import('/app/speech.js');
     return all.filter((x) => JSON.stringify(segments(x.script).map((y) => y.text)) !== JSON.stringify(x.texts)).map((x) => x.key);
   }, all);
-  check(all.length === 350 && !differ.length, `this browser cuts all ${all.length} scripts into exactly the recordings’ sentences`, differ.slice(0, 5));
+  check(all.length === 450 && !differ.length, `this browser cuts all ${all.length} scripts into exactly the recordings’ sentences`, differ.slice(0, 5));
   await s.ctx.close();
 
   // The network fails while the recording loads: the player says so, and the next tap loads it again and plays.
@@ -190,6 +190,19 @@ async function run(name, browser, base) {
   await s.tap('toggle');
   const b2 = (await s.page.evaluate(() => window.__ev)).find((x) => x.kind === 'play');
   check(b2 && /\/audio\/b2\/L50-3\.mp3$/.test(b2.src) && await s.advancing(), 'a B2 page plays the B2 recording (audio/b2/L50-3.mp3)', b2);
+  await s.ctx.close();
+
+  // C1: a real radio programme of about six minutes, timed on its published transcript.
+  s = await session(browser, base, 'c1', 1, 1);
+  const R = timing('c1', 'L01-1');
+  await s.tap('toggle');
+  const c1 = (await s.page.evaluate(() => window.__ev)).find((x) => x.kind === 'play');
+  check(c1 && /\/audio\/c1\/L01-1\.mp3$/.test(c1.src) && await s.advancing(), 'a C1 page plays the radio recording (audio/c1/L01-1.mp3)', c1);
+  await s.page.click('[data-act=script]');
+  await s.page.click('[data-script] [data-s="20"]');
+  await s.page.waitForTimeout(400);
+  m = await s.media();
+  check(m.t >= R.t[20] - 0.05 && m.t < R.t[20] + 2 && (await s.ui()).now === '20', `a sentence of its transcript plays from its start (${R.t[20]} s)`, { m, ui: await s.ui() });
   await s.ctx.close();
 }
 

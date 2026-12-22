@@ -1,122 +1,85 @@
 {
  "canDo": "Can use “verb + à / de + infinitive” structures accurately (inciter à, dissuader de, s’efforcer de, se contenter de…) to encourage or discourage people from taking part in environmental action, and distinguish “incentives” from “compulsion” in an argument.",
  "review": "Review day 25’s indefinites (la plupart, chacun, tel) and day 23’s text connectors (certes… mais, d’une part… d’autre part); look back at day 18’s use of y / en to replace à / de structures (j’y renonce, je l’en dissuade).",
- "input": "Read: a long article analysing barriers to environmental engagement, a column arguing that “incentives alone are no longer enough” and a reader’s letter; listen: a radio interview on a “zero-waste family challenge”, a commentary on eco-anxiety and a town-hall tree-planting notice. Strategy: circle the à / de after verbs as you read and decide whether the speaker is encouraging, discouraging or compelling.",
- "output": "Write: an opinion post (≥220 words) on a town forum about “charging for rubbish by weight”, with at least 5 different à / de verb structures; speak: a 4-minute monologue on “companies paying staff who cycle to work”, then a debate on “should outdoor terrace heaters be banned altogether?”.",
+ "input": "Read: the informative article « Ces jeunes diplômés qui refusent les « grandes entreprises » », the opinion piece « Désobéir pour le climat : jusqu’où ? » and the three-voice forum « Faut-il interdire la publicité pour les produits polluants ? » — questions first, then the text, finding the evidence for each answer; listen: « Le Défi familles zéro déchet » and « Éco-anxiété : transformer l’inquiétude en énergie » twice each, then three short recordings once each.",
+ "output": "Write: an opinion post (≥250 words) on a town forum about “charging for rubbish by weight”, with at least 5 different à / de verb structures; speak: a 4-minute monologue on “companies paying staff who cycle to work”, then a debate on “should outdoor terrace heaters be banned altogether?”.",
  "checkpoint": "Reading and listening accuracy ≥80%; zero preposition errors after verbs in the essay, with at least 5 structures; a 4-minute monologue without breaking off that clearly distinguishes “encouraging” from “compelling”.",
  "challenge": "Today’s challenge: find a news item on RFI’s « Journal en français facile » or TV5MONDE about environmental action or a climate initiative, and write 3 sentences of opinion with inciter à, dissuader de and s’engager à, or record a 1-minute spoken response.",
  "items": {
   "reading": {
+   "R26-2": {
+    "questions": [
+     null,
+     {
+      "why": "« des gestes que l’histoire a souvent fini par honorer »"
+     },
+     {
+      "why": "« La désobéissance civile consiste à enfreindre délibérément une loi, publiquement, sans violence contre les personnes, et en acceptant d’en répondre devant la justice. » — accepting trial sets it apart from crime that evades prosecution. Declared protests are legal anyway, and non-violence is a separate criterion."
+     }
+    ]
+   },
    "R26-1": {
     "questions": [
      {
-      "why": "The article opens with the question « Comment expliquer un tel décalage… ? » and then analyses three barriers in turn (powerlessness, time, how campaigns are designed) and how to address them. A is wrong: the text says explicitly « Ces gestes ne sont pas inutiles »; C is wrong: the association is just one example."
+      "why": "« Les enquêtes dessinent un tableau nuancé. » … « Il convient cependant de ne pas exagérer l’ampleur du mouvement. » … « La critique la plus intéressante vient de l’intérieur. » — balanced: reasons and objections. It neither idealises nor dismisses the gesture."
      },
      {
-      "why": "Based on « ils risquent de donner bonne conscience et de dispenser de toute action plus exigeante »: individual actions can ease people’s conscience so they do nothing more. B: the text makes no such comparison; C contradicts « ne sont pas inutiles »."
-     },
-     {
-      "why": "The text says « des missions courtes, de deux heures au maximum, que chacun choisit en ligne ». B is the opposite: « Nous avons renoncé à exiger un engagement régulier »; A: weekends aren’t mentioned."
-     },
-     {
-      "why": "prendre goût à qch = to develop a taste for, to come to enjoy. The association hopes people who come once will want to come back. A means the opposite; C is something else and isn’t mentioned."
-     },
-     {
-      "why": "The text says « elles poussent plutôt à détourner le regard », i.e. they make people look away. B contradicts « parviennent rarement à modifier les comportements »; C describes effective positive messages, not guilt-tripping campaigns."
-     },
-     {
-      "why": "Based on « ne prend tout son sens que lorsqu’il trouve des relais dans les décisions collectives ». A is the opposite of « elles ne sauraient se substituer à une politique… »; B: subsidies aren’t mentioned."
-     }
-    ]
-   },
-   "R26-2": {
-    "questions": [
-     {
-      "why": "The author thinks incentives have reached their limit (« elle a atteint ses limites ») and that we must dare to make rules while keeping campaigns: « la première prépare les esprits, la seconde rend le changement possible ». A is wrong: « Les campagnes… restent utiles »; C is the opposite of the ending « Les citoyens sont souvent prêts à accepter des contraintes »."
-     },
-     {
-      "why": "The text says « Il a fallu oser interdire certains produits pour que les habitudes changent réellement, et en quelques mois ». B is wrong: with polite requests, « Les résultats sont restés modestes »; C is the opposing view in the next paragraph, not the point of this example."
-     },
-     {
-      "why": "He concedes first, « L’argument mérite d’être entendu », then rebuts with « Mais refuser de légiférer… ». A is wrong — he takes the other side seriously; B is wrong — he only says “unexplained or unfair rules” fail, not all bans."
-     },
-     {
-      "why": "être voué à l’échec = doomed to fail — certain, not “sometimes possible” (B); C: the text doesn’t mention “having already failed elsewhere”."
-     },
-     {
-      "why": "The text says « pourvu qu’elles soient justes et que tout le monde y soit soumis ». Neither A nor C is mentioned."
-     }
-    ]
-   },
-   "R26-3": {
-    "questions": [
-     {
-      "why": "It opens with « Votre dossier de la semaine dernière… m’a fait réagir », and the writer tells his own story — a reader’s letter. A and C are the wrong genres."
-     },
-     {
-      "why": "The text says « Je citais des chiffres… je reprochais à mes amis… ». A is the result of what he did later (his daughter asking of her own accord); B is the opposite of the text."
-     },
-     {
-      "why": "Lecturing didn’t make his friends fly less; it made them unwilling to listen — the opposite of the intended effect. B contradicts « personne n’a changé d’avis »; C contradicts « dissuadaient… de m’écouter »."
-     },
-     {
-      "why": "His daughter had sworn never to take a 14-hour train, but after hearing about his trips she asked to come along and « en est revenue enchantée ». A is disproved by this example; C is wrong — it was the daughter who « m’a demandé »."
-     },
-     {
-      "why": "The text says « on donne plus facilement envie de changer en partageant un plaisir qu’en imposant un renoncement ». A contradicts « Je ne prétends pas avoir trouvé la recette miracle »; B isn’t mentioned."
+      "why": "« ont appelé leurs camarades à « déserter » : à renoncer aux carrières auxquelles leur formation les destinait » — to turn down the careers their training led to. Not to drop out; changing firms from inside is Maëlle Renaudin's view."
      }
     ]
    }
   },
   "listening": {
+   "L26-3": {
+    "questions": [
+     {
+      "why": "« Ce qui est difficile, c’est qu’un arbre soit encore vivant dix ans plus tard » — half the saplings die by the second summer; species and cost are not mentioned."
+     },
+     {
+      "why": "« Un platane de soixante ans rafraîchit une rue autant que cent jeunes arbres » — so protect mature trees first; heat resistance is not mentioned."
+     },
+     {
+      "why": "« et une perte pour les habitants pendant deux générations » — three-for-one looks good in figures, but residents wait decades."
+     },
+     {
+      "why": "« L’expérience est moins pénible que je ne le craignais. Elle est aussi moins simple qu’on nous l’avait dit. » — better than feared, but not simple. Neither disappointing nor unreservedly enthusiastic."
+     },
+     {
+      "why": "« elle a oublié qu’un geste nouveau demande quelqu’un pour l’expliquer, puis pour vérifier que cela fonctionne » — hiring « ambassadeurs du tri » is what successful towns do, and she approves."
+     },
+     {
+      "why": "« des bacs mal utilisés finissent à l’incinérateur avec le reste, et la dépense, alors, n’aura servi à rien » — jobs and compost income are not mentioned."
+     },
+     {
+      "why": "« En plein hiver, par grand froid, oui » — feeding all year is « un mauvais service »: disease spreads and only bold species benefit."
+     },
+     {
+      "why": "« on ne les voit pas venir à la fenêtre » — improving the garden helps more than feeding, but brings no visible reward."
+     }
+    ]
+   },
    "L26-1": {
     "questions": [
      {
-      "why": "« une cinquantaine de familles s’engagent à peser leurs poubelles… et à essayer de les réduire ». A: no tax is mentioned; C is just one criticism discussed at the end of the interview."
+      "why": "« On ne leur impose rien : on leur propose des ateliers, du compost, des astuces pour faire ses courses en vrac, et chacun avance à son rythme. » — flexible and gradual. It is neither elitist nor compulsory."
      },
+     null,
+     null,
+     null,
+     null,
+     null,
      {
-      "why": "« Souvent, ce sont les enfants » and « l’argument économique… ils dépensent moins ». Neither B nor C is mentioned."
-     },
-     {
-      "why": "« La peur de ne pas être à la hauteur… Les gens imaginent qu’il faut tout changer d’un coup ». A and B have no basis."
-     },
-     {
-      "why": "« ce qui me frappe le plus, c’est qu’un an après la fin du défi, la plupart… n’ont pas repris leurs anciennes habitudes ». 40% is a figure she mentions first, but it isn’t what “struck her most”."
-     },
-     {
-      "why": "She concedes first, « je ne prétends pas qu’on va sauver la planète avec des bocaux », then says families question shops and « les entreprises finissent par l’entendre ». B is the opposite of the concession; C: she only « refuse d’opposer les deux »."
-     },
-     {
-      "why": "« N’attendez pas d’être prêts. Commencez par un geste, un seul ». A and B are the opposite."
+      "why": "« N’attendez pas d’être prêts. Commencez par un geste, un seul, et voyez ce que ça change. » — the first step matters more than perfect readiness. Places are not said to be running out, and long preparation is the opposite of her point."
      }
     ]
    },
    "L26-2": {
     "questions": [
      {
-      "why": "The segment discusses « l’éco-anxiété… elle touche particulièrement les jeunes » and how to deal with it. A is wrong: psychologists « refusent d’en faire une maladie »; C isn’t covered."
+      "why": "« Ça l’est. » … « Bref, transformer l’inquiétude en énergie. » — serious, yet focused on action. He criticises doom-mongering and takes young people seriously."
      },
      {
-      "why": "« plus de la moitié disent penser au climat « souvent » ou « tout le temps » ». Neither B nor C matches the survey."
-     },
-     {
-      "why": "« Le danger, c’est quand elle paralyse ». A is the opposite of « refusent d’en faire une maladie »; B is the opposite of « touche particulièrement les jeunes »."
-     },
-     {
-      "why": "« l’aider à trouver une action à sa mesure ». A is exactly what is rejected: « arrête de t’en faire, ça ne marche pas »; C has no basis."
-     }
-    ]
-   },
-   "L26-3": {
-    "questions": [
-     {
-      "why": "« planter 500 arbres et arbustes pour créer une haie le long de la rocade ». A and C aren’t mentioned; the gardeners only give guidance on site."
-     },
-     {
-      "why": "« Pensez à apporter des bottes et des gants ; les outils seront fournis », and soup for lunch is provided by the town too."
-     },
-     {
-      "why": "« la plantation sera reportée au samedi suivant », i.e. put back a week."
+      "why": "« Certains vont jusqu’à renoncer à faire des projets, voire à envisager d’avoir des enfants. » — it affects life plans. No activism is reported, and it is not trivial."
      }
     ]
    }
