@@ -8,8 +8,7 @@
  *            passages that prove it as well.
  *   open   — {open: true, accept, need?, model}: a short answer written out; stored as the text.
  *            accept lists the elements the answer must contain (each one a list of accepted
- *            wordings); need is how many of them it must contain (all by default). avoid lists the
- *            wordings a rewriting must get rid of: an answer that keeps one is wrong.
+ *            wordings); need is how many of them it must contain (all by default).
  *
  * The workshop kinds (views/exercise.js), named by q.kind, one stored answer each:
  *
@@ -22,6 +21,7 @@
  *   dictee  — {audio, from, to, text}: a passage of a recording written down; right from 90 % of its words.
  *   plural  — {options, notes}: several defensible readings, each with its comment; stored as {c, j},
  *             the reading chosen and its justification. There is no wrong answer.
+ *   rewrite — {given, start?, model, models?}: a sentence to write differently, compared with models. No wrong answer.
  *   write   — {min, max, models}: a few lines written under a constraint, compared with models. No wrong answer.
  *
  * Wordings are compared without case, accents or punctuation, word by word; the elements of an
@@ -60,18 +60,12 @@ export function elementsFound(text, accept) {
   return accept.filter((alts) => alts.some((alt) => { const w = line(alt); return w.trim() && hay.includes(w); })).length;
 }
 
-/** The wording to get rid of that a rewriting still contains, or null. */
-export const kept = (q, v) => (q.avoid || []).find((a) => ` ${fold(v)} `.includes(` ${fold(a)} `)) || null;
-
-/** The sentence to rewrite, handed back as it was. */
-const copies = (text, given) => fold(text).includes(fold(given));
-
 export const needed = (q) => (Number.isInteger(q.need) ? q.need : q.accept.length);
 
 export const answered = (v) => v !== undefined && v !== null;
 
 /** Kinds without a wrong answer: they count as done, never as right or wrong. */
-export const graded = (q) => !(q.kind === 'plural' || q.kind === 'write' || (q.kind === 'cloze' && q.free));
+export const graded = (q) => !(['plural', 'write', 'rewrite'].includes(q.kind) || (q.kind === 'cloze' && q.free));
 
 const same = (a, b) => Array.isArray(a) && a.length === b.length && [...a].sort((x, y) => x - y).every((x, i) => x === b[i]);
 /** A word as typed in a gap or a dictation: accents count; case, spacing and punctuation do not. */
@@ -121,13 +115,13 @@ export function parts(q, v) {
 export function isCorrect(q, v) {
   if (!answered(v)) return false;
   switch (kindOf(q)) {
-    case 'open': return typeof v === 'string' && !(q.given && copies(v, q.given)) && !kept(q, v) && elementsFound(v, q.accept) >= needed(q);
+    case 'open': return typeof v === 'string' && elementsFound(v, q.accept) >= needed(q);
     case 'cite': return typeof v === 'object' && v.c === q.answer && [q.cite, ...(q.cites || [])].some((c) => quotes(v.j, c));
     case 'multi': case 'find': return same(v, q.key);
     case 'order': case 'match': { const p = parts(q, v); return p.right === p.total; }
     case 'cloze': { if (q.free) return true; const p = parts(q, v); return p.right === p.total; }
     case 'dictee': return dictation(q.text, v).share >= 0.9;
-    case 'plural': case 'write': return true;
+    case 'plural': case 'write': case 'rewrite': return true;
     default: return v === q.answer;
   }
 }
@@ -135,7 +129,7 @@ export function isCorrect(q, v) {
 /** A right answer, as a learner would give it. */
 export function expected(q) {
   switch (kindOf(q)) {
-    case 'open': return q.model;
+    case 'open': case 'rewrite': return q.model;
     case 'cite': return { c: q.answer, j: q.cite };
     case 'multi': case 'find': case 'match': return q.key.slice();
     case 'order': return q.lines.map((_, i) => i);

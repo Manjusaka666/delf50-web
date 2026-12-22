@@ -167,10 +167,8 @@ async function main() {
   { const q = { kind: 'match', left: ['a', 'b', 'c'], right: ['x', 'y'], key: [0, 1, 0] }; say(X.isCorrect(q, [0, 1, 0]) && !X.isCorrect(q, [0, 1, 1]) && X.parts(q, [0, 1, 1]).right === 2, 'match'); }
   { const q = { kind: 'cloze', text: 'Je [[partirai|pars]] à l’[[aube]].' }; say(X.isCorrect(q, ['PARS', ' aube ']) && !X.isCorrect(q, ['partirai', 'aubes']) && !X.isCorrect(q, ['', 'aube']) && X.isCorrect({ ...q, free: true }, ['x', 'y']), 'cloze'); }
   { const q = { kind: 'dictee', text: 'Un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix.' }; say(X.isCorrect(q, 'un deux trois quatre cinq six sept huit neuf') && !X.isCorrect(q, 'un deux trois quatre cinq six sept huit'), 'dictee'); }
-  { const q = { open: true, given: 'Il fait froid parce que la porte est ouverte.', accept: [['car', 'parce que']], model: 'Il fait froid, car la porte est ouverte.' }; say(X.isCorrect(q, q.model) && !X.isCorrect(q, q.given), 'rewriting: the sentence handed back is not an answer'); }
-  { const q = { open: true, given: 'Nous avons fait le Portugal.', accept: [['visité', 'parcouru', 'découvert']], avoid: ['fait'], model: 'Nous avons visité le Portugal.' }; say(X.isCorrect(q, q.model) && !X.isCorrect(q, 'Nous avons fait et visité le Portugal.') && X.kept(q, 'Fait !') === 'fait' && !X.kept(q, 'Nous sommes satisfaits.'), 'rewriting: a wording to get rid of'); }
   { const q = { options: ['Vrai', 'Faux'], answer: 0, cite: 'il pleuvait sur la ville endormie', cites: ['les pavés luisaient sous les réverbères'] }; say([q.cite, ...q.cites].every((j) => X.isCorrect(q, { c: 0, j })) && !X.isCorrect(q, { c: 1, j: q.cite }) && !X.isCorrect(q, { c: 0, j: 'il faisait beau ce jour-là' }), 'a second passage that proves the answer'); }
-  say(['plural', 'write'].every((kind) => X.isCorrect({ kind }, 'x') && !X.graded({ kind })), 'plural and write have no wrong answer');
+  say(['plural', 'write', 'rewrite'].every((kind) => X.isCorrect({ kind }, 'x') && !X.graded({ kind })), 'plural, write and rewrite have no wrong answer');
   check(!unsound.length, 'each kind of exercise marks right its key, and wrong what is not', unsound);
 
   const N = state.normalize({ day: 999, intensity: 'max', startedAt: 5, onboarded: 'yes', reading: [], writing: {}, junk: 1, drafts: { writing: { a: 'b' } } });

@@ -85,7 +85,7 @@ const serve = () => new Promise((done) => {
       }
     }
     if (kind === 'plural') { await act('ex-side', `[data-i="${v.c}"]`).click(); await li.locator('textarea').fill(v.j); }
-    if (['open', 'dictee', 'write'].includes(kind)) await li.locator('textarea').fill(v);
+    if (['open', 'dictee', 'write', 'rewrite'].includes(kind)) await li.locator('textarea').fill(v);
     return act('ex-submit').click();
   }
   const WRONG = { choice: (q) => (q.answer + 1) % q.options.length, cite: (q) => ({ c: q.answer, j: 'je ne sais pas du tout' }), open: () => 'Je ne sais pas.', multi: (q) => [q.key[0]], find: (q) => [q.segs.findIndex((_, k) => !q.key.includes(k))],

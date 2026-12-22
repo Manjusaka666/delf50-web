@@ -7,7 +7,7 @@
 import { store, commit, refresh } from '../store.js';
 import { questionState } from '../progress.js';
 import { answerChoice, recordId, countWords } from '../state.js';
-import { kindOf, chosen, gaps, gapRight, shuffled, dictation, parts, graded, kept } from '../answers.js';
+import { kindOf, chosen, gaps, gapRight, shuffled, dictation, parts, graded } from '../answers.js';
 import { html, icon, frText, LETTERS } from '../ui.js';
 import { currentLevel } from '../course.js';
 import { t } from '../i18n.js';
@@ -52,10 +52,13 @@ export function exercises(d, module, item) {
         ${given(t('text.expectedQuote'), frText([q.cite, ...(q.cites || [])].map((c) => `« ${c} »`).join(' / ')), 'expect')}`
       : html`${box(i, 2, t('text.quotePrompt'))}${need(i, t('text.quoteFirst'))}${options(q, i, s)}`),
 
-    open: (q, i, s) => html`${q.given ? html`<blockquote class="ex-given" lang="fr">${frText(q.given)}</blockquote>` : ''}${q.start ? html`<p class="ex-start" lang="fr">${frText(q.start)}…</p>` : ''}
-      ${s ? html`${given(t('text.yourAnswer'), frText(s.selected))}${!s.correct && kept(q, s.selected) ? html`<p class="notice bad small">${t('ex.kept', { w: kept(q, s.selected) })}</p>` : ''}${given(t('text.expectedAnswer'), frText(q.model), 'expect')}
-          ${(q.models || []).map((m) => given(t('ex.also'), frText(m), 'expect'))}`
-        : html`${box(i, 3, t(q.given ? 'ex.rewrite' : 'text.answerPrompt'))}${need(i, t('text.answerFirst'))}${submit(i, t('text.submitAnswer'))}`}`,
+    open: (q, i, s) => (s ? html`${given(t('text.yourAnswer'), frText(s.selected))}${given(t('text.expectedAnswer'), frText(q.model), 'expect')}`
+      : html`${box(i, 3, t('text.answerPrompt'))}${need(i, t('text.answerFirst'))}${submit(i, t('text.submitAnswer'))}`),
+
+    // A sentence written differently: never marked, compared with ways to do it.
+    rewrite: (q, i, s) => html`<blockquote class="ex-given" lang="fr">${frText(q.given)}</blockquote>${q.start ? html`<p class="ex-start" lang="fr">${frText(q.start)}…</p>` : ''}
+      ${s ? html`${given(t('text.yourAnswer'), frText(s.selected))}${[q.model, ...(q.models || [])].map((m) => given(t('ex.oneWay'), frText(m), 'expect'))}`
+        : html`<p class="hint">${t('ex.unmarked')}</p>${box(i, 3, t('ex.rewrite'))}${need(i, t('text.answerFirst'))}${submit(i, t('ex.compare'))}`}`,
 
     multi: (q, i, s) => {
       const on = s ? s.selected : draft(i, () => []);
@@ -150,7 +153,7 @@ export function exercises(d, module, item) {
   function check(i) {
     const q = item.questions[i], w = work.get(i), text = ((w && w.text) || '').trim();
     switch (kindOf(q)) {
-      case 'open': return countWords(text) >= 1 ? give(i, text) : ask(i);
+      case 'open': case 'rewrite': return countWords(text) >= 1 ? give(i, text) : ask(i);
       case 'dictee': return countWords(text) >= 1 ? give(i, text) : ask(i);
       case 'multi': case 'find': return w && w.length ? give(i, [...w].sort((a, b) => a - b)) : ask(i);
       case 'order': return give(i, w ? w.slice() : shuffled(q));

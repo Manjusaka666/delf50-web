@@ -15,6 +15,9 @@
  *     PE  a synthèse of two documents in 200–240 words, then an essay of 250 or more.
  *     PO  an exposé from a set of documents (two subjects to choose from in the
  *         mock exams), then the discussion.
+ *   No document is shorter than the official paper asks: 1,000 words for the text
+ *   and for each dossier, 6 minutes for the long recording; and no paper plays
+ *   more than 10 minutes of recordings.
  *   The authentic documents, the serial and the workshop: every exercise is
  *   sound for its kind, its key marks right and a wrong answer marks wrong, and
  *   what an explanation quotes is in the text.
@@ -53,6 +56,7 @@ const KINDS = {
   cloze: (q) => { const gaps = [...q.text.matchAll(/\[\[([^\]]+)\]\]/g)].map((m) => m[1].split('|')[0]); return gaps.length >= 1 && (!q.bank || gaps.every((g) => q.bank.includes(g))); },
   find: (q, body) => q.segs.length >= 3 && q.key.length >= 1 && q.key.length < q.segs.length && (!body || q.key.every((i) => inText(body, q.segs[i]))),
   dictee: (q) => q.to > q.from && q.to - q.from < 40 && count(q.text) >= 8 && fs.existsSync(path.join(__dirname, '..', 'audio/c1', `${q.audio}.mp3`)),
+  rewrite: (q) => count(q.given) >= 3 && [q.model, ...(q.models || [])].every((m) => m && norm(m) !== norm(q.given)),
   plural: (q) => q.options.length >= 3 && q.notes.length === q.options.length && q.notes.every((x) => plain(x).length > 15),
   write: (q) => q.min > 0 && q.max > q.min && q.models.length >= 1 && q.models.every((m) => { const n = count(m); return n >= q.min && n <= q.max; })
 };
@@ -62,19 +66,14 @@ function question(where, q, body, three = true) {
   check(q.kind === 'plural' || q.kind === 'write' || (q.why && plain(q.why).length > 10), where, 'no explanation');
   if (q.kind) {
     check(KINDS[q.kind] && KINDS[q.kind](q, body), where, `unsound ${q.kind} exercise`);
-    if (!['plural', 'write'].includes(q.kind)) check(answers.isCorrect(q, answers.expected(q)), where, `${q.kind}: its own key marks wrong`);
+    if (answers.graded(q)) check(answers.isCorrect(q, answers.expected(q)), where, `${q.kind}: its own key marks wrong`);
     return;
   }
   if (q.open) {
     check(Array.isArray(q.accept) && q.accept.length && q.accept.every((g) => Array.isArray(g) && g.length), where, 'open question without accepted elements');
     check(q.need >= 1 && q.need <= q.accept.length, where, `need ${q.need}`);
-    for (const m of [answers.expected(q), ...(q.models || [])]) check(q.model && answers.isCorrect(q, m), where, `a model answer lacks the expected elements: ${m}`);
+    check(q.model && answers.isCorrect(q, q.model), where, `the model answer lacks the expected elements: ${q.model}`);
     check(!answers.isCorrect(q, q.stem), where, 'the question contains its answer');
-    if (q.given) {
-      // the sentence with a word changed here and there must not pass for a rewriting
-      const same = `${q.start || ''} ${q.given}`, loose = answers.elementsFound(same, q.accept) >= answers.needed(q) && !answers.kept(q, same);
-      check(!loose, where, 'the sentence to rewrite already contains what the answer needs');
-    }
     return;
   }
   check(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.options.length, where, `invalid key ${q.answer}`);
@@ -110,11 +109,21 @@ const OWN = /^[DFTMO]\d\d-\d$/;
 const unitVocab = {};
 const subject = (id) => Number(id.slice(1, 3));
 
+// The lengths of the official DALF C1 paper (France Éducation international): a text of about 1,000 words, dossiers of
+// about 1,000 words in all, a long recording of about 6 minutes, 10 minutes of recordings at most. Here "about" is a floor.
+const LENGTH = { reading: 1000, dossier: 1000, long: 360, short: 60, sound: 600 };
+const total = (docs) => count(docs.map((d) => d.text.join(' ')).join(' '));
+const sound = {};
+function timed(at, x, min) {
+  const { d, t, texts } = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'audio', 'c1', `${x.id}.json`), 'utf8'));
+  check(d >= min && t.length === texts.length && t[t.length - 1] < d, at, `recording of ${d} s, need ${min}`);
+  const u = subject(x.id); sound[u] = (sound[u] || 0) + d;
+}
 const exam = {
   'R-1': (at, x) => {
     const body = x.text.join(' ');
     sourced(at, x.source); once(seen.text, norm(body).slice(0, 200), at, 'same text');
-    check(count(body) >= 700 && points(x.questions) === 25, at, `${count(body)} words, ${points(x.questions)} points`);
+    check(count(body) >= LENGTH.reading && points(x.questions) === 25, at, `${count(body)} words, ${points(x.questions)} points`);
     check(x.questions.length >= 11 && x.questions.some((q) => q.open) && x.questions.some((q) => q.cite) && x.questions.some((q) => !q.open && !q.cite), at, 'question types');
     check(x.questions.filter((q) => q.cite).every((q) => q.pts === 2), at, 'a justified true or false is worth 2 points');
     x.questions.forEach((q, i) => question(`${at} Q${i + 1}`, q, body));
@@ -125,11 +134,12 @@ const exam = {
     check(count(body) >= 120 && x.questions.length >= 4, at, 'too short');
     x.questions.forEach((q, i) => question(`${at} Q${i + 1}`, q, body));
   },
-  'L-1': (at, x) => { recording(at, x); check(x.meta.plays === 2 && count(x.script.join(' ')) >= 700 && points(x.questions) === 18 && x.questions.length >= 9 && x.questions.some((q) => q.open), at, `${count(x.script.join(' '))} words, ${points(x.questions)} points, ${x.questions.length} questions`); },
+  'L-1': (at, x) => { recording(at, x); timed(at, x, LENGTH.long); check(x.meta.plays === 2 && count(x.script.join(' ')) >= 700 && points(x.questions) === 18 && x.questions.length >= 9 && x.questions.some((q) => q.open), at, `${count(x.script.join(' '))} words, ${points(x.questions)} points, ${x.questions.length} questions`); },
   'L-2': (at, x) => short(at, x),
   'L-3': (at, x) => short(at, x),
   'W-1': (at, x) => {
     x.docs.forEach((d) => { sourced(at, d.source); once(seen.text, norm(d.text.join(' ')).slice(0, 200), at, 'same document'); });
+    check(total(x.docs) >= LENGTH.dossier, at, `dossier of ${total(x.docs)} words, need ${LENGTH.dossier}`);
     const n = count(x.model.join(' ')), src = norm(x.docs.map((d) => d.text.join(' ')).join(' '));
     check(x.docs.length === 2 && x.minWords === 200 && x.maxWords === 240 && n >= 200 && n <= 240, at, `model of ${n} words`);
     const w = norm(x.model.join(' ')).split(' ');
@@ -143,6 +153,7 @@ const exam = {
     check(subjects.length === (subject(x.id) > 40 ? 2 : 1), at, `${subjects.length} subject(s)`);
     for (const s of subjects) {
       check(s.docs.length >= 2 && s.followUps.length >= 3 && s.model.length >= 4, at, 'documents, questions or outline');
+      check(total(s.docs) >= LENGTH.dossier, at, `dossier of ${total(s.docs)} words, need ${LENGTH.dossier}`);
       s.docs.forEach((d) => { sourced(at, d.source); check(count(d.text.join(' ')) >= 150, at, `document of ${count(d.text.join(' '))} words`); });
     }
   },
@@ -156,7 +167,7 @@ function recording(at, x) {
 }
 const shorts = {};
 function short(at, x) {
-  recording(at, x);
+  recording(at, x); timed(at, x, LENGTH.short);
   check(x.meta.plays === 1 && count(x.script.join(' ')) >= 150 && x.questions.every((q) => q.options && q.options.length === 3), at, 'short extract');
   const s = shorts[subject(x.id)] || (shorts[subject(x.id)] = { q: 0, p: 0 }); s.q += x.questions.length; s.p += points(x.questions);
 }
@@ -169,7 +180,7 @@ const own = {
     if (body) sourced(at, x.source);
     check(x.questions.length >= min, at, `${x.questions.length} questions`);
     x.questions.forEach((q, i) => {
-      const k = q.kind || (q.given ? 'reformulate' : q.open ? 'open' : q.cite ? 'justify' : 'choice');
+      const k = q.kind || (q.open ? 'open' : q.cite ? 'justify' : 'choice');
       kinds.set(k, (kinds.get(k) || 0) + 1);
       once(seen.stem, norm(`${q.stem} ${q.given || ''} ${q.kind === 'cloze' ? q.text : ''}`), `${at} Q${i + 1}`, 'same question');
       question(`${at} Q${i + 1}`, q, body, false);
@@ -237,6 +248,7 @@ for (const [u, n] of Object.entries(unitVocab)) check(n >= 2.5 * course.quotas.s
 for (let s = 1; s <= 50; s++) {
   const id = String(s).padStart(2, '0');
   for (const k of Object.keys(exam)) check(seen.item.has(`${k[0]}${id}${k.slice(1)}`), `Subject ${s}`, `${k} is on no day`);
+  check(sound[s] <= LENGTH.sound, `Subject ${s} CO`, `${Math.round(sound[s])} s of recordings, at most ${LENGTH.sound}`);
   check(shorts[s] && shorts[s].q === 7 && shorts[s].p === 7, `Subject ${s} CO 2`, 'seven questions, seven points');
 }
 for (const n of nodes) check([...seen.grammar.keys()].filter((id) => id.startsWith(`${n.id}-`)).length === n.taught, `grammar ${n.id}`, `taught ${n.taught} does not match the days`);
