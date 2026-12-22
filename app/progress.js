@@ -6,18 +6,21 @@
  * a review item done. A module is done when
  * the day's plan for the chosen intensity is covered; the day when every module is.
  */
-import { DAYS, answerKey, grammarKey, productionKey, recordId } from './state.js';
+import { MAX_DAYS, answerKey, grammarKey, productionKey, recordId } from './state.js';
 import { nodeOf } from './course.js';
-import { isCorrect } from './answers.js';
+import { isCorrect, graded } from './answers.js';
+
+/** Where a module's answers are kept: the workshop's with the reading ones (its items have ids of their own). */
+const store = (S, module) => S[module === 'atelier' ? 'reading' : module];
 
 export function questionState(S, module, day, item, q) {
-  const v = S[module][answerKey(day, recordId(item), q)];
+  const v = store(S, module)[answerKey(day, recordId(item), q)];
   return v === undefined || v === null ? null : { selected: v, correct: isCorrect(item.questions[q], v) };
 }
 
 export function itemState(S, module, day, item) {
-  if (module === 'reading' || module === 'listening') {
-    const answered = item.questions.filter((_, q) => S[module][answerKey(day, recordId(item), q)] !== undefined).length;
+  if (module === 'reading' || module === 'listening' || module === 'atelier') {
+    const answered = item.questions.filter((_, q) => store(S, module)[answerKey(day, recordId(item), q)] !== undefined).length;
     return { done: answered === item.questions.length, answered, total: item.questions.length };
   }
   const recs = S[module].filter((r) => r.day === day && r.contentId === recordId(item));
@@ -37,14 +40,16 @@ export function dayProgress(S, day, plan) {
     production: { done: Math.min(plan.targets.production, doneProd * 2), total: plan.targets.production },
     reading: { done: count('reading', plan.reading), total: plan.reading.length },
     listening: { done: count('listening', plan.listening), total: plan.listening.length },
+    atelier: { done: count('atelier', plan.atelier), total: plan.atelier.length },
     writing: { done: count('writing', plan.writing), total: plan.writing.length },
     speaking: { done: count('speaking', plan.speaking), total: plan.speaking.length },
     application: { done: count('application', plan.application), total: plan.application.length },
     vocab: { done: plan.vocab.filter((c) => chunkMark(S, day.day, c.id)).length, total: plan.vocab.length },
     review: { done: Math.min(plan.targets.review, reviewDone(S, day.day)), total: plan.targets.review }
   };
-  const parts = Object.values(m);
-  const fraction = parts.reduce((s, x) => s + (x.total ? Math.min(1, x.done / x.total) : 1), 0) / parts.length;
+  // Days have their own shape: a module with nothing due does not count.
+  const parts = Object.values(m).filter((x) => x.total);
+  const fraction = parts.reduce((s, x) => s + Math.min(1, x.done / x.total), 0) / (parts.length || 1);
   return { modules: m, fraction, complete: parts.every((x) => x.done >= x.total) };
 }
 
@@ -53,7 +58,7 @@ export function studyDays(S) {
   const days = new Map();
   const touch = (day, at) => {
     const d = Number(day);
-    if (!(d >= 1 && d <= DAYS)) return;
+    if (!(d >= 1 && d <= MAX_DAYS)) return;
     const x = days.get(d) || { day: d, first: null, last: null, records: 0 };
     x.records++;
     if (at) { if (!x.first || at < x.first) x.first = at; if (!x.last || at > x.last) x.last = at; }
@@ -74,12 +79,12 @@ export function grammarAccuracy(S) {
   return { correct: v.filter((x) => x.correct).length, answered: v.length };
 }
 
-/** Correct / answered for reading or listening on the given loaded days. */
+/** Correct / answered for reading, listening or the workshop on the given loaded days (questions with a wrong answer only). */
 export function choiceAccuracy(S, module, loadedDays) {
   let correct = 0, answered = 0;
-  for (const day of loadedDays) for (const item of day.items[module]) item.questions.forEach((q, i) => {
-    const v = S[module][answerKey(day.day, recordId(item), i)];
-    if (v === undefined) return;
+  for (const day of loadedDays) for (const item of day.items[module] || []) item.questions.forEach((q, i) => {
+    const v = store(S, module)[answerKey(day.day, recordId(item), i)];
+    if (v === undefined || !graded(q)) return;
     answered++; if (isCorrect(q, v)) correct++;
   });
   return { correct, answered };

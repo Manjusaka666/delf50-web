@@ -4,7 +4,7 @@ const p = (n, one, other = one + 's') => (Math.abs(n) === 1 ? one : other);
 const list = (xs) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`);
 
 export default {
-  'meta.description': 'DELF B1 · B2 · DALF C1 in 50 days: grammar, reading, listening, writing, speaking and interaction on a fixed daily route. Switch level any time.',
+  'meta.description': 'DELF B1 · B2 · DALF C1: grammar, reading, listening, writing, speaking and interaction on a fixed daily route. Switch level any time.',
   'meta.noscript': 'DELF50 needs JavaScript.',
 
   'module.grammar': 'Grammar', 'module.production': 'Output practice', 'module.reading': 'Reading', 'module.listening': 'Listening', 'module.writing': 'Writing',
@@ -32,8 +32,8 @@ export default {
   'settings.voiceSample': 'Bonjour ! Je vais lire les documents sonores de votre préparation au DELF.',
 
   'auth.welcome': 'Welcome back', 'auth.create': 'Create your account',
-  'auth.leadLogin': 'Sign in to continue your 50-day course.',
-  'auth.leadRegister': 'Sign up to start the 50-day DELF B1, B2 or DALF C1 course; you can switch level any time. Every answer, text and recording is saved to your account as you go, so you can pick up on any device.',
+  'auth.leadLogin': 'Sign in to continue your course.',
+  'auth.leadRegister': 'Sign up to start the 50-day DELF B1 or B2 course, or the 75-day DALF C1 course; you can switch level any time. Every answer, text and recording is saved to your account as you go, so you can pick up on any device.',
   'auth.login': 'Sign in', 'auth.register': 'Sign up', 'auth.mode': 'Sign in or sign up',
   'auth.name': 'Name', 'auth.namePh': 'What should we call you?', 'auth.email': 'Email', 'auth.password': 'Password', 'auth.passwordMin': ' (at least 8 characters)',
   'auth.submitLogin': 'Sign in', 'auth.submitRegister': 'Sign up and start', 'auth.wait': 'One moment…',
@@ -135,7 +135,7 @@ export default {
   'progress.sentenceUnit': '', 'progress.production': 'Sentences produced', 'progress.errors': 'Mistakes to review', 'progress.accuracy': 'Accuracy',
   'progress.mastery': 'Grammar mastery', 'progress.weakestFirst': 'weakest first',
   'progress.remedial': ({ list: xs }) => `Days 41–50 practise the three grammar points from Days 1–30 with the lowest accuracy — currently ${xs.join(' · ')}.`,
-  'progress.fifty': '50 days', 'progress.log': 'Study log',
+  'progress.log': 'Study log',
   'progress.col.day': 'Day', 'progress.col.theme': 'Theme', 'progress.col.done': 'Done', 'progress.col.first': 'First', 'progress.col.last': 'Latest',
 
   'archive.title': 'Archive', 'archive.back': 'Archive', 'archive.open': ({ d }) => `Open Jour ${d}`,
@@ -163,5 +163,43 @@ export default {
   'guide.m.speaking': 'Record to the target length; recordings are saved to your account. You can also do a timed round.',
   'guide.m.application': 'Use the given expressions to handle the situation or mediation task; key words light up as you use them.',
   'guide.m.vocab': 'High-frequency phrases from the day’s material: read the meaning and the example, then type the missing French. Spelling must be exact (accents included); spaces and capitals don’t count. Right counts as “remembered”; wrong or “show answer” counts as “again”, and the chunk comes back.',
-  'guide.m.review': 'Grammar questions and chunks from earlier days come back at intervals of 1, 3, 7, 14, 21, 30 and 45 days (chunks are typed here too); wrong grammar answers go to your mistakes.'
+  'guide.m.review': 'Grammar questions and chunks from earlier days come back at intervals of 1, 3, 7, 14, 21, 30 and 45 days (chunks are typed here too); wrong grammar answers go to your mistakes.',
+
+  // ── workshop exercises (views/exercise.js) ──
+  'ex.title': 'Exercises',
+  'ex.check': 'Check',
+  'ex.compare': 'Submit and compare',
+  'ex.done': 'Done',
+  'ex.multi': 'There may be several right answers; you need all of them.',
+  'ex.find': 'Tap the passages of the text that answer the question; there may be more than one.',
+  'ex.order': 'Put the lines in order with the arrows, then check.',
+  'ex.cloze': 'Type the missing words; accents count.',
+  'ex.clozeFree': 'Type the word you find best, then compare it with the author’s: different does not mean wrong.',
+  'ex.plural': 'There is no single answer: choose the reading you would defend and justify it from the text.',
+  'ex.defend': 'Your case (at least 8 words, ideally quoting the text)',
+  'ex.defendFirst': 'Choose a reading first, then justify it (at least 8 words).',
+  'ex.dictee': 'Write down what you hear; replay it as often as you like',
+  'ex.rewrite': 'Rewrite the whole sentence',
+  'ex.listen': 'Play the passage',
+  'ex.pickFirst': 'Choose first.',
+  'ex.pairAll': 'Make a choice for every line.',
+  'ex.fillAll': 'Fill every gap.',
+  'ex.missed': 'missed',
+  'ex.extra': 'not this one',
+  'ex.rightOrder': 'The right order',
+  'ex.also': 'Also possible',
+  'ex.yourCase': 'Your case',
+  'ex.yourText': 'Your text',
+  'ex.oneWay': 'One way to write it',
+  'ex.up': 'Move up',
+  'ex.down': 'Move down',
+  'ex.write': ({ min, max }) => `Write ${min}–${max} words`, 'ex.length': ({ min, max }) => `Please write between ${min} and ${max} words.`,
+  'ex.heard': ({ n }) => `The passage · ${n}% right`, 'ex.gap': ({ n }) => `Gap ${n}`,
+  'module.atelier': 'Workshop', 'unit.atelier': 'set|sets',
+  'progress.allDays': ({ n }) => `${n} days`,
+  'progress.remedialLong': ({ list: xs }) => `Review units practise the three grammar points with the lowest accuracy — currently ${xs.join(' · ')}.`,
+  'grammar.remedialLong': ({ list: xs }) => `Today’s remedial practice targets your weakest grammar points so far: ${xs.join(' · ')}. The questions continue where each point’s bank left off.`,
+  'guide.m.atelier': 'Ordering, matching, gaps, dictation, rewriting, picking out sentences, weighing several readings: the exercises change from day to day. Some have no single answer: make your case, then compare it with other readings.',
+  'guide.m.grammarLong': 'Each answer shows its explanation at once, and wrong answers go to your mistakes. Review units adapt to your three weakest grammar points.',
+  'guide.m.reviewLong': 'Grammar questions and chunks from earlier days come back after 1, 3, 7, 14, 30 and 60 days; wrong grammar answers go to your mistakes.'
 };

@@ -1,11 +1,11 @@
 /** The archive: everything recorded on a day — answers, texts and recordings, with their times. */
 import { store, refresh } from '../store.js';
-import { getCourse, loadDay, node, loadQuestions } from '../course.js';
+import { getCourse, loadDay, node, loadQuestions, itemsOf } from '../course.js';
 import { studyDays, itemState, questionState, chunkMark } from '../progress.js';
 import { html, icon, pad2, frText, fmtDateTime, fmtDuration, LETTERS, moduleName } from '../ui.js';
 import { t } from '../i18n.js';
 import { empty, clip, listenAction } from './common.js';
-import { kindOf } from '../answers.js';
+import { graded, inWords, expected } from '../answers.js';
 
 export async function archiveView(d) {
   const course = getCourse();
@@ -21,14 +21,14 @@ export async function archiveView(d) {
     for (const c of src.vocab) srcChunks.set(c.id, c);
   }
 
-  const choices = (module) => day.items[module].map((it) => {
+  const choices = (module) => itemsOf(day, module).map((it) => {
     const st = itemState(store.S, module, d, it);
     if (!st.answered) return '';
     return html`<div class="arc-item">
-      <p class="arc-head"><a href="#/day/${d}/${module}/${day.items[module].indexOf(it) + 1}" lang="fr">${frText(it.title)}</a><span class="muted">${t('common.answeredOf', { n: st.answered, total: it.questions.length })}</span></p>
+      <p class="arc-head"><a href="#/day/${d}/${module}/${itemsOf(day, module).indexOf(it) + 1}" lang="fr">${frText(it.title)}</a><span class="muted">${t('common.answeredOf', { n: st.answered, total: it.questions.length })}</span></p>
       <ol class="arc-qs">${it.questions.map((q, i) => {
         const s = questionState(store.S, module, d, it, i);
-        return s ? html`<li class="${s.correct ? 'ok' : 'bad'}" lang="fr">${icon(s.correct ? 'check' : 'cross')}<span>${frText(q.stem)}<br><small>${kindOf(q) === 'open' ? html`${frText(s.selected)}${s.correct ? '' : html` → ${frText(q.model)}`}` : html`${LETTERS[kindOf(q) === 'cite' ? s.selected.c : s.selected]}. ${frText(q.options[kindOf(q) === 'cite' ? s.selected.c : s.selected])}${kindOf(q) === 'cite' ? html` · « ${frText(s.selected.j)} »` : ''}${s.correct ? '' : html` → ${LETTERS[q.answer]}. ${frText(q.options[q.answer])}${kindOf(q) === 'cite' ? html` · « ${frText(q.cite)} »` : ''}`}`}</small></span></li>` : '';
+        return s ? html`<li class="${s.correct ? 'ok' : 'bad'}" lang="fr">${icon(s.correct ? 'check' : 'cross')}<span>${frText(q.stem)}<br><small>${frText(inWords(q, s.selected))}${s.correct || !graded(q) ? '' : html` → ${frText(inWords(q, expected(q)))}`}</small></span></li>` : '';
       })}</ol>
     </div>`;
   });
@@ -52,7 +52,7 @@ export async function archiveView(d) {
       grammar.length && html`<section><h2 class="section-title"><span>Grammaire</span>${moduleName('grammar')} <small>${t('common.correctOf', { n: grammar.filter((g) => g.correct).length, total: grammar.length })}</small></h2>
         <ol class="arc-qs">${grammar.map((g) => qline(questions.get(g.contentId), g.selectedIndex, g.correct, g.answeredAt))}</ol></section>`,
       prod.length && html`<section><h2 class="section-title"><span>Production</span>${moduleName('production')}</h2><p>${prod.map(([n, c]) => html`<span class="tag">${n ? n.name : ''} · ${t('archive.prompts', { n: c })}</span>`)}</p></section>`,
-      ...['reading', 'listening'].map((m) => { const xs = choices(m).filter(String); return xs.length && html`<section><h2 class="section-title"><span>${m === 'reading' ? 'Lecture' : 'Écoute'}</span>${moduleName(m)}</h2>${xs}</section>`; }),
+      ...['reading', 'listening', 'atelier'].map((m) => { const xs = choices(m).filter(String); return xs.length && html`<section><h2 class="section-title"><span>${{ reading: 'Lecture', listening: 'Écoute', atelier: 'Atelier' }[m]}</span>${moduleName(m)}</h2>${xs}</section>`; }),
       ...['writing', 'application'].map((m) => { const xs = texts(m); return xs.length && html`<section><h2 class="section-title"><span>${m === 'writing' ? 'Écrit' : 'Interaction'}</span>${moduleName(m)}</h2>${xs}</section>`; }),
       speaking.length && html`<section><h2 class="section-title"><span>Oral</span>${moduleName('speaking')}</h2><ul class="rounds">${speaking.map((r) => html`<li class="round">
         <span class="round-when" lang="fr">${frText(r.title)}</span><span class="muted">${fmtDateTime(r.at)} · ${fmtDuration(r.sec)}</span>

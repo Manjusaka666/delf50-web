@@ -49,6 +49,9 @@ const P = {
   cross: '<path d="M6 6l12 12M18 6 6 18"/>',
   left: '<path d="M15 5l-7 7 7 7"/>',
   right: '<path d="m9 5 7 7-7 7"/>',
+  up: '<path d="m5 15 7-7 7 7"/>',
+  down: '<path d="m5 9 7 7 7-7"/>',
+  atelier: '<path d="M4 20 14.5 9.5M12 7l5 5M14.5 4.5l5 5 1.5-1.5a2 2 0 0 0 0-2.8L18.8 3a2 2 0 0 0-2.8 0zM4 4h5M4 8h3"/>',
   play: '<path d="M7 4.5v15l12.5-7.5z"/>',
   pause: '<path d="M7 4.5h3.5v15H7zM13.5 4.5H17v15h-3.5z"/>',
   stop: '<rect x="6" y="6" width="12" height="12" rx="1.5"/>',
@@ -66,7 +69,7 @@ export const icon = (name, cls = '') => raw(`<svg class="i ${cls}" viewBox="0 0 
 
 /** The modules' French names (the course's own language, the same in every interface language). */
 export const MODULE_FR = {
-  grammar: 'Grammaire', production: 'Production', reading: 'Compréhension écrite', listening: 'Compréhension de l’oral',
+  grammar: 'Grammaire', production: 'Production', reading: 'Compréhension écrite', atelier: 'Atelier', listening: 'Compréhension de l’oral',
   writing: 'Production écrite', speaking: 'Production orale', application: 'Interaction', vocab: 'Lexique', review: 'Révision'
 };
 

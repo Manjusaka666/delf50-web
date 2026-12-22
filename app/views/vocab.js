@@ -33,7 +33,7 @@ export async function vocabView(d) {
         <p class="muted">${t('vocab.summary', { done: m.done, total: m.total, known, again })}${t('vocab.how')}</p>
       </header>
       <div class="split">
-        <div>${c ? recallCard(c, { meta: `${c.id.slice(-2)} / ${pad2(all.length)}${all.indexOf(c) >= due() ? ` · ${t('common.optional')}` : ''}`, typed, result })
+        <div>${c ? recallCard(c, { meta: `${pad2(all.indexOf(c) + 1)} / ${pad2(all.length)}${all.indexOf(c) >= due() ? ` · ${t('common.optional')}` : ''}`, typed, result })
           : html`<section class="qcard done-card"><p class="display-xs">${t('vocab.allDone')}</p><p class="muted">${t('vocab.allDoneNote')}</p>
             <div class="qnav end"><a class="btn" href="#/day/${d}">${t('common.backToday')} ${icon('right')}</a></div></section>`}</div>
         <aside class="side">

@@ -1,21 +1,28 @@
 #!/usr/bin/env node
 'use strict';
 /**
- * Validates the DALF C1 course (course/c1/) against the official paper, as
- * check-course.js does for the DELF levels. Every day is a full paper:
+ * Validates the DALF C1 course (course/c1/), as check-course.js does for the
+ * DELF levels. The course has 75 days in 25 stages of three days, no two days
+ * planned alike; every fifth stage holds two mock papers. It checks:
  *
- *   CO  Exercise 1, one long recording heard twice, 18 points, multiple choice
- *       and open questions; Exercise 2, two short extracts heard once, 7 points,
- *       multiple choice.
- *   CE  one text of ideas, 25 points: multiple choice, open questions, true or
- *       false with a quotation; the quotation is in the text, word for word.
- *   PE  a synthèse of two documents in 200–240 words, then an essay of 250 or more.
- *   PO  an exposé from a set of documents (two subjects to choose from in the
- *       mock exams), then the discussion.
+ *   The exam material. Each of the 50 subjects is a complete paper, spread over
+ *   its stage and present exactly once:
+ *     CO  Exercise 1, one long recording heard twice, 18 points, multiple choice
+ *         and open questions; Exercise 2, two short extracts heard once, 7
+ *         points, multiple choice.
+ *     CE  one text of ideas, 25 points: multiple choice, open questions, true or
+ *         false with a quotation; the quotation is in the text, word for word.
+ *     PE  a synthèse of two documents in 200–240 words, then an essay of 250 or more.
+ *     PO  an exposé from a set of documents (two subjects to choose from in the
+ *         mock exams), then the discussion.
+ *   The authentic documents, the serial and the workshop: every exercise is
+ *   sound for its kind, its key marks right and a wrong answer marks wrong, and
+ *   what an explanation quotes is in the text.
+ *   The variety: titles, stems and tasks do not repeat, no day has the plan of
+ *   another, and no exercise kind dominates the workshop.
  *
- * and a page of French literature. Every text and recording names its source.
- * The model synthèse keeps to the length asked for and copies nothing from the
- * documents.
+ * Every text and recording names its source. The model synthèse keeps to the
+ * length asked for and copies nothing from the documents.
  *
  * Run: node scripts/check-dalf.js
  */
@@ -37,14 +44,33 @@ const count = (s) => plain(s).split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)
 const points = (qs) => qs.reduce((n, q) => n + q.pts, 0);
 const sourced = (where, s) => check(s && s.label && /^https:\/\//.test(s.url || ''), where, 'no source');
 
-function question(where, q, body) {
+/** What makes each kind of workshop exercise sound (the kinds are described in app/answers.js). */
+const inText = (body, t) => t.split(/\s*(?:…|\[[^\]]*\])\s*/).every((p) => norm(body).includes(norm(p)));
+const KINDS = {
+  multi: (q) => q.options.length >= 4 && new Set(q.options).size === q.options.length && q.key.length >= 2 && q.key.length < q.options.length && q.key.every((i) => q.options[i]),
+  order: (q) => q.lines.length >= 4 && new Set(q.lines).size === q.lines.length,
+  match: (q) => q.left.length >= 3 && q.right.length >= 2 && new Set(q.right).size === q.right.length && new Set(q.left).size === q.left.length && q.key.length === q.left.length && q.key.every((i) => q.right[i] != null) && new Set(q.key).size > 1,
+  cloze: (q) => { const gaps = [...q.text.matchAll(/\[\[([^\]]+)\]\]/g)].map((m) => m[1].split('|')[0]); return gaps.length >= 1 && (!q.bank || gaps.every((g) => q.bank.includes(g))); },
+  find: (q, body) => q.segs.length >= 3 && q.key.length >= 1 && q.key.length < q.segs.length && (!body || q.key.every((i) => inText(body, q.segs[i]))),
+  dictee: (q) => q.to > q.from && q.to - q.from < 40 && count(q.text) >= 8 && fs.existsSync(path.join(__dirname, '..', 'audio/c1', `${q.audio}.mp3`)),
+  plural: (q) => q.options.length >= 3 && q.notes.length === q.options.length && q.notes.every((x) => plain(x).length > 15),
+  write: (q) => q.min > 0 && q.max > q.min && q.models.length >= 1 && q.models.every((m) => { const n = count(m); return n >= q.min && n <= q.max; })
+};
+
+function question(where, q, body, three = true) {
   check(q.stem && plain(q.stem).length > 5, where, 'empty stem');
-  check(q.why && plain(q.why).length > 10, where, 'no explanation');
+  check(q.kind === 'plural' || q.kind === 'write' || (q.why && plain(q.why).length > 10), where, 'no explanation');
+  if (q.kind) {
+    check(KINDS[q.kind] && KINDS[q.kind](q, body), where, `unsound ${q.kind} exercise`);
+    if (!['plural', 'write'].includes(q.kind)) check(answers.isCorrect(q, answers.expected(q)), where, `${q.kind}: its own key marks wrong`);
+    return;
+  }
   if (q.open) {
     check(Array.isArray(q.accept) && q.accept.length && q.accept.every((g) => Array.isArray(g) && g.length), where, 'open question without accepted elements');
     check(q.need >= 1 && q.need <= q.accept.length, where, `need ${q.need}`);
-    check(q.model && answers.isCorrect(q, answers.expected(q)), where, 'the model answer lacks the expected elements');
+    for (const m of [answers.expected(q), ...(q.models || [])]) check(q.model && answers.isCorrect(q, m), where, `a model answer lacks the expected elements: ${m}`);
     check(!answers.isCorrect(q, q.stem), where, 'the question contains its answer');
+    if (q.given) check(!answers.isCorrect(q, q.given), where, 'the sentence to rewrite is already accepted');
     return;
   }
   check(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.options.length, where, `invalid key ${q.answer}`);
@@ -52,9 +78,9 @@ function question(where, q, body) {
   check(new Set(q.options.map((o) => o.trim())).size === q.options.length, where, 'duplicate options');
   if (q.cite) {
     check(q.options.join() === 'Vrai,Faux', where, 'a justified question is true or false');
-    check(q.cite.split(/\s*(?:…|\[…\])\s*/).every((p) => norm(body).includes(norm(p))), where, `quotation not in the text: ${q.cite}`);
+    check(inText(body, q.cite), where, `quotation not in the text: ${q.cite}`);
     check(answers.isCorrect(q, answers.expected(q)) && !answers.isCorrect(q, { c: q.answer, j: q.stem }), where, 'the quotation cannot be told from the statement');
-  } else check(q.options.length === 3, where, `${q.options.length} options`);
+  } else check(three ? q.options.length === 3 : q.options.length >= 3, where, `${q.options.length} options`);
 }
 
 // ── Grammar banks ──
@@ -71,82 +97,147 @@ for (const n of nodes) {
 }
 check(nodes.length === 20, 'grammar', `${nodes.length} nodes, need 20`);
 
-// ── Days ──
-const seen = { text: new Map(), chunk: new Map(), grammar: new Map() };
+// ── The exam material: 50 subjects, each piece of which is on one day ──
+const seen = { text: new Map(), chunk: new Map(), grammar: new Map(), item: new Map(), title: new Map(), stem: new Map(), plan: new Map() };
 const once = (map, k, where, what) => { check(!map.has(k), where, `${what} also on ${map.get(k)}`); map.set(k, where); };
 const tells = { n: 0, longest: 0 };
+const EXAM = /^[RLWSA]\d\d-\d$/;
+const subject = (id) => Number(id.slice(1, 3));
+
+const exam = {
+  'R-1': (at, x) => {
+    const body = x.text.join(' ');
+    sourced(at, x.source); once(seen.text, norm(body).slice(0, 200), at, 'same text');
+    check(count(body) >= 700 && points(x.questions) === 25, at, `${count(body)} words, ${points(x.questions)} points`);
+    check(x.questions.length >= 11 && x.questions.some((q) => q.open) && x.questions.some((q) => q.cite) && x.questions.some((q) => !q.open && !q.cite), at, 'question types');
+    check(x.questions.filter((q) => q.cite).every((q) => q.pts === 2), at, 'a justified true or false is worth 2 points');
+    x.questions.forEach((q, i) => question(`${at} Q${i + 1}`, q, body));
+  },
+  'R-2': (at, x) => {
+    const body = x.text.join(' ');
+    sourced(at, x.source); once(seen.text, norm(body).slice(0, 200), at, 'same text');
+    check(count(body) >= 120 && x.questions.length >= 4, at, 'too short');
+    x.questions.forEach((q, i) => question(`${at} Q${i + 1}`, q, body));
+  },
+  'L-1': (at, x) => { recording(at, x); check(x.meta.plays === 2 && count(x.script.join(' ')) >= 700 && points(x.questions) === 18 && x.questions.length >= 9 && x.questions.some((q) => q.open), at, `${count(x.script.join(' '))} words, ${points(x.questions)} points, ${x.questions.length} questions`); },
+  'L-2': (at, x) => short(at, x),
+  'L-3': (at, x) => short(at, x),
+  'W-1': (at, x) => {
+    x.docs.forEach((d) => { sourced(at, d.source); once(seen.text, norm(d.text.join(' ')).slice(0, 200), at, 'same document'); });
+    const n = count(x.model.join(' ')), src = norm(x.docs.map((d) => d.text.join(' ')).join(' '));
+    check(x.docs.length === 2 && x.minWords === 200 && x.maxWords === 240 && n >= 200 && n <= 240, at, `model of ${n} words`);
+    const w = norm(x.model.join(' ')).split(' ');
+    const copied = w.findIndex((_, i) => i + 10 <= w.length && src.includes(w.slice(i, i + 10).join(' ')));
+    check(copied < 0, at, `copies the documents: ${w.slice(copied, copied + 10).join(' ')}`);
+    check(!w.some((y) => /^(je|j|mon|ma|mes|moi)$/.test(y)), at, 'speaks in the first person');
+  },
+  'W-2': (at, x) => { check(x.minWords === 250 && count(x.model.join(' ')) >= 250 && x.docs.length === 2, at, `model of ${count(x.model.join(' '))} words`); once(seen.text, norm(x.prompt), at, 'same task'); },
+  'S-1': (at, x) => {
+    const subjects = x.subjects || [x];
+    check(subjects.length === (subject(x.id) > 40 ? 2 : 1), at, `${subjects.length} subject(s)`);
+    for (const s of subjects) {
+      check(s.docs.length >= 2 && s.followUps.length >= 3 && s.model.length >= 4, at, 'documents, questions or outline');
+      s.docs.forEach((d) => { sourced(at, d.source); check(count(d.text.join(' ')) >= 150, at, `document of ${count(d.text.join(' '))} words`); });
+    }
+  },
+  'S-2': (at, x) => check(x.trigger.text.length && x.followUps.length, at, 'no text'),
+  'A-1': (at, x) => check(x.task && x.chunks.length && x.model.length, at, 'incomplete')
+};
+function recording(at, x) {
+  sourced(at, x.source); once(seen.text, norm(x.script.join(' ')).slice(0, 200), at, 'same recording');
+  check(x.script.length === x.who.length, at, 'speakers');
+  x.questions.forEach((q, i) => question(`${at} Q${i + 1}`, q, x.script.join(' ')));
+}
+const shorts = {};
+function short(at, x) {
+  recording(at, x);
+  check(x.meta.plays === 1 && count(x.script.join(' ')) >= 150 && x.questions.every((q) => q.options && q.options.length === 3), at, 'short extract');
+  const s = shorts[subject(x.id)] || (shorts[subject(x.id)] = { q: 0, p: 0 }); s.q += x.questions.length; s.p += points(x.questions);
+}
+
+// ── What the course adds: documents, the serial, the workshop, free writing and speaking ──
+const kinds = new Map();
+const own = {
+  text: (at, x, min) => {
+    const body = x.text ? x.text.join(' ') : '';
+    if (body) sourced(at, x.source);
+    check(x.questions.length >= min, at, `${x.questions.length} questions`);
+    x.questions.forEach((q, i) => {
+      const k = q.kind || (q.given ? 'reformulate' : q.open ? 'open' : q.cite ? 'justify' : 'choice');
+      kinds.set(k, (kinds.get(k) || 0) + 1);
+      once(seen.stem, norm(`${q.stem} ${q.given || ''} ${q.kind === 'cloze' ? q.text : ''}`), `${at} Q${i + 1}`, 'same question');
+      question(`${at} Q${i + 1}`, q, body, false);
+    });
+  },
+  D: (at, x) => { own.text(at, x, 4); check(count(x.text.join(' ')) >= 60, at, `${count(x.text.join(' '))} words`); once(seen.text, norm(x.text.join(' ')).slice(0, 200), at, 'same text'); },
+  F: (at, x) => { own.text(at, x, 3); check(count(x.text.join(' ')) >= 300, at, `${count(x.text.join(' '))} words`); once(seen.text, norm(x.text.join(' ')).slice(0, 200), at, 'same text'); },
+  T: (at, x) => own.text(at, x, 1),
+  M: (at, x) => { const n = count(x.model.join(' ')); check(x.prompt && x.checklist.length >= 3 && n >= x.minWords && n <= x.maxWords, at, `model of ${n} words for ${x.minWords}–${x.maxWords}`); },
+  O: (at, x) => check(x.prompt && x.followUps.length >= 2 && x.checklist.length >= 3 && x.model.length >= 3 && x.targetSeconds >= 60, at, 'incomplete')
+};
+
+// ── Days ──
+const MODULES = { reading: 'RDF', listening: 'L', atelier: 'T', writing: 'WM', speaking: 'SO', application: 'A' };
+check(course.days === 75 && course.weeks.length === 25 && course.map.length === 75, 'course', 'needs 75 days in 25 stages');
+course.weeks.forEach((w, i) => check(w.n === i + 1 && w.from === 3 * i + 1 && w.to === w.from + 2 && w.title && w.about && !!w.review === ((i + 1) % 5 === 0), `Stage ${i + 1}`, 'dates or title'));
+check(course.phases.every((p, i) => p.about && p.from === (i ? course.phases[i - 1].to + 1 : 1)) && course.phases[course.phases.length - 1].to === 75, 'phases', 'do not cover the course');
 for (let day = 1; day <= course.days; day++) {
-  const D = String(day).padStart(2, '0'), at = `Day ${day}`;
+  const at = `Day ${day}`;
   let d;
-  try { d = read(`days/${D}.json`); } catch (e) { check(false, at, e.code || e.message); continue; }
-  const I = d.items, H = course.quotas.high;
-  check(d.day === day && d.title && d.canDo && d.phase && d.level && d.topic, at, 'curriculum entry incomplete');
+  try { d = read(`days/${String(day).padStart(2, '0')}.json`); } catch (e) { check(false, at, e.code || e.message); continue; }
+  const stage = course.weeks[Math.floor((day - 1) / 3)], m = course.map[day - 1];
+  check(d.day === day && d.week === stage.n && d.title && d.mot && d.phase && d.level && d.topic && d.function, at, 'curriculum entry incomplete');
+  check(m.day === day && m.title === d.title && m.phase === d.phase && m.kinds && m.minutes > 0, at, 'map entry');
   check(d.sources.every((s) => course.sources.some((x) => x.id === s)), at, 'unknown source');
-  for (const [m, l] of [['reading', 'R'], ['listening', 'L'], ['writing', 'W'], ['speaking', 'S'], ['application', 'A']]) {
-    check(I[m].length === H[m] && [...I[m]].sort((a, b) => (a.id < b.id ? -1 : 1)).every((x, i) => x.id === `${l}${D}-${i + 1}` && x.title), at, `${m}: items or ids`);
+  once(seen.title, norm(d.title), at, 'same title'); once(seen.title, norm(d.mot), at, 'same opening note');
+
+  const all = [];
+  for (const [mod, letters] of Object.entries(MODULES)) {
+    const items = d.items[mod];
+    check(items.every((x, i) => letters.includes(x.id[0]) && x.title && x.time > 0 && [1, 2, 3].includes(x.tier) && (!i || items[i - 1].tier <= x.tier)), at, `${mod}: ids, times or order of tiers`);
+    all.push(...items);
   }
-
-  const [ce, lit] = I.reading, ceText = ce.text.join(' ');
-  sourced(`${at} CE`, ce.source); sourced(`${at} literature`, lit.source);
-  once(seen.text, norm(ceText).slice(0, 200), `${at} CE`, 'same text'); once(seen.text, norm(lit.text.join(' ')).slice(0, 200), `${at} literature`, 'same text');
-  check(count(ceText) >= 700, `${at} CE`, `${count(ceText)} words`);
-  check(points(ce.questions) === 25, `${at} CE`, `${points(ce.questions)} points`);
-  check(ce.questions.length >= 11 && ce.questions.some((q) => q.open) && ce.questions.some((q) => q.cite) && ce.questions.some((q) => !q.open && !q.cite), `${at} CE`, 'question types');
-  check(ce.questions.filter((q) => q.cite).every((q) => q.pts === 2), `${at} CE`, 'a justified true or false is worth 2 points');
-  ce.questions.forEach((q, i) => question(`${at} CE Q${i + 1}`, q, ceText));
-  check(count(lit.text.join(' ')) >= 120 && lit.questions.length >= 4, `${at} literature`, 'too short');
-  lit.questions.forEach((q, i) => question(`${at} literature Q${i + 1}`, q, lit.text.join(' ')));
-
-  const [l1, l2, l3] = I.listening;
-  for (const x of I.listening) {
-    sourced(`${at} ${x.id}`, x.source); once(seen.text, norm(x.script.join(' ')).slice(0, 200), `${at} ${x.id}`, 'same recording');
-    check(x.script.length === x.who.length, `${at} ${x.id}`, 'speakers');
-    x.questions.forEach((q, i) => question(`${at} ${x.id} Q${i + 1}`, q, x.script.join(' ')));
+  check(d.path.length === all.length && new Set(d.path).size === all.length && all.every((x) => d.path.includes(x.id)), at, 'the path does not list the day’s items');
+  check(all.some((x) => x.tier === 1 && x.id[0] !== 'T') && all.some((x) => x.id[0] === 'T'), at, 'no core task or no workshop');
+  const time = (t) => all.filter((x) => x.tier <= t).reduce((n, x) => n + x.time, 0);
+  check(time(1) >= 25 && time(1) <= 130 && time(2) >= 90 && time(2) <= 280 && time(3) <= 400, at, `${time(1)} / ${time(2)} / ${time(3)} minutes`);
+  for (const x of all) {
+    const where = `${at} ${x.id}`;
+    once(seen.item, x.id, where, 'same item');
+    if (EXAM.test(x.id)) exam[`${x.id[0]}${x.id.slice(3)}`](where, x);
+    else { own[x.id[0]](where, x); once(seen.title, norm(`${x.id[0]} ${x.title}`), where, 'same title'); }
   }
-  check(l1.meta.plays === 2 && count(l1.script.join(' ')) >= 700 && points(l1.questions) === 18 && l1.questions.length >= 9 && l1.questions.some((q) => q.open), `${at} CO 1`, `${count(l1.script.join(' '))} words, ${points(l1.questions)} points, ${l1.questions.length} questions`);
-  check([l2, l3].every((x) => x.meta.plays === 1 && count(x.script.join(' ')) >= 150 && x.questions.every((q) => q.options && q.options.length === 3)), `${at} CO 2`, 'short extracts');
-  check(points([...l2.questions, ...l3.questions]) === 7 && l2.questions.length + l3.questions.length === 7, `${at} CO 2`, 'seven questions, seven points');
+  // the plan of the day: which pieces, in which order, and what the workshop asks
+  once(seen.plan, d.path.map((id) => { const x = all.find((y) => y.id === id); return EXAM.test(id) ? id[0] + id.slice(4) : (x.meta ? x.meta.genre : x.genre || x.part); }).join('>'), at, 'same plan');
 
-  const sy = I.writing.find((x) => x.maxWords), es = I.writing.find((x) => !x.maxWords);
-  sy.docs.forEach((x) => { sourced(`${at} synthèse`, x.source); once(seen.text, norm(x.text.join(' ')).slice(0, 200), `${at} synthèse`, 'same document'); });
-  const sn = count(sy.model.join(' ')), src = norm(sy.docs.map((x) => x.text.join(' ')).join(' '));
-  check(sy.docs.length === 2 && sy.minWords === 200 && sy.maxWords === 240 && sn >= 200 && sn <= 240, `${at} synthèse`, `model of ${sn} words`);
-  const w = norm(sy.model.join(' ')).split(' ');
-  const copied = w.findIndex((_, i) => i + 10 <= w.length && src.includes(w.slice(i, i + 10).join(' ')));
-  check(copied < 0, `${at} synthèse`, `copies the documents: ${w.slice(copied, copied + 10).join(' ')}`);
-  check(!norm(sy.model.join(' ')).split(' ').some((x) => /^(je|j|mon|ma|mes|moi)$/.test(x)), `${at} synthèse`, 'speaks in the first person');
-  check(es.minWords === 250 && count(es.model.join(' ')) >= 250 && es.docsOf === sy.id, `${at} essay`, `model of ${count(es.model.join(' '))} words`);
-  once(seen.text, norm(es.prompt), `${at} essay`, 'same task');
-
-  const [ex, li] = I.speaking, subjects = ex.subjects || [ex];
-  check(subjects.length === (day > 40 ? 2 : 1), `${at} exposé`, `${subjects.length} subject(s)`);
-  for (const s of subjects) {
-    check(s.docs.length >= 2 && s.followUps.length >= 3 && s.model.length >= 4, `${at} exposé`, 'documents, questions or outline');
-    s.docs.forEach((x) => { sourced(`${at} exposé`, x.source); check(count(x.text.join(' ')) >= 150, `${at} exposé`, `document of ${count(x.text.join(' '))} words`); });
-  }
-  check(li.trigger.text.length && li.followUps.length, `${at} lecture`, 'no text');
-  check(I.application[0].task && I.application[0].chunks.length && I.application[0].model.length, `${at} médiation`, 'incomplete');
-
-  if (day > 40) check(d.remedial === true && !d.grammar.length, at, 'a mock-exam day has no fixed grammar');
-  else {
-    check(d.grammar.length === H.grammar && d.grammar.every((id) => bank.has(id)), at, 'grammar questions');
-    d.grammar.forEach((id) => once(seen.grammar, id, at, `question ${id}`));
-  }
-  check(d.vocab.length === H.vocab, at, `${d.vocab.length} chunks`);
+  if (d.remedial) check(stage.review && !d.grammar && !d.focus, at, 'a remediation day has no fixed grammar');
+  else if (stage.review) check(!d.grammar.length, at, 'grammar on a mock-exam day');
+  else check(d.grammar.length >= course.quotas.standard.grammar && d.grammar.every((id) => bank.has(id)), at, 'grammar questions');
+  (d.grammar || []).forEach((id) => once(seen.grammar, id, at, `question ${id}`));
+  check(d.vocab.length >= course.quotas.standard.vocab, at, `${d.vocab.length} chunks`);
   d.vocab.forEach((c, i) => {
-    check(c.id === `V${D}-${String(i + 1).padStart(2, '0')}` && c.fr && c.zh && /^[^[]*\[\[[^\]]+\]\][^[]*$/.test(c.ex) && /^[RLWSA]\d{2}-\d$/.test(c.src), `${at} chunk ${i + 1}`, 'incomplete');
+    check(/^V\d{2}-\d{2}$/.test(c.id) && c.fr && c.zh && /^[^[]*\[\[[^\]]+\]\][^[]*$/.test(c.ex) && EXAM.test(c.src), `${at} chunk ${i + 1}`, 'incomplete');
     once(seen.chunk, norm(c.fr), at, `"${c.fr}"`);
   });
-  for (const q of [...I.reading, ...I.listening].flatMap((x) => x.questions)) {
+  for (const q of all.filter((x) => EXAM.test(x.id) && x.questions).flatMap((x) => x.questions)) {
     if (!q.options || q.options.length !== 3) continue;
     const len = q.options.map((o) => plain(o).length); tells.n++;
     if (len[q.answer] === Math.max(...len) && len.filter((x) => x === len[q.answer]).length === 1) tells.longest++;
   }
 }
+for (let s = 1; s <= 50; s++) {
+  const id = String(s).padStart(2, '0');
+  for (const k of Object.keys(exam)) check(seen.item.has(`${k[0]}${id}${k.slice(1)}`), `Subject ${s}`, `${k} is on no day`);
+  check(shorts[s] && shorts[s].q === 7 && shorts[s].p === 7, `Subject ${s} CO 2`, 'seven questions, seven points');
+}
+for (const n of nodes) check([...seen.grammar.keys()].filter((id) => id.startsWith(`${n.id}-`)).length === n.taught, `grammar ${n.id}`, `taught ${n.taught} does not match the days`);
+const kindTotal = [...kinds.values()].reduce((a, b) => a + b, 0);
+check(kinds.size >= 11, 'variety', `${kinds.size} kinds of exercise`);
+for (const [k, n] of kinds) check(n / kindTotal <= 0.28, 'variety', `${k}: ${Math.round((100 * n) / kindTotal)} % of the exercises`);
 check(tells.longest / tells.n <= 0.42, 'options', `the key is the longest option in ${Math.round((100 * tells.longest) / tells.n)} % of the questions (chance: 33 %)`);
 
 if (failures.length) {
   console.error(failures.slice(0, 60).join('\n') + `\n\n${failures.length} problem(s) in ${checks} checks.`);
   process.exit(1);
 }
-console.log(`course/c1/ (${course.id}) is valid: ${course.days} full DALF C1 papers, ${seen.text.size} texts and recordings, ${seen.chunk.size} chunks, ${bank.size} grammar questions — ${checks} checks.`);
+console.log(`course/c1/ (${course.id}) is valid: ${course.days} days, 50 full DALF C1 papers, ${kindTotal} workshop questions of ${kinds.size} kinds, ${seen.text.size} texts and recordings, ${seen.chunk.size} chunks, ${bank.size} grammar questions — ${checks} checks.`);

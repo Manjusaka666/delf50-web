@@ -17,7 +17,7 @@ export const levelLabel = (k) => t('intensity.hours', { h: getCourse().levels[k]
  */
 export async function dayContext(d) {
   const day = await loadDay(d);
-  if (day.remedial && !store.S.remedial[String(d)]) commit((S) => setRemedial(S, d, weakestNodes(S)), { quiet: true });
+  if (day.remedial && !store.S.remedial[String(d)]) commit((S) => setRemedial(S, d, weakestNodes(S, d)), { quiet: true });
   // Days 41–50 add optional B1→B2 bridge questions after the remediation.
   const ids = [...grammarIds(day, store.S), ...(day.bridge || [])], questions = await loadQuestions(ids);
   return {
@@ -41,10 +41,18 @@ export async function studiedProgress(extra = []) {
 export const triggerDoc = (doc) => (doc ? html`<figure class="trigger" lang="fr"><figcaption>${frText(doc.title)}</figcaption>
   <div class="prose small">${doc.text.map((p) => html`<p>${frText(p)}</p>`)}</div></figure>` : '');
 
-/** A document's paragraphs: "## " opens a section heading, "• " a list line, "[…]" marks a cut. */
+/**
+ * A document's paragraphs: "## " opens a section heading, "• " a list line, "[…]" marks a cut;
+ * a line break inside one is kept (verse); "NOM. — " opens a line of a play.
+ */
 export const paragraphs = (text) => text.map((p) => (p.startsWith('## ') ? html`<h3 class="doc-h">${frText(p.slice(3))}</h3>`
   : p.startsWith('• ') ? html`<p class="doc-li">${frText(p)}</p>`
-  : p === '[…]' ? html`<p class="doc-cut">[…]</p>` : html`<p>${frText(p)}</p>`));
+  : p === '[…]' ? html`<p class="doc-cut">[…]</p>` : html`<p>${lines(p)}</p>`));
+const lines = (p) => {
+  const role = /^([\p{Lu}][\p{Lu}’' -]+)(,[^—]*)?\. — /u.exec(p);
+  if (role) return html`<b class="role">${role[1]}</b>${role[2] ? html`<i>${role[2]}</i>` : ''}. — ${frText(p.slice(role[0].length))}`;
+  return p.split('\n').map((l, i) => html`${i ? html`<br>` : ''}${frText(l)}`);
+};
 
 /**
  * A dossier: the authentic documents a C1 task is built on (the synthèse and
@@ -74,6 +82,7 @@ export function crumbs(d, label, sub = '') {
 
 /** Numbered pager across the items of a module; items beyond the plan are optional. */
 export function pager(d, module, items, n, due, stateOf) {
+  if (items.length < 2) return '';
   return html`<nav class="pager" aria-label="${moduleName(module)}">
     ${items.map((it, i) => {
       const st = stateOf(it);

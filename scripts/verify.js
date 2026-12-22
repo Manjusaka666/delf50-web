@@ -47,10 +47,16 @@ async function main() {
       const plans = order.map((k) => course.plan(day, k, state.blank()));
       order.forEach((k, i) => {
         const q = K.quotas[k], p = plans[i];
-        for (const m of course.MODULES) if (p[m].length !== q[m]) planErrors.push(`${d} ${k} ${m}: ${p[m].length} ≠ ${q[m]}`);
+        for (const m of course.MODULES) if (!K.weeks && p[m].length !== (q[m] || 0)) planErrors.push(`${d} ${k} ${m}: ${p[m].length} ≠ ${q[m] || 0}`);
         const prompts = p.production.reduce((n, x) => n + x.prompts.length, 0);
-        if (prompts !== (day.remedial ? 3 : day.focus.length) * Math.ceil(q.production / 2)) planErrors.push(`${d} ${k} production prompts ${prompts}`);
-        if (p.vocab.length !== q.vocab) planErrors.push(`${d} ${k} vocab ${p.vocab.length}`);
+        if (K.weeks) {
+          if (course.MODULES.some((m) => m !== 'grammar' && p[m].some((x) => x.tier > q.tier))) planErrors.push(`${d} ${k}: an item above the intensity`);
+          if (p.grammar.length !== (day.remedial ? q.remedial : Math.min(q.grammar, day.grammar.length))) planErrors.push(`${d} ${k}: ${p.grammar.length} grammar questions`);
+          if (!p.atelier.length) planErrors.push(`${d} ${k}: no workshop`);
+          if (day.focus && !day.focus.length && p.production.length) planErrors.push(`${d} ${k}: production without a focus`);
+        }
+        if (!p.production.every((x) => x.prompts.every(Boolean)) || prompts !== (day.remedial ? 3 : day.focus.length) * Math.ceil(q.production / 2)) planErrors.push(`${d} ${k} production prompts ${prompts}`);
+        if (p.vocab.length !== Math.min(q.vocab, day.vocab.length)) planErrors.push(`${d} ${k} vocab ${p.vocab.length}`);
         if (p.production.some((x) => !x.node)) planErrors.push(`${d} ${k}: focus node missing`);
         if (i) for (const m of course.MODULES) if (plans[i - 1][m].some((x, j) => x !== p[m][j])) planErrors.push(`${d} ${k} ${m}: not an extension of ${order[i - 1]}`);
       });
@@ -60,7 +66,7 @@ async function main() {
     const R = state.blank(), last = await course.loadDay(K.days);
     state.setRemedial(R, K.days, course.weakestNodes(R));
     const ids = course.grammarIds(last, R);
-    check(ids.length === K.quotas.high.grammar && (await course.loadQuestions(ids)).size === ids.length, `Day ${K.days}: remediation questions exist in the banks`, ids);
+    check(ids.length === (K.remedialQuestions || K.quotas.high.grammar) && (await course.loadQuestions(ids)).size === ids.length, `Day ${K.days}: remediation questions exist in the banks`, ids);
   }
   check(course.LEVELS.every((l) => (l.root ? ROOTS[l.id] === l.root.slice(1) : !ROOTS[l.id])), 'every open level of the switcher is a checked course root');
   const C = await course.loadCourse('delf-b1', 'zh-CN');
@@ -153,7 +159,19 @@ async function main() {
   const ids42 = course.grammarIds(await course.loadDay(42), R);
   check(ids42[0] === `subjonctif-${String(n41.taught + 7).padStart(2, '0')}` && (await course.loadQuestions(ids42)).size === 12, 'the next remediation day continues each bank where the previous one stopped', ids42.slice(0, 3));
 
-  const N = state.normalize({ day: 99, intensity: 'max', startedAt: 5, onboarded: 'yes', reading: [], writing: {}, junk: 1, drafts: { writing: { a: 'b' } } });
+  out.push('\nWorkshop answers');
+  const X = answers, unsound = [];
+  const say = (ok, what) => { if (!ok) unsound.push(what); };
+  { const q = { kind: 'multi', options: ['a', 'b', 'c', 'd'], key: [0, 2] }; say(X.isCorrect(q, [2, 0]) && !X.isCorrect(q, [0]) && !X.isCorrect(q, [0, 2, 3]), 'multi'); }
+  { const q = { kind: 'order', stem: 's', lines: ['a', 'b', 'c', 'd'] }, sh = X.shuffled(q); say(X.isCorrect(q, [0, 1, 2, 3]) && !X.isCorrect(q, sh) && [...sh].sort().join('') === '0123' && X.shuffled(q).join() === sh.join(), 'order'); }
+  { const q = { kind: 'match', left: ['a', 'b', 'c'], right: ['x', 'y'], key: [0, 1, 0] }; say(X.isCorrect(q, [0, 1, 0]) && !X.isCorrect(q, [0, 1, 1]) && X.parts(q, [0, 1, 1]).right === 2, 'match'); }
+  { const q = { kind: 'cloze', text: 'Je [[partirai|pars]] à l’[[aube]].' }; say(X.isCorrect(q, ['PARS', ' aube ']) && !X.isCorrect(q, ['partirai', 'aubes']) && !X.isCorrect(q, ['', 'aube']) && X.isCorrect({ ...q, free: true }, ['x', 'y']), 'cloze'); }
+  { const q = { kind: 'dictee', text: 'Un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix.' }; say(X.isCorrect(q, 'un deux trois quatre cinq six sept huit neuf') && !X.isCorrect(q, 'un deux trois quatre cinq six sept huit'), 'dictee'); }
+  { const q = { open: true, given: 'Il fait froid parce que la porte est ouverte.', accept: [['car', 'parce que']], model: 'Il fait froid, car la porte est ouverte.' }; say(X.isCorrect(q, q.model) && !X.isCorrect(q, q.given), 'rewriting: the sentence handed back is not an answer'); }
+  say(['plural', 'write'].every((kind) => X.isCorrect({ kind }, 'x') && !X.graded({ kind })), 'plural and write have no wrong answer');
+  check(!unsound.length, 'each kind of exercise marks right its key, and wrong what is not', unsound);
+
+  const N = state.normalize({ day: 999, intensity: 'max', startedAt: 5, onboarded: 'yes', reading: [], writing: {}, junk: 1, drafts: { writing: { a: 'b' } } });
   check(N.day === 1 && N.intensity === 'standard' && N.startedAt === null && N.onboarded === false && !('junk' in N)
     && Array.isArray(N.writing) && !Array.isArray(N.reading) && N.drafts.writing.a === 'b' && ['application', 'speaking', 'production'].every((k) => typeof N.drafts[k] === 'object'), 'a stored state is reduced to the known shape', N);
   check(state.countWords('Aujourd’hui, l’air est-il pollué ? 85 % oui.') === 6, 'words are counted like DELF counts them');

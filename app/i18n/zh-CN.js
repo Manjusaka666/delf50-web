@@ -2,7 +2,7 @@
 const joinZh = (xs) => xs.join('、');
 
 export default {
-  'meta.description': 'DELF B1 · B2 · DALF C1 · 50 天：语法、阅读、听力、写作、口语与应用，每天固定的学习路线，可随时切换级别。',
+  'meta.description': 'DELF B1 · B2 · DALF C1：语法、阅读、听力、写作、口语与应用，每天固定的学习路线，可随时切换级别。',
   'meta.noscript': 'DELF50 需要启用 JavaScript。',
 
   // modules and their units
@@ -34,8 +34,8 @@ export default {
 
   // sign-in
   'auth.welcome': '欢迎回来', 'auth.create': '创建账号',
-  'auth.leadLogin': '登录后继续你的 50 天课程。',
-  'auth.leadRegister': '注册后即可开始 DELF B1、B2 或 DALF C1 的 50 天课程，可随时切换级别。所有作答、写作和录音都实时保存在你的账号中，换设备登录即可继续。',
+  'auth.leadLogin': '登录后继续你的课程。',
+  'auth.leadRegister': '注册后即可开始 50 天的 DELF B1、B2 课程，或 75 天的 DALF C1 课程，可随时切换级别。所有作答、写作和录音都实时保存在你的账号中，换设备登录即可继续。',
   'auth.login': '登录', 'auth.register': '注册', 'auth.mode': '登录或注册',
   'auth.name': '昵称', 'auth.namePh': '怎么称呼你', 'auth.email': '邮箱', 'auth.password': '密码', 'auth.passwordMin': '（至少 8 位）',
   'auth.submitLogin': '登录', 'auth.submitRegister': '注册并开始学习', 'auth.wait': '请稍候…',
@@ -150,7 +150,7 @@ export default {
   'progress.sentenceUnit': '句', 'progress.production': '主动产出', 'progress.errors': '待复习错题', 'progress.accuracy': '正确率',
   'progress.mastery': '语法点掌握度', 'progress.weakestFirst': '由低到高',
   'progress.remedial': ({ list }) => `Day 41–50 的补练按 Day 1–30 语法点中正确率最低的三个出题，当前为：${list.join(' · ')}。`,
-  'progress.fifty': '50 天', 'progress.log': '学习记录',
+  'progress.log': '学习记录',
   'progress.col.day': '天', 'progress.col.theme': '主题', 'progress.col.done': '完成度', 'progress.col.first': '首次', 'progress.col.last': '最近',
 
   // archive
@@ -181,5 +181,43 @@ export default {
   'guide.m.speaking': '按目标时长录音，录音保存在你的账号；也可计时练习。',
   'guide.m.application': '使用给出的表达完成情境或转述任务，关键词会实时标出。',
   'guide.m.vocab': '当天材料与任务中的高频搭配：看中文和例句，在空格处写出缺少的法语；拼写（含重音）须准确，空格和大小写不计。拼对记为“记住”，拼错或看答案记为“再练”，会再次出现。',
-  'guide.m.review': '按 1、3、7、14、21、30、45 天的间隔，交替复现前面各天的语法题和词块（词块同样需要拼写）；答错的语法题进入错题本。'
+  'guide.m.review': '按 1、3、7、14、21、30、45 天的间隔，交替复现前面各天的语法题和词块（词块同样需要拼写）；答错的语法题进入错题本。',
+
+  // ── workshop exercises (views/exercise.js) ──
+  'ex.title': '练习',
+  'ex.check': '检查',
+  'ex.compare': '提交并对照',
+  'ex.done': '已完成',
+  'ex.multi': '可能有多个正确答案，选全才算对。',
+  'ex.find': '点选文中符合要求的片段，可以选多处。',
+  'ex.order': '用箭头调整顺序，排好后检查。',
+  'ex.cloze': '填入缺少的词；重音须准确。',
+  'ex.clozeFree': '填上你认为最合适的词，再与作者的选择对照：不同不等于错。',
+  'ex.plural': '没有唯一答案：选出你愿意辩护的读法，并用文中依据说明理由。',
+  'ex.defend': '你的理由（至少 8 个词，最好引用原文）',
+  'ex.defendFirst': '先选一种读法，再写出理由（至少 8 个词）。',
+  'ex.dictee': '听写下来；可以反复听',
+  'ex.rewrite': '改写整句',
+  'ex.listen': '播放这一段',
+  'ex.pickFirst': '请先选择。',
+  'ex.pairAll': '请为每一项都做出选择。',
+  'ex.fillAll': '请填完所有空格。',
+  'ex.missed': '漏选',
+  'ex.extra': '不该选',
+  'ex.rightOrder': '正确顺序',
+  'ex.also': '也可以说',
+  'ex.yourCase': '你的理由',
+  'ex.yourText': '你的文字',
+  'ex.oneWay': '另一种写法',
+  'ex.up': '上移',
+  'ex.down': '下移',
+  'ex.write': ({ min, max }) => `写 ${min}–${max} 词`, 'ex.length': ({ min, max }) => `请写到 ${min}–${max} 词之间。`,
+  'ex.heard': ({ n }) => `原文 · 写对 ${n}%`, 'ex.gap': ({ n }) => `第 ${n} 空`,
+  'module.atelier': '工作坊', 'unit.atelier': '项',
+  'progress.allDays': ({ n }) => `${n} 天`,
+  'progress.remedialLong': ({ list }) => `总结单元的补练按正确率最低的三个语法点出题，当前为：${list.join(' · ')}。`,
+  'grammar.remedialLong': ({ list }) => `今日补练针对你目前正确率最低的语法点：${list.join(' · ')}。题目接着各语法点题库中未做过的部分。`,
+  'guide.m.atelier': '排序、配对、填空、听写、改写、挑出句子、比较几种读法……题型每天不同。有些题没有唯一答案：写出理由，再与几种解读对照。',
+  'guide.m.grammarLong': '每题作答后立即显示解析，答错的题自动进入错题本。总结单元按你正确率最低的三个语法点自适应补练。',
+  'guide.m.reviewLong': '按 1、3、7、14、30、60 天的间隔，交替复现前面各天的语法题和词块；答错的语法题进入错题本。'
 };

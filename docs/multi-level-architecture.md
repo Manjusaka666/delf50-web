@@ -1,6 +1,6 @@
 # 多级别（B1 → B2 / C1 / C2）数据存储架构
 
-网站现有 DELF B1（`delf-b1`）和 DELF B2（`delf-b2`）两门课程，DALF C1 在级别切换中预留为“即将开放”。存储层按「多课程」设计（迁移 `0004_courses.sql`），加入 B2 时**没有改数据库结构，也没有搬迁已有数据**；加入 C1、C2 同样如此。本文说明设计、已落地的部分，以及新增级别时的步骤。
+网站现有 DELF B1（`delf-b1`）、DELF B2（`delf-b2`）和 DALF C1（`dalf-c1`，75 天）。存储层按「多课程」设计（迁移 `0004_courses.sql`），加入 B2、C1 时**都没有改数据库结构，也没有搬迁已有数据**；加入 C2 同样如此。本文说明设计、已落地的部分，以及新增级别时的步骤。
 
 ## 1. 核心概念
 
@@ -63,10 +63,10 @@ Neon Auth 账号（一人一个，跨所有级别）
 
 B2、C1 都按以下步骤上线；C2 照做即可（以下以 C1 的路径为例）：
 
-1. **内容**：照 `course/` 的结构编写（C1：`course/c1/course.json`、`grammar.json`、`questions/`、`days/NN.json`），用 `node scripts/check-course.js course/c1` 校验，并加入 `scripts/verify.js` 的 `ROOTS`。内容 ID 在课程内部唯一即可，不必避开其他级别。课程在 `course.json` 的 `floors` 中声明本级别考试的下限（阅读 / 听力的词数与题数、写作的最低词数），校验脚本据此拒绝低于考试水平的材料；替换已发布的题目时给它加上 `rev`，旧作答不会算到新题上。
+1. **内容**：照 `course/` 的结构编写（C1：`course/c1/course.json`、`grammar.json`、`questions/`、`days/NN.json`），C1 用 `node scripts/check-dalf.js` 校验，DELF 级别用 `node scripts/check-course.js <目录>`，并加入 `scripts/verify.js` 的 `ROOTS`。内容 ID 在课程内部唯一即可，不必避开其他级别。课程在 `course.json` 的 `floors` 中声明本级别考试的下限（阅读 / 听力的词数与题数、写作的最低词数），校验脚本据此拒绝低于考试水平的材料；替换已发布的题目时给它加上 `rev`，旧作答不会算到新题上。
 2. **前端**：在 `app/course.js` 的 `LEVELS` 中给 新级别填上 `root`（C1 为 `/course/c1`）。
 3. **注册**：在 `api/_lib/courses.js` 加一行 `'dalf-c1': { level: 'C1', exam: 'DALF', days: …, title: … }`。
-   B1、B2 都是 50 天；若 C1 的天数不同，把 `app/state.js` 的 `DAYS` 改为取当前课程的 `days`。
+   天数取自课程自己的 `days`（B1、B2 为 50，C1 为 75）；`app/state.js` 的 `MAX_DAYS` 是记录允许的上限。
 4. **新题型**：如果 B2 应用写入了 B1 没有的记录类型（例如 S 中新增的一个字段），在 `api/_lib/records.js` 的 `COLLECTIONS` 里加一项，并新建迁移创建对应的表（同样带 `course`，主键含 course）。已有的 B1 表不受影响。
 5. **验证**：`scripts/verify-cloud.js` 已包含跨课程隔离测试（同一账号、同样的题目 ID、同样的录音 ID 在两门课中互不干扰）；为新课程加上它自己的往返测试，并在 Vercel Sandbox 中对 Neon 测试分支运行。
 

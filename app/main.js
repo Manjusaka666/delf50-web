@@ -25,7 +25,7 @@ const app = document.getElementById('app');
 const ROUTES = [
   [/^\/day\/(\d+)$/, (m) => dayView(+m[1])],
   [/^\/day\/(\d+)\/grammar(?:\/(\d+|production))?$/, (m) => grammarView(+m[1], m[2] === 'production' ? 'production' : m[2] ? +m[2] : null)],
-  [/^\/day\/(\d+)\/(reading|listening)\/(\d+)$/, (m) => textView(+m[1], m[2], +m[3])],
+  [/^\/day\/(\d+)\/(reading|listening|atelier)\/(\d+)$/, (m) => textView(+m[1], m[2], +m[3])],
   [/^\/day\/(\d+)\/(writing|application)\/(\d+)$/, (m) => writeView(+m[1], m[2], +m[3])],
   [/^\/day\/(\d+)\/speaking\/(\d+)$/, (m) => speakView(+m[1], +m[2])],
   [/^\/day\/(\d+)\/vocab$/, (m) => vocabView(+m[1])],
@@ -33,7 +33,7 @@ const ROUTES = [
   [/^\/errors$/, () => errorsView()],
   [/^\/progress$/, () => progressView()],
   [/^\/archive(?:\/(\d+))?$/, (m) => archiveView(m[1] ? +m[1] : null)],
-  [/^\/route$/, () => routeView()],
+  [/^\/route(?:\/(\d+))?$/, (m) => routeView(m[1] ? +m[1] : null)],
   [/^\/guide$/, () => guideView()]
 ];
 
@@ -361,7 +361,7 @@ function authScreen(message, mode = 'login', resume = false) {
     <div class="auth">
       <div class="auth-lang seg" role="radiogroup" aria-label="${t('auth.language')}">${LOCALES.map((l) => html`<button type="button" role="radio" lang="${l.id}" aria-checked="${l.id === getLocale()}" class="${l.id === getLocale() ? 'on' : ''}" data-locale="${l.id}">${l.name}</button>`)}</div>
       <section class="auth-art" aria-hidden="true">
-        <p class="eyebrow light">DELF B1 · B2 · DALF C1 · 50 jours</p>
+        <p class="eyebrow light">DELF B1 · B2 · DALF C1</p>
         <p class="auth-quote"><em>Cinquante jours</em><br>pour parler, lire,<br>écouter et écrire<br>au niveau visé.</p>
         ${matisse(50)}
       </section>
