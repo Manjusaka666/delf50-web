@@ -235,7 +235,7 @@ for (let day = 1; day <= course.days; day++) {
   check(d.vocab.length >= course.quotas.light.vocab - 1 && d.vocab.length <= course.quotas.high.vocab, at, `${d.vocab.length} chunks`);
   unitVocab[Math.ceil(d.day / 3)] = (unitVocab[Math.ceil(d.day / 3)] || 0) + d.vocab.length;
   d.vocab.forEach((c, i) => {
-    check(/^V\d{2}-\d{2}$/.test(c.id) && c.fr && c.zh && /^[^[]*\[\[[^\]]+\]\][^[]*$/.test(c.ex) && (EXAM.test(c.src) || OWN.test(c.src)), `${at} chunk ${i + 1}`, 'incomplete');
+    check(/^V\d{2}-\d{2}$/.test(c.id) && c.fr && c.zh && /^[^[]*(\[\[[^\]]+\]\][^[]*){1,2}$/.test(c.ex) && (EXAM.test(c.src) || OWN.test(c.src)), `${at} chunk ${i + 1}`, 'incomplete');
     once(seen.chunk, norm(c.fr), at, `"${c.fr}"`);
   });
   for (const q of all.filter((x) => EXAM.test(x.id) && x.questions).flatMap((x) => x.questions)) {

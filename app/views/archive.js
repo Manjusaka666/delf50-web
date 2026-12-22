@@ -28,7 +28,7 @@ export async function archiveView(d) {
       <p class="arc-head"><a href="#/day/${d}/${module}/${itemsOf(day, module).indexOf(it) + 1}" lang="fr">${frText(it.title)}</a><span class="muted">${t('common.answeredOf', { n: st.answered, total: it.questions.length })}</span></p>
       <ol class="arc-qs">${it.questions.map((q, i) => {
         const s = questionState(store.S, module, d, it, i);
-        return s ? html`<li class="${s.correct ? 'ok' : 'bad'}" lang="fr">${icon(s.correct ? 'check' : 'cross')}<span>${frText(q.stem)}<br><small>${frText(inWords(q, s.selected))}${s.correct || !graded(q) ? '' : html` → ${frText(inWords(q, expected(q)))}`}</small></span></li>` : '';
+        return s ? html`<li class="${!graded(q) ? '' : s.correct ? 'ok' : 'bad'}" lang="fr">${icon(!graded(q) ? 'atelier' : s.correct ? 'check' : 'cross')}<span>${frText(q.stem)}<br><small>${frText(inWords(q, s.selected))}${s.correct || !graded(q) ? '' : html` → ${frText(inWords(q, expected(q)))}`}</small></span></li>` : '';
       })}</ol>
     </div>`;
   });

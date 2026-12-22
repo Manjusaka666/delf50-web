@@ -12,6 +12,7 @@
  *     page marks it right, shows the explanation and, where there is no wrong
  *     answer, the readings to compare with.
  *   A wrong answer is marked wrong, once for each kind.
+ *   A chunk interrupted by other words is typed in several gaps from the keyboard.
  *
  * Needs Playwright (from NODE_PATH). Run: node scripts/check-exercises.js [first day] [last day]
  */
@@ -43,7 +44,7 @@ const serve = () => new Promise((done) => {
   const course = read('course/c1/course.json'), failures = [], server = await serve();
   const base = `http://127.0.0.1:${server.address().port}`;
   const browser = await chromium.launch();
-  const tally = { pages: 0, questions: 0, kinds: new Set(), wrong: new Set() };
+  const tally = { pages: 0, questions: 0, split: 0, kinds: new Set(), wrong: new Set() };
 
   async function open(theme) {
     const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, colorScheme: theme, reducedMotion: 'reduce' });
@@ -120,9 +121,28 @@ const serve = () => new Promise((done) => {
         if (w[0] > w[1]) failures.push(`${page.at}: ${w[0]} px wide once answered`);
       }
     }
-    if (D.vocab.length) await visit(page, `#/c1/day/${d}/vocab`, 'article.page');
+    if (D.vocab.length) {
+      await visit(page, `#/c1/day/${d}/vocab`, 'article.page');
+      await chunks(page, D.vocab);
+    }
     if (D.remedial || D.grammar.length) await visit(page, `#/c1/day/${d}/grammar`, 'article.page');
     await visit(page, `#/c1/day/${d}/review`, 'article.page');
+  }
+
+  /** Types the first chunk whose expression is interrupted by other words: one gap for each part, Enter from one to the next. */
+  async function chunks(page, vocab) {
+    const k = vocab.findIndex((c) => c.ex.split('[[').length > 2);
+    if (k < 0) return;
+    const c = vocab[k], parts = [...c.ex.matchAll(/\[\[(.+?)\]\]/g)].map((m) => m[1]), wrong = !tally.split;
+    page.at = `${page.at} ${c.id}`; tally.split++;
+    try {
+      await page.locator('.chunk-row').nth(k).click();
+      await page.waitForFunction((id) => document.querySelector('.chunk-row.on').dataset.id === id && document.querySelector('.gap-input'), c.id);
+      if (await page.locator('.gap-input').count() !== parts.length) throw new Error(`not ${parts.length} gaps`);
+      for (const [i, p] of parts.entries()) { await page.keyboard.type(wrong && i ? 'zut' : p); await page.keyboard.press('Enter'); }
+      await page.waitForSelector(`.recall.${wrong ? 'is-bad' : 'is-ok'}`);
+      if (await page.locator('.recall .chunk-hit').count() !== parts.length) throw new Error('the parts are not marked');
+    } catch (e) { failures.push(`${page.at}: ${e.message.split('\n')[0]}`); }
   }
 
   const [first = 1, last = course.days] = process.argv.slice(2).map(Number);
@@ -134,5 +154,5 @@ const serve = () => new Promise((done) => {
   }));
   await browser.close(); server.close();
   if (failures.length) { console.error(failures.slice(0, 60).join('\n') + `\n\n${failures.length} problem(s).`); process.exit(1); }
-  console.log(`DALF C1 in the browser: days ${first}–${last}, ${tally.pages} pages, ${tally.questions} questions of ${tally.kinds.size} kinds answered and marked; nothing wider than a phone, no error.`);
+  console.log(`DALF C1 in the browser: days ${first}–${last}, ${tally.pages} pages, ${tally.questions} questions of ${tally.kinds.size} kinds answered and marked, ${tally.split} split chunks typed; nothing wider than a phone, no error.`);
 })().catch((e) => { console.error(e); process.exit(1); });
