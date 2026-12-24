@@ -6686,3 +6686,8 @@ pass	id	verdict	level	note
 5	R46-2#8	OK	v	
 5	L49-3#4	OK	C1	
 5	R50-1#1	OK	C1	
+6	R20-1#5	OK	C1	replaces #1; judged after the last edit
+6	L21-1#6	OK	C1	
+6	R34-3#6	OK	C1	
+6	R42-3#5	ISSUE	B2	one explicit sentence gives the answer; replaced by the statement the examiner proposed and rated C1
+6	R43-3#8	OK	C1	
