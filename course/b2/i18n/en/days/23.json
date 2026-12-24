@@ -22,7 +22,7 @@
       "why": "« c’est la différence entre suivre et décrocher » — The example comes right after the question of a ban: for these pupils the software decides whether they can keep up, so a blanket withdrawal would hurt them first, a conclusion left to the reader. The author goes on to praise self-correcting exercises for all, so disability is not the only justification; nor does he accuse schools of past neglect."
      },
      {
-      "why": "« apprendre à se servir avec discernement » — ‘Pretending to ignore’ implies that the tools will still be there: the school would merely look away and give up teaching pupils to use them wisely. The text says nothing about pupils getting round a ban at home, nor about teachers’ habits."
+      "why": "« priés de laisser leurs appareils à la grille » — This is irony: a free app that lives off its users’ attention is the last thing to teach discernment. The devices left at the gate are picked up again after school, and the only « teacher » then present is precisely what pupils should have been taught to distrust. The author does not believe the app is educational, so independent learning is not being praised, and the word « gratuite » rules out a complaint about cost."
      },
      {
       "why": "« On m’a répondu que la livraison était prévue pour le lundi. » — He asked what the devices were for and who would train teachers, and was given a delivery date: nobody had thought about their use. Putting them away ‘as they were bought’ therefore means with the same thoughtlessness. He does not mention cost, and the anecdote is about an answer beside the point, not about teachers resisting the delivery."
@@ -38,7 +38,7 @@
    "R23-2": {
     "questions": [
      {
-      "why": "« C’est à ce titre que la formule m’agace » — She states she is a computer engineer who has written code for twenty-five years and enjoys it, and that \"it is in that capacity\" the slogan irritates her: her criticism comes from competence, not distrust of technology. She is not describing changes in her trade or apologising for not being a teacher."
+      "why": "« mes enfants s’en plaignent » — Someone who writes code even on Sundays is plainly fond of it; the next words say the slogan irritates her. Set side by side, the two rule out in advance the suspicion that she dislikes technology and give her criticism more weight. The children’s complaint is a smiling aside, not a tale of sacrifice, and it is as an engineer, not as a mother, that she introduces herself."
      },
      {
       "why": "« ne nous vient pas d’un instituteur » — The slogan comes from a Silicon Valley executive, and the next paragraph turns at once to jobs and the shortage of developers: she hints that it serves recruitment while passing for educational truth. She does not say that the industry despises teachers, nor does she blame ministries for technical ignorance, though the slogan went round them."
@@ -47,10 +47,10 @@
       "why": "« on manque aussi de plombiers et d’infirmières » — Reductio ad absurdum: if a shortage of developers means coding for every pupil, a shortage of plumbers and nurses should mean welding and blood tests; she is of course not expecting them. She is not pleading for neglected trades, and the ageing of programming languages was a separate, earlier argument."
      },
      {
-      "why": "« On peut coder fort bien et l’ignorer » — Understanding what happens behind the screen (a feed sorted by a criterion, a free service paid for otherwise, a recommending machine with its own goal) is not learnt by writing a loop; one can code very well and be unaware of it, \"I have colleagues who prove it\": said with irony, technical mastery guarantees no lucidity about what is at stake. She is not saying coding can be learnt at any age or that engineers code poorly."
+      "why": "« une machine qui « recommande » poursuit un objectif » — The previous sentence says that a machine which recommends pursues an aim not necessarily ours; yet these excellent programmers believe the article was found « pour eux ». The inverted commas do the work: technical skill has not made them see who is sorting. She is mocking their trust, not declaring it safe for experts, and the break is merely the setting, not proof of diligence."
      },
      {
-      "why": "« Chaque heure donnée au code est prise ailleurs » — School time cannot be stretched: every hour given to code is taken from elsewhere, and \"they take care not to tell us where\": she blames advocates for staying silent about what their proposal sacrifices. She does not say they overestimate the hours needed or want to cut reading."
+      "why": "« la semaine d’un écolier compte vingt-quatre heures » — The school week is fixed, so whatever is added displaces something else; yet the reports never say « au lieu de », in other words they keep quiet about the price. She does not accuse them of asking for more hours than exist but of dodging the trade-off, and the missing words concern the subjects displaced, not alternative ways of teaching programming."
      },
      {
       "why": "« l’écran affiche « erreur, ligne quatre », et s’en tient là » — The screen points to the faulty line ‘and leaves it at that’, whereas school reports had discouraged these children: the contrast implies that what spurs them on is the absence of any judgement on themselves. The machine is not lenient, an error remains an error, and nothing is said about hiding it from classmates."
@@ -81,7 +81,7 @@
       "why": "« je refuse de m’en remettre à des logiciels de détection » — Unable to prove cheating and unwilling to accuse the innocent, Odilon moves the work that counts into the classroom: the statement sums up a reasoning he leaves implicit. Pernelle also changes the task, but to teach distrust and not for lack of proof; Quentin suggests no form of assessment."
      },
      {
-      "why": "« la maison, elle, reste ouverte, et inégalement équipée » — Quentin faults both colleagues: Pernelle's exercise widens gaps, and \"shutting the door\" like Odilon settles nothing either, since the home remains open and unequally equipped; neither strategy deals with what happens outside the classroom. Odilon and Pernelle each defend only their own approach."
+      "why": "« leurs parents ont pris l’abonnement » — Quentin says that the door Odilon closes suits some pupils, those whose parents have paid for a subscription: if the tool is kept out of lessons, only well-off children learn to use it. Odilon defends handwritten work in class and does not see this effect; Pernelle also rejects a ban, but because pupils will use these tools all their lives, without mentioning differences between homes."
      },
      {
       "why": "« je ressuscite l’école de mon grand-père ; je ne trouve rien à répondre » — Told that he is reviving his grandfather’s school, he ‘finds nothing to reply’: he tacitly admits the step backwards and keeps to it all the same. Pernelle is delighted with her lesson and has no such reservation; Quentin criticises both colleagues without defending a method."
@@ -96,7 +96,7 @@
       "why": "« où une page s’affiche du premier coup » — The library is the only place for miles around where a page loads at once: the hint is that many homes will have a computer but no usable connection, so inequality remains. It is mentioned for its network, not for its quiet, and parents fear that it closes too early, not that it will be deserted."
      },
      {
-      "why": "« il aurait aimé que le second temps vienne avant le premier » — The regional president says training and sockets \"will be dealt with at a second stage\"; the head teacher wryly wishes the second stage had come before the first: the practical conditions should have been settled before distribution. He does not predict a quick fix or discuss which year group should come first."
+      "why": "« plusieurs lycées manquent de prises dans les salles » — Inviting thirty pupils per class to take turns at the one socket in his office is an absurd plan, so « enchanté » is ironic: he is mocking a region that leaves sockets and training for later. Only a literal reading suggests that schools can make good the oversight; and he does not complain of having to supervise, his office being mentioned solely for its socket."
      },
      {
       "why": "« L’élève a perdu le droit d’annoncer lui-même sa mauvaise note » — During those ten minutes the child had to think how to break the news: ‘it is no small thing’, he says, implying a lesson in responsibility that is lost now the mark reaches the parent’s phone first. He speaks of a right to announce, not to conceal, and the child walks alone, so no discussion with the teacher is involved."
@@ -105,45 +105,45 @@
       "why": "« on leur a offert une fenêtre ; certains se sont acheté des jumelles » — A window lets you see, binoculars are for prying: some parents have turned a source of information into a way of watching the child. ‘Bought’ is figurative and has nothing to do with being well equipped; and binoculars bring things closer, so his complaint is excess attention, not distance."
      },
      {
-      "why": "« plusieurs m’ont dit que les dîners s’étaient améliorés » — Marks go online only two days after papers are returned; parents protested for a week, then several said dinners had improved: they themselves found that the delay eased family life. They did not lose interest in results or get the delay shortened."
+      "why": "« son fils s’était remis à raconter ses journées » — Earlier, the mark reached the parent’s phone first and the child lost the chance to speak; with a two-day delay the son tells his parents about his days again, and the father or mother would even like four. A parent who values these accounts has not lost interest in school, and nothing suggests that the boy uses the time to prepare excuses."
      },
      {
-      "why": "« Les garçons venaient parce que leurs amis venaient » — The teacher says the door was open to everyone, which is true; yet eighteen of twenty were boys: boys came because their friends came, girls stayed away for the same reason; the absence of a formal barrier does not guarantee equal access in practice. The columnist precisely denies that this was free choice, and lack of publicity is not her explanation."
+      "why": "« L’autre attendait le car, et il pleuvait. » — One came because of her brother, the other because it was raining and her bus was late in coming: neither girl came for the workshop itself, so being open to all did not make all feel concerned. That girls simply lacked interest is refuted later, when they do well and ask to continue; and nothing suggests that the boys were unwelcoming."
      },
      {
-      "why": "« elle laisse surtout agir ce qui avait déjà décidé pour lui » — Once the workshop was folded into the technology class and made compulsory for lack of a room, girls did as well as boys and several asked to continue; her conclusion concerns the word \"optional\": when school offers without requiring, it thinks it leaves everyone free but mostly lets what had already decided for them operate; leaving the choice ratifies determinations that predate school. This school corrected an inequality by accident; it could be done on purpose."
+      "why": "« L’an dernier, faute de salle, l’atelier a été intégré au cours de technologie, donc rendu obligatoire. » — « Que je trouvais jusque-là généreux » implies that she no longer does: eighteen of the twenty volunteers were boys, but once the workshop was compulsory girls did well and asked to go on. Free choice had merely prolonged divisions formed outside school. That choice reveals true tastes is the very view she has given up, and the girls had no difficulty with technology."
      }
     ]
    },
    "L23-1": {
     "questions": [
      {
-      "why": "« D’ordinaire, un enfant de huit ans agit, puis regarde ce que cela donne. » — Normally a child of eight acts and then looks at the result; here the robot sits untouched while they write out its route: the contrast shows that he values thinking before acting. Silence is a sign of thought, not discipline for its own sake, and he does not say that the children are awed by the device."
+      "why": "« c’est lui que les autres vont chercher quand il faut franchir le ruisseau » — The same boy is a problem file indoors and the one others turn to at the stream: the child has not changed, the setting has, and the fact that no heading exists for his merit points at the way he is looked at. Paul Clavel does not claim that fresh air calms him, he says others rely on him; and adults who hold a fourth meeting have hardly given up on him."
      },
      {
-      "why": "« les études qui ont cherché ce transfert le trouvent faible, ou ne le trouvent pas » — She grants that what Clavel describes is real; her reservation concerns what is inferred from it: studies looking for a \"transfer\" to maths or writing find it weak or absent. The tautology means the benefit is real but confined, its spread to other fields unproven: \"that is already something; it is not what parents are promised\". She does not say children forget or that only gifted ones benefit."
+      "why": "« Presque toujours chez des maîtres qui avaient eux-mêmes demandé à sortir » — The studies were nearly all carried out with volunteer teachers and keen parents: such teachers might do well even in a cellar, in which case the outdoors deserves less credit. She lets listeners work this out from the joke. She questions who was studied, not the honesty of the researchers, and the cellar, the worst room imaginable, suggests that premises may not matter."
      },
      {
-      "why": "« en juin, quand on demande ce qui a été appris, un silence gêné » — Delighted children, a photo in the paper, and in June nobody can say what was learnt: when everyone is pleased, no one checks, a link she leaves unsaid. She does not claim that pupils neglect other subjects, and her point here is the lack of training, not the purchase of robots."
+      "why": "« un talus entre deux voies rapides » — The « grands progrès » are ironic: on a bank between two fast roads the children learnt to recognise makes of lorry. The circular is the same for all, conditions are not, and obeying it to the letter empties it of meaning. She is not praising a success due to the teacher’s efforts, since the teacher went only because she had been told to, nor recommending lorries as learning drawn from daily life."
      },
      {
-      "why": "« Je me suis formé seul, le soir, pendant deux ans. » — He admits he cannot fault her: he trained himself in the evenings for two years and would not advise any colleague to do so; his success rests on a personal investment that cannot be demanded of the profession. He does not credit the equipment or mention colleagues' objections."
+      "why": "« Depuis, il n’a plus rien oublié. » — The boy forgot his bag only on rainy Fridays, and never again once boots were available to everyone: he was not careless, he had no boots and did not like to say so, while his teacher lectured him on being organised. Paul Clavel has no regrets about lending boots; and had the boy been truly scatterbrained, a chest of boots would have changed nothing, so the mistake was not relying on reproaches."
      },
      {
-      "why": "« Je dis qu’ils ont compris l’angle droit. » — He says he does not count on transfer: coding is not an extra subject that would \"miraculously\" rub off on the others; he uses it to teach geometry, since programming a square reveals its four right angles. He does not claim his pupils reason better in general, only that they understood the right angle: he drops the general-gain argument and defends use in the service of a specific content. He neither insists on all-round progress nor disputes the studies."
+      "why": "« j’étais si heureux d’être dehors que je ne préparais rien » — He admits that he prepared nothing the first year and dignified this as letting nature take its course; saying that it « a fait ce qu’elle a pu » is a polite way of conceding that little was learnt, because a setting cannot replace a teacher’s work. The weather is not to blame, his lack of preparation is; and the remark disowns the very idea that a teacher should step aside."
      },
      {
-      "why": "« Vous m’auriez parlé de l’heure de code du vendredi » — A Friday coding lesson with its textbook and test would have angered her; he speaks of right angles, that is, of the syllabus: she accepts coding as a means and rejects it as a subject. The number of hours is not the issue, and right angles are an example, not a limit that would shut out the humanities."
+      "why": "« Je comprends que cela compte, à onze heures et demie » — Nobody recommends fractions because they tire children out: what is done at school should be justified by what is learnt. That pupils come back quiet is a reason that suits the adult facing twenty-eight of them just before lunch. She does not dispute the calming effect itself, and fractions serve as an analogy, not as a claim about which subjects demand effort."
      },
      {
-      "why": "« les jours où le robot est en panne, la leçon n’est pas moins bonne » — The robot breaks down and the lesson is just as good: he concedes that the reasoning matters, not the machine, a step towards the unplugged approach. He says the opposite of a loss of interest when equipment fails, and never ties the benefit to the pupils’ age."
+      "why": "« Dans son rapport, elle écrit que la séance était remarquable » — The inspector sat through the lesson in the rain, asked questions and called it remarkable; yet her report ends by commenting on the classroom walls. The assessment form has not changed, just as Sofiane’s file had no heading for his merits. Her praise is sincere, as her questions, notes and handshake show, so it hides no disapproval; and nothing says that work done in the wood should be displayed."
      }
     ]
    },
    "L23-2": {
     "questions": [
      {
-      "why": "« La question est ce qui se passe dans la tête pendant qu’on écrit. » — She first concedes that for writing fast and in quantity the keyboard has won, \"and that is fine\"; the question is what goes on in the head while writing: she shifts the debate from output to what the act of writing does to thought. She does not call her cause lost or regret the keyboard's victory at work."
+      "why": "« est-on bien sûr que la lenteur du stylo soit son défaut ? » — She readily leaves speed and quantity to the keyboard, then asks whether slowness is really a flaw; the examples that follow show that whoever cannot keep up has to select, so the yardstick has moved from output to understanding. She admits to no nostalgia; and since her example concerns lecture notes and she herself takes notes by hand, adults are not left out."
      },
      {
       "why": "« Qui tape peut tout noter, et il note tout » — Even a joke about the coffee machine is faithfully recorded: the typist does not select, whereas the slower hand must ‘manage with its lateness’, that is, sort, which makes slowness a virtue. The example is ironic, not praise of vivid memories; and a faithful transcript shows that the student was listening, only without judging."
@@ -152,7 +152,7 @@
       "why": "« cette expérience n’a pas été reproduite chaque fois avec la même netteté » — The results were not equally clear each time, yet the headlines stayed as sharp as ever: repeating the word mocks their certainty. It is no compliment to clear writing, and the press trumpeted the effect instead of avoiding it. She still takes notes by hand, so she does not drop her case, she merely refuses to inflate it."
      },
      {
-      "why": "« il serait cruel de l’en priver au nom d’un principe » — For a pupil with a writing disorder the keyboard is a deliverance, and depriving them of it \"in the name of a principle\" would be cruel: she refuses to sacrifice a particular case to a position of principle. She does not reserve the keyboard for struggling pupils (she calls it unrivalled for editing and collaboration) or raise exclusion."
+      "why": "« Le jour où quelqu’un voudra le lui reprendre, ma chronique à la main » — Should anyone brandish her column to take the nephew’s keyboard away, she would side with the nephew: she refuses to see her view turned into dogma without exceptions. She does not give it up, since she goes on to argue that the pen should come first; and as she then praises the keyboard for correcting and for working together, she is not keeping it for pupils with a disorder."
      },
      {
       "why": "« Je demande lequel on apprend en premier. » — She grants that the keyboard is unrivalled for correcting, sharing and helping pupils with a writing disorder, then asks not which is better but which comes first: the concessions leave her thesis untouched because it lies elsewhere. She never pleads nostalgia, and she goes on to argue that young children need the pen first, so the keyboard does not win at every age."

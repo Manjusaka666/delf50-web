@@ -19,7 +19,7 @@
       "why": "« ils donnent bonne conscience » — filters do no harm; their flaw is that they ease the conscience: with a filter installed one goes on answering emails at midnight. A technical fix thus spares people from changing their behaviour. He explicitly says they are harmless, and does not mention price."
      },
      {
-      "why": "« Se fixer une heure limite plutôt que d’acheter un accessoire » — setting oneself a cut-off time takes discipline and appeals less than buying a gadget; he admits this with a touch of self-mockery. Nothing says colleagues dispute his advice or that sleep specialists sell the accessories."
+      "why": "« On m’applaudit, et l’on vient me demander à la sortie quelle marque de lunettes choisir » — the audience claps, then asks what to buy: they agree with the idea of a time limit without any intention of keeping to one. The advice is perfectly precise, not vague; and nobody suspects a commercial interest, since asking him for a brand shows on the contrary that they trust him."
      },
      {
       "why": "« Personne n’a ri » — The whispered question and the silence that follows convey what everyone felt at that moment, precisely while the neighbour was changing a battery: his pictures, sharp as they are, do not hold it. Nobody laughed, so nobody thought the child mistaken; and the hush shows that the crowd was anything but careless."
@@ -75,7 +75,7 @@
       "why": "« en vous félicitant chaque fois de votre nouvelle maison » — One study is only a brick, yet every day the paper congratulates readers on a whole house: the irony targets partial results announced as final. The culprit is the daily paper, not hurried researchers; and he actually prizes studies that point the same way."
      },
      {
-      "why": "« Se méfier de tout serait une paresse symétrique de celle qui consiste à tout croire » — distrusting everything and believing everything are two symmetrical forms of laziness that spare the effort of scrutiny; he advocates asking the figures the questions they do not ask themselves. He does not rank distrust above credulity, nor want figures left to specialists."
+      "why": "« Il n’en a pas ouvert une de plus » — the friend has gone from believing everything to believing nothing, still without reading a single study; the ironic closing remark about critical thinking implies that both attitudes spare him the work of examining. So the columnist is not praising a healthy distrust, and the friend never followed research closely in the first place, so the press has not driven him away from it."
      }
     ]
    }
@@ -84,7 +84,7 @@
    "R31-1": {
     "questions": [
      {
-      "why": "« c’est tout l’édifice de la médecine moderne qui repose sur eux » — antibiotics underpin modern medicine, and being everywhere they go unnoticed, so the fragility of this achievement is overlooked. The author is not saying they are used less; the shift of research elsewhere comes later, for economic reasons, and is unrelated to this phrase."
+      "why": "« ni soins aux grands prématurés » — none of the items listed is a treatment for infection: surgery, transplants, chemotherapy, premature babies. The reader has to infer that losing antibiotics would damage far more than the treatment of infectious disease. The author does not blame these treatments for resistance (the causes he gives later are misuses), and this is no optimistic review of progress, since he goes on at once to say that the gain is crumbling."
      },
      {
       "why": "« Encore fallait-il ne pas multiplier les séances » — every prescription selects resistant bacteria, which is unavoidable; unjustified uses, such as treating viral sore throats or healthy livestock, merely sped the process up. So resistance does not arise only from misuse, and bacteria do not adapt deliberately: the mutations occur by chance."
@@ -112,7 +112,7 @@
    "R31-2": {
     "questions": [
      {
-      "why": "« tant qu’elle restait théorique » — as long as rewriting life was only a theoretical possibility the question could be postponed; the new tool makes it real, so it can no longer be dodged. The author does not say philosophers had settled it, still less that the technique answers it."
+      "why": "« Il nous vaut, à nous, une question » — the scientists get a prize, \"we\" get a question: the contrast takes for granted that the consequences involve everyone, not just the inventors, which prepares the final call for collective deliberation. The author does not share the credit with society, nor does he say that the prize came too early."
      },
      {
       "why": "« épargner la peine de penser » — He blames both attitudes for sparing people the effort of thinking, then distinguishes cases himself: curing one patient is welcome, altering an embryo is worrying, ordering children is unacceptable. So he judges according to the kind of intervention. He dismisses both camps instead of splitting the difference, and he does not suspend judgement, since he plainly approves of curing."
@@ -124,13 +124,13 @@
       "why": "« le mot choisi fut « prématuré » » — To call something premature implies that its time may come: unanimous as it was, the condemnation did not rule out the practice itself, and the author, who says however, finds that worrying. The blame was unanimous, so there was no shielding of a colleague; people who found the practice intolerable in itself would not have picked this adjective."
      },
      {
-      "why": "« Où finit le soin, où commence l’amélioration ? » — in academic debate the line between treatment and enhancement is clear; faced with real cases, sliding from a fatal disease to a cancer risk to short-sightedness, it blurs. The point is not that doctors are unaware of experts’ conclusions, nor that conferences deliberately foster vagueness."
+      "why": "« un couple demande seulement que son enfant parte dans la vie avec les mêmes chances que les autres » — the distinction is easy at conferences, but the couple's modest-sounding request may well concern short sight or height: the wish to enhance can sincerely look like care, so the line is hard to hold. The author does not hold that equality justifies such changes (he goes on to fear inequality), nor does he accuse parents of ignoring the rules."
      },
      {
       "why": "« des avantages que les autres n’auront pas » — advantages bought by wealthy parents would be written into genes and passed down: social inequality would become literally hereditary. Inheritance here is not about money, and the advantages would precisely be transmitted, not disappear."
      },
      {
-      "why": "« il reste vrai jusqu’à la veille du jour où il cesse de l’être » — saying we are not there yet is true today, but it stays true until the day before it stops being so, so it is no reason to wait: where there is demand and someone to charge for it, what can be done gets done. He merely hopes it is science fiction, without conceding the fears are groundless, and does not say techniques advance slowly."
+      "why": "« jusqu’à la veille du jour où il cesse de l’être » — since the argument holds until the very last day, it can always be used to postpone the discussion, and when it fails it is too late: that is its convenience. According to the author, history teaches the opposite of slowness (what can be done ends up being done); demand is his own explanation of why techniques get used, not something his opponents avoid proving."
      },
      {
       "why": "« elle ne se tracera pas toute seule, et ceux qui y ont intérêt ne nous attendront pas » — the author calls for public deliberation: the line will not draw itself, and if citizens do not draw it, those with a stake will decide first. He explicitly says these choices must not be left to researchers alone, and the idea of a line emerging naturally is exactly what he rejects."
@@ -152,7 +152,7 @@
       "why": "« ce serait faire les essais directement sur les malades » — Tristan argues that giving up animal testing now would not remove the risk but shift it from mice to patients. Ursule wants alternatives to replace animals and does not think patients would bear the risk; Valère only asks for case-by-case justification."
      },
      {
-      "why": "« on expérimente pour quoi ? » — Valère shifts the question from whether to experiment to what for: acceptable for treating a serious disease, much less so for the twentieth version of a drug meant to extend a patent. Tristan defends the practice as a whole and Ursule challenges it as a whole; neither distinguishes by purpose."
+      "why": "« j’aimerais qu’on me présente les malades qui l’attendaient » — Valère keeps quiet about research on a serious disease but is sarcastic about a drug that merely extends a patent: the same experiments are judged differently according to their purpose, a principle to be drawn from his two examples. Tristan defends the practice as a whole and Ursule challenges its predictive value as a whole; neither distinguishes between projects."
      },
      {
       "why": "« voilà à quoi se réduit l’argument » — Ursule sarcastically boils the opposing case down to better than nothing and cites the failure rate to show how weak that is. Tristan holds the exact opposite: the lack of anything better is reason enough to go on. Valère cares about the purpose of the experiments, not about how the methods compare."

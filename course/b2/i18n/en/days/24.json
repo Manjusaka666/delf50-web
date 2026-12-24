@@ -22,7 +22,7 @@
       "why": "« Refuser, alors, n’est pas un caprice » — ‘Caprice’ echoes the earlier charge that the unemployed no longer want to work; the answer is that once petrol and childcare are deducted, refusing is a matter of sums. The subtraction concerns the worker’s income, not a loss to the economy; and the economist quoted later agrees with this, she is not the one being answered."
      },
      {
-      "why": "« Je connais des confrères qui ne pourraient pas se le permettre. » — He raised wages, abolished the split shift and guaranteed two consecutive rest days, and his four recruits stayed; but he had to raise prices, lost a few customers and admits some fellow restaurateurs could not afford it: the solution worked but requires a margin others lack. He expresses no regret, and it did not fail (only \"a few\" customers were lost)."
+      "why": "« Les autres reviennent : il n’y a pas d’autre restaurant dans la zone. » — He raised his prices and most customers return, because his is the only restaurant in the area; his cousin, with eleven rivals next door, would lose his. He leaves the conclusion unsaid: the remedy worked thanks to a sheltered position and cannot simply be copied, which fits the « moins triomphant » tone. He blames his cousin for nothing, and he lost only a few customers without saying to whom."
      },
      {
       "why": "« quand un candidat refusait, un autre attendait derrière la porte » — If one refused, another took his place, so employers had no reason to improve their terms: unsaid, but clear from the contrast with ‘conditions no longer accepted’. With a replacement at hand there was no need to pay more, and she does not compare the training of past and present candidates."
@@ -44,10 +44,10 @@
       "why": "« Qu’elle ait échoué deux fois ne prouve pas qu’elle échouera une troisième. » — The author grants that two failures do not prove a third: his criticism is not a mere tally of failures but targets the flaw in the reasoning itself (taking distribution for quantity). He does not believe the prophecy is right this time, nor accuse its authors of bad faith."
      },
      {
-      "why": "« le tisserand ruiné n’est pas devenu mécanicien » — Over a century the number of jobs balances out, over a lifetime it does not: the grandchildren gained, not the ruined weaver, so the overall balance hides the losses of a whole generation. The displaced workers therefore do not end up benefiting themselves, and the length of working lives is not discussed."
+      "why": "« Des professions entières ont disparu, sans que le nombre total d’emplois diminue. » — This is bitter irony: the total number of jobs held up and the grandchildren found work, but the ruined weaver himself gained nothing, and nobody even told him. An overall balance is no comfort to those who paid for it. The author does not seriously suggest that better information would have let him retrain, nor that the family was reconciled with the machines."
      },
      {
-      "why": "« La responsabilité, elle, ne s’automatise pas » — The lawyer no longer spends days searching precedents but checking those the machine found, and signing; responsibility cannot be automated, \"there has to be someone to blame\": said wryly, humans remain because a decision requires someone answerable. He does not say machines are too error-prone to be useful, nor that lawyers are unfairly blamed."
+      "why": "« il les passe à vérifier ceux que la machine a trouvés, et à signer » — The machine finds the precedents, a person checks them and signs; a dissatisfied client can sue the one who signed, not the program. The inference is that people stay because someone must be accountable, which a machine cannot be. The text does not say that the software makes too many mistakes, and going to court is about liability, not about public distrust of machines."
      },
      {
       "why": "« assez payés pour que l’opération en vaille la peine » — Middle jobs are automated because their pay makes it worthwhile; conversely, nobody bothers with service jobs, and the payslip tells why: people are cheaper. Hence it is no tribute. The author does not invoke the difficulty of the gestures or the public’s taste for human contact."
@@ -66,16 +66,16 @@
    "R24-3": {
     "questions": [
      {
-      "why": "« On s’indigne de la fraude, qui est marginale, et jamais de ce renoncement, qui ne l’est pas. » — Raymonde observes that people are outraged by fraud, which is marginal, and never by the non-take-up of benefits, which is not: public indignation picks the wrong scandal. Sosthène argues about cost and fairness; Tiphaine about the relation to work."
+      "why": "« On m’a cent fois interrogée sur les fraudeurs, dont j’ai dû croiser une dizaine. » — Raymonde was asked a hundred times about cheats, of whom she met perhaps ten in thirty years, and never about the cupboard full of unfinished applications: the public is drawn to the talked-about evil rather than the common one. Sosthène borrows the cupboard, but only to say how to empty it; Tiphaine speaks of what really worries people, without comparing how widespread two evils are."
      },
      {
-      "why": "« Les partisans se gardent de choisir. » — Sosthène sets out a dilemma: pay little and nobody escapes poverty; pay enough and the sum nears the state budget, so one must say which spending goes; supporters avoid choosing. Neither Raymonde nor Tiphaine addresses this dilemma."
+      "why": "« il me répond par une valeur » — A hundred euros would be useless, a thousand unaffordable; so when asked for a figure, supporters answer with a principle, the implication being that they know any amount would embarrass them. Raymonde gives no amount herself but does not point out any evasion; Tiphaine criticises the obsession with cost, the opposite stance."
      },
      {
-      "why": "« Je ne prétends pas que ces essais, brefs et limités, annoncent ce que donnerait une mesure générale » — Tiphaine cites the Finnish and Kenyan trials but admits that, being brief and limited, they do not foretell the effects of a general measure and only suffice to dismiss the laziness objection. Raymonde relies on professional experience and Sosthène on arithmetic; neither qualifies their evidence this way."
+      "why": "« C’est tout de même deux mille de plus que n’en citent ceux qui crient à la paresse. » — Tiphaine admits that two thousand Finns over two years are not a country, but notes that those who cry laziness cannot cite a single case: limited evidence still beats a baseless claim. Raymonde relies on her own career without conceding its limits; Sosthène reasons by calculation and asks for an amount, he does not weigh one kind of evidence against another."
      },
      {
-      "why": "« on le règle en versant automatiquement les aides existantes » — Sosthène grants Raymonde's point about non-take-up but holds that it is solved by paying existing benefits automatically, not by extending them to everyone: the ill is real, the remedy should be narrower. Raymonde advocates precisely the universal payment; Tiphaine does not discuss this."
+      "why": "« qu’elle remplisse les dossiers elle-même » — Sosthène does not dispute that Raymonde’s cupboard was full; his answer is simply that the administration, which already knows everyone’s income, should fill in the forms: existing benefits would reach those entitled to them, without paying everybody. Raymonde defends the broader remedy, a payment to all; Tiphaine does not discuss the matter."
      },
      {
       "why": "« ils arrêtent moins les tricheurs, qui savent remplir un formulaire, que les gens épuisés » — She carried out the checks herself: cheats who can fill in a form get through while exhausted people with a genuine claim are stopped, so skill with paperwork counts for more than entitlement. Sosthène mentions unclaimed benefits but only to propose automatic payment; Tiphaine speaks of the freedom to refuse a job."
@@ -99,7 +99,7 @@
       "why": "« sans rien devoir à qui que ce soit » — At home the computer stayed open on the dinner table, work and family merged; during those forty minutes he owed nothing to anyone, neither office nor household. He mentions no tension with colleagues, and looking out of the window is not preparing files."
      },
      {
-      "why": "« j’ai appris le métier en écoutant mes voisins de bureau téléphoner » — He worries about new recruits because at their age he learnt the job by listening to his desk neighbours on the phone: this assumes part of a trade is absorbed through contact with others. He does not say the young lack discipline or equipment at home."
+      "why": "« Je lui dois à peu près tout. » — The old man’s loud telephone calls were a nuisance, yet he owes him nearly everything: what he overheard was his training. The newly hired young woman, alone at home, writes every evening that all is well, but has no such neighbour, hence his unspoken worry. Retirement is never mentioned, and the loud voice turns out to have been a benefit, not a complaint."
      },
      {
       "why": "« L’un avait demandé, l’autre non. » — Unable to explain the gap between two people at the same bench, she ‘changed her mind’: what she had taken for modesty is a way of not having to account for it. She does not say that secrecy spares the low-paid, and embarrassment about money is precisely the view she has given up."
@@ -111,7 +111,7 @@
       "why": "« des gens à qui je n’avais rien à répondre » — She published first and corrected later, and for six months received people she could not answer: so one should sort out unexplained gaps before going public. She does not mention seeking each person’s consent, and the ‘cleaning’ is about pay gaps, not about getting rid of the discontented."
      },
      {
-      "why": "« Chez moi, je pouvais passer trois jours sans parler à quelqu’un. » — The connection speed praised in the brochure hardly interests them; the translator says she comes for the coffee machine, then corrects herself: for the people around it, since at home she could go three days without talking to anyone. Users come for company rather than equipment. She does not mention finding clients or complain about the facilities."
+      "why": "« Je ne m’en étais pas servie depuis le lundi. » — The brochure praises the connection, but the translator has an excellent one at home; she comes because one Thursday she realised she had not used her voice since Monday, while the well-equipped executives stayed away. What was lacking was company, not equipment. Those who came work on their own, so speaking of employees reverses the facts, and the brochure’s selling point is precisely what they did not need."
      },
      {
       "why": "« à quelle ligne du budget il convenait d’inscrire les trois jours de silence de la traductrice » — The mock request implies that ending someone’s loneliness is a benefit no budget line records, so takings alone cannot prove a failure. He is not asking for money, nor does he claim that the executives will come in the end: he embraces the people who actually do."
@@ -155,7 +155,7 @@
       "why": "« puis se plaignent de n’avoir pas été écoutés quand venait leur tour » — They answer e-mails while others speak, then complain of not being listened to when their turn comes: the ironic portrait shows participants themselves sustaining the inefficiency they complain of. He does not depict them as victims of their hierarchy or praise multitasking."
      },
      {
-      "why": "« Ce que je vise, c’est la réunion par défaut » — He grants some meetings are irreplaceable (a disagreement is not settled by e-mail, a newcomer not welcomed by message); his target is the \"default meeting\", convened because it is Tuesday: the remark confines his criticism to meetings held out of routine. He retracts nothing and is not placating managers."
+      "why": "« La nôtre a lieu le mardi. » — The regular meeting is on Tuesdays, yet the one that was truly needed fell on a Thursday: it was called because something had to be settled, not because the day had come round, and the weekly ritual is mocked by contrast. He does not say that anyone was caught unprepared, nor that some days suit work better; Thursday matters only because it is not the usual day."
      },
      {
       "why": "« Essayez d’en rédiger un » — Writing ten lines requires knowing what one means, whereas calling eight people together allows one to speak without having thought: ‘more restful’ mocks the organiser’s laziness. He does not regard meetings as relaxation, and ten lines of information are hardly a burden to be shared."
