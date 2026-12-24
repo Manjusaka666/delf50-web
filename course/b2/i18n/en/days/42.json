@@ -10,66 +10,78 @@
    "L42-3": {
     "questions": [
      {
-      "why": "« il ne s’agit pas d’un service de correction : c’est vous qui réécrivez, elle vous guide » — participants rewrite themselves; no model letters are provided."
+      "why": "« C’est vous qui reprendrez la phrase, autant de fois qu’il le faudra. » — The volunteer does not touch the text; she stops where the writer hesitated and asks a question, and the writer does the rewriting. The notice mentions no comparison with others’ texts and states plainly that this is not a correction service."
      },
      {
-      "why": "« afin de pouvoir comparer vos erreurs d’une copie à l’autre » — the aim is to spot recurring mistakes."
+      "why": "« ils étaient venus chercher des réponses » — Participants were first annoyed because they wanted ready answers, yet say they write differently since: disappointment first, benefit later. The notice does not say the workshop was reworked after criticism, nor that it suits exam candidates poorly, since it is addressed to them."
      },
      {
-      "why": "« Elles mesurent bien ce qu’elles mesurent » … « C’est précieux pour une université ou un employeur » — yet a certificate « photographie un moment »."
+      "why": "« comparer des candidats venus de vingt pays » — She grants that certificates honestly measure what they claim to, which is irreplaceable for a university comparing candidates from many countries. She then stresses they do not guarantee the level is kept up, and employers treating them as a lifelong licence is exactly what she criticises."
      },
      {
-      "why": "« deux ans plus tard, ils avaient perdu l’aisance. Le certificat, lui, n’avait pas changé » — cost and difficulty are not mentioned."
+      "why": "« Un diplôme atteste ce que vous saviez faire un matin de juin. » — A certificate records a level at one moment, which fades without practice, yet it is read as a lasting guarantee. She mentions neither differing national standards nor poorly trained examiners."
      },
      {
-      "why": "« dès qu’on pose une question imprévue, tout s’effondre » — they memorise set phrases and plans; she says « Trop bien, parfois »."
+      "why": "« quand un examen devient un passeport, on apprend l’examen plutôt que la langue » — She does not blame candidates: when a certificate becomes a passport, people learn the exam instead of the language. She speaks neither of lazy students nor of predictable papers."
      },
      {
-      "why": "« Entre amies, on ne se corrige pas : on se comprend, et cela suffit » — so she confidently repeats uncorrected mistakes."
+      "why": "« On n’interrompt pas quelqu’un qui vous raconte sa rupture pour lui signaler un subjonctif. » — Once they were friends, tact made interrupting to correct seem out of place, so mistakes became untouchable. Nothing says they ended up using one language or meeting irregularly."
      },
      {
-      "why": "« Le tandem apprend à oser. Il n’apprend pas à parler correctement » — she says « Je ne regrette rien », so it is not useless."
+      "why": "« avec les mêmes fautes qu’en janvier » — This is self-mockery: she speaks fast and fearlessly but with the same mistakes as in January, now made more fluently. She does not say native speakers fail to notice them, still less that they have decreased."
+     },
+     {
+      "why": "« quelqu’un dont le métier est de ne pas vous épargner » — For her, what one pays a teacher for is not conversation but someone whose job is not to spare you, which a friend cannot do. She does not locate the teacher’s value in grammatical knowledge or a syllabus."
      }
     ]
    },
    "L42-1": {
     "questions": [
      {
-      "why": "« Quelles sont les erreurs que vous rencontrez le plus souvent dans les copies de niveau B2 ? » — helping candidates avoid costly errors at level A2. No admin or written-oral comparison."
-     },
-     null,
-     {
-      "why": "« Je conseille de la souligner, de numéroter chaque élément demandé et de vérifier à la fin que chaque numéro correspond bien à un paragraphe. » — break the task into points and check each. No copying the prompt or full draft."
-     },
-     null,
-     null,
-     {
-      "why": "« Une erreur systématique, on peut la cibler. Si on identifie ses trois ou quatre erreurs récurrentes et qu’on les travaille vraiment, on peut gagner plusieurs points en quelques semaines. » — it can be targeted. It is not penalised once only, nor does it vanish by itself."
+      "why": "« On imagine le correcteur traquant les fautes d’accord » — People picture the examiner hunting grammar mistakes; she corrects this: the marking grid first asks whether the task was answered. She does not say ambitious texts are marked harder, nor that the grid leaves examiners much freedom, quite the opposite."
      },
      {
-      "why": "« ne relisez pas une seule fois en cherchant tout. Faites plusieurs passages courts, chacun avec un objectif : un pour les accords, un pour les verbes, un pour la ponctuation. » — several short targeted checks. Not one slow pass, and reading aloud is not mentioned."
+      "why": "« c’est précisément leur aisance qui les emporte loin de la consigne » — Fluent candidates write elegantly but drift away from what the task requires, whereas the unsure reread the question. She does not say their texts are too short or that examiners dislike their style."
+     },
+     {
+      "why": "« le registre soutenu était un costume, pas une compétence » — She does not penalise a single informal word; what tells her something is the gradual slide of tone, showing the formal register was only a costume. An isolated colloquialism is explicitly forgiven, and stock phrases are not her subject here."
+     },
+     {
+      "why": "« peu de méthodes prennent le temps de le dire » — She welcomes learning languages by speaking (“c’est heureux”) but notes that few courses explain that writing is not speech copied down. She neither regrets oral teaching nor treats writing as secondary."
+     },
+     {
+      "why": "« il fait cinq ou six erreurs, vingt fois chacune » — A page full of mistakes often comes down to a few rules not mastered, a well-defined task; she worries more about scattered errors. She does not say the number of errors barely affects the mark, nor that practice alone reduces them."
+     },
+     {
+      "why": "« On lui a compté ses fautes ; on ne les lui a pas classées. » — Seeing a page of red, the candidate concludes he is bad at everything, because nobody sorted his mistakes into categories. Her criticism is neither of harsh comments nor of correcting in the pupil’s place."
+     },
+     {
+      "why": "« cela suppose d’avoir gardé ces six minutes » — She admits that three short rereadings require six minutes kept in reserve, whereas most scripts she marks stop mid-sentence. She draws no line between advanced and beginner candidates, nor says rereading adds mistakes."
      }
     ]
    },
    "L42-2": {
     "questions": [
      {
-      "why": "« Après « après que », on emploie l’indicatif » … « Prenez « bien que » et « alors que ». » — mood choice after conjunctions. No new words or Quebec comparison."
+      "why": "« ce qui est tout de même un comble pour une règle » — He admits the correct form now sounds odd and finds that ironic for a rule: norm and ear have parted company. He counts himself among those who slip, so he is not blaming speakers’ ignorance, nor calling for the rule to be reformed."
      },
      {
-      "why": "« Par analogie avec « avant que », qui, lui, est suivi du subjonctif. » — by analogy with avant que. Not difficulty or a recent rule change."
+      "why": "« elle aligne deux expressions qui se ressemblent » — The mistake comes from analogy: since “avant que” takes the subjunctive, speakers treat the look-alike “après que” the same way. It is logical but misapplied. He does not say people avoid a pretentious form, nor that the educated make it most."
      },
      {
-      "why": "« « Après que », au contraire, renvoie à un fait accompli, réel, d’où l’indicatif. » — the fact is presented as accomplished. Same subject is irrelevant; uncertainty belongs to avant que. (French in the passage: après)"
+      "why": "« son départ n’a pas eu lieu, il reste en suspens » — After “avant que” the event has not happened, hence the subjunctive; after “après que” it is an accomplished fact, hence the indicative. What decides is whether the event is realised, not the speaker’s certainty or the register."
      },
-     null,
      {
-      "why": "« Quant à « malgré que », que l’on entend de plus en plus, il reste critiqué par la plupart des grammaires ; dans une copie, remplacez-le par « bien que ». » — replace it with bien que. Not preferred, and no indicative rule. (French in the passage: malgré)"
+      "why": "« Les sens sont voisins, les constructions divergent. » — Expressions close in meaning take different moods, so a single rule such as “the subjunctive expresses doubt” fails one time in three; each must be learnt. He denies any regular match between meaning and mood, and says nothing of older constructions prevailing."
      },
-     null,
-     null,
      {
-      "why": "« Mon conseil, si vous hésitez : évitez la difficulté. Au lieu de « après qu’il est parti », dites « après son départ ». » — sidestep with a noun or infinitive. Not the subjunctive, not avoiding the passé composé."
+      "why": "« voilà une faute qui consiste à mettre du subjonctif là où il n’en faut pas » — The remark is ironic: a mood said to be dying is here used too much, proof of its vitality. He has just said people use it naturally after “il faut que”, so it does not survive only in errors, and he does not say speakers use it to sound educated."
+     },
+     {
+      "why": "« deux choses sont vraies à la fois » — He accepts that the language is changing and does not correct people in conversation, yet exams and job applications are read by people who know the rule. He neither declares the rule obsolete nor plays guardian of an eternally valid norm."
+     },
+     {
+      "why": "« Ce n’est pas une dérobade » — He says this is exactly what good writers do: they do not know every rule but can steer round the ones they are unsure of. So it is no mere stopgap, and he does not make it compulsory in official writing."
      }
     ]
    }
@@ -78,35 +90,81 @@
    "R42-1": {
     "questions": [
      {
-      "why": "« Que se passe-t-il ? » … « Sur les causes, en revanche, les avis divergent, et la prudence s’impose. » — untangling disputed causes. It does not urge phone limits, and young people do not refuse help."
+      "why": "« que les titres de presse franchissent volontiers » — The author attributes the phrase to headlines that take the step all too readily, and does not adopt it himself. He does not doubt the figures, since the deterioration is called real, nor does he endorse the label."
      },
      {
-      "why": "« la dégradation est réelle, et elle a précédé la pandémie, qui l’a amplifiée sans la créer. » — it worsened an existing problem. It did not cause it or interrupt an improvement."
+      "why": "« n’a fait qu’accentuer une courbe qui montait avant elle » — “Commodément” is critical: blaming everything on the pandemic was convenient, yet the curve was already rising. The word has nothing to do with research opportunities or remote consultations. (French in the passage: commodément)"
      },
-     null,
-     null,
-     null,
      {
-      "why": "« Une partie de la hausse tient au fait que des souffrances autrefois tues sont désormais nommées et déclarées. » — hidden suffering is now voiced. Not a more fragile generation or better screening."
+      "why": "« qu’un lien ténu, et dont le sens reste indécis » — Longitudinal studies find only a weak link, and it may be that unhappy teenagers retreat to screens, not the reverse. Nothing says the studies cover only patients, nor that the link has vanished."
+     },
+     {
+      "why": "« ce ne sont pas nous qui les avons fabriqués » — Screens are visible, recent and not of “our” making: blaming them spares adults their own responsibility and lets other causes go unexamined. Research funding is not mentioned, and what young people themselves cite first is quite different."
+     },
+     {
+      "why": "« Rien, dans cette liste, qui relève de la psychologie individuelle » — School sorting, insecure jobs, rents and climate are social causes that individual remedies such as a meditation app cannot fix. The author says nothing about the price of such tools, nor that the young overstate their difficulties."
+     },
+     {
+      "why": "« moins une souffrance nouvelle qu’une souffrance enfin dite » — Part of the rise reflects suffering once hidden and now voiced, not more suffering. The author neither calls such statements insincere and to be discarded, nor says the figures still understate the problem."
+     },
+     {
+      "why": "« il n’est pas certain qu’on rende service à quelqu’un en lui apprenant à la nommer ainsi » — She fears that calling ordinary sadness depression persuades healthy people that they are fragile. Her point is neither missed diagnoses by doctors nor teenagers hiding sorrow for fear of a diagnosis."
+     },
+     {
+      "why": "« Il ne remplace ni l’infirmière scolaire que l’on n’a pas recrutée » — She does not oppose training pupil volunteers, since an attentive teenager can raise the alarm, but it must not hide the nurses not hired and doctors not trained. She calls the scheme neither dangerous nor useless."
      }
     ]
    },
    "R42-2": {
     "questions": [
-     null,
-     null,
      {
-      "why": "« Jamais les adolescents n’ont autant lu, si l’on veut bien compter tout ce qu’ils lisent » — overlooking much of what they read. Television is the old scapegoat; screen time is not discussed."
+      "why": "« Je l’entendais déjà lorsque j’ai commencé à enseigner les lettres » — The same lament was heard twenty-five years ago with television as the culprit: it recurs with a new target each time. The author does not claim television really reduced reading, nor contrast two eras."
      },
      {
-      "why": "« Un texte qui ne récompense pas dans les trois premières pages est abandonné. Les téléphones n’ont pas supprimé la lecture ; ils ont raccourci la patience. » — less willingness to persevere. Reading time is not halved, and reading has not disappeared."
-     },
-     null,
-     {
-      "why": "« J’ai vu trop de professeurs dégoûter des élèves de la lecture en leur expliquant que leurs livres n’en étaient pas. » — belittling what pupils like. No holiday reading or short novels issue."
+      "why": "« c’est décréter que n’est lecture que ce que nous lisions nous-mêmes à leur âge » — The wry correction suggests that the yardstick adults use is less what they really read than what they remember, flatteringly, having read. It does not mean they forgot school texts, and has nothing to do with books going out of print."
      },
      {
-      "why": "« Dans mon lycée, chaque jour après le déjeuner, tout le monde lit pendant quinze minutes, élèves, professeurs, agents d’entretien, ce qu’il veut, en silence. » — everyone reads freely each day. No phone ban or prizes."
+      "why": "« il serait malhonnête de s’en tenir à cette consolation » — She accepts that teenagers read a great deal but calls this a consolation, then points to what is really declining: long, demanding reading. She neither treats it as a statistical illusion nor as grounds to dismiss the concern."
+     },
+     {
+      "why": "« Mes élèves déchiffrent sans peine ; ce qui leur manque, c’est l’endurance. » — Her pupils decode easily; what they lack is stamina: after three unrewarding pages they reach for something else. So technical skill is not the issue, and their taste for stories is intact, as the forty-volume saga shows."
+     },
+     {
+      "why": "« s’en remet à ceux qui le résument pour lui » — Whoever cannot follow a long argument must rely on those who summarise it, which touches a citizen’s independence of judgement. She says nothing about classics transmitting national values or weak readers ignoring politics."
+     },
+     {
+      "why": "« Mais partir de là ne veut pas dire y rester » — She rejects both contempt for what pupils like and the demagogy that, in the name of respect, stops guiding them: start where they are, then lead them on. She neither wants set texts to replace popular sagas nor favours leaving pupils entirely to themselves."
+     },
+     {
+      "why": "« on a simplement cessé de leur ménager du silence » — With a daily quiet quarter-hour for the whole school, pupils were asking for more after a term: they do not inherently prefer screens, they lack protected silence. She does not say confiscating screens solves it, nor blames unsuitable books, since everyone reads what they like."
+     },
+     {
+      "why": "« parmi ceux qui déplorent leur inconstance » — The adults who lament the young’s lack of constancy have not read thirty pages at a stretch this week either: the target is their inconsistency. She is not talking about teachers short of time, nor proposing to extend the reading slot to families."
+     }
+    ]
+   },
+   "R42-3": {
+    "questions": [
+     {
+      "why": "« Qu’on prélève sur sa marge, non sur le prix. » — Eudes wants the platform that industrialised resale to pay, not the reader. Flavie calls that distinction naive, and Gédéon is concerned with narrowing the scope."
+     },
+     {
+      "why": "« finit immanquablement dans le prix » — Flavie answers Eudes that a levy supposedly taken from the margin always ends up in the price. Eudes believes the margin alone can be tapped, and Gédéon does not discuss pass-through."
+     },
+     {
+      "why": "« C’est cette concurrence immédiate qui prive l’auteur d’une vente » — Gédéon notes that second-hand selling has always existed; what is new is a September novel at half price by October on the same page. Eudes objects to repeated platform commissions, and Flavie defends the second-hand market."
+     },
+     {
+      "why": "« j’ai découvert des écrivains dont j’achète désormais les nouveautés » — Flavie says a two-euro used copy introduced her to writers whose new books she now buys: the market quietly gives back to authors. Neither Eudes nor Gédéon makes this point."
+     },
+     {
+      "why": "« un texte est fait pour être lu, non pour être possédé » — Eudes is glad his book circulates; his only grievance is that the platform earns on each resale while the author is paid once. Flavie is concerned with the reader’s burden, and Gédéon sees a matter of scale and timing."
+     },
+     {
+      "why": "« laisserait intact l’essentiel de ce que défend Flavie » — Gédéon proposes a levy limited to titles under two years old and to platforms, protecting authors without hurting readers of modest means. Eudes suggests no such limit, and Flavie opposes any levy."
+     },
+     {
+      "why": "« qu’on regarde plutôt la part que leur laissent les éditeurs » — Flavie argues that helping authors means looking at the share publishers leave them, not taxing used books. Eudes targets the platforms, and Gédéon the immediate competition with new releases."
      }
     ]
    }

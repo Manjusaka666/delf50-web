@@ -10,42 +10,81 @@
    "R08-1": {
     "questions": [
      {
-      "why": "« La première tient à l’âge » … « La deuxième critique porte sur l’opacité. » … « Le ministère fait valoir que neuf bacheliers sur dix reçoivent au moins une proposition » — criticisms first, then the ministry's defence. The platform ended worse practices, so it is not useless, and Nordic countries are only a passing example."
-     },
-     null,
-     {
-      "why": "« cinquante-quatre heures par an en théorie, est rarement assuré faute de personnel : on compte un conseiller pour mille cinq cents élèves » — the figure explains why the guidance hours exist only on paper. Choosing familiar jobs and hiring private firms are linked to other causes."
+      "why": "« c’est à peu près tout ce qu’on lui accorde » — The system more or less does its job of allocating places by application file, and that is about all anyone grants it: technically adequate, otherwise unpraised. The author does not say it fails to allocate, still less that it is widely approved, since criticisms follow."
      },
      {
-      "why": "« qui ne sont publiés que dans leurs grandes lignes » (French in the passage: l’opacité)"
+      "why": "« l’inventaire de leur entourage » — Adolescents unaware of most occupations choose what is before their eyes: their so-called project is often just a list of what the people around them do, reflecting their social horizon rather than a mature vocation. She does not say parents dictate it, nor that pupils conducted a careful inquiry."
      },
-     null,
-     null,
      {
-      "why": "« Mais se tromper fait partie du chemin. » — the Nordic gap year is an example, not a proposal to impose."
+      "why": "« existent surtout sur le papier » — The fifty-four annual hours of guidance (cinquante-quatre) “exist mainly on paper”, since there is one counsellor for over a thousand pupils: the promised support is largely fictitious. Nothing says pupils find it superfluous or that form teachers have taken it over."
+     },
+     {
+      "why": "« récompenser une information qu’elle ne distribue pas » — The author states the platform does not favour executives’ children: it merely rewards information it does not distribute, i.e. knowledge of the rules that only some families have. So the criteria are not openly biased, and the comparison is at equal results, so school level is not the cause."
+     },
+     {
+      "why": "« L’argument est recevable » — The author finds the argument “admissible” but adds at once that receiving an offer is not the same as getting the desired course. He accepts the figure while noting it says nothing about whether wishes are met. He neither rejects it nor treats it as disposing of the criticisms."
+     },
+     {
+      "why": "« en ne se comparant qu’à ce qu’il a aboli » — Comparing itself only with the lottery it abolished does not prove the system is good: being better than a discredited method is not enough. The author does not say anyone misses the old method, still less that it should be restored."
+     },
+     {
+      "why": "« nous communiquons cette peur aux élèves » — She says “we” treat this choice as if it committed a whole life and pass that fear on to pupils: part of the anxiety comes from adults dramatising it. She does not blame immaturity, and the long wait is the journalist’s earlier point, not her explanation here."
+     },
+     {
+      "why": "« réservé à ceux dont les parents peuvent payer une année de plus » — She wants the right to make a mistake to stop being reserved for those whose parents can pay for an extra year: today the ability to change course depends on family means. The text says changing course is possible, so universities do not refuse it, and employers’ views are not mentioned."
      }
     ]
    },
    "R08-2": {
     "questions": [
      {
-      "why": "« Je n’irai pas jusque-là. » … « en veillant à ce que le diplôme corresponde réellement à des acquis » — he rejects both abolition and a harder exam."
+      "why": "« l’on y répond d’ordinaire par des soupirs » — “Sighs” refers to the regrets repeated every year; the author wants to take the question “from another end”, which shows he finds such lamenting fruitless. He does not say the public is bored, nor mention reforms each year."
      },
      {
-      "why": "« ils comparent 10 % d’une génération à 80 % » (French in the passage: commodément)"
+      "why": "« comparent sans le dire » — Those who deplore falling standards are tacitly comparing yesterday’s most privileged tenth with almost the whole of today’s generation: two populations that cannot be compared. Changes in curricula and the authenticity of old papers are not issues the author raises."
+     },
+     {
+      "why": "« ce qu’on regrette, c’est la rareté » — To want everyone to succeed and yet resent success becoming common is to regret rarity: the complaint about standards hides an attachment to the privilege of a few. That is the opposite of a sincere concern for equality, and foreign diplomas are not mentioned."
+     },
+     {
+      "why": "« je ne suivrai pas ses défenseurs » — Having refuted the nostalgic in the previous paragraph, he now turns (“il n’en reste pas moins”) and declines to follow the defenders who pretend the diploma has not changed in nature: he keeps his distance from both camps. He neither sides with the defenders nor abstains from taking a position."
+     },
+     {
+      "why": "« L’épreuve arrive après la bataille » — Selection has already happened through the choice of school and specialities and the review of applications; when candidates sit the papers, most already know where they will be in the autumn. The exam no longer affects their destination. The phrase does not describe the year as a fight, nor say pupils lack time to prepare."
+     },
+     {
+      "why": "« c’est peu de chose, une cérémonie » — He holds that a country needs moments when a whole age group faces the same test under the same conditions: a ceremony, a small thing, but there are few left. He states it no longer selects, and mocks dressing it up as a competitive exam with honours grades."
+     },
+     {
+      "why": "« ce qui ne ferait que déplacer l’échec » — Making the exam harder so that it eliminates more would merely move failure two years earlier (deux), from twenty to eighteen, without remedying the gaps. He says nothing about teachers’ morale, nor that it would raise standards."
+     },
+     {
+      "why": "« Il mérite qu’on tienne la promesse qu’il contient » — The cruellest failure is to pass and discover at twenty that one lacked the tools; the “promise” is therefore that the diploma should truly correspond to what has been learned and prepare for further study. He does not ask for a guaranteed place in the chosen course, and explicitly rejects restoring selectivity."
      }
     ]
    },
    "R08-3": {
     "questions": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
      {
-      "why": "« Répéter n’est pas apprendre »"
+      "why": "« pourquoi la seconde, à l’identique, suffirait-elle » — Gaspard asks why a second identical attempt should succeed when the first did not, questioning the logic of repeating a year. Élodie holds that promoting pupils without the basics builds up a debt, and Maïwenn proposes a third way, small-group support."
+     },
+     {
+      "why": "« une dette qu’on laisse grossir » — Élodie compares promotion without mastery to a debt left to grow, eventually paid by the pupil at the worst moment. Gaspard opposes repeating and speaks of lost confidence, and Maïwenn criticises both options as abandoning the pupil."
+     },
+     {
+      "why": "« il ne demande rien à l’établissement » — Maïwenn points out that support needs hours and adults, whereas repeating a year is convenient in that it asks nothing of the school. Élodie and Gaspard discuss its effect on pupils, not the school’s resources."
+     },
+     {
+      "why": "« on a fait semblant de ne pas le voir » — Élodie says kindness is a convenient excuse: the pupils are lost, they know it, and they know the adults pretended not to see. Gaspard speaks of the label attached to repeaters, and Maïwenn does not discuss this pretence."
+     },
+     {
+      "why": "« j’ai compris autre chose » — After repeating, Gaspard did not understand the lessons better; he understood “something else”: that he was one of those who fail. Élodie stresses gaps in knowledge, and Maïwenn stresses support that sidelines nobody."
+     },
+     {
+      "why": "« choisir entre deux abandons » — Maïwenn thinks we are being forced to choose between two ways of abandoning the pupil: making a child weak in one subject repeat a whole year, or letting him move on without help. Élodie and Gaspard each criticise only one of the two."
+     },
+     {
+      "why": "« son remède le suppose guéri » — Gaspard grants that Élodie describes the problem well, but her remedy presupposes it cured: repeating assumes the pupil will succeed the second time. Élodie is the one being answered, and Maïwenn thinks both are right and proposes a third way."
      }
     ]
    }
@@ -54,72 +93,75 @@
    "L08-1": {
     "questions": [
      {
-      "why": "« En partie, oui. » … « Il faut créer des passerelles, pour qu’un élève qui s’est trompé de filière puisse changer de voie sans tout recommencer. » — she partly agrees and proposes ways to limit the damage rather than postponing the choice; she does not think most choose well."
+      "why": "« tous ne choisissent pas au même moment » — She notes that not everyone chooses at the same time: pupils with good marks go on to the general lycée and defer the decision, while those in difficulty are asked to name a trade at the end of lower secondary. The earliest choice falls on the least equipped. She does not blame adolescent immaturity, and family pressure is not her point here."
      },
      {
-      "why": "« Ils connaissent à peine une dizaine de métiers : ceux de leurs parents, de leurs proches, et ceux qu’ils voient dans les séries. Comment voulez-vous qu’ils choisissent vraiment ? » — their view of working life is very narrow. Companies refusing interns and pupils' indifference are not mentioned."
+      "why": "« reconduit chacun chez soi » — Placements are obtained through connections: the lawyer’s daughter goes to the courthouse, the cashier’s son to the supermarket. B scheme meant to widen horizons sends everyone back to their own milieu, reproducing the gaps it was meant to narrow. “Back home” is figurative, not about distance, and boredom is not mentioned."
      },
      {
-      "why": "« dès douze ou treize ans, les élèves rencontrent régulièrement des professionnels » … « Pas une fois par an lors d’un forum » — a yearly forum is precisely what she finds insufficient."
-     },
-     null,
-     {
-      "why": "« beaucoup de jeunes n’osent pas suivre leurs envies, de crainte de perdre une année. Résultat : ils choisissent par défaut, ou suivent les conseils de leurs parents sans conviction » — fear of losing a year makes them settle. Repeating a year is not mentioned, and it is parents, not the school, whose advice they follow."
-     },
-     null,
-     {
-      "why": "« Un rôle important, à condition de ne pas projeter leurs propres rêves sur leurs enfants. » — some parents project their own dreams onto their children. She does not say they are too distant, nor that they ignore vocational tracks."
+      "why": "« non celui des familles » — The post-holder would build links with local firms, hospitals and workshops so that the “address book” belongs to the school rather than to families: a common resource in place of unequal family connections. It is not about relieving teachers of paperwork, nor helping firms spot future staff."
      },
      {
-      "why": "« L’orientation, ce n’est pas une décision unique prise à quinze ans, c’est un parcours. » — she rejects the idea of a single once-and-for-all choice. Parents have a role, and the remark about yearly forums came earlier."
+      "why": "« elle n’apparaît simplement pas sur la même ligne du budget » — She concedes it is one more post but notes that failed guidance is already being paid for, in drop-outs and abandoned courses; it simply does not appear on the same budget line. She mentions no corporate subsidies, nor claims the cost is small."
+     },
+     {
+      "why": "« Elle leur répond qu’elle ne l’était pas spécialement » — What struck her was not better understanding of the notion but that pupils dared ask the technician what she earns and whether she was a good pupil; her answer, that she was not especially, has a great effect: the job comes to seem within reach. Clearer explanation is exactly what she sets aside, and top pupils’ vocations are not mentioned."
+     },
+     {
+      "why": "« orientent leur enfant vers la vie qu’ils auraient voulue » — Many parents, out of love, steer their child towards the life they would have wanted, or away from the one they had: good intentions can replace the child’s aspirations with their own. She calls their role decisive, so they are not uninterested, and excessive ambition is not what she says."
+     },
+     {
+      "why": "« Ce qui pèse, c’est l’irréversibilité » — C choice at fifteen is not serious if it can be revisited at seventeen; what weighs is irreversibility, tracks one can leave only by starting all over again. She therefore calls for more bridges rather than a later age, and the number of tracks is not her argument."
      }
     ]
    },
    "L08-2": {
     "questions": [
      {
-      "why": "« Au départ, c’était pour que les enfants bougent davantage. » … « Mais très vite, j’ai découvert que la nature était aussi un formidable outil pédagogique. » — the teaching value came later. It was not planned as a teaching tool, and parents were reluctant rather than asking for it."
+      "why": "« c’était d’abord un aveu de fatigue » — She says her initial reason had nothing pedagogical about it: on Fridays her pupils could not sit still, nor could she; the learning benefits she understood only afterwards. She therefore declines to present it as a pre-planned “method”. She mentions no lack of training and expresses no regret."
      },
-     null,
      {
-      "why": "« de peur que leurs enfants ne tombent malades. Mais en deux ans, nous n’avons pas eu plus d’absences qu’avant. » — the town only lent a shelter; families provided the gear."
+      "why": "« où rien ne prend » — She volunteers that on some mornings it is cold, nothing works and the class returns with three lines in the exercise book (trois): she tones down her own account to avoid embellishing. She does not say she will reduce outings, nor is she answering parents here."
      },
-     null,
      {
-      "why": "« D’autres redoutaient, à juste titre, la question de la responsabilité » — rightly; the “long break” view is one she does not share. (French in the passage: à)"
+      "why": "« La pluie est un problème d’adultes » — It was parents who feared colds; the children never raised the question of rain: the reluctance came from adults. She does not say children complain about heavy equipment, nor that accompanying adults are missing on rainy days."
      },
-     null,
-     null,
      {
-      "why": "« Ils sont plus calmes, et plus solidaires aussi. Dehors, on a besoin les uns des autres pour porter le matériel, pour construire une cabane… » — outdoor tasks require cooperation. Struggling pupils blossom rather than being looked after, and grades are not mentioned."
+      "why": "« J’en conclus qu’il ne fait pas reculer » — Her pupils are level in mathematics and slightly better in vocabulary, but she explicitly declines to conclude that outdoor teaching brings progress: only that it does not set pupils back, which was all she was asked to prove. She neither claims proof of improvement nor questions the reliability of the results."
+     },
+     {
+      "why": "« c’est d’avoir essayé une fois sans que personne la regarde » — She says it was not she who convinced the colleague but the fact of having tried once with nobody watching. The evaluation results reassured a different group, those who saw outdoor class as extended playtime."
+     },
+     {
+      "why": "« c’est moins le lieu que le principe » — She admits her conditions (a wood ten minutes away on foot, classes of twenty) are not found everywhere and a city-centre school would need something else; what transfers is the principle of going out regularly, not once a year. So neither the whole set-up nor almost nothing is transferable."
+     },
+     {
+      "why": "« les autres le regardent autrement » — The others look differently at the child who struggles with writing but knows how to put up a shelter, and “so does he”: his view of himself changes too. It does not mean he watches his classmates more closely, nor that his writing improves."
      }
     ]
    },
    "L08-3": {
     "questions": [
      {
-      "why": "« Les élèves seront accompagnés par des étudiants et des enseignants retraités bénévoles, afin que chacun puisse avancer à son rythme. Les groupes étant limités à quinze enfants » — small groups so each child goes at their own pace. The workshops help with homework rather than replace it, and they are open to all pupils, not prioritised."
+      "why": "« n’étaient pas celles qu’elle visait d’abord » — The council admits that the families who enrolled were not those it was chiefly aiming at: those furthest from school did not take the step, so the scheme mostly drew families already close to the school system. C shortage of volunteers is not mentioned, and teachers actually noted better homework."
      },
      {
-      "why": "« une expérience similaire menée dans un seul quartier avait réuni une centaine d’enfants, et les enseignants avaient noté des devoirs mieux faits » — many children and better homework; the target is primary and lower secondary pupils, not lycéens."
+      "why": "« sans attendre qu’ils la demandent » — Since the families most in need do not sign up of their own accord, head teachers may this year offer a place directly without waiting to be asked. It has nothing to do with the community centres’ reception capacity, nor with picking the most deserving pupils."
      },
      {
-      "why": "« les devoirs ne profitent pas à tous de la même manière » — a child with a quiet room and a parent benefits, one alone at a table corner repeats mistakes; length and top pupils are not discussed."
+      "why": "« Le même exercice aide l’un et enfonce l’autre » — The same exercise helps the pupil with a room, quiet and an available parent, and drags down the one working alone at the corner of a table: an average hides opposite effects. She does not say the average cannot be computed, nor distinguish by subject."
      },
      {
-      "why": "« les familles qui le peuvent paieront des cours particuliers, et l’écart se creusera encore » — her concern is widening inequality; assessment and free time are not her reasons."
+      "why": "« l’écart se creusera hors de sa vue » — If school sets nothing, families who can will pay for private tuition, and the gap will widen out of the school’s sight. Teachers checking learning and parental discontent are not the reasons she gives."
      },
      {
-      "why": "« Cela coûte des heures et des salles » — supervised work at school is a matter of money, not method; she does not say teachers lack training."
+      "why": "« elle est budgétaire » — She says the question is presented as pedagogical when it is budgetary, “which is no doubt why people prefer debating it to settling it”: arguing over principle is a way of dodging a funding decision. That does not show officials care about equality, and she began by saying research has not settled the matter."
      },
      {
-      "why": "« le plus dur a été de s’autoriser à venir. Pendant des mois, elle s’est sentie à la mauvaise place » — the journalist expected fatigue or memory, but her answer is different."
+      "why": "« s’autoriser à venir » — One expects her to mention fatigue, exams or memory; she answers “allowing myself to come”: for months she felt out of place, convinced everyone could see she had no baccalauréat. It is a sense of illegitimacy, not physical tiredness or failing memory."
      },
      {
-      "why": "« ils relient chaque notion à ce qu’ils ont vécu au travail » — teachers find them demanding and purposeful; no extra support is mentioned."
-     },
-     {
-      "why": "« la bibliothèque ferme à dix-neuf heures et le secrétariat à seize » … « à condition qu’ils se débrouillent comme s’ils avaient vingt ans » — opening hours ignore adult students; teachers praise them and fees are not mentioned."
+      "why": "« l’on éteint derrière nous » — Evening classes exist, but the library closes at seven and the office at four: the university admits adults without adapting its services. Teachers actually regard these students as the most demanding of themselves, and no threat to evening classes is mentioned."
      }
     ]
    }

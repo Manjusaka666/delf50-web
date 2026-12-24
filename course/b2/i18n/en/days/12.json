@@ -10,40 +10,81 @@
    "R12-1": {
     "questions": [
      {
-      "why": "« Aucun n’était spécialiste. Tous avaient été désignés par tirage au sort, à partir de listes téléphoniques, de manière à refléter la population française par l’âge, le sexe, la région et le niveau de diplôme. » — the list shows a body built to mirror the country. Health jobs do not dominate, and none were specialists."
+      "why": "« et c’était le but » — None was a specialist, “and that was the point”: the organisers deliberately sought ordinary citizens without prior expertise. Nothing says they were trained beforehand, nor that this proved a weakness."
      },
      {
-      "why": "« Qu’obtient-on si l’on donne à des citoyens ordinaires du temps, des informations contradictoires et la possibilité de discuter entre eux ? » — an experiment in informed, shared deliberation. It contrasts with polls' instant reactions, and no reform was decided in advance."
+      "why": "« ce qui manque aux uns et aux autres » — Polls record only immediate reactions and Parliament is suspected of partisan calculation; the convention gives ordinary citizens what both lack: time, conflicting information and the chance to talk. Slow parliamentary work, costly referendums, abstention and the media are not mentioned."
      },
      {
-      "why": "« elle avait changé trois fois d’avis au fil des auditions » — reported speech in the pluperfect."
-     },
-     null,
-     {
-      "why": "« n’ayant de comptes à rendre à personne » (French in the passage: à)"
+      "why": "« à quoi auraient servi ces quatre mois » — She changed her mind three times and does not apologise: had she left as she came, what would these four months have been for? Changing her mind proves the deliberation worked. She does not complain of experts’ undue influence, nor feel embarrassed."
      },
      {
-      "why": "« Le chef de l’État avait promis que les conclusions seraient transmises au Parlement ; il n’avait pas garanti qu’elles seraient reprises. » — only transmission was promised, not adoption; nothing says the promise came late."
+      "why": "« le compliment en dit autant sur les autres documents officiels » — The doctor said he had never seen an official document render a disagreement so faithfully; the author adds that the compliment says as much about other official documents: by contrast, such honesty is rare in public texts, an ironic aside. He neither finds the praise excessive nor questions the doctor’s standing."
      },
      {
-      "why": "« une minorité seulement avait été adoptée sans modification, et beaucoup de participants avaient dit s’être sentis trahis » — a disappointing outcome. (French in the passage: goût)"
+      "why": "« nul ne leur demandait de légiférer » — The author says the objection “holds”, except that nobody was asking these citizens to legislate: sound in principle but ill-suited to a purely advisory role. He neither condemns the whole exercise nor accuses the elected officials of bad faith."
+     },
+     {
+      "why": "« il s’était gardé de promettre davantage » — The head of state promised only to pass the conclusions to Parliament; the author explains that an earlier climate convention had left a bitter taste: its proposals were to be adopted “unfiltered” and only a minority were adopted unchanged. The restraint draws the lesson of that unkept pledge. Nothing indicates personal disagreement or a hostile parliamentary majority."
+     },
+     {
+      "why": "« Ce sont des citoyens » — She notes that over half the members previously took no interest in politics and learned to disagree without hating each other; what these assemblies most valuably produce is not a report but citizens: civic formation of participants rather than impact on the law. Legal quality of texts and calming public opinion are not her points."
+     },
+     {
+      "why": "« consoler ceux dont on a rangé le rapport dans un tiroir » — The author finds the phrase fine but says it would be more convincing if it did not sometimes serve to console those whose report was shelved: “producing citizens” can become an alibi when proposals lead nowhere. He does not question her figures or accuse her of overstating participants’ interest."
      }
     ]
    },
    "R12-2": {
     "questions": [
      {
-      "why": "« Je demande plutôt qu’on les lise comme on lit une étiquette » (French in the passage: l’honnêteté)"
+      "why": "« Pour en avoir commandé et commenté pendant vingt ans » — The author states that he commissioned and commented on such surveys for twenty years: his criticism rests on inside knowledge of the trade, which lends it weight. He is not excusing his own mistakes, nor claiming polls used to be more reliable."
      },
      {
-      "why": "« Ayant moi-même commandé et commenté des enquêtes pendant vingt ans, je crois utile de rappeler ce qu’elles mesurent réellement, et ce qu’elles fabriquent. » … « je ne mets pas en cause l’honnêteté des professionnels » — insider experience lends weight. He admits no cheating, and his aim is critique, not defending the trade."
+      "why": "« ce qu’elles fabriquent » — The author will explain what surveys “measure” and what they “manufacture”: this announces his thesis that polls partly create the “opinion” they claim merely to record. He later says he does not doubt professionals’ honesty, so falsification is excluded, and newspaper copy is not the point."
      },
      {
-      "why": "« Elle en produit un sur-le-champ, pour ne pas paraître ignorante, et l’oubliera une heure plus tard. » — opinions made up on the spot."
+      "why": "« Elle en produit un sur-le-champ » — On most topics the respondent had no view before the call; so as not to seem ignorant he produces one on the spot and forgets it an hour later. The answer is generated by the survey situation itself, not by prior conviction. Relatives’ influence is not mentioned."
      },
-     null,
      {
-      "why": "« celui qui paie l’enquête est rarement désintéressé » (French in the passage: plébisciter)"
+      "why": "« ni le même poids ni la même histoire » — The author explains that answers of unequal weight and history, the specialist’s and the indifferent person’s, are added up into a percentage: unequal answers treated as equivalent. He does not discuss variation between institutes, nor say the figure reflects specialists’ views."
+     },
+     {
+      "why": "« a rarement commandé une surprise » — Since wording alone can approach the client’s desired result, and whoever pays “has rarely ordered a surprise”, the sponsor usually expects a result that suits its interests; hence the smile when a trade federation says the French acclaim its product. He does not say sponsors are unaware of the wording, nor discuss withholding results."
+     },
+     {
+      "why": "« je ne mets pas en cause l’honnêteté des professionnels » — He grants that methods are rigorous, samples representative and margins of error published, and does not doubt professionals’ honesty; but a precise instrument does not guarantee that what it measures matters. He concedes the methods and shifts the criticism to the object measured, neither doubting sample sizes nor dropping his critique."
+     },
+     {
+      "why": "« tout en jurant qu’ils se bornent à la décrire » — Polls do not merely watch the race; they alter its course, as a candidate tipped to lose sees support and funding vanish, while swearing they only describe it: they influence events under cover of mere observation. He does not say polls usually call elections wrongly, nor discuss personalities versus programmes."
+     },
+     {
+      "why": "« comme une étiquette » — He thinks banning polls impossible and unhealthy, and asks that they be read like a label: who commissioned it, what was the exact question, how many declined to answer? Disclose how the figure was produced rather than prohibit it. He proposes neither blackout periods nor a public body."
+     }
+    ]
+   },
+   "R12-3": {
+    "questions": [
+     {
+      "why": "« qu’un élu fasse ce qu’il a annoncé » — Garance notes that the mayor promised during the campaign not to decide alone and did as he said; an elected official doing what he announced is rare enough to be praised. Marceau criticises how the vote was framed, and Ulysse who was entitled to vote."
+     },
+     {
+      "why": "« on l’a mis à la place » — Marceau says a vote closes a discussion, whereas here it was put in its place; there should have been meetings and several scenarios, with the ballot last. Garance thinks asking everyone is good in itself, and Ulysse does not address the process of discussion."
+     },
+     {
+      "why": "« c’est la liste électorale » — Ulysse says what bothers him is neither the question nor the turnout but the electoral roll: only residents voted, yet the centre also serves those who work or shop there or come from neighbouring towns. Neither Marceau nor Garance questions who may vote."
+     },
+     {
+      "why": "« son bulletin ne le permettait pas » — Marceau cites a shopkeeper who would have voted yes for his own street and no for the next, which the ballot did not allow: a yes-or-no question that really contained ten. Garance thinks an imperfect question beats a closed-door decision, and Ulysse says the question is not his concern."
+     },
+     {
+      "why": "« additionner des intérêts de riverains » — Ulysse understands that residents voted for their own peace and quiet, but adding up residents’ interests does not yield the general interest. Garance regards the result as legitimate, and Marceau criticises the over-broad question, not the nature of the interests."
+     },
+     {
+      "why": "« s’abstenir, c’est aussi choisir » — Garance concedes that only a little over a quarter of registered voters turned out, but holds that abstaining is also a choice: whoever lets others decide has given up complaining afterwards. Marceau did vote, and Ulysse is concerned with those who had no right to vote at all."
+     },
+     {
+      "why": "« prise à huis clos » — Garance concludes that an imperfect question put to everyone is better than a perfect decision taken behind closed doors. Marceau thinks the question was too badly framed, and Ulysse holds that not “everyone” was actually asked."
      }
     ]
    }
@@ -52,62 +93,72 @@
    "L12-1": {
     "questions": [
      {
-      "why": "« un autre participant m’a dit qu’il attendrait de voir les décisions concrètes avant de se réjouir » … « Les participants ont l’impression qu’on leur a demandé leur avis pour la forme. » … « En fait, on verra s’il tient parole. » — trust between residents and officials. The cost is lower than people think, and competence is not the issue."
+      "why": "« Il n’a pas dit lesquelles » — The mayor said he would keep at least ten proposals without saying which, and nobody in the room dared ask: the pledge is vague and the solemn mood discouraged any request for detail. The correspondent reports no hostile room, nor a pledge beyond expectations."
      },
      {
-      "why": "« Il a aussi promis que les plus importantes seraient soumises au conseil municipal avant la fin de l’année » — the main ones go to the council by year-end. He promised at least ten, not all, and no referendum."
+      "why": "« elle ne lira plus jamais de la même façon » — At first she did not feel able to give an opinion on so technical a subject; now she says she will never read a council resolution the same way again: she has gained an informed eye that will outlast the convention. She expresses no disillusionment and no plan to stand for election."
      },
-     null,
-     null,
-     null,
      {
-      "why": "« quand on a passé cinq… non, six mois à travailler bénévolement, le soir et le week-end, on attend des résultats » — great effort breeds high expectations. No demand for more pay or criticism of the debates is mentioned."
+      "why": "« c’était bien ce qu’il voulait me faire remarquer » — He asked whether she knew what had become of the covered-market consultation four years earlier (quatre); she did not, nor did he, and that was his point: nobody knows what happened to a past consultation, which justifies his wait-and-see attitude. He does not say it failed or never took place."
+     },
+     {
+      "why": "« sans rien changer » — If the ten retained are those that cost nothing and upset no one, the mayor will have kept his word without changing anything: a numerical pledge can be honoured while sidestepping the measures that matter. He does not say the mayor is forced to adopt measures he dislikes, nor that participants find ten too few."
+     },
+     {
+      "why": "« n’appelaient même pas de réponse » — Participants readily accept a reasoned refusal; what they do not forgive is silence, because it tells them their six months of evenings did not even call for an answer: their work was not worth discussing. Silence does not suggest all proposals will be adopted, and correcting the report is not at issue."
+     },
+     {
+      "why": "« aucun élu n’aime l’annoncer seul » — No elected official likes to announce alone that cars will get less room; carried by fifty randomly selected residents, the same project becomes the population’s. The convention sometimes serves less to inform the decision than to share it. Residents paying for it and the opposition are not mentioned."
+     },
+     {
+      "why": "« et non dans un communiqué » — He calls it the right method, provided the review is presented before those who did the work and not in a press release; “we shall see”. Conditional approval, neither unreserved nor a complaint about the delay."
      }
     ]
    },
    "L12-3": {
     "questions": [
      {
-      "why": "« Sur les 3 400 habitants qui ont participé, 61 % se sont prononcés en faveur du projet » — 61% of participants, which says nothing about the whole population; nothing says turnout was too low."
+      "why": "« une moyenne peut rester stable » — The association disputes not the figures but their reading: an average can stay stable when cafés and restaurants gain what furniture and appliance shops lose. The overall indicator hides opposite trends by type of business. She does not allege falsified data, and Saturday concerns footfall, not turnover."
      },
      {
-      "why": "« Ils se demandent notamment si leurs clients venus en voiture continueront à fréquenter leurs boutiques » — the result is published and works start in spring (« au printemps »)."
+      "why": "« sans dire sur quoi elle fonde cette explication » — The town hall attributes the closures to online competition, but the bulletin pointedly notes it does so “without saying on what it bases this explanation”: the claim rests on nothing verifiable. Shopkeepers have not confirmed it, and it is not said to contradict the review."
      },
      {
-      "why": "« Une association de riverains salue un projet attendu depuis dix ans : elle rappelle que le bruit et la pollution étaient devenus insupportables » — shopkeepers remain worried; parking is a sweetener, not the purpose."
+      "why": "« c’est justement ce qui la rend inégale » — Nobody cheated: the rule is the same for all, and applications come from well-off districts because people there know how to file them. An identical procedure favours those already able to put a case together. He says no one circumvents it, and does not propose a lottery."
      },
      {
-      "why": "« ce sont presque toujours les mêmes : des diplômés, des propriétaires, des gens déjà actifs dans les associations » — amounts and delays are not discussed."
+      "why": "« à ceux qui savent le demander » — Some towns reserve a share for each district and send staff to help residents prepare their project; otherwise public money goes “to those who know how to ask”. Equal access requires active support, not mere openness. He does not call for cutting well-off districts’ funds or for staff to choose projects."
      },
      {
-      "why": "« elles réservent une part du budget à chaque quartier et envoient des agents aider les habitants à monter leur projet » — the aim is to let poorer areas submit projects, not to raise turnout or cut costly ones."
+      "why": "« c’est ce qui me rend prudent » — Burglaries have not risen, savings are real, birds and insects benefit: everything argues for switching off, and that is what makes him cautious; when all arguments converge he looks for what they leave out, namely the fear of people in the street at night. He does not suspect a campaign, and accepts the savings."
      },
      {
-      "why": "« Le principe est excellent, et je ne voudrais pas décourager ceux qui s’y engagent. Mais regardons qui participe » — he backs the principle and faults the practice; he neither calls it useless nor wants it limited to associations."
-     },
-     {
-      "why": "« J’avoue que j’étais sceptique » … « là où l’on a éteint, les cambriolages n’ont pas augmenté, ils ont même parfois baissé » — burglaries did not rise as feared, sometimes they fell. No mention of road accidents or extra patrols."
-     },
-     {
-      "why": "« Mais je ne voudrais pas qu’on balaie trop vite une inquiétude légitime. » … « Éteindre, oui ; oublier ceux qui vivent la nuit, non. » — he supports switching off but wants arrangements for night users. Neither full lighting nor dismissing fears."
+      "why": "« elle craint pour elle » — The nurse coming off shift at two fears not for her house but for herself in the street; no burglary figure concerns her. C fear is being answered with a statistic about something else. He does not say night workers dispute the data, still less that the data prove her fear groundless."
      }
     ]
    },
    "L12-2": {
     "questions": [
-     null,
      {
-      "why": "« La deuxième, une étudiante, m’a dit qu’elle était pour, mais elle m’a demandé qui paierait. » — in favour, but asking who pays. The retiree objected, and the first passer-by promised to ride daily."
+      "why": "« aucune que je puisse résumer d’un mot » — Three people, three positions, and none he could sum up in a word: the variety of answers resists reduction to a single trend. He does not say the question was badly put, nor explain the variety by age."
      },
      {
-      "why": "« On interroge ceux qui passent à un endroit précis, à une heure précise, et qui acceptent de répondre. » — place, time and willingness decide who speaks. They are not picked for their views, and they do not represent the population."
+      "why": "« gardé ce qui sonnait bien » — He does not think the presenter lied: he edited what he had and kept what sounded good; hesitation plays badly on air, a hearty “yes, of course!” makes a fine ending. The distortion stems from the format’s demands, not bad faith. Nothing suggests the station backed the project or that he was inexperienced."
      },
-     null,
-     null,
-     null,
-     null,
      {
-      "why": "« Six passants étaient devenus, en vingt-quatre heures, une demande populaire. » … « avait pourtant montré que les habitants étaient partagés : quatre sur dix y étaient favorables, trois hésitaient » — the claimed popular demand had no basis. Opponents were not a majority, and higher taxes were a fear, not a fact."
+      "why": "« personne ne lui avait jamais reproché » — The presenter says nobody has ever criticised his vox pops; the columnist replies that this is exactly what worries him: without criticism the practice carries on unquestioned. Nothing says the presenter thinks nobody is listening, or that the station will drop paid surveys."
+     },
+     {
+      "why": "« ce qu’il souhaitait entendre » — The councillor had to hand the serious study the town published three months earlier, showing residents divided; he preferred the radio programme, since the study said “it’s complicated” and the programme said what he wanted to hear. He chose the source that suited him. The study was published and available to him, and he did not distort the passers-by."
+     },
+     {
+      "why": "« c’est quand on lui demande de trancher qu’il devient trompeur » — He says he is not putting the vox pop on trial and makes them himself; it conveys accents, hesitations and unexpected arguments, illustrating a question without settling it. He defends its illustrative value and condemns only its use as proof. He does not call for dropping it or for more interviewees."
+     },
+     {
+      "why": "« ont déjà choisi vos réponses » — On a Tuesday at ten outside a market you meet pensioners and parents not working that morning; on a Saturday night outside a cinema you would hear something else. Place and time preselect the kind of people you will hear. It is not that passers-by say what is expected, nor that editors fix the conditions."
+     },
+     {
+      "why": "« qui avait intérêt à ce qu’elles soient d’accord » — He asks listeners not only how many people were interviewed but also who had an interest in their agreeing: whose purposes the testimonies serve. The cost of a proper survey and the passers-by’s sincerity are not his closing question."
      }
     ]
    }

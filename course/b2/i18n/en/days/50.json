@@ -10,28 +10,84 @@
    "R50-1": {
     "questions": [
      {
-      "why": "« Mais depuis quelques années, un mouvement inverse se dessine. » … « Ce qui renaît porte le même nom, mais répond à un besoin nouveau » — village cafés coming back in a new form. Road checks are only one cause of decline; the topic is rural, not urban."
+      "why": "« portés non par des cafetiers » — The cafés that reopen are run not by café-owners but by communes, associations and residents’ cooperatives; saying that what returns is not quite what left announces a change in the nature of the place. The sentence is not comparing openings with closures, nor mentioning residents’ mistrust."
      },
      {
-      "why": "« Derrière ces comptoirs, on trouve rarement un patron traditionnel : ce sont des communes, des associations, des coopératives d’habitants » — councils and residents' groups. Retired owners found no successors."
+      "why": "« à leur retraite, personne n’a repris » — In a small village selling drinks pays neither rent nor wage; the last owners held on out of habit without counting their hours, and when they retired nobody took over. The café was not driven out; the business had become unviable. Owners’ children and banks are not discussed."
      },
-     null,
-     null,
      {
-      "why": "« Le nouveau café de village ne vit pas de ses seules consommations. Il fait aussi dépôt de pain, épicerie de dépannage, point de retrait de colis, relais de poste » — many services besides drinks. The council owns the premises and charges a token rent; associations are only one kind of user."
+      "why": "« Ce sont les autres qu’on ne croise plus. » — When the café closes everyone still sees those close to them; it is the others one no longer meets, the farmer and the retired townsman, the hunter and the schoolteacher, people one had not chosen to see. So what disappears is neither friendship and family ties nor festivities."
+     },
+     {
+      "why": "« où l’on entrait sans motif » — One goes to the town hall, school or church for a specific reason, whereas the café was the place one entered for no reason, and so ran into people one had not planned to see. The comparison brings out its uniqueness; it does not say those institutions lost their public or competed with it."
+     },
+     {
+      "why": "« On pourrait y voir un commerce sous perfusion. » — To the charge of a business on a drip, defenders reply that nobody asks a library or a football pitch to be profitable, which places the café among public facilities. They are not demanding equal subsidies or complaining about how communes spend."
+     },
+     {
+      "why": "« Mais les gérants s’épuisent » — Most of these cafés get through the first years, but managers face long hours, modest income and isolation, and several have given up: survival comes at the cost of exhaustion. Attendance figures and disappointing service are not mentioned."
+     },
+     {
+      "why": "« pour ses administrés, sans eux » — Lasting projects involved residents before opening; where the town hall reopened a café for its people but without them, they came on inauguration day, meaning not afterwards. The remark neither praises lively openings nor criticises councillors for showing off."
+     },
+     {
+      "why": "« un lieu qu’il faut vouloir » — Yesterday’s café met a need nobody had to voice, people went because it was there; today’s answers a lack people have learnt to name: being fought for is its strength, but a place that must be willed does not quite replace one that went without saying. She mentions neither low spending nor withdrawn subsidies."
      }
     ]
    },
    "R50-3": {
     "questions": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
      {
-      "why": "« Mes ancêtres ont été déportés sur les navires de cet homme, et je traverse chaque matin une place où il trône, en bronze, au-dessus de moi. » — Fatoumata's ancestors were deported on this man's ships; she passes the statue every morning. Évariste and Gaspard argue from teaching and procedure."
+      "why": "« pour le leur donner en exemple » — For Fatoumata a statue is not a history book but a tribute: someone is raised on a plinth in the middle of a square not to inform passers-by but to be held up as an example. Évariste uses the statue precisely as a teaching aid, and Gaspard is concerned with how the decision is made."
+     },
+     {
+      "why": "« nos petits-enfants jugeront à leur tour » — Évariste points out that if we remove everyone whose acts offend our morality, our grandchildren will in turn judge those we spared. Fatoumata discusses the function of a monument, and Gaspard the procedure."
+     },
+     {
+      "why": "« c’est la méthode qui m’inquiète » — Gaspard understands both positions but holds that neither a collective nor a prefect should decide; today’s town should, after public debate and a residents’ vote. Évariste and Fatoumata argue about the statue’s fate, not the procedure."
+     },
+     {
+      "why": "« jamais pour savoir qui ajouter » — Gaspard notes that people argue over whom to remove, never whom to add: the square’s statues are all of men and all old, and the lesson of public space could be completed. Neither Évariste nor Fatoumata suggests adding statues."
+     },
+     {
+      "why": "« finit par croire qu’elle n’a rien à se reprocher » — For Évariste erasing is not teaching: he takes pupils to the statue so they grasp where the town’s wealth came from, and a town that hides its statues ends up thinking itself blameless. Fatoumata wants it moved to a museum, and Gaspard takes no stand on this."
+     },
+     {
+      "why": "« je la lirais une fois » — Fatoumata answers Évariste’s proposed plaque: she would read it once, whereas the bronze looks down on her every day. Évariste is the one proposing the plaque, and Gaspard does not discuss it."
+     },
+     {
+      "why": "« elle fabrique des martyrs de bronze » — Gaspard holds that a statue torn down at night convinces nobody and creates bronze martyrs. Évariste opposes removal for educational reasons, and Fatoumata asks for a transfer to a museum, not a forcible removal."
+     },
+     {
+      "why": "« là, on l’étudie ; ici, on le salue » — Fatoumata does not want the bronze melted but placed in a museum, at eye level, beside its cargo registers: there it is studied, in the square it is saluted. Évariste wants it left in place, and Gaspard only discusses who should decide."
+     }
+    ]
+   },
+   "R50-2": {
+    "questions": [
+     {
+      "why": "« Je voudrais prendre ce sentiment au sérieux » — For the author, taking a feeling seriously means first confronting it with facts: testing an opinion is a way of respecting it. He does not think it beyond discussion, nor aim to show nostalgics are naive; he later grants they are not wholly wrong."
+     },
+     {
+      "why": "« ils se surveillaient aussi beaucoup » — Neighbours who talked to each other also watched each other; telling us to ask those who lived differently implies that the closeness of the time came with heavy conformity. He neither compares villages with towns nor says testimony is scarce."
+     },
+     {
+      "why": "« nous comparons notre âge mûr à notre jeunesse » — We compare not two eras but our maturity with our youth; the years each person regrets are roughly those of their own youth, whatever the decade. So the lightness belonged to our age then, not to the times. The sentence does not compare young people’s responsibilities or claim society was less constraining."
+     },
+     {
+      "why": "« nous savons comment l’histoire a fini » — People feared atomic war and it did not happen; past dangers seem mild because we know how the story ended, whereas today’s threats have no ending yet. The author does not say those dangers concerned distant countries, nor discuss media coverage."
+     },
+     {
+      "why": "« nous devrions vivre aujourd’hui dans des cavernes » — Every century had authors lamenting that youth respects nothing; if each generation had been right to believe in decline we would now live in caves: a reductio ad absurdum of that belief. The sentence is not about material progress since prehistory or the harshness of ancient life."
+     },
+     {
+      "why": "« La nostalgie se trompe d’objet. » — What people regret is rarely the comfort of the time but two things statistics do not measure: the belief that children would live better than their parents, and the sense of having a place. Nostalgia mistakes its object, not the lack. So it neither depicts the past faithfully nor mourns material comfort."
+     },
+     {
+      "why": "« ils répondent à une question qu’on ne leur posait pas » — Those who answer nostalgia with life-expectancy curves are right and convince nobody, because they answer a question that was not asked: no one was ever comforted by an average. The author does not accuse them of cherry-picking figures or of contempt."
+     },
+     {
+      "why": "« rendre de nouveau croyable une phrase toute simple » — The serious answer, he says, is not to prove the present is better but to make the phrase “it will be better tomorrow” believable again. So it is neither a matter of proving the present superior nor of restoring parts of the past."
      }
     ]
    }
@@ -40,65 +96,78 @@
    "L50-3": {
     "questions": [
      {
-      "why": "« Mais au-delà du travail » … « Le français m’a donné un métier, bien sûr, mais surtout une communauté » — literature is the second man’s experience."
+      "why": "« ne pas être d’accord à voix haute » — French won her the Geneva job, but what she values most is having learnt to disagree aloud, whereas in her own language she kept silent in meetings. The job is only the starting point, and she does not say meetings became calmer."
      },
      {
-      "why": "« j’ai eu l’impression de découvrir un autre livre » — he does not criticise the translation."
+      "why": "« je connaissais l’histoire, pas la voix » — Reading the original, he found he had not really read the book: the translation had given him the plot but not the author’s voice. He does not say the translation was abridged or that he never finished it."
      },
      {
-      "why": "« Des amis partout : au Québec, en Belgique, au Cameroun. C’est une langue qui voyage. » — friends in many countries. He has spoken French and Wolof since childhood."
+      "why": "« il était là, comme le wolof » — French did not bring him anything, he says; it was simply there, like Wolof, one of his languages, and nobody asks a Parisian what French brought him. The question presupposes French came to him from outside. He mentions neither colonial history nor Wolof as his only true language."
      },
      {
-      "why": "« Ce sont ceux qui continuent de parler quand ils en font une » — she says « Ce ne sont pas ceux qui font le moins de fautes »."
+      "why": "« il s’entend parler » — C candidate who corrects himself in a word shows he hears himself speak; at this level she expects not flawless language but someone who monitors it on the move. She sees this neither as memorised formulae nor as lack of confidence."
      },
      {
-      "why": "« Celui qui se reprend d’un mot, « pardon, je voulais dire… », montre exactement ce qu’on attend à ce niveau : qu’il sait se corriger seul. » — he can correct himself. Not a lack of confidence or preparation."
+      "why": "« l’exemple promis n’est jamais venu » — Listening back, one finds the same idea repeated and the promised example never given: most candidates know what they meant, and only a recording lets them hear what they actually said. She mentions neither accent nor getting used to nerves."
      },
      {
-      "why": "« Beaucoup s’entraînent à exposer, et s’effondrent à la première objection. Or c’est là que l’épreuve commence vraiment » — reciting a textbook idea is worse than clumsily defending one’s own."
+      "why": "« je ne l’avais jamais produit » — He had always picked the right answer from a set of choices: he could recognise Italian but had never produced it. The problem was neither bookish Italian nor missing café vocabulary."
      },
      {
-      "why": "« L’application m’a appris à reconnaître la bonne réponse parmi quatre. Elle ne m’a jamais obligé à en produire une » — recognising, not producing. He did learn words, and the app kept praising him."
+      "why": "« un élève qui échoue se désabonne » — He thinks the app took care not to let him feel his limits because a learner who fails unsubscribes. He does not blame technical constraints, and with his long unbroken streak he can hardly be called unassiduous."
      },
      {
-      "why": "« La première séance a été humiliante. C’est, je crois, la première fois en deux ans que j’apprenais vraiment quelque chose » — he kept the app."
+      "why": "« Le second commence par une gêne. » — The first class was humiliating and also the first time he learnt something, which he thinks no coincidence: the pleasure of being praised is immediate, that of progressing begins with discomfort. He credits neither the teacher’s skill nor group learning as such."
      }
     ]
    },
    "L50-1": {
     "questions": [
      {
-      "why": "« À quelques jours des examens, beaucoup d’entre vous nous écrivent pour nous dire qu’ils sont stressés. Franchement, pour les aider, nous recevons Nicolas Berthier » — to help candidates manage exam stress. No criticism of exams, no biology."
+      "why": "« c’est la peur du trac » — C racing heart and damp hands are the body preparing for effort; what paralyses is not nerves but the fear of nerves: telling oneself one should not be in this state and watching oneself. He distinguishes neither fragile from well-prepared students nor stress before from stress during the exam."
      },
      {
-      "why": "« un certain niveau de stress est utile : il mobilise l’attention, il donne de l’énergie. Le problème, c’est quand il dépasse un seuil et qu’il paralyse. » — useful up to a threshold. It need not be eliminated."
+      "why": "« sans être moins stressés » — Candidates who had merely been told what these bodily signs mean did better than the others without being less stressed: what changed was how stress was understood. He mentions no relaxation training and does not say more anxiety means better marks."
      },
      {
-      "why": "« je conseille de garder un rythme régulier, de dormir suffisamment et de continuer à faire un peu d’exercice. Et puis, de faire une ou deux simulations dans les conditions réelles, chronomètre en main » — a steady routine and timed mock exams. No last-minute cramming, but no complete break either."
+      "why": "« c’est justement pour cela qu’on l’évite » — Rereading gives the impression of knowing because everything looks familiar; a blank page shows what one really knows, and that is precisely why it is avoided. He does not say rereading saves time or that teachers recommend it."
      },
-     null,
      {
-      "why": "« On la laisse de côté et on y revient plus tard. Beaucoup d’étudiants perdent un temps précieux à s’acharner sur une difficulté » — skip it and come back. Persisting wastes time."
+      "why": "« il est trop tard pour l’ouvrir » — Listening to others recite what they revised, one always discovers a chapter one thinks one neglected, and it is too late to open it: doubts one can no longer act on. He does not say the wait is tiring or that students mock one another."
+     },
+     {
+      "why": "« ressemble à un échec » — The advice seems obvious yet almost nobody follows it, he says, because leaving a question looks like failure. He mentions neither fear of running out of time nor the marking scheme."
+     },
+     {
+      "why": "« elle occupe l’esprit » — Students think berating themselves motivates them, but such severity does not make one work more; it takes up the mind: one cannot solve a problem and put oneself on trial at once. He does not say it leads to overwork or isolation."
+     },
+     {
+      "why": "« recommencent à l’identique » — He advises looking coolly, after a few days, at whether knowledge, time or method was lacking, since the remedies differ; those who settle for a sweeping conclusion skip that analysis and start again in the same way. He does not say time alone cures discouragement or that they blame the exam."
      }
     ]
    },
    "L50-2": {
     "questions": [
      {
-      "why": "« vous aviez le B2. Qu’est-ce qui a changé entre les deux ? » — how she bridged the gap from C2 to A1. Not settling in Lyon or teaching Chinese."
+      "why": "« je ne voyais pas les intentions » — She first thought B1 was A2 with more vocabulary; in fact B1 asks what the author wants to achieve, avoids saying and is answering: not a harder language but another way of reading. She explicitly rejects the vocabulary explanation and does not mention speed."
      },
-     null,
-     null,
      {
-      "why": "« Le soir, je lui présentais un exposé de dix minutes sur un sujet d’actualité, et elle me posait des questions difficiles. » — talks to her flatmate, followed by hard questions. No pronunciation classes or recordings."
+      "why": "« ce que j’avais choisi » — At school in her own language she had been taught to show she had read everything; here she was expected to show what she had chosen. Hence cutting was hard: summarising is not shortening but deciding what matters. She mentions neither limited vocabulary nor ever-shorter summaries."
      },
-     null,
      {
-      "why": "« Ce qui m’a aidée, c’est d’écouter chaque matin la même émission de radio : à force d’entendre les mêmes voix, j’ai fini par deviner quand elles plaisantaient. » — the same radio show every morning. She says grammar gives no clue to irony."
+      "why": "« une façon de montrer qu’on l’a écoutée » — Her flatmate never agreed and she first thought her angry; where she comes from, contradicting someone one hardly knows is already conflict. She came to accept that here challenging an idea shows one has listened. What she learnt was a way of discussing, not a technique for preparing talks."
      },
-     null,
      {
-      "why": "« Pendant des mois, j’ai cru qu’il fallait écrire le plus possible pour montrer mon niveau. » … « J’en étais vexée ; elle avait raison. » — she mistook quantity for quality. She was upset but admits the teacher was right; her texts were too long, not too short."
+      "why": "« sans l’avoir décidé » — With a B2 one gets by everywhere and nothing forces further progress, so many stop without having decided to; she noticed she kept using the same words and that people, out of politeness, no longer corrected her. She is not talking about forgetting or over-confidence before an exam."
+     },
+     {
+      "why": "« j’ai commencé à sourire une seconde après lui » — At first she heard the audience laugh without knowing why, then smiled just after them, and finally laughed at the same moment: she now caught the implied meaning in real time. She does not say the key was knowing the people mocked or getting used to the voice."
+     },
+     {
+      "why": "« j’ai retrouvé quelqu’un que je connaissais » — Her colleagues laughed not out of kindness but because it was funny; until then she had been, in French, a serious and rather slow person, and that day she found again someone she knew. She does not say colleagues had been distant, nor mention her accent."
+     },
+     {
+      "why": "« J’ajoutais, alors qu’il fallait ordonner. » — She thought writing at length with rare words would prove her level, yet her work kept coming back with the comment that one could not see where she was going: she was adding when she needed to order, to lead the reader somewhere. She mentions neither neglected grammar nor copied phrases."
      }
     ]
    }

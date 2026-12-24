@@ -10,63 +10,81 @@
    "R04-1": {
     "questions": [
      {
-      "why": "« Le calcul paraît évident. » … « Pourquoi, dans ces conditions, de telles opérations restent-elles rares ? » … « À ces contraintes techniques s’ajoute un obstacle financier » — a promising idea held back by technical, financial and political obstacles. Such projects remain rare, and La Défense residents like their flats, so it is no failure."
+      "why": "« Qu’on vienne de si loin la visiter dit assez qu’elle demeure une exception » — That people come from so far to visit shows how rare such conversions are: its fame reflects an exception, not a trend. The author does not say officials and developers have decided to generalise it, and visitors’ disappointment is not mentioned."
      },
      {
-      "why": "« un chiffre que la généralisation du télétravail a fait bondir » — the vacancy tax is a later response, not a cause."
+      "why": "« stock que l’essor du télétravail n’a pas créé mais qu’il a rendu impossible à ignorer » — Remote working did not create the stock of empty offices; it only made it impossible to ignore: the surplus pre-existed and became visible. Calling it the primary cause contradicts “did not create”, and calling its influence negligible contradicts “impossible to ignore”."
      },
      {
-      "why": "« la structure en béton, qui représente l’essentiel du carbone émis lors d’une construction, est conservée » — water and heating are not mentioned."
+      "why": "« à ce degré d’intervention » — With a light well cut through the whole height and the façades rebuilt, at that degree of intervention “transformation” is a polite word: it is close to rebuilding. It has nothing to do with courtesy towards residents, and the site was anything but simplified by keeping the structure."
      },
      {
-      "why": "« Les étages sont trop profonds : au centre du plateau, à quinze mètres de la façade, la lumière du jour n’arrive pas. » … « il a fallu percer un puits de lumière sur toute la hauteur du bâtiment » — the light well addresses the dark centre of deep floors. Sealed windows and grouped pipes are other problems, not solved by a light well."
+      "why": "« peut-être parce qu’il n’accuse personne » — The technical obstacle blames nobody, so people readily cite it; by implication the other one, the financial calculation, does implicate owners’ choices. The author does not say the technical difficulties are overstated (he has just listed them), nor that nobody is to blame for the housing shortage."
      },
      {
-      "why": "« Un mètre carré de bureau se loue, dans les quartiers recherchés, deux à trois fois plus cher qu’un mètre carré d’habitation. » — the unspoken reason is profit; banks and conversion costs are not mentioned."
+      "why": "« il conserve sur le papier la valeur du jour où il était plein » — An empty building earns nothing but keeps on paper the value it had when full, whereas converting it means booking a loss; waiting thus postpones recognising the depreciation. Hoping for subsidies or low upkeep costs is not the reason she gives."
      },
      {
-      "why": "« Tant qu’il coûtera moins cher d’attendre que de transformer, les bureaux resteront vides » — owners follow their financial interest; no state buy-back is mentioned, and they wait for a recovery, not a fall."
+      "why": "« se montrent moins pressés lorsque le dossier arrive sur leur bureau » — They call for housing from the rostrum but are in less of a hurry when the file reaches their desk: offices pay taxes without needing schools or nurseries, unlike new residents. Their public stance thus clashes with their budgetary interest. Permits have been simplified, so complexity is not the cause, and they do not openly oppose housing."
      },
      {
-      "why": "« un immeuble de bureaux rapporte des impôts sans exiger ni écoles ni crèches » — traffic and farmland are not the mayors’ reasons. (French in the passage: réticent)"
+      "why": "« quand on la pose » — “When it is asked at all” is ironic: whether people want to live there is the last question raised, and sometimes not raised. Residents do not say they want to leave (they like their flats), and no questionnaire is mentioned."
      },
      {
-      "why": "« On ne fabrique pas un quartier en changeant l’usage d’une tour. Il faut transformer aussi ce qu’il y a autour. » — residents miss local life; he does not reject conversion."
+      "why": "« Ce qui revient à dire que le plus difficile n’a pas commencé » — The architect says changing a tower’s use does not make a neighbourhood; the author concludes that the hardest part, transforming the surroundings, has not begun. This does not mean work on the tower is behind schedule, nor that keeping residents is impossible."
      }
     ]
    },
    "R04-2": {
     "questions": [
      {
-      "why": "« Cette conviction est si répandue qu’on ne songe plus à l’examiner. Elle mérite pourtant de l’être » … « Qu’on ne voie pas ici un plaidoyer contre la propriété. » … « tantôt avantageux, tantôt nettement perdant » — he questions an unexamined belief without opposing ownership; buying is sometimes good, sometimes bad, not usually a loss."
-     },
-     null,
-     {
-      "why": "« Il oublie les intérêts versés à la banque, les frais d’acquisition, la taxe foncière … autant de dépenses que le locataire ignore » — the economists’ figures are long-term, not short."
+      "why": "« sur le ton qu’on prend pour signaler une négligence d’hygiène » — People speak to a forty-year-old tenant (quarante) in the tone used to point out poor hygiene: renting is seen as an almost moral failing, not just an economic choice. The upkeep of rented homes is not at issue, and the author mocks this tone rather than sharing it."
      },
      {
-      "why": "« selon les villes et les époques, l’achat se révèle tantôt avantageux, tantôt nettement perdant » — results vary, so the certainty is a belief; it is neither false in most cities nor impossible to calculate."
-     },
-     null,
-     {
-      "why": "« ont surtout eu pour effet de soutenir les prix, donc d’enrichir ceux qui possédaient déjà » — aid propped prices up; the young buy ever smaller and further away."
+      "why": "« Le raisonnement compare ce qu’il veut bien compter » — The argument counts only what it chooses to: it leaves out interest, purchase costs, property tax, repairs and what the money locked in the walls could have earned elsewhere. The flaw is a selective count favouring purchase, not a miscalculation of interest, and understating rent rises is not his criticism."
      },
      {
-      "why": "« plus de la moitié des habitants sont locataires toute leur vie, sans que personne y voie un échec » — they are positive examples."
+      "why": "« tantôt avantageux, tantôt nettement perdant » — The finding is that, depending on city and decade, buying is sometimes advantageous and sometimes clearly a loss: neither advocates nor opponents of buying get the general answer they want. “Generally a bad deal” overgeneralises, and the author does not question the data."
      },
      {
-      "why": "« non pas en aidant toujours davantage à acheter, mais en faisant de la location autre chose qu’une salle d’attente » — renting is seen as a waiting stage before buying."
+      "why": "« une foi d’autant plus robuste que ceux qu’elle a ruinés ne s’en vantent pas » — Those who lost do not boast about it, so only success stories are heard and the belief grows sturdier. He does not say losers are few (buying is “sometimes clearly a loss”), and banks concealing risks are not mentioned."
+     },
+     {
+      "why": "« la corrélation ne vaut pas preuve, mais elle donne à penser » — He says explicitly that correlation is not proof but “gives food for thought”: a suggestive sign, not a demonstration. So it neither proves that ownership prolongs unemployment nor is a coincidence without any lesson."
+     },
+     {
+      "why": "« a fini dans la poche de ceux qui avaient à vendre » — The aid mainly propped up prices, so money meant for buyers ended up in sellers’ pockets: it missed its target and benefited those who already owned. Fraudulent claims or insufficient amounts are not what he criticises."
+     },
+     {
+      "why": "« il est vrai que les baux y sont longs » — “Il est vrai que” adds a qualification: lifelong renting is not seen as failure there because tenants’ status is better protected, which is the starting point of his final proposal. He does not conclude these countries cannot serve as a reference, and says nothing about buying being less esteemed there."
+     },
+     {
+      "why": "« en faisant de la location autre chose qu’une salle d’attente » — C “waiting room” is a temporary state before buying; the author wants renting to become a respectable, lasting way of living in its own right. This has nothing to do with shortening waiting lists, nor with reserving renting for the young."
      }
     ]
    },
    "R04-3": {
     "questions": [
-     null,
-     null,
-     null,
-     null,
      {
-      "why": "« une ville où plus personne n’habite cesse d’être une ville, et finit par ne plus intéresser les visiteurs non plus » — inference: visitors will lose interest too."
+      "why": "« on aura puni ceux qui déclarent » — Octave argues that unless platforms remove listings automatically, those who declare will be punished while cheats are left alone. Léandre complains of being blamed for the crisis and of second homes being spared, and Capucine does not discuss enforcement."
+     },
+     {
+      "why": "« on leur vendra un décor, et ils finiront par s’en apercevoir » — Capucine points out that tourists come for streets where people live; housing them in residents’ place ends up selling them a stage set. Léandre attributes the crisis to fifteen years without building, and Octave is concerned only with how the rule is enforced."
+     },
+     {
+      "why": "« un logement vide gênerait-il moins qu’un logement loué ? » — Léandre asks why the cap spares second homes shut eleven months a year: is an empty dwelling less of a nuisance than a let one? Capucine grants he has a point but says one abuse does not excuse another, and Octave does not mention second homes."
+     },
+     {
+      "why": "« je ne vois pas en quoi un abus en excuse un autre » — Capucine concedes Léandre’s point about second homes, then replies that an abuse elsewhere is no excuse for this one. Léandre is the one who raised that argument, and Octave focuses on enforcement."
+     },
+     {
+      "why": "« c’est sans doute un investisseur qui l’aurait acheté pour en faire exactement la même chose » — Léandre thinks that without this income he would have had to sell, probably to an investor who would have done exactly the same with the flat. Capucine holds, on the contrary, that such homes should house families, and Octave does not discuss what would happen otherwise."
+     },
+     {
+      "why": "« le chiffre m’importe moins que ce qui se passera le quatre-vingt-onzième » — Octave says the figure matters less than what happens on the ninety-first day (quatre-vingt-onzième), i.e. how the cap is enforced. Léandre accepts a cap but questions its scope, and Capucine is concerned with her street losing its residents."
+     },
+     {
+      "why": "« j’en vis » — Capucine says she has nothing against visitors: she runs a café and lives off them, which is precisely why she worries. Léandre also profits from letting but defends it, and Octave discusses only enforcement."
      }
     ]
    }
@@ -75,80 +93,78 @@
    "L04-1": {
     "questions": [
      {
-      "why": "« l’idée centrale, c’est de ne pas tout raser » … « ce sont eux qui ont insisté pour garder la grande cheminée » … « on installera des logements, une école de musique et des ateliers pour des artisans » — keeping the old buildings while giving them new uses. It is no break with the industrial past, and tourists are never mentioned."
+      "why": "« On chérit le souvenir, on évite l’endroit » — Residents cherish the memory (generations worked there) yet avoid the place itself: attachment to what it stands for coexists with shunning what it has become. Cost of preservation or opposition to housing is not the paradox she describes."
      },
      {
-      "why": "« un lieu auquel les habitants sont très attachés … Mais c’est aussi un lieu qu’ils évitent, parce qu’il est fermé, un peu inquiétant » — attached to it, yet avoiding it."
+      "why": "« Un quartier neuf met trente ans à acquérir ce que ces murs possèdent déjà » — She keeps the buildings not out of nostalgia but because these walls already have what a new district takes thirty years (trente) to acquire: a choice of effectiveness. She says demolition would be cheaper and faster, the reverse of the budget distractor, and residents opposing all change are not mentioned."
      },
      {
-      "why": "« On va conserver les bâtiments principaux, dans lesquels on installera des logements, une école de musique et des ateliers pour des artisans. Les anciens entrepôts, eux, deviendront une halle couverte où se tiendra un marché trois fois par semaine. » — the warehouses become a market hall; housing, music school and workshops go in the main buildings, and nothing is demolished."
+      "why": "« on obtient trois quartiers posés côte à côte » — Unless the three thirds share the same stairwells, you get three districts side by side and call it “mix”: she is ironic about a flattering word covering actual segregation. She does not say social mix is unattainable (she is working for it), nor that the market-price share should be cut."
      },
      {
-      "why": "« Nous voulions éviter un quartier réservé à ceux qui en ont les moyens. » — young households are only one third; revenue is not mentioned."
+      "why": "« j’en suis revenue avec un autre » — She went to explain her plan and came back with another; “I no longer dare say demolishing it was my idea” is self-mockery: consultation corrected her own judgement. She does not regret giving way, since the chimney became the district’s emblem, and fear of the council’s reproach is not mentioned."
      },
      {
-      "why": "« ce sont eux qui ont insisté pour garder la grande cheminée, que nous pensions démolir » — the planners meant to demolish it; no petition is mentioned."
+      "why": "« volontairement trop petit pour que chacun y ait deux places » — It is “deliberately” too small for every household to have two spaces (deux): scarcity is meant to discourage a second car. It is not a constraint of the subsoil nor a cost-saving measure; neither is mentioned."
      },
      {
-      "why": "« L’objectif, c’est qu’on puisse vivre ici sans voiture, pas qu’on soit obligé de s’en passer. » — one shared underground car park; cars are not banned."
+      "why": "« Mon objectif est qu’on puisse s’en passer, non qu’on y soit contraint » — Her aim is that people can do without a car, not that they are forced to: the distinction separates a district one chooses from one one endures. She expresses no fear that car-free residents will be disadvantaged, nor any doubt about the tram."
      },
-     null,
      {
-      "why": "« ce sont des inquiétudes légitimes, auxquelles nous essayons de répondre, par exemple en limitant fortement le stationnement et en prolongeant la ligne de bus » — legitimate concerns; nothing is abandoned. (French in the passage: légitime)"
+      "why": "« Je préfère des habitants qui s’impatientent à des habitants qui regrettent » — She does not deny the slowness; she argues that delivering earlier a district without shops or a school would have drawn the opposite reproach: better impatient residents than regretful ones. She does not claim the schedule is normal, nor blame residents’ demands."
      }
     ]
    },
    "L04-2": {
     "questions": [
      {
-      "why": "« Rayan m’a appris à faire des appels vidéo avec mes petits-enfants. Et moi, je lui ai transmis la recette du pot-au-feu » … « Bien sûr. Écoutez, les premières semaines, je n’osais plus regarder la télévision le soir » — mutual benefits, difficulties included. Savings are only one of Rayan's reasons, and the charter is a helpful frame, not the focus."
+      "why": "« J’ai dit oui pour qu’elle cesse de m’en parler » — She said yes so that her daughter would stop bringing it up, counting on it never happening: she gave in for the sake of peace. The worry about loneliness was her daughter’s, not hers, and reviving an oversized flat is not a motive she gives."
      },
      {
-      "why": "« je me suis retrouvée seule dans un grand appartement dont je n’utilisais plus que deux pièces » — the rent is symbolic; her daughter only suggested the association."
+      "why": "« Ce qui m’a fait rester, c’est une autre histoire » — He admits he came for the rent, but “what made me stay is another story”: he separates the initial material motive from his present reasons. So saving money is not still his real motive, and nothing suggests he plans to leave."
      },
      {
-      "why": "« je suis présent le soir et je fais quelques courses » — teaching video calls is a bonus, not part of the deal."
+      "why": "« elles se croisent » — They did not quarrel; they were too polite: two people who spare each other to that extent do not live together, they merely pass each other. The obstacle was excessive restraint, not clashes (“we did not argue”), and distrust of a stranger is not mentioned here."
      },
      {
-      "why": "« Nous étions si polis que c’en devenait pesant. » — excessive politeness made it heavy."
+      "why": "« on ne reprend pas un invité, on reprend quelqu’un de la maison » — One does not correct a guest, one corrects a member of the household: being told off meant he belonged, hence his relief. He was not expecting harsher criticism, and Gisèle regaining confidence is not his point."
      },
      {
-      "why": "« l’argent n’est pas la seule raison pour laquelle je reste » … « c’est elle qui a trouvé les mots » — his friends do not all understand him."
-     },
-     null,
-     {
-      "why": "« Au début, je vérifiais si la porte était bien fermée après son passage. Maintenant, c’est lui qui me rappelle de prendre mes clés ! » — the roles have reversed: distrust became trust; it is humour, not memory loss."
+      "why": "« Il m’a surtout rendu des horaires » — She first sets aside the expected answer, “youth”, then says he gave her back a timetable: knowing someone comes home at eight makes her lay a table. Video calls are, in her words, “secondary”."
      },
      {
-      "why": "« Oui, mais à condition d’être patient et à l’écoute. Ce n’est pas une simple colocation, c’est une vraie relation. » — it involves a real relationship, not just sharing a flat. He does not claim more freedom, and the point is the relationship, not the rules."
+      "why": "« La vraie raison est moins facile à dire à vingt-trois ans » — He answers with the price because that is the argument his friends can hear; the real reason (the world Gisèle described, her words when he failed an exam) is harder to say at twenty-three (vingt-trois). Money is therefore not what matters most, and his friends’ envy is not mentioned."
+     },
+     {
+      "why": "« il nous dispense de négocier chaque détail » — At first the paper offended her, as if their goodwill were doubted; she later understood it spares them negotiating every detail and so upsetting each other. She is no longer offended, and she does not say frequent quarrels need it as an arbiter."
+     },
+     {
+      "why": "« Il faut accepter de devoir quelque chose à quelqu’un » — He would not recommend it to those merely seeking cheap lodging: one must accept owing something to someone, i.e. a mutual obligation. Financial means or prior experience of living with the elderly is not a condition he sets."
      }
     ]
    },
    "L04-3": {
     "questions": [
      {
-      "why": "« Mais elle ne reviendrait en arrière pour rien au monde » — she admits the long process, the tensions and slow decisions, yet has no regrets; she neither calls it simpler nor advises against it."
+      "why": "« On nous prend pour des idéalistes » — People take them for idealists; she says that on the contrary one needs a marked taste for house rules: this shared life rests on patience with procedure rather than enthusiasm. She does not say they gave up their ideals, and the rules are their own (decided unanimously), not imposed by the council."
      },
      {
-      "why": "« Ses voisins gardent ses clés, les enfants de l’étage au-dessus viennent goûter chez elle » — everyday mutual help, echoing « habiter en ville sans vivre seul »; slow decisions are a drawback mentioned elsewhere."
+      "why": "« tant elle réclame de temps, donc de gens qui en ont » — The formula demands a great deal of time, hence people who have it: that is why planners doubt it will spread. Higher cost is not mentioned, and although tensions exist, Mireille would not go back for anything, so they are not insurmountable."
      },
      {
-      "why": "« ce modèle restera marginal, tant il demande d’énergie ; il montre néanmoins qu’on peut habiter en ville sans vivre seul » — it will not spread but sets an example; Mireille’s age does not make it a model for older people."
+      "why": "« ce qui n’est pas la même promesse » — She corrects the question itself: rent control does not lower rents, it stops them rising, which is a different promise. So small flats have not become cheaper, and it is not without effect, since she finds it valuable for students and young employees."
      },
      {
-      "why": "« un peu, et pas pour tout le monde. Là où la règle est contrôlée, les loyers des petits logements ont cessé d’augmenter » — a modest effect that depends on checks; landlords selling or letting to tourists exist but the trend is « bien plus limité qu’on ne l’annonçait »."
+      "why": "« celui qui cherche n’y gagne rien » — The measure protects whoever is already housed; those looking gain nothing since it adds not one dwelling. She does not say landlords turned it to their advantage, and young newcomers are precisely among those searching, so they do not get a lease more easily."
      },
      {
-      "why": "« On en observe certains » … « Mais le phénomène est bien plus limité qu’on ne l’annonçait » — real but exaggerated; not disproved, and not linked to rising rents."
+      "why": "« un personnage que j’abrite sans l’aimer » — The character he “harbours without liking” is the side of himself that checks his watch and drafts a letter to the managing agent: self-mockery. It is not a complaining neighbour nor a representative of the agent."
      },
      {
-      "why": "« Une loi que personne n’applique ne protège que ceux qui connaissent leurs droits, c’est-à-dire rarement les plus fragiles » — without checks the weakest tenants are unprotected; landlords’ knowledge and repeal are not discussed."
+      "why": "« le bruit qui nous indigne est toujours celui des autres » — He does not defend rowdiness and accepts that rules exist for night workers; but he fears a city where each tolerates only his own noise, the noise that outrages us being that of others. So he does not call complaints groundless, still less ask for harsher penalties."
      },
      {
-      "why": "« Nous avons choisi la ville pour son animation » … « et nous voudrions qu’à vingt-deux heures elle se taise comme un village » — the contradiction of city dwellers; complaints rise « chaque année davantage », and he acknowledges that rules exist."
-     },
-     {
-      "why": "« Je leur ai demandé de m’inviter la prochaine fois » — he humorously chooses closeness over complaint; the letter to the syndic was only a thought he disliked in himself."
+      "why": "« Je leur ai demandé de m’inviter la prochaine fois » — Instead of writing a complaint he asks to be invited next time: he chooses neighbourly ties over the rulebook, echoing his fear of everyone shut behind double glazing. He is not mocking their apology nor hinting that he will keep watch."
      }
     ]
    }

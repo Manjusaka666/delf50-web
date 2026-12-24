@@ -10,37 +10,84 @@
    "R49-1": {
     "questions": [
      {
-      "why": "« jamais ces langues n’ont été aussi peu parlées, et jamais elles n’ont été aussi aimées. » — fewer speakers than ever, yet more loved than ever. Not many speakers, and they have not replaced French."
+      "why": "« les étiquettes de bière » — Never so loved, these languages now appear on road signs, jerseys and beer labels rather than in people’s mouths: attachment has turned symbolic as practice declined. The author criticises neither public spending on signage nor commercial use without consent."
      },
      {
-      "why": "« L’école de la République, qui punissait les élèves surpris à les employer, puis l’exode rural et la télévision, ont presque eu raison d’elles. » — a punitive school system, rural exodus and television. UNESCO only lists them as endangered; singers help the revival."
+      "why": "« plus diplômées et plus investies que la moyenne » — Families choosing these schools are on the whole better educated and more involved, so while immersion clearly does not harm French, that it causes the good results is far less certain. The author questions neither the national tests nor any selection of candidates."
      },
      {
-      "why": "« où tous les cours sont donnés dans la langue régionale jusqu’à l’introduction progressive du français » — all lessons in the regional language at first, French introduced gradually. Not an extra hour; pupils, not adults."
+      "why": "« français dans la cour » — Pupils speak Breton to the teacher and French in the playground: school gives competence without the everyday use that keeps a language alive, for a language is handed down in the kitchen. He is not talking about pronunciation or an over-emphasis on written grammar."
+     },
+     {
+      "why": "« à qui l’on avait fait honte de leur parler » — Parents who had been shamed for their speech chose, out of love, not to pass it on: the break came from wanting to spare children the humiliation they had suffered. Nothing says they found French more beautiful or now regret it."
+     },
+     {
+      "why": "« se rabattent sur le français pour se comprendre » — Grandmother and granddaughter both speak Breton yet fall back on French to understand each other: the book-learnt, unified, modernised language may fail to link the generations it was meant to bring together. The author does not say the young speak it worse, nor mention family disputes."
+     },
+     {
+      "why": "« disent les plus amers » — The author attributes the remark to the most bitter and merely reports it, neither endorsing nor refuting it. So it is not his own conclusion, nor something he sets out to rebut."
+     },
+     {
+      "why": "« soit à les fermer, soit à réviser la Constitution » — Leaving the grey zone would mean either closing the schools or amending the Constitution, and no government wants either, so everyone prefers not to shed light on it. Disagreement among jurists is not mentioned, and the schools are under contract with the State, not escaping oversight."
+     },
+     {
+      "why": "« refaire une société qui en ait besoin » — We can now produce pupils who know Breton but not yet rebuild a society that needs it: school can transmit knowledge, not recreate the social need to use it. He criticises neither teaching methods nor funding."
      }
     ]
    },
    "R49-2": {
     "questions": [
-     null,
      {
-      "why": "« j’ai regardé la scène avec un mélange d’émerveillement et d’inquiétude. » — both wonder and unease. Neither anger nor unmixed joy."
+      "why": "« le malaise de quelqu’un dont on vient de démontrer l’inutilité » — Having taught languages for years, she feels her uselessness has just been demonstrated: she admits the scene challenges her own job before answering it. She is not claiming authority or announcing a defence of her profession; she goes on to concede her pupils a point."
      },
      {
-      "why": "« Pour une grande partie des usages, la traduction automatique suffit, et c’est une excellente nouvelle. » … « Si l’enseignement des langues n’avait pour but que de permettre ces transactions, il serait en effet condamné. » — machine translation is enough for most practical needs. “Doomed” is only hypothetical; she argues teaching is not threatened."
+      "why": "« médiocrement, à des élèves qui s’ennuyaient » — She admits that for years these practical tasks were taught poorly to bored pupils; if the machine takes them over she will not mourn the dialogue at the station. So she has no regret and does not blame the pupils."
+     },
+     {
+      "why": "« il suffit d’une périphrase » — She grants that all these words can be rendered by a paraphrase, heading off an objection: her point is not that meaning cannot be conveyed but that whoever learns the word sees that their own language made choices. She is neither praising machines nor discussing how close European languages are."
+     },
+     {
+      "why": "« ses évidences étaient des habitudes » — Whoever reads the paraphrase learns a fact; whoever learns the word realises that what seemed self-evident was habit, an experience nobody and no machine can have on one’s behalf. She mentions neither stays abroad nor retention through self-discovery."
+     },
+     {
+      "why": "« La machine, qui ne coûte rien, ne prouve rien. » — Speaking the other’s language does not make one better understood, rather less; what counts is the time spent, the mistakes risked, the ridicule accepted. A machine that costs nothing proves nothing. She does not say clumsiness amuses or shows knowledge of local customs."
+     },
+     {
+      "why": "« que nul ne sera en mesure de contredire » — Judging a translation requires knowing the language; once nobody can check, contracts and negotiations will rest on a tool no one can contradict. She is not talking about more errors in rare languages or about translators losing their jobs."
+     },
+     {
+      "why": "« est à la merci du premier outil qui sert mieux » — She proposes dropping the usefulness argument that justified the subject for half a century, since a subject defended because it is useful is at the mercy of any more useful tool. She wants more time for literature, not less, and does not suggest abandoning grammar."
+     },
+     {
+      "why": "« Je ne suis pas sûre qu’ils se soient rencontrés. » — The two strangers understood each other, but the author doubts they truly met: information was exchanged without a real relationship forming. She does not say the machine mistranslated or that they would have preferred no device."
      }
     ]
    },
    "R49-3": {
     "questions": [
-     null,
-     null,
-     null,
      {
-      "why": "« Qui assurera cette heure ? Mes collègues n’ont pas été formées pour cela » — Côme says his colleagues are not trained for it. Bérénice talks about children's hearing; Domitille about home languages."
+      "why": "« n’importe quelle langue ferait l’affaire » — Bérénice backs the project, but not for English: in early childhood the ear picks up sounds it will soon stop hearing, and any language would leave a flexibility useful later. Côme questions how it would be done, and Domitille why English in particular."
      },
      {
-      "why": "« Et non, deux langues n’embrouillent pas un petit : toutes les études sur les familles bilingues le confirment. » — Bérénice states that two languages do not confuse young children. Domitille only notes that some pupils are already bilingual; Côme worries about staff and inequality."
+      "why": "« personne ne leur en fait compliment » — Domitille notes that children speaking Arabic, Turkish, Portuguese or Wolof are already bilingual yet get no credit and are asked to leave that language at the gate, while money is spent on bringing them another. Bérénice speaks of bad advice to parents, and Côme of social inequality."
+     },
+     {
+      "why": "« elle fixera aussi un accent approximatif » — Côme turns Bérénice’s argument round: if the ear fixes at that age what it hears, it will also fix the approximate accent of untrained teachers. Bérénice is the one who put the argument forward, and Domitille does not discuss sounds."
+     },
+     {
+      "why": "« dont certains de mes élèves manquent cruellement » — Côme says the hour must be taken from somewhere, namely oral French, which some of his pupils sorely lack on arrival. Bérénice does not discuss timetable, and Domitille criticises which language the money goes to."
+     },
+     {
+      "why": "« que la recherche a démentie depuis longtemps » — Every week Bérénice sees parents advised to stop speaking their language at home lest two languages confuse the child; she calls this an error long refuted by research. Neither Côme nor Domitille mentions such advice."
+     },
+     {
+      "why": "« une ligne sur la plaquette de la commune » — Domitille concludes that what is on offer is not bilingualism but a line in the town’s brochure, since the free option is ignored. Côme is wary of announcements but argues about who benefits, and Bérénice supports the project."
+     },
+     {
+      "why": "« Je vois moins bien à qui elle servira. » — Côme thinks well-off families will make up at home while others lose an hour of what they most needed: he sees whom the measure will please, less whom it will serve. Bérénice believes all children benefit, and Domitille’s criticism concerns the choice of language."
+     },
+     {
+      "why": "« Cela ne coûterait rien. » — Domitille suggests starting with the bilingualism already in the classroom, a nursery rhyme in each language and parents invited to read, at no cost. Neither Bérénice nor Côme offers such an alternative."
      }
     ]
    }
@@ -49,64 +96,81 @@
    "L49-3": {
     "questions": [
      {
-      "why": "« Seul un sur cinq pratiquerait au moins une heure d’activité physique par jour » — only about one in five. “Nearly half” is the share driven to school; boys are not a majority either."
+      "why": "« occupent autant les élèves actifs que les autres » — The survey finds screens take up as much of active pupils’ time as of the others’, so they cannot explain the difference; what matters is having an open facility nearby. The authors do not say screens encourage sport or that the question was not asked."
      },
      {
-      "why": "« appelle les établissements à proposer davantage d’activités sportives à l’heure du déjeuner. » — more sport at lunchtime. Screens are a cause, but no ban is requested."
+      "why": "« ne sont pas des adhérents » — B federation lives on members and competitions, yet it asks schools to open facilities at lunchtime with no registration or ranking; it admits this goes against its own interest, since pupils who exercise without a licence are not members. Nothing says it criticises schools or was refused funds."
      },
      {
-      "why": "« Chacun accompagne son enfant en voiture parce que la rue est dangereuse, et la rue est dangereuse parce que chacun l’accompagne en voiture » — a vicious circle; neither children nor crossings are blamed."
+      "why": "« Pris un à un, ces parents sont parfaitement raisonnables. » — Each parent drives because the street is dangerous, and it is dangerous because everyone drives; taken singly each is reasonable, and the one who let a child walk alone would run a real risk. She does not say parents are too rushed or already know the benefits of walking."
      },
      {
-      "why": "« Pas par des conseils. Les villes qui ont réussi ont fermé la rue de l’école aux voitures, un quart d’heure matin et soir. » — closing the school street to cars at drop-off and pick-up. Not advice, not buses."
+      "why": "« En cessant de s’adresser aux individus. » — The towns that succeeded closed the school street to cars at arrival and leaving times; after a few days of protest parents found they had no reason to be afraid and children walked. The method changes the setting rather than persuading, fining or enlisting parents."
      },
      {
-      "why": "« les élèves arrivés à pied sont plus attentifs pendant la première heure de classe » — lateness and parents are not mentioned."
+      "why": "« nous en avons trouvé un sur la classe » — The researchers were looking for an effect on safety and found one on the classroom: teachers describe pupils more receptive in the first lesson. It is an unsought by-product, not an initial aim, and she does not cast doubt on the teachers’ account."
      },
      {
-      "why": "« Chaque élève a bougé, réellement, trente et une minutes » — most of the two hours goes on walking, changing, explanations and tidying."
+      "why": "« ceux qu’on choisit en dernier » — Those picked last moved far less and were quite content with that: waiting spared them from exposing themselves. The remark has nothing to do with the teacher tolerating chatter or with sport outside school."
      },
      {
-      "why": "« Les élèves en difficulté, ceux qu’on prenait toujours en dernier, participent davantage » — their results « n’ont guère progressé »."
+      "why": "« Mais il s’est déplacé » — Activity time hardly rose but it shifted: it is now the least sporty who move more. So neither lesson length nor total effort changed."
      },
      {
-      "why": "« Mais ils ne « oublient » plus leur tenue » — the quotation marks show that “forgetting” was an excuse to skip PE."
+      "why": "« Ils n’aimaient pas perdre devant tout le monde. » — Since the change these pupils no longer forget their kit: it was thought they disliked effort, but they disliked losing in front of everyone. The piece mentions neither informing families nor stricter penalties."
      }
     ]
    },
    "L49-1": {
     "questions": [
      {
-      "why": "« Phénomène réel ou effet de mode ? » … « il n’y a pas eu de départ massif des grandes villes vers les villages, contrairement à ce qu’on a pu lire. » — the real scale of city dwellers moving to the countryside. Farming and remote work are side issues."
-     },
-     null,
-     null,
-     null,
-     {
-      "why": "« En fait, il faut aussi des médecins, des écoles, des transports. Sans eux, beaucoup de nouveaux habitants repartent au bout de quelques années, découragés. » — when basic services are missing. The welcome is mostly good; rising prices hurt local youth."
+      "why": "« vers des bourgs et des petites villes bien reliés à la grande » — These households move a short distance, to market towns and small towns well connected to the big one: an extension of the urban area, not a break with it. He does not say they return after a few years or keep a second home in town."
      },
      {
-      "why": "« La campagne en juillet et la campagne en janvier, ce n’est pas tout à fait la même chose ! » — the countryside is very different out of season. Nothing about rents or school enrolment."
+      "why": "« parce qu’on les a beaucoup filmés » — Truly remote countryside received only a few newcomers, highly visible because much filmed: media coverage magnified a marginal movement. He mentions neither late statistics nor confusion with second homes."
+     },
+     {
+      "why": "« elles ne choisissent pas la campagne » — These families leave because they can no longer afford housing in town: they do not choose the countryside, they are pushed out by prices. This has nothing to do with seeking a healthier setting, and city prices have not fallen."
+     },
+     {
+      "why": "« ont acheté un paysage et découvrent une activité » — Some newcomers bought a landscape and discovered an activity: the early-morning tractor, muck-spreading, the cockerel; a law had to recall that people work there. He neither blames farmers for not adapting nor mentions mayors lacking legal tools."
+     },
+     {
+      "why": "« ce sont les enfants du pays qui ne peuvent plus s’y loger » — He calls the locals’ grievances more serious: buyers from the metropolis pay without haggling, prices rise and local young people can no longer afford to live there. He treats newcomers’ complaints about noise more lightly and does not mention mayors’ finances."
+     },
+     {
+      "why": "« Ils n’ont pas renoncé à un rêve » — Many who leave are not disappointed with the countryside; they go the day the surgery closes or the eldest starts lycée a long coach ride away: they have done a calculation. He blames neither teleworking nor a cold welcome."
+     },
+     {
+      "why": "« il ne reste guère de temps pour le comité des fêtes » — He would not blame too much those who only sleep in the village: after the daily commute little time is left for local life. He says relations depend more on the newcomers than on the welcome, and does not claim they end up integrating."
      }
     ]
    },
    "L49-2": {
     "questions": [
      {
-      "why": "« Tous les jeudis, à l’heure du déjeuner, les élèves volontaires me rejoignent dans la grande salle. » — a school choir open to all volunteers. Not compulsory, not for the gifted only."
+      "why": "« n’arrive à peu près jamais » — She says she is not after a repertoire but a moment when all these teenagers do the same thing at once, which almost never happens in a school. Variety just reflects what pupils bring, and musical standard is not her aim."
      },
      {
-      "why": "« Personne ne passe d’audition : la seule règle, c’est de venir régulièrement. » — regular attendance only. No audition, no academic requirement."
+      "why": "« sans être désigné » — In a choir whoever sings slightly off is carried by neighbours and nobody hears: one of the rare school activities where one can be mediocre without being singled out. She does not say singing takes less effort or that scores are adapted to each pupil."
      },
      {
-      "why": "« Certains élèves en difficulté en classe se révèlent dans la chorale : ils prennent de l’assurance, ils osent chanter seuls devant les autres. » — they gain confidence and even sing solo."
+      "why": "« Je ne dis pas que leurs notes ont suivi. » — She carefully limits her claim: marks did not necessarily improve, but these pupils learnt they could be looked at without being judged. So she claims neither academic progress nor a discovered musical vocation."
      },
-     null,
-     null,
-     null,
-     null,
      {
-      "why": "« Cela change tout : un projet qui repose sur une seule personne disparaît le jour où elle s’en va. » — the project can outlast its founder. No national award, no compulsory singing."
+      "why": "« Je n’ai pas argumenté » — Rather than argue she invited parents to a rehearsal, where they saw their child focused throughout without a phone; nobody mentioned homework again. She cited no studies and did not shorten rehearsals."
+     },
+     {
+      "why": "« l’on a perdu le projet » — The hardest thing, she says, is not musical but resisting the urge to select once the level rises: exclude those who sing off-key to succeed in concert and you have a better choir but have lost the project. She does not present pupils’ weariness or losing the hall as the main danger."
+     },
+     {
+      "why": "« on remarquera leur absence » — Wary of over-reading figures, she thinks this one says something simple: one day a week these pupils know their absence will be noticed. She mentions no threat of exclusion and no lighter timetable that day."
+     },
+     {
+      "why": "« ce que l’école voulait apprendre » — The girl who never spoke of home corrected the whole choir’s pronunciation, teacher included: for once what this family knew was what the school wanted to learn. She mentions neither audience success nor progress in French here."
+     },
+     {
+      "why": "« il appartient à l’école » — It is not about salary, she says: a project resting on one person’s goodwill stops with that person; once on the timetable it belongs to the school and someone else can take it over. Pay is not her concern, and rooms or equipment are not mentioned."
      }
     ]
    }

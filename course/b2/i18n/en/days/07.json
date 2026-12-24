@@ -9,35 +9,82 @@
   "reading": {
    "R07-1": {
     "questions": [
-     null,
-     null,
      {
-      "why": "« les adolescents fragiles sont peut-être simplement ceux qui se réfugient le plus derrière un écran » — correlation is not causation; the internal documents have in fact been revealed."
+      "why": "« à pouvoir dire qu’elle existait » — The rule exists but has mainly served to allow people to say that it exists: an alibi rather than real protection. Since lying about one’s birth date suffices, it was hardly enforced strictly, and the failure is not attributed to parents not being informed."
      },
      {
-      "why": "« sa marge d’erreur, de l’ordre de deux ans, la rend peu utile justement autour du seuil » — a two-year error is useless right at the age threshold. (figures: 13, 16)"
+      "why": "« il se peut que les adolescents fragiles soient simplement » — Researchers stop short of causality: fragile adolescents may simply be those who take refuge behind a screen, i.e. the fragility may come first. Sample size is not mentioned, and it is girls, not boys, who are said to be most affected."
      },
      {
-      "why": "« qui certifie que la personne est majeure sans révéler son identité au réseau social. C’est la voie que privilégient les autorités françaises » — a trusted third party."
+      "why": "« sans les précautions que la science, elle, s’impose encore » — The researchers’ caution might have closed the debate, but the firms themselves reopened it: internal documents described the risk without the reservations science still imposes on itself, so the companies were more assertive than the researchers. This shows they were not unaware, and the documents are not scientific proof."
+     },
+     {
+      "why": "« sans contrôler celui de tous » — To know who is a minor, every new user must be checked, adults included: verification aimed at minors necessarily extends to all, which is the difficulty the methods then run into. The phrase has nothing to do with agreement between states, nor with adults being excluded for refusing."
+     },
+     {
+      "why": "« là précisément où on l’attend » — B margin of error of about two years (deux) makes the method fail precisely around the threshold, where a fourteen-year-old must be told from a sixteen-year-old. The error is not attributed to image quality, nor said to exclude mainly young-looking adults."
+     },
+     {
+      "why": "« Les autorités françaises y voient la moins mauvaise solution » — “The least bad solution” signals a choice by default, and the scheme is still only experimental, hence unproven. It is neither full confidence in a widely deployed technique nor distrust, and banks’ reluctance is not mentioned."
+     },
+     {
+      "why": "« un bénéfice qui, lui, demeure hypothétique » — The author sums up: one would pay for certain, in liberties, for a benefit that remains hypothetical, since a determined teenager will get round the barrier. The cost to companies is not the issue, and Lacaze certainly does not think the gain outweighs the price."
+     },
+     {
+      "why": "« L’analogie porte » — The author grants that the analogy hits home but notes it leaves out the specific difficulty: adults entering a grocery are not all asked for their papers, whereas online checks require it of everyone. He calls it neither misleading nor decisive."
      }
     ]
    },
    "R07-2": {
     "questions": [
      {
-      "why": "« Faut-il ranger ces craintes au rayon des paniques sans lendemain ? Je ne le crois pas tout à fait. » — partly justified, although past fears proved wrong. (French in the passage: à)"
-     },
-     null,
-     {
-      "why": "« Les nouveaux outils, eux, prennent en charge ce qui passait pour le cœur de l’activité intellectuelle » — the second option describes the calculator."
-     },
-     null,
-     null,
-     {
-      "why": "« On me dira que tout dépend de l’usage. J’en conviens volontiers. Un traducteur chevronné qui confie un premier jet à la machine pour se concentrer sur les nuances ne s’appauvrit pas » — a concession to legitimate use, after which the warning about beginners stands. The translator still handles the nuances, and professionals are not told to give the tools up."
+      "why": "« l’on passerait à bon compte pour un esprit éclairé » — Filing these fears under passing panics would be convenient and would cheaply earn one the look of an enlightened mind; the author declines that easy posture. He does not say that those who share the fears are the best informed, nor that he lacks the knowledge to examine them."
      },
      {
-      "why": "« On ne peut déléguer sans risque que ce que l’on saurait faire soi-même. » — experienced translators are not at risk. (French in the passage: chevronné)"
+      "why": "« Les prophètes de malheur, il est vrai, se sont beaucoup trompés » — “Il est vrai” marks a concession: he first grants that doom-mongers were often wrong and that tools merely displaced effort, before showing in the next paragraph where the precedent stops applying. He does not conclude today’s fears are equally groundless, nor try to prove each technique weakened a faculty."
+     },
+     {
+      "why": "« il ne vaut que si l’effort trouve où se déplacer » — The precedent holds only if effort has somewhere to move to; the new tools take over the very core of intellectual work (finding an idea, building a plan, choosing the word), so a higher task may no longer remain. He does not discuss users’ willingness to train or the speed of diffusion."
+     },
+     {
+      "why": "« Supprimer la difficulté, ici, c’est supprimer l’instrument de mesure » — It is by stumbling over a sentence that one discovers what one thinks, and writing reveals the holes in an idea: the difficulty of writing is the gauge of one’s own thought. This is not about fair grading by teachers, nor about the reader’s trust in the author’s sincerity."
+     },
+     {
+      "why": "« Je me garderai d’en tirer une loi » — He says he will not draw a law from it: small samples, no hindsight. Yet the result is troubling because it separates the quality of the essay from what its author gains. So it is neither a solid demonstration nor cited merely to attack its method."
+     },
+     {
+      "why": "« la qualité de la copie et le profit qu’en tire celui qui la rend » — The assisted students handed in better-marked essays yet could not quote what they had “written”: a good product no longer means its author learned anything. The point is not a mismatch between marks and merit, nor length or time spent."
+     },
+     {
+      "why": "« c’est même là que le problème se resserre » — Good use presupposes existing competence: the seasoned translator can judge the machine’s draft, whereas pupils and beginners may never acquire that competence for want of having struggled. The problem thus narrows to novices. He says explicitly that experts are not impoverished, and does not discuss uses changing too fast."
+     },
+     {
+      "why": "« d’excellentes raisons de ne pas comprendre pourquoi » — The question is educational: deciding what we insist on still doing ourselves and imposing it at school on pupils who will have excellent reasons not to see why. It is a collective choice that is hard to justify to those concerned. He does not say a ban suffices, and states the question is not technical."
+     }
+    ]
+   },
+   "R07-3": {
+    "questions": [
+     {
+      "why": "« Leur sérénité repose sur le téléphone d’un autre » — Pétronille notes that those who disconnect often have a spouse or a secretary staying connected for them: their serenity rests on someone else’s phone. Évariste speaks of his recovered attention, and Zacharie advocates sorting applications, not who shoulders the burden."
+     },
+     {
+      "why": "« on ne mesure plus ce qu’on a déjà perdu » — Évariste thinks people overestimate what they would lose by giving up the smartphone because they no longer gauge what they have already lost (boredom, reading). Pétronille sees it as a matter of social organisation, not will, and Zacharie sees no need to give it up wholesale."
+     },
+     {
+      "why": "« ce sont deux problèmes » — Zacharie says Pétronille describes an obligation and Évariste a capture of attention: two separate problems, only the second of which depends on us. The other two each address just one side."
+     },
+     {
+      "why": "« Je ne prétends pas que ce soit à la portée de tous » — Évariste says explicitly that he does not claim it is within everyone’s reach: he reports his own experience, not a universal model. Pétronille is the one who criticises the choice as affordable only to some, and Zacharie proposes a middle way."
+     },
+     {
+      "why": "« sans qu’on nous demande notre avis » — Pétronille holds that will has nothing to do with it: transfers, children’s homework, the hospital car park, everything has been reorganised around the device without anyone asking our opinion. Évariste stresses personal choice, and Zacharie thinks what depends on us is which applications we keep."
+     },
+     {
+      "why": "« Ce n’est pas l’objet qui nous retient » — Zacharie holds that what keeps us hooked is not the object but a few applications designed so that we never leave them, hence he deletes social networks and keeps the map and tickets. Évariste gave up the whole device, and Pétronille speaks of uses imposed by society."
+     },
+     {
+      "why": "« que je tiens désormais pour un luxe » — Évariste says he sometimes gets bored, which had not happened for ten years, and now counts it a luxury. Pétronille thinks only a few can afford such a choice, and Zacharie speaks of keeping selected functions."
      }
     ]
    }
@@ -46,60 +93,78 @@
    "L07-1": {
     "questions": [
      {
-      "why": "« la déconnexion n’a de sens que si l’on réfléchit aussi à l’organisation du travail » — managers' example and work organisation matter more than the rule. Penalties are never mentioned, and personal limits are just one tip beside collective action."
+      "why": "« il ne crée presque rien » — The right “creates almost nothing”: not having to reply outside working time already followed from legal working hours and rest periods, and the text mostly obliges companies of a certain size to negotiate. It therefore grants no previously denied protection, and nothing limits it to senior managers."
      },
      {
-      "why": "« en dehors de ses horaires de travail, un salarié n’est pas obligé de lire ses messages professionnels ni d’y répondre » — a right, not a ban or a duty."
+      "why": "« il comprend ce qu’on attend sans qu’on le lui demande » — The employee knows he may stay silent, but seeing his boss write at eleven at night he understands what is expected without being asked: pressure works through example, not instruction. Rivalry among colleagues and oral orders are not mentioned."
+     },
+     {
+      "why": "« la précaution oratoire n’efface pas l’heure d’envoi » — Writing on Sunday with “nothing urgent” is meant to spare the team but mostly teaches it that one works on Sundays: the time of sending says more than the soothing words. It is not about making an order acceptable, nor about Sunday messages going unanswered until Monday."
+     },
+     {
+      "why": "« qui punissent ceux-là » — He says he distrusts uniform cut-offs because they punish the parents who finish a file once the children are in bed so as to leave at four, i.e. those freely arranging their time. He neither recommends such cut-offs nor calls them illegal."
+     },
+     {
+      "why": "« c’est ce qui arrive à celui qui ne répond pas » — Freedom to organise one’s time and the obligation to stay reachable look alike (a message sent late); his criterion is what happens to the person who does not reply. The hour of sending therefore cannot be the test, and the number of messages is not mentioned."
+     },
+     {
+      "why": "« On avait déplacé le travail, non réduit » — Absenteeism and resignations fell, but since the workload was unchanged some staff began arriving at seven: work was moved, not reduced, hence his caution. Unpublished figures and simultaneous hiring are not mentioned."
+     },
+     {
+      "why": "« c’est un remède individuel à un problème qui ne l’est pas » — He advises doing it “without illusion”: an individual remedy for a problem that is not individual, useful but insufficient. He does not call it the most effective measure, nor say it invites reproach."
      }
     ]
    },
    "L07-2": {
     "questions": [
      {
-      "why": "« Franchement, je le crois. Même si le numérique est l’avenir, garder la possibilité de payer en billets, c’est garder une liberté de choix. » — she accepts digital payment as the future but wants cash kept as an option. She does not want cash to dominate again nor call cards too risky."
+      "why": "« La question est de savoir ce que deviennent les autres » — She says she is not being nostalgic and grants that most of us gain from cashless payment; her concern is what becomes of “the others”. She neither longs for the past nor claims the card’s benefits are overrated."
      },
      {
-      "why": "« Pour beaucoup de gens, sans aucun doute. » … « Mais bien que le paiement électronique progresse partout, l’argent liquide reste indispensable pour une partie de la population. » — she grants the benefits but some people still need cash. She does not call them exaggerated, and customers benefit too (no change needed)."
+      "why": "« un billet qu’on tend fait un peu mal » — Handing over a banknote hurts a little, whereas a contactless tap is felt not at all: cash makes spending tangible and so restrains it. Bank fees and hiding money from creditors are not reasons she mentions."
      },
      {
-      "why": "« Et puis il y a la question de la vie privée : chaque paiement électronique laisse une trace. » — privacy: every card payment is recorded. Cards actually reduce theft risk for shops, and hidden card fees are never mentioned."
+      "why": "« sauf pour ceux à qui elle manque à la fin du mois » — The little extra spent by card is negligible on average but matters to those who are short of exactly that at the end of the month. She does not say the gap is disputed, nor argue that everyone should give up cards."
      },
-     null,
      {
-      "why": "« un commerçant ne peut pas les refuser, sauf si le client n’a pas l’appoint ou si la somme dépasse mille euros » — 150 euros is the fine."
+      "why": "« une manière comme une autre de l’abroger » — The rule is clear (refusing cash risks a fine of one hundred and fifty euros, cent cinquante) but nobody checks, so anyone can break it safely: it is repealed in practice. She calls the rule clear, so vagueness is not the issue, and nothing says it will soon be formally abolished."
      },
-     null,
-     null,
      {
-      "why": "« que l’on citait en exemple pour avoir presque abandonné les espèces, elle fait aujourd’hui marche arrière » — a former model is backtracking. (French in the passage: arrière)"
+      "why": "« le raisonnement finit par produire la preuve dont il se réclame » — Banks cite falling withdrawals, which is true; but the fewer machines there are, the less people withdraw, so the argument produces the evidence it relies on: it is circular. She says explicitly that the banks “speak the truth”, so it is no lie, and maintenance costs are not mentioned."
+     },
+     {
+      "why": "« cela suppose qu’il reste un buraliste » — Using tobacconists as cash points is ingenious, but it presupposes that a tobacconist remains: in these areas small shops are themselves disappearing. She does not say shopkeepers refuse, and the scheme actually requires the customer to pay by card."
+     },
+     {
+      "why": "« a un seul point de défaillance » — Sweden’s central bank wants essential shops obliged to accept cash, not out of attachment to the past but because an all-electronic system has a single point of failure: one outage or cyberattack and nobody can buy bread. She explicitly rules out nostalgia, and fraud is not mentioned."
+     },
+     {
+      "why": "« je défends le fait d’avoir deux moyens plutôt qu’un » — She defends not the object but having two means rather than one (deux): a single means of payment belongs to those who run it, and they will set the terms. Her reason is neither symbolic value nor a temporary measure while people get equipped."
      }
     ]
    },
    "L07-3": {
     "questions": [
      {
-      "why": "« c’est grâce aux réseaux que je trouve la moitié de mes clients » … « c’est sur les réseaux que nous annonçons nos activités » — both need the networks for their work or association; the grandchildren’s photos belong to the first woman."
+      "why": "« j’arrêterais le jour où elle m’enverrait des tirages » — She first says “without hesitation”, then adds that her grandchildren’s photos are posted only there and that she would stop the day her daughter sent prints: her confidence is qualified by a family tie. She has not decided to close her accounts tomorrow, and nothing suggests she spends hours there daily."
      },
      {
-      "why": "« j’avais l’impression de vivre sur une autre planète. Pourtant, je sais très bien que je passe trop de temps dessus » — he admits overuse but felt cut off after one week; he did not manage to cut down."
+      "why": "« c’est que les autres y sont » — During his week off he did not suffer from craving; he simply learned things after everyone else: the problem is not the app but that the others are on it. So it is neither habituation nor irreplaceable content."
      },
      {
-      "why": "« Les escrocs ne comptent pas sur la naïveté : ils comptent sur l’urgence » — victims include IT workers, so ignorance of technology is not the lever; isolated elderly people are the stereotype he rejects."
+      "why": "« J’ai gardé le haut-parleur et rendu le fauteuil » — The loudspeaker stands for broadcasting (the association announces everything on the networks), the armchair for watching: she still posts but has all but stopped looking. She remains president, and the third option states the reverse."
      },
      {
-      "why": "« Parmi les victimes que nous recevons, on trouve des cadres, des enseignants, des informaticiens même » — the examples refute the idea that only gullible old people are fooled; he neither calls them favourite targets nor mentions age."
+      "why": "« il arrange tout le monde » — If victims are old and gullible, everyone else can feel shrewder and therefore safe, whereas the victims he sees include executives, teachers and computer specialists. Banks refusing compensation and investigators narrowing their focus are not what he means."
      },
      {
-      "why": "« Tant qu’on répétera que seuls les imprudents se font piéger, elles continueront à se taire, et les escrocs à prospérer » — shame keeps victims silent; banks and police investigations are not mentioned."
+      "why": "« il travaille pour eux » — As long as people repeat that only the careless are caught, victims stay silent out of shame, and each silence lets the fraudster start again: the prejudice works for the criminals. He does not say it prompts excessive precautions or diverts fraudsters to other targets."
      },
      {
-      "why": "« La fibre a donc apporté des habitants. Elle n’a pas, à elle seule, recréé une vie de village » — three families and one firm are « un retournement », but far from the promised « une révolution »."
+      "why": "« c’est pourtant un retournement » — Three families and an architects’ practice are “little” (trois), yet for a village that had been emptying for thirty years (trente) it is a reversal: modest in absolute terms, meaningful against a long decline. The journalist finds it neither disappointing nor spectacular."
      },
      {
-      "why": "« ses nouveaux voisins commandent leurs courses en ligne et travaillent chez eux, portes closes » — her shrug shows the newcomers bring her little trade; selling online is not discussed."
-     },
-     {
-      "why": "« pour eux, on a fermé le guichet de la mairie au motif que « tout se fait désormais sur internet » » — older residents who stay offline lose a counter service; no hiring is mentioned."
+      "why": "« on a changé les leurs à leur place » — The elderly changed nothing in their habits, but their habits were changed for them: the Wednesday coach to the market was withdrawn on the grounds that “everything is ordered online now”. Fibre served as a pretext to remove a service from those who do not use the internet. Nothing says the elderly took up online shopping, and funding is not mentioned."
      }
     ]
    }

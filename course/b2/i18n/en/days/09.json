@@ -10,42 +10,81 @@
    "R09-1": {
     "questions": [
      {
-      "why": "« Le pays n’a pourtant jamais compté autant de praticiens : le problème n’est pas leur nombre, mais leur répartition. On dénombre quatre fois plus de généralistes par habitant sur la Côte d’Azur que dans le centre de la France. » — the comparison proves the issue is distribution, not numbers. Tourist regions attracting patients is not mentioned, and record numbers do not mean too many."
+      "why": "« le temps que chacun consacre désormais aux soins » — Besides uneven distribution, the author adds a less often mentioned factor: the time each doctor now devotes to care. Hence the shortage is felt despite record numbers. Population ageing and closed medical schools are not causes the text mentions."
      },
      {
-      "why": "« pour maîtriser les dépenses de santé, l’État a limité le nombre d’étudiants admis en médecine. On pensait alors que moins de médecins signifierait moins de prescriptions. » — fewer doctors were expected to mean fewer prescriptions and lower spending. Distribution and training quality were not the rationale."
+      "why": "« Le raisonnement prenait le thermomètre pour la fièvre » — The idea that fewer doctors would mean fewer prescriptions mistook those who record illness for its cause: capping doctors does not reduce the need for care. The aim was not better quality or selection, and doctors’ pay is not involved."
      },
      {
-      "why": "« Si l’on avait formé davantage de praticiens à l’époque, les départs massifs à la retraite que l’on observe aujourd’hui auraient été compensés. » — retirements would have been offset. The appeal of general practice and the effect of bonuses are unrelated to this hypothesis."
-     },
-     null,
-     null,
-     null,
-     {
-      "why": "« une telle contrainte détournerait les étudiants de la médecine générale » … « j’aurais choisi un autre métier » — the constraint would put students off general practice."
+      "why": "« on s’obstine à acheter ce qui ne se vend pas » — Young doctors do not shun the countryside for money; they refuse to work alone seventy hours a week where their partner will find no job: things money cannot buy, so the incentives miss the mark. The author explicitly rules out the income motive and does not say the aid goes to doctors who would have come anyway."
      },
      {
-      "why": "« les patients, eux, resteraient inscrits chez nous » (French in the passage: où)"
+      "why": "« la contrainte pesant sur d’autres qu’eux » — The author says majority support is hardly surprising, since the constraint weighs on others: such approval costs its holders nothing, an ironic remark. He does not say it should sway Parliament, nor that the public is well informed."
+     },
+     {
+      "why": "« celui de toute profession menacée d’une règle » — The author says the argument is “not without force” but is also the one any profession threatened with a rule would make: valid yet tinged with self-defence. He calls it neither worthless nor decisive, and finds the other objection more serious."
+     },
+     {
+      "why": "« Répartir autrement la pénurie n’est pas y remédier » — If hardly any area is truly oversupplied and waiting times are lengthening even in big cities, regulating where doctors set up would merely move the shortage around without filling it. Sanctions and union agreement are not the point."
+     },
+     {
+      "why": "« le cabinet a cessé d’appartenir à celui qui l’occupe » — The doctors are paid by the municipality; if they leave, patients stay registered with the municipal centre: the practice no longer belongs to its occupant, so care no longer disappears with a doctor’s departure. The mayor does not claim they will stay, and admits it is costly."
+     },
+     {
+      "why": "« Rien de tout cela n’a inversé la tendance » — The author notes that incentives have not reversed the trend, relays a serious objection to compulsion (it merely redistributes the shortage), and ends on changes in how medicine is practised, such as salaried municipal centres. He sees neither compulsion as inevitable nor bigger bonuses as sufficient."
      }
     ]
    },
    "R09-2": {
     "questions": [
      {
-      "why": "« Comment expliquer qu’une idée sur laquelle tout le monde s’accorde soit si peu suivie d’effet ? » (French in the passage: vœu)"
+      "why": "« elle ne coûte rien à approuver » — An idea everyone approves yet nobody implements is usually one that costs nothing to approve: the consensus commits no one. The author says it remains a dead letter, so it has not been applied, and disagreements among doctors are not mentioned."
      },
-     null,
-     null,
-     null,
      {
-      "why": "« le dispositif n’a finalement été adopté qu’à titre facultatif » (French in the passage: acharné)"
+      "why": "« On n’inaugure pas un infarctus qui n’a pas eu lieu » — Prevention’s success consists of things that did not happen: nothing to inaugurate, no thanks, no news report, so it has no public visibility. He does not say its effect cannot be established scientifically, nor that surgeons get the credit."
+     },
+     {
+      "why": "« peut-être pour ses adversaires » — Actions bearing fruit in twenty years (vingt) benefit successors, who may be political opponents: whoever pays reaps no political reward and may even help rivals. It does not mean the opposition fights prevention spending, nor that successors cancel earlier measures."
+     },
+     {
+      "why": "« travailler contre son mode de rémunération » — Doctors are paid per consultation, i.e. when the patient is ill; one cannot ask a profession to work against the way it is paid. The problem lies in the system’s design, not in doctors’ morals. The author explicitly declines to blame them, and numbers are not the reason given here."
+     },
+     {
+      "why": "« jusqu’à obtenir qu’il demeure facultatif » — The food industry fought until the logo remained optional: economic interests managed to weaken the measure. Nothing says consumers found it too complicated, nor that the authorities backed down over cost."
+     },
+     {
+      "why": "« l’objection condamne une méthode, non le principe » — He concedes the criticism holds when prevention is reduced to posters recommending five fruit and vegetables (cinq), but it condemns a method, not the principle: effective prevention does not preach, it changes the setting, as the public smoking ban did. He neither dismisses the objection outright nor gives up on prevention."
+     },
+     {
+      "why": "« chacune fâche quelqu’un » — All three things are feasible, but each upsets someone: the obstacle is not impossibility but unwillingness to bear the displeasure, i.e. political. He does not say money is lacking, nor that medical knowledge is insufficient."
+     },
+     {
+      "why": "« avant de passer aux choses sérieuses » — “B phrase one utters before moving on to serious matters” is ironic: the proverb has become a verbal ritual that excuses inaction. The author is not confident the principle will prevail, nor nostalgic for forgotten folk wisdom, since everyone keeps quoting it."
      }
     ]
    },
    "R09-3": {
     "questions": [
      {
-      "why": "« les parents hésitants se braquent »"
+      "why": "« On aura gagné une injection et perdu une famille pour la suite » — Isaure holds that forcing a hesitant parent makes them fall silent, sign, and look for answers on dubious sites: one injection gained, a family lost for the future. Anselme considers the obligation necessary, and Lubin would keep it for the reminder it triggers."
+     },
+     {
+      "why": "« elle est victime de son succès » — Anselme notes that these diseases seem remote precisely thanks to vaccination, which is a victim of its own success: people forget why it is needed. Isaure speaks of trust, and Lubin of practical access to care."
+     },
+     {
+      "why": "« comme si les parents avaient tous une opinion » — Lubin objects that the other two argue as if all parents held an opinion, whereas in his neighbourhood many are not “against”: they lack a family doctor, read French poorly or have lost the health record. Anselme and Isaure debate freedom and persuasion, i.e. parents with a stance."
+     },
+     {
+      "why": "« celui qui court le risque n’est pas celui qui choisit » — Anselme answers “parental freedom”: the parents choose, but the risk falls on infants or seriously ill children who cannot be vaccinated. Isaure opposes compulsion because it undermines trust, and Lubin does not argue in terms of freedom."
+     },
+     {
+      "why": "« on exige un papier de gens » — Lubin would keep the obligation on condition that a nurse can vaccinate on site; otherwise a certificate is demanded of people who are given no means of obtaining it. Anselme sets no such condition, and Isaure does not favour the obligation at all."
+     },
+     {
+      "why": "« La confiance se construit » — Isaure cites the Scandinavian countries, which impose nothing yet achieve excellent rates because the authorities answer questions and publish data: trust is built, not decreed. Anselme thinks coverage would fall without compulsion, and Lubin is concerned with families that hold no firm view."
+     },
+     {
+      "why": "« c’est le moment où la crèche pose la question » — Lubin says that for families in his neighbourhood the obligation is neither an infringement nor a guarantee but the moment when the crèche raises the question. Anselme defends the obligation on the principle of protecting the vulnerable, and Isaure opposes compulsion on the principle of trust."
      }
     ]
    }
@@ -54,63 +93,75 @@
    "L09-1": {
     "questions": [
      {
-      "why": "« C’est un cercle vertueux. » … « Oui, et c’est le principal frein. » … « Ensuite, il y a toujours un risque d’abandon » — promising but held back by cost and drop-out. It is prescribed to some patients, not as a universal drug substitute, and its benefits are presented as real."
-     },
-     null,
-     null,
-     null,
-     {
-      "why": "« Bon, au bout de quelques semaines, les patients se sentent mieux, dorment mieux, et ça les motive à continuer. C’est un cercle vertueux. » — feeling better fuels motivation. Prescription renewal is not mentioned, and the group effect comes later in a different story."
+      "why": "« La nouveauté tient à la forme, pas au fond » — He stresses he invented nothing: doctors have always said “move more”; only the form, a written prescription, is new. He is playing down his contribution. He claims no discovery, nor complains of a mere formality; he goes on to say the form changes “almost everything”."
      },
      {
-      "why": "« il faudrait que chacun puisse en bénéficier, indépendamment de ses revenus. Sinon, on creuse encore les inégalités de santé. » — only those who can pay would benefit. Doctors giving up and the symbolic weight of prescriptions are unrelated to cost."
+      "why": "« mais un traitement » — The prescription tells the patient this is not a lifestyle matter left to goodwill but a treatment; advice is forgotten on the landing, a prescription commits. No sanction is mentioned, and he does not hand follow-up over to the instructor, since he sees patients again every three months with him."
      },
-     null,
      {
-      "why": "« Si on avait commencé il y a vingt ans, on aurait sans doute évité beaucoup de maladies. Mais il n’est jamais trop tard » — he regrets the delay but says it is never too late. He does not blame patients and explicitly denies that prevention comes too late."
+      "why": "« J’ai mis du temps à l’admettre » — He says it took him a long time to admit it, since it means his word alone weighs less than his headed paper: a rueful, self-mocking admission. He is not congratulating himself, nor saying patients fail to read prescriptions."
+     },
+     {
+      "why": "« elle ne voulait pas faire faux bond aux autres marcheuses » — What kept the patient going was nothing he had explained about blood sugar; she did not want to let down the other Tuesday walkers: persistence rests on commitment to others. It made him modest, since doctors assume people look after themselves for medical reasons. Better explanation is precisely what did not work."
+     },
+     {
+      "why": "« même mieux conçus » — He now refers patients to groups rather than individual programmes, “even better-designed ones”: he gives priority to the collective bond at the cost of some personal tailoring. Cost is not the point here, nor is the instructors’ competence criticised."
+     },
+     {
+      "why": "« à ceux qui auraient marché sans moi » — Supervised sessions are not always reimbursed, and those who cannot afford them are precisely those among whom diabetes is most common; the scheme therefore benefits first those who would have walked anyway. He does not say instructors refuse patients, and he himself still prescribes."
+     },
+     {
+      "why": "« c’est que quelque chose, dans nos villes et nos emplois du temps » — He thinks that if movement must be medicalised for people to move, something in our cities and timetables has made it abnormal; a doctor can make up for that for a few patients but not correct it for everyone. His worry is neither overcrowded surgeries nor injuries to healthy people."
      }
     ]
    },
    "L09-3": {
     "questions": [
      {
-      "why": "« Ce qui bloque un service, ce sont les personnes âgées, fragiles, qui attendent un lit pendant vingt heures sur un brancard » — minor cases are treated quickly (« on les soigne vite et ils repartent »); a shortage of emergency doctors is not mentioned."
+      "why": "« Le bouchon est à la sortie » — What paralyses the department is elderly people waiting twenty hours on a trolley (vingt) because no bed is free upstairs; minor cases are treated and leave. The blockage is at the “exit”, inpatient beds, while efforts go into filtering the “entrance”. It is not that treated patients linger, nor that triage is slow."
      },
      {
-      "why": "« Parce qu’ils n’ont trouvé personne d’autre » — family doctors take no new patients and appointments take three weeks; epidemics are when people are asked to stay home, not the reason."
+      "why": "« il y en a toujours un qui aurait dû venir » — She says such appeals ease doctors’ consciences more than the corridors, and have a drawback: among those who obey there is always one who should have come. She finds them of little use and risky. She does not approve of them, nor complain of insufficient media coverage."
      },
      {
-      "why": "« Tant que la médecine de ville manquera de bras, ils reviendront » — the real cause is the shortage of community doctors; such appeals are cosmetic, and she says neither that they worked nor that they are dangerous."
+      "why": "« tout ce que les campagnes négligent » — He does not think the French are hypocrites: between intention and act lies everything the campaigns overlook, such as collections during office hours, centres closed on Saturdays, an hour’s wait. The cause is practical obstacles. Fear of needles is not mentioned, and insincere answers is the very conclusion he rejects."
      },
      {
-      "why": "« des collectes organisées aux heures de bureau, des centres fermés le samedi, une heure d’attente » — she says people are no less generous (« neuf sur dix » are willing); fear of the needle is not mentioned."
+      "why": "« elle met le manque au compte de ceux qui ne viennent pas » — A poster’s “advantage” is that it puts the shortage down to those who do not come, sparing the organisers any question about how convenient they make donating: an ironic point. He does not say posters are cheapest, nor that they work better than organisational change; he argues for evening opening."
      },
      {
-      "why": "« ce sont ceux où donner est facile. Aux Pays-Bas, on est convoqué par message, près de chez soi, à l’heure choisie » — the example shows that easy organisation works better than emotion or guilt."
+      "why": "« ce que je défendais » — Seeing vaccination rise among the over-sixty-fives for the first time in ten years (dix), she had to ask whether she had been defending her patients or her own position: she admits part of her opposition was about her role. She does not say pharmacists will replace GPs, nor complain that patients deserted her."
      },
      {
-      "why": "« chez les plus de soixante-cinq ans, la vaccination a progressé pour la première fois depuis dix ans » — figures changed her mind; workload and patients’ requests are not mentioned."
-     },
-     {
-      "why": "« La vaccination chez le médecin était aussi l’occasion de parler d’autre chose » … « Cette conversation-là disparaît » — she misses the chance to talk about blood pressure or mood; injection errors and income are not mentioned."
+      "why": "« elle a disparu » — The injection was a pretext: patients came for the vaccine and left having talked about blood pressure, mood, a poorly tolerated drug. That conversation was not transferred to the pharmacist; it vanished, and reporting back depends on individual goodwill. She does not say the jab was superfluous, nor mention fees."
      }
     ]
    },
    "L09-2": {
     "questions": [
      {
-      "why": "« Et chez les adolescents, c’est encore pire. » … « Vous disiez que la situation est pire chez les adolescents. Pourquoi ? » — it announces a worse case explained later. The survey covered adults, and she says teenagers are not to blame, without criticising parents."
+      "why": "« Personne ne se vante de mal manger » — People say “I sleep five hours and feel fine” (cinq) with a touch of pride, yet nobody boasts of eating badly: short sleep enjoys a prestige denied to other forms of neglect. She does not compare doctors’ concern for sleep and diet, nor link careful eaters to short sleep."
      },
      {
-      "why": "« Mais quand le manque de sommeil devient chronique, on accumule ce qu’on appelle une dette de sommeil. Et cette dette, on finit par la payer » — chronic loss is eventually paid for. Weekend catch-up only partly works, and chronic short nights, not just sleepless ones, cause harm."
+      "why": "« le plus mal placé pour le savoir » — “Sleep debt” is apt, except that we never see the statement: the first effect of lack of sleep is to impair our ability to judge our own state, so whoever claims to cope is the worst placed to know. She does not say medical tests cannot detect it, still less that it clears up unaided."
      },
-     null,
-     null,
-     null,
-     null,
-     null,
      {
-      "why": "« Franchement, vous verrez : si chacun dormait une demi-heure de plus, on serait tous de bien meilleure humeur le matin ! » — a light-hearted promise of a shared benefit, neither alarmist nor reproachful."
+      "why": "« on rembourse d’une main, on emprunte de l’autre » — Sleeping until noon on Sunday shifts the body clock and makes falling asleep harder that night: repaying with one hand and borrowing with the other, the catch-up recreates the shortfall. She says weekends help only “in part”, and age is not mentioned."
+     },
+     {
+      "why": "« ils ne le créent pas » — At puberty the body clock shifts by about two hours (deux), a physiological cause; screens worsen the phenomenon without creating it. They are neither the primary cause nor a mere pretext invoked by parents."
+     },
+     {
+      "why": "« comme un défaut de caractère » — We require the adolescent to be in class at eight and then blame his laziness, although he is genuinely not sleepy at ten: a developmental fact is treated as a matter of will and character. She is not discussing how harsh punishments are, nor unpunished lazy pupils."
+     },
+     {
+      "why": "« Non parce qu’elle avait échoué » — Lateness melted away and pupils were more engaged, though marks hardly moved; the experiment was dropped not because it failed but because school buses could not adapt. Logistics overrode fairly encouraging results. Marks were not the reason, and family opposition is not mentioned."
+     },
+     {
+      "why": "« non comme une épreuve à endurer » — Having found that medication errors clustered between three and five in the morning, the hospital reorganised its shifts: it treated fatigue as a risk to manage, not an ordeal to endure. She cites it as a model of adapting the organisation. She does not call for abolishing night work, nor compare carers’ sleep with other employees’."
+     },
+     {
+      "why": "« ils supposent le problème individuel » — The tips assume the problem is individual, whereas as long as short sleepers are admired and pupils start at eight, going to bed early remains a private virtue in a world organised against it. She does not say the tips are too demanding, nor question the science behind them."
      }
     ]
    }

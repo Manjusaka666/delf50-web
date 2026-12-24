@@ -10,38 +10,81 @@
    "R06-1": {
     "questions": [
      {
-      "why": "« Là où une enseigne traditionnelle propose quelques milliers de références par an, la plus connue de ces plateformes met en ligne jusqu’à sept mille nouveaux modèles par jour. » — a few thousand a year versus seven thousand a day conveys the staggering pace. It says nothing about traditional shops resisting or about how prices stay low."
-     },
-     null,
-     null,
-     {
-      "why": "« La première est un malus, c’est-à-dire une pénalité financière ajoutée au prix de chaque article » … « les sommes collectées serviraient à soutenir les fabricants de vêtements durables » — it penalises throwaway fashion and funds durable makers. Shop closures are not compensated, and the influencer ban is the second measure."
+      "why": "« le vêtement cesse d’être un objet qu’on choisit » — For the author it is not merely “faster”: the collection disappears, leaving a flow adjusted to clicks, and a garment stops being an object one chooses to become an opportunity one seizes: a change in kind. He does not say the pace is exaggerated, and “prolonging an old trend” is exactly the “mere acceleration” he rejects."
      },
      {
-      "why": "« en ne visant que les acteurs dont les volumes sont les plus extravagants, la loi épargnerait les grandes chaînes européennes » … « On montre du doigt le plus mauvais élève pour faire oublier le reste de la classe » — singling out the worst distracts from the others. She does not find the law too harsh, nor want consumers targeted."
-     },
-     null,
-     {
-      "why": "« Les parlementaires répondent que le vêtement bon marché coûte cher à l’usage, puisqu’il faut le remplacer sans cesse. » — they dispute that cheap clothes are really cheap over time. No exemption is mentioned, and malus revenue goes to durable manufacturers, not poor households."
+      "why": "« sous le nom flatteur de dons » — “Flattering name” is ironic: the so-called donations amount to shipping unwanted clothes elsewhere, where they end up in open-air dumps. The text says precisely that no buyer exists there, so there is no real demand, and the good faith of collecting charities is not discussed."
      },
      {
-      "why": "« Reste à savoir si le texte sera applicable. Les plateformes visées, établies hors d’Europe, ont déjà annoncé qu’elles le contesteraient devant les tribunaux. » — whether the law bites depends on the courts. Parliament is not said to reconsider, and the platforms announced lawsuits, not new practices."
+      "why": "« la seconde vie qu’on leur promettait suppose un acheteur » — A second life presupposes a buyer, and none exists for fabrics that do not survive ten washes (dix): with such poor initial quality, reuse is an empty promise. The text does not blame a lack of collection channels, nor say reuse is progressing slowly."
+     },
+     {
+      "why": "« sans être tenu de confondre son soulagement » — The author understands the industry’s applause but declines to mistake its relief for concern for the planet: it welcomes curbs on competitors. He does not call the approval feigned or driven by fear of being targeted, still less proof that the bill serves the environment."
+     },
+     {
+      "why": "« pour faire oublier le reste de la classe » — Pointing at the worst pupil makes people forget the rest of the class: by targeting only the most extreme platforms, the law spares the similar practices of big European chains. She does not expect the sanction to make others improve, nor call the targeting premature; she approves of the measures."
+     },
+     {
+      "why": "« L’argument est exact et un peu court » — The author grants that cheap clothes cost more over time (“exact”) but finds the argument “a little short”: it assumes people can advance the price of quality today, which is exactly what poverty prevents. So he calls it neither wrong nor decisive."
+     },
+     {
+      "why": "« la publicité interdite ici se regarde sur des réseaux » — Advertising banned here can still be watched on networks that know no borders: the ban is easy to circumvent. Nothing says the platforms will give up their campaigns, nor that French influencers will be the first penalised."
+     },
+     {
+      "why": "« Il se pourrait que la loi vaille surtout par ce qu’elle énonce » — Since enforcement is uncertain, the law may matter mainly for what it states: that a price can be too low. “It is little, and it is new”: a chiefly symbolic reach. The author neither says it will end the model nor that it brings nothing new."
      }
     ]
    },
    "R06-2": {
     "questions": [
      {
-      "why": "« ceux qui prêchent le dépouillement ont rarement connu le manque » … « Est-ce à dire qu’il faille continuer à tout acheter ? Évidemment non » — he criticises who the message targets, not sobriety itself."
+      "why": "« qui le nierait » — The author first grants that we are undeniably buried under objects, then turns his criticism on those who preach frugality: a concession before the turn. The remark is not ironic, since he genuinely agrees, and the text is not about accumulation itself but about who preaches sobriety."
      },
-     null,
      {
-      "why": "« ces trois objets coûtent plus cher que les trente » (French in the passage: épuré)"
+      "why": "« c’est une dépense qui a appris à ne pas se montrer » — Three fine objects cost more than thirty mediocre ones (trois, trente): magazine minimalism is not the absence of spending but spending that no longer shows, and it presupposes affluence. So these households are not really saving, and the author does not say they secretly crave objects."
      },
-     null,
-     null,
      {
-      "why": "« les classes aisées s’empressent de le déclarer vulgaire et de se distinguer autrement » — distinction; the third option reverses the direction."
+      "why": "« compliment dont il se passerait » — Telling someone who has worn the same coat for ten years (dix) for lack of money that his lifestyle is exemplary is a compliment he could do without: praising enforced frugality adds mockery to hardship. The author does not see it as encouragement, and the person concerned did not choose frugality out of conviction."
+     },
+     {
+      "why": "« Vertueux par force, coupable dès qu’il a le choix » — The poor man is called virtuous while he cannot buy, and accused of “wasting” as soon as he buys a big television or branded shoes: approved when constrained, blamed when he has a choice. Nothing is said about pity or envy, nor about being urged to buy and then denied the means."
+     },
+     {
+      "why": "« Le teint hâlé n’est devenu enviable » — A tan became enviable only once workers had left the fields for the factory: as soon as a sign becomes common, the well-off distinguish themselves otherwise. The example does not show popular tastes winning over elites, nor is it about better working conditions."
+     },
+     {
+      "why": "« Je crains que la sobriété ne soit, pour une part » — “For a part” limits the claim: sobriety is partly a sign of wealth but is not reducible to a distinction strategy, and in the next paragraph he accepts that planetary limits are real. It neither hardens nor withdraws the thesis."
+     },
+     {
+      "why": "« Elles n’en font pas, en effet » — He concedes that planetary limits ignore social class, then turns the point around: since the wealthiest households emit by far the most, the call for restraint should target them first, whereas it is preached to all alike. He neither denies the limits nor backs equal cuts for everyone."
+     },
+     {
+      "why": "« d’une promesse plutôt que d’une leçon » — Real sobriety would start at the other end (fewer very large homes, repeated flights, two-tonne cars) and come, for those who have little, with a promise rather than a lesson: “you will have enough”. He does not want the poor taught first, nor everything left to individual initiative."
+     }
+    ]
+   },
+   "R06-3": {
+    "questions": [
+     {
+      "why": "« je garde le repère imparfait plutôt que la promesse » — Barnabé fears the sales would be abolished first and the other promotions never regulated, so he prefers an imperfect benchmark to a promise. Hortense is willing to abolish them on a condition, and Mahaut thinks the whole debate misses the point."
+     },
+     {
+      "why": "« mais pas à n’importe quelle condition » — Hortense would not mourn these dates, but on a condition: abolition must come with rules on the big chains’ promotions. Barnabé wants to keep the sales, and Mahaut is concerned with the mechanism of discounts itself, not the terms of abolition."
+     },
+     {
+      "why": "« Vous discutez du thermomètre » — Mahaut says the other two are arguing about the “thermometer”: sales or promotions are only the form, the real issue being the push to buy what we do not need. Hortense and Barnabé are debating precisely whether to keep or drop the scheme."
+     },
+     {
+      "why": "« un marché où un seul peut tenir n’en est plus un » — Hortense notes the big chains can squeeze their margins ten months a year (dix) while she cannot; a market where only one can hold out is no longer a market. Barnabé argues from the consumer’s benchmark, and Mahaut questions the urge to buy."
+     },
+     {
+      "why": "« c’est le prix plein qu’il faudrait qu’on m’explique » — Mahaut argues that if goods can be sold at half price without ruin, it is the full price that needs explaining. Barnabé questions the fictitious starting prices behind permanent promotions, not the ordinary price, and Hortense speaks of unequal margins."
+     },
+     {
+      "why": "« ce sont les seules réductions dont quelqu’un vérifie la sincérité » — Barnabé defends the sales because they are the only reductions whose sincerity someone checks: the crossed-out price must really have been charged. Hortense stresses competition with the big chains, and Mahaut, while granting an honest discount is better, locates the problem elsewhere."
+     },
+     {
+      "why": "« une économie sur un achat inutile reste une dépense » — Mahaut says she used to fill her cupboards with bargains never worn: a saving on a needless purchase is still an expense. Hortense argues from small traders’ competitive position, and Barnabé is concerned with whether discounts are genuine."
      }
     ]
    }
@@ -50,73 +93,75 @@
    "L06-1": {
     "questions": [
      {
-      "why": "« quand un site annonce que la livraison est offerte, ce coût ne disparaît pas, il se répercute ailleurs » … « À court terme, oui. Mais regardez les comportements. » — the cost is shifted, not removed. Websites are not said to be ruined, and the benefit to consumers is only short-term."
-     },
-     null,
-     {
-      "why": "« Les camionnettes font donc beaucoup plus de trajets pour transporter beaucoup moins de marchandises, d’où une hausse importante de la circulation en ville et des émissions de CO2. » — more trips with lighter loads. Shoppers driving to stores are not mentioned, and fast driving concerns road safety, not pollution."
+      "why": "« finance la camionnette de celui qui se fait livrer » — Delivery costs are folded into product prices, so the customer who collects in store pays for the van of the one who has socks delivered: the cost is shared by all. She does not say the seller absorbs it, nor that it is pushed onto suppliers."
      },
      {
-      "why": "« d’autres coûtent si peu cher à produire qu’il est plus rentable pour l’entreprise de les écouler en lots à bas prix que de les vérifier un par un » — only some are damaged; no law is mentioned."
+      "why": "« un prix sert aussi à informer » — C price is also information: when triggering a delivery costs the buyer nothing, there is no reason to hold back, so people order on Monday and again on Wednesday. Without the price signal, orders are not grouped. Comparing sites or asking about delivery times is not her point."
      },
-     null,
-     null,
-     null,
      {
-      "why": "« tout le monde paie la livraison, y compris ceux qui viennent chercher leur commande en magasin » … « Vous imaginez les conséquences sur leurs conditions de travail » — store pick-up customers and couriers bear the cost. The cycling shopkeepers are the transparent counter-example, and firms pass the cost on rather than absorbing it."
+      "why": "« ils se comportent exactement comme le tarif les y invite » — She says explicitly that she does not blame these customers: they behave just as the pricing invites them to, so the fault lies in the mechanism, not the individuals. She neither accuses them of knowing better nor says they are deceived about quality."
+     },
+     {
+      "why": "« ce contrôle coûte plus que l’objet » — C returned item has to be inspected and repackaged, and for a garment sold for a few euros that check costs more than the object, so it is sold off in lots or destroyed. She mentions no regulation against resale, nor says most returns come back damaged."
+     },
+     {
+      "why": "« il ne dit rien de ce que d’autres paient à sa place » — “Free” says what the customer reads on the invoice, not what others pay in his place, such as couriers paid by the piece. She does not mean the word suggests couriers are unpaid, and missed delivery times are not her topic."
+     },
+     {
+      "why": "« perdrait ses clients au profit du voisin » — She distrusts abrupt remedies, all the more because a site charging alone would lose its customers to the neighbour. The effect on modest households and the need for a law are not mentioned."
+     },
+     {
+      "why": "« c’est de ne pas savoir ce qu’on paie » — She stresses the scheme is marginal and no model, yet residents use it, a sign that what puts people off is not paying but not knowing what they pay for. Environmental motives or abandoning online shopping are not conclusions she draws."
      }
     ]
    },
    "L06-2": {
     "questions": [
      {
-      "why": "« Bref, on ne possède plus, on loue l’usage. » — consumption where access replaces ownership. Not the difficulty of cancelling, nor young families' falling purchasing power."
+      "why": "« Elle ne précise pas qui garde la clé » — “Access economy” suggests an opening door but does not say who keeps the key: the user remains dependent on whoever owns the good, as he later says (“one depends on the lessor”). He is not saying users do not know which company they deal with, nor talking about guarantees required before renting."
      },
      {
-      "why": "« un objet loué par plusieurs foyers successifs sert bien davantage qu’un objet qui dort dans un placard. Une perceuse achetée par un particulier, rappelons-le, ne fonctionne en moyenne qu’une douzaine de minutes dans toute sa vie. » — many purchased items sit idle almost all the time. Price is not the point; the pushchair is just another example."
+      "why": "« Encore faut-il que le loueur ait intérêt à faire durer l’objet » — He calls the argument serious “in theory at least”, on one condition: the lessor must have an interest in making objects last; if he replaces them yearly with the latest model to keep subscribers, the benefit vanishes. So it neither holds unreservedly nor fails because of extra transport."
      },
      {
-      "why": "« c’est qu’on dépend du bon vouloir de celui qui loue. Vous avez peut-être vu votre film préféré disparaître d’un catalogue du jour au lendemain » — the user depends on the provider's goodwill. The DVD illustrates ownership, not picture quality; no price rises are mentioned."
+      "why": "« il ne se retirait pas tout seul » — The disc on the shelf had its flaws but did not remove itself, whereas a film can vanish from a catalogue overnight. Ownership, though less convenient, shielded one from the supplier’s unilateral decision. He does not compare quality, nor claim physical media are making a comeback."
      },
      {
-      "why": "« Parce que notre cerveau traite mal les petites sommes répétées. » … « douze euros par mois, on range ça dans la case » — small repeated sums feel negligible. Prices are not said to be inaccurate, and forgetting services is not the point."
+      "why": "« Les entreprises ne l’ignorent pas » — Firms know full well that we add up small sums badly: the monthly fee is in large print, the total left for us to work out, a deliberate use of that weakness. He mentions no mandatory display rules and does not see it as making offers easier to read."
      },
      {
-      "why": "« Les entreprises le savent bien, d’ailleurs : elles affichent toujours le prix mensuel, rarement le total. » — they show the monthly price, not the total. No discounts or hidden price rises."
+      "why": "« Le partage était toléré tant qu’il recrutait » — The platforms long turned a blind eye not out of generosity but because sharing created habitual users cheaply; once habits were formed they began charging each household. It was a commercial calculation, not negligence or a technical constraint."
      },
      {
-      "why": "« Les plateformes ont longtemps fermé les yeux, parce que cela leur amenait des habitués. Maintenant qu’elles veulent les rentabiliser, elles font payer chaque foyer supplémentaire. » … « le partage était toléré tant qu’il servait à nous rendre dépendants. » — sharing was tolerated to create dependence, then monetised. The platforms did not always fight it, and they were not endangered."
+      "why": "« le calcul condamne certains abonnements et en justifie d’autres » — He says he is not preaching wholesale cancellation: the calculation condemns some subscriptions (a pool pass used twice a month) and justifies others (music listened to daily). It is a sorting tool, not proof that subscriptions generally cost more, nor a call to give up recurring expenses."
      },
      {
-      "why": "« divisez ce que vous payez par le nombre de fois où vous vous en êtes réellement servi » … « L’idée n’est pas de tout supprimer, mais de garder ce qui vaut son prix. » — keep only what is worth its price. Not cutting everything, not comparing providers."
+      "why": "« elle oblige à se poser la question avant de signer » — He admits the rule has exceptions, but its merit is to make people ask the question before signing rather than after: its value lies in prior reflection, not accuracy. So he does not hold it infallible, nor restrict it to large purchases."
      }
     ]
    },
    "L06-3": {
     "questions": [
      {
-      "why": "« seuls 12 % des foyers ont fait cette démarche, si bien que la quantité de papier distribuée a baissé de près de 80 % » — only a few households asked for leaflets; nothing says the sticker is unknown, and paper fell by nearly 80%, not 12%."
+      "why": "« hier ils ne refusaient pas, aujourd’hui ils ne demandent pas » — Most people keep whatever default they are given: yesterday they did not refuse, today they do not ask. The low take-up therefore need not prove nobody wanted leaflets; it may be inertia. Insufficient information is not mentioned, and shopkeepers do not dispute the figures."
      },
      {
-      "why": "« Les commerçants, eux, sont partagés » … « une entreprise locale de distribution a supprimé une dizaine de postes » — some shops lost customers, others are satisfied, the distributor cut jobs; distributors did not benefit."
+      "why": "« Le bilan a aussi son passif » — “The balance sheet also has its liabilities” introduces the cost: a local distribution firm cut about ten jobs, mostly part-time posts held by pensioners and students. Less paper thus came at the price of supplementary jobs. Nothing is said about the municipal budget, nor about what the June report will conclude."
      },
      {
-      "why": "« D’autres villes de la région suivent l’expérience de près avant de se décider » — the one-year extension is decided and cleaner streets are already visible."
+      "why": "« a surtout discipliné l’industriel » — Designed to educate customers, the label mainly disciplined manufacturers, who reformulated recipes to avoid poor grades, which benefits even those who never look at it. The effect on shoppers’ choices is only slight, and manufacturers changed their recipes rather than hiding them."
      },
      {
-      "why": "« Ce sont donc les industriels, plus que les clients, que l’étiquette a fait bouger » — the effect on shoppers is only slight (« un peu »); prices are not mentioned."
+      "why": "« on leur fait dire plus qu’ils ne savent » — The grade ranks products within one family, yet many read it as an overall verdict across categories, e.g. that a diet soda beats a handful of nuts: the price of simple tools. He does not say manufacturers set the grade themselves, nor that it discourages eating unprocessed foods."
      },
      {
-      "why": "« La note compare des produits d’une même famille ; elle ne dit pas qu’une boisson light classée B est meilleure pour la santé qu’une poignée de noix classée C » — consumers compare across categories anyway; graders and prices are not mentioned."
+      "why": "« pour suivre un colis ou changer d’adresse » — She grants that for routine requests such as tracking a parcel or changing an address the automated system does very well, and faster; the problem starts only when a case fits no box. Her criticism is thus not of automation as such, still less of slowness on simple requests."
      },
      {
-      "why": "« pour une question banale, suivre un colis, changer une adresse, le robot fait très bien l’affaire » … « Il commence quand votre situation ne rentre dans aucune case » — she does not say robots beat staff overall, and losing customers is not the consequence she names."
+      "why": "« tout le monde ne le franchit pas » — Customers at ease with digital tools eventually find the way out; the others give up, sometimes forgoing a refund they were owed: the obstacles screen out those unfamiliar with such tools. She does not distinguish customers by spending, and says plainly that not everyone is affected alike."
      },
      {
-      "why": "« un appel traité par une personne coûte dix fois plus cher » … « renoncent parfois à un remboursement auquel ils avaient droit » — the first saving is staff costs, the second the refunds never paid."
-     },
-     {
-      "why": "« Je ne crois pas que ce soit calculé, mais personne n’a vraiment intérêt à y remédier » — she explicitly denies it is deliberate; elderly customers are not specifically mentioned."
+      "why": "« Je ne crois pas à un calcul délibéré » — She does not believe in a deliberate calculation, but a flaw that pays whoever could fix it is unlikely to be fixed: the gain is enough to keep it going. She neither accuses firms of designing the obstacles nor expects them to remedy the flaw once aware of it."
      }
     ]
    }

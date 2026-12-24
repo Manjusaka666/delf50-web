@@ -10,54 +10,78 @@
    "L40-3": {
     "questions": [
      {
-      "why": "« Ceux qui perdent un arrêt devant leur porte le savent tout de suite et protestent. Ceux qui gagneront dix minutes ne le savent pas encore » — buses actually become more frequent."
+      "why": "« ce qui revient à ne compter que les perdants » — Losers write to complain at once while winners never write, so judging by the mail reflects only part of those affected. He mentions neither premature statistics nor officials who do not ride the buses."
      },
      {
-      "why": "« Quand on n’a plus besoin de consulter un horaire, on prend le bus comme on prend l’ascenseur » — fewer lines, and some people walk further."
+      "why": "« on ne le prévoit plus, on le prend » — Once no timetable is needed the bus changes in nature: from something planned to something simply used. He is not talking about average journey times or a change in who the passengers are."
      },
      {
-      "why": "« ont gagné des voyageurs, et perdu ceux qui n’avaient pas d’autre moyen » — they cut local services while overall ridership rose."
+      "why": "« rempli les bus de gens qui avaient déjà le choix » — “Beaux chiffres” is ironic: ridership looks good because buses attract people who already had options, while the lines cut served the most dependent. He does not think fears were disproved, nor does he question how the figures are calculated."
      },
      {
-      "why": "« Les parents ne sont pas moins généreux qu’avant. Ils sont moins disponibles de la même façon » — now “I can come twice”, not every Saturday for ten years."
+      "why": "« C’est logique si l’on croit acheter une prestation » — Parents ask for refunds and complain as if rating a restaurant because they think they are buying a service, whereas the coach is a neighbour helping after work. The issue is neither the fee nor the coaches’ ability."
      },
      {
-      "why": "« on nous traite de plus en plus comme un service » — it is parents who complain about late coaches, who are volunteers."
+      "why": "« nous leur avons appris à se conduire en clients » — She admits that clubs, by talking of prices, packages and satisfaction, taught parents to behave as customers. The flooded gym is mere background, and she blames neither the authorities nor the coaches."
      },
      {
-      "why": "« celui qui a tenu le chronomètre une fois ne parle plus du club comme d’un fournisseur » — a small task meant to change attitudes."
+      "why": "« L’aide est mince, pour être honnête. » — She admits the practical help is slight; the real aim is that parents who have taken part speak of the club differently. So it is not about relieving volunteers, and nothing suggests screening families."
      },
      {
-      "why": "« Sur mes quinze euros, six sont allés à la recherche » — she says « Rien de malhonnête », and the T-shirts were paid out of the fee."
+      "why": "« il venait un peu trop facilement » — What alerted her was that the feeling of having done good came too easily, so she read the public accounts. She did not find the fee excessive and had heard no rumours about the management."
      },
      {
-      "why": "« Faut-il donc renoncer à ces courses ? Je ne le crois pas » … « il me reste à faire le chèque » — a direct gift would give research fourteen euros."
+      "why": "« j’ai acheté une belle matinée, dont une fraction ira à la recherche » — She sees no scandal, since such runs make a disease visible, but taking part is buying a pleasant morning, not giving, hence her separate cheque. As many runners would have given nothing otherwise, money is not being diverted from research, and she calls for no mandatory share."
      }
     ]
    },
    "L40-1": {
     "questions": [
      {
-      "why": "« Le dernier médecin du bourg était parti à la retraite sans trouver de successeur » … « Mais certaines ont trouvé des solutions. » — coping after the last doctor left. No hospital, no local nurse training."
+      "why": "« ce n’est pas tant la colère des habitants que leur résignation » — The elderly had got used to not bothering anyone and chronic illnesses went unmonitored: those who give up care fall silent, so the problem is invisible. He does not accuse officials of avoiding the subject, nor say the doctor left gradually."
      },
      {
-      "why": "« Certains patients âgés, qui ne conduisent plus, ne se soignaient tout simplement plus. » — they had stopped seeking care. No free transport or home visits."
+      "why": "« On croit volontiers que c’est une affaire d’argent » — He thinks the premise behind the bonuses, that money is the issue, is mistaken: what young doctors fear is practising alone. He does not call the sums too small, and “pas inutiles” is a general concession, not a statement that they influenced his own choice."
      },
-     null,
-     null,
      {
-      "why": "« Écoutez, nous recevons beaucoup plus de demandes que nous ne pouvons en accepter. » — demand exceeds capacity. No doctor has left, and teleconsultation is only a supplement."
+      "why": "« sans collègue à qui dire : regarde ce dossier, je ne suis pas sûr de moi » — The shared lunch stands for the daily chance to discuss doubtful cases with peers, exactly what a solo practice lacks, and he values it above bonuses. He mentions neither power struggles nor a lighter workload."
      },
-     null,
      {
-      "why": "« Je crains qu’on présente parfois la télémédecine comme une solution miracle, pour éviter de se poser la vraie question : comment donner envie aux médecins de venir s’installer ici. » — it may dodge the question of attracting doctors. Not about city specialists or banning surgeries."
+      "why": "« celle-ci a compris qu’elle accueillait une famille » — Other towns look for a doctor; this one took care of his wife’s job, the school and housing, treating the move as a family’s life project. The renovation is mentioned only in passing, so money is not the point, and publicity is never mentioned."
+     },
+     {
+      "why": "« c’est une rustine intelligente, mais une rustine » — “Rustine”, a patch, means a clever stopgap; the root cause is that doctors are trained in big-city hospitals. He neither calls it a lasting reform to be generalised nor describes it as risky."
+     },
+     {
+      "why": "« il a trouvé le moyen de ne plus se demander » — He uses telemedicine and values it; what worries him is that it lets officials stop asking why hardly anyone wants to come. He does not question its technical performance, nor say it is an old practice dressed up as new."
+     },
+     {
+      "why": "« Je ne tire pas de là une loi générale » — He limits the lesson himself: six months is not a lifetime and a partner must be willing to follow, yet those who never come have little chance of changing their minds. Saying prejudice vanishes on contact overgeneralises, and several asking about a post is not most of them settling."
      }
     ]
    },
    "L40-2": {
     "questions": [
      {
-      "why": "« Quand j’ai commencé, nous étions à peine douze joueuses » … « Aujourd’hui, nous avons trois équipes » — from twelve players to three teams. Not shrinking or stable."
+      "why": "« Tant que l’envie de jouer dépendra de la programmation des chaînes » — Enrolments rise and fall with television coverage, so she does not regard the growth as secure or as her own doing. She does not mention tiring recruitment, and the level of play, discussed later, has improved."
+     },
+     {
+      "why": "« elles sont simplement arrivées après le partage » — Nobody refused and nobody decided to exclude girls: slots were allocated long ago and they got what was left, hence no culprit. She explicitly rules out hostility and does not blame a late or poorly prepared request of her own."
+     },
+     {
+      "why": "« à dix ans on n’attend pas » — A ten-year-old does not wait: she signs up for something else or for nothing, so the waiting list is really a list of losses. She finds this cruel, not a test of motivation, and tensions with enrolled players are never mentioned."
+     },
+     {
+      "why": "« il a été refait en un trimestre » — Officials swore for years the schedule could not be changed, yet once funding depended on it the job took a term: the obstacle was will. Budget pressure, not explanation, did it, and she explicitly asks for no extra money."
+     },
+     {
+      "why": "« l’on en concluait ce qu’on voulait bien en conclure » — Comparing adult beginners with boys trained since childhood was unfair in itself, and the conclusion suited those who drew it. She does not call those judgements justified, nor attribute them to inexperienced coaches."
+     },
+     {
+      "why": "« Je comprends l’argument pour la compétition. » — She accepts separation for competitive matches but fears that separating training would undo six years of habit and breed prejudice. She neither rejects it wholesale nor makes equal time slots a condition."
+     },
+     {
+      "why": "« Je ne prétends pas que cela change une vie. » — She says football gives girls the habit of taking up space, which teachers notice, yet she deliberately refrains from overstating it. Saying it decides school success exaggerates, and calling it unobserved contradicts the teachers’ remarks."
      }
     ]
    }
@@ -66,23 +90,84 @@
    "R40-1": {
     "questions": [
      {
-      "why": "« plutôt que de vendre des objets, pourquoi ne pas vendre le service qu’ils rendent ? » — charging for use rather than selling ownership. It favours durability and does not stop new sales."
+      "why": "« L’idée a pour elle l’évidence. » — The author adds at once that obviousness is exactly why the idea deserves scrutiny: methodical caution, neither endorsement nor rejection. He notes the figures are unchecked without dismissing the idea, and he does not begin by approving it in principle."
+     },
+     {
+      "why": "« chaque pneu remplacé devient pour lui une perte » — The maker used to profit from wear; now each replacement is his own cost, hence his sudden care. This is interest, not virtue, and certainly not a sacrifice of profit; nor does the text say the haulier now pays more."
+     },
+     {
+      "why": "« Reste que ce cercle vertueux suppose remplies des conditions » — “Sur le papier” hints that the benefits are theoretical, and the next paragraph at once says the conditions are seldom all met. The phrase has nothing to do with contract clauses or quantified studies."
+     },
+     {
+      "why": "« ceux qui s’y résignent sont précisément ceux qui ne peuvent avancer la somme » — Those who cannot pay upfront are the ones who rent, and over time rent far exceeds purchase: what seems to help them costs them most. Renters are not those who could have bought, and the longer it lasts the worse the deal, not the reverse."
+     },
+     {
+      "why": "« Partager n’est pas, en soi, consommer moins. » — Scooters meant to replace cars replaced walking and the metro, and were short-lived: sharing added consumption. Ending up in rivers is a detail, not the point, and the author draws no contrast between street services and household goods."
+     },
+     {
+      "why": "« n’a de droits que ceux que lui laisse un contrat, révisable par l’autre partie » — “Légèreté” is a pun: the vaunted lightness is the flimsiness of the user’s position, at the mercy of price rises or withdrawal. Nothing is said about piling up subscriptions or the pleasure of maintaining objects. (French in the passage: légèreté)"
+     },
+     {
+      "why": "« Il tient ses promesses lorsque le loueur gagne à ce que l’objet dure. » — Her criterion is whether the lessor profits from durability; otherwise a purchase is merely turned into a rent. She does not reject the model outright (“ne jette pas… aux orties”) and proposes no legal price control."
+     },
+     {
+      "why": "« d’autant moins volontiers qu’elle est précisément ce qui les départagerait » — Firms are reluctant to publish lifespan or repair data precisely because such data would separate virtuous offers from rent-seeking ones. The author blames neither collection costs nor predicts disclosure on customer demand."
      }
     ]
    },
    "R40-2": {
     "questions": [
-     null,
      {
-      "why": "« Le mot, dans notre langue, a pris une nuance de condescendance » — a compliment tinged with disdain. It is used when there is nothing to say about skills; business schools teach assertiveness."
+      "why": "« ce que nous réclamons pourtant de ceux dont nous dépendons » — We treat kindness as a luxury or a handicap yet demand it from those we depend on: that is the contradiction. The author speaks of disdain, not public praise, and “noblesse” is merely the word’s older meaning, not a transfer from the humble to the powerful."
      },
      {
-      "why": "« Celui qui cède par peur du conflit n’est pas gentil ; il est craintif. » — he acts out of fear. Flattery is another case, and real kindness is what takes strength."
+      "why": "« pour être aimé passe pour gentil » — The investment metaphor means his agreement is laid out to earn affection in return, a self-interested calculation. Nothing says it costs him effort, nor that it is a career strategy: the aim is simply to be liked."
      },
-     null,
-     null,
      {
-      "why": "« Partout, les groupes où règnent l’entraide et le respect obtiennent de meilleurs résultats que ceux où domine la compétition. » — cooperation beats rivalry. The research does not show helpful people being exploited."
+      "why": "« La gentillesse commence là où l’on aurait pu faire autrement » — Forgoing harm only means something if one could have hurt, humiliated or taken advantage, so kindness presupposes strength. Avoiding conflict is precisely what the author calls prudence, not kindness, and indifference to others’ opinion is not mentioned."
+     },
+     {
+      "why": "« Il arrive que la gentillesse déplaise sur le moment » — The author says that displeasing at the time is sometimes exactly what distinguishes real kindness from its counterfeit. The hour spent explaining is a detail of the example, not the distinguishing sign, and nothing says the beneficiary is unaware."
+     },
+     {
+      "why": "« chacun connaît une personne dévouée dont on a abusé » — The author concedes that devoted people do get exploited, then counters the wider claim with research. He grants neither that rivalry works better nor that kindness is a hindrance in competitive settings."
+     },
+     {
+      "why": "« ce sont moins les bienveillants que ceux d’entre eux qui ne savent pas refuser » — Those who lose are not the kind as such but those among them who cannot refuse: the problem is the lack of limits. The author does not say some settings are unworthy of kindness, and wanting to please was excluded from real kindness earlier, not offered as the explanation here."
+     },
+     {
+      "why": "« il se pourrait même que le refus soit, dans certains cas, la forme la plus exigeante de l’égard » — “Il se pourrait” and “dans certains cas” hedge the claim that refusal may sometimes be the highest form of regard. The text does not make refusal obligatory when exhaustion looms, and the compatibility of refusal with goodwill is asserted outright, with no condition about explaining oneself."
+     },
+     {
+      "why": "« On ne dresse pas de statues à ce qui n’est pas arrivé. » — Kindness yields things that do not happen, a quarrel avoided or a shame spared, which cannot be seen or commemorated. The author does not call these effects slight, since a bearable day is made of them, and gratitude is never discussed."
+     }
+    ]
+   },
+   "R40-3": {
+    "questions": [
+     {
+      "why": "« qui d’autre que nous peut dire si l’on entend du fond de l’amphithéâtre » — Valentine holds that audibility or the prompt return of papers can be seen by students alone. Wenceslas questions the reliability of student ratings, and Yolande is concerned with how results are used."
+     },
+     {
+      "why": "« chacun a simplement compris de quel côté soufflait le vent » — Wenceslas notes that grades rose and standards fell without anyone deciding it: teachers adapted by themselves. Valentine thinks this fear underrates students, and Yolande only says such an effect depends on whether results enter career files."
+     },
+     {
+      "why": "« il devient ce que l’on en fait » — For Yolande a questionnaire is neither good nor bad: handed to the teacher alone or filed in a career record, it has opposite effects. Valentine and Wenceslas each stress only one of those effects."
+     },
+     {
+      "why": "« un enseignant peut les traîner vingt ans » — Valentine says flaws invisible to colleagues may persist for twenty years if nobody points them out. Wenceslas talks about the distortions ratings cause, and Yolande merely refers back to Valentine’s point without making it herself."
+     },
+     {
+      "why": "« tout le problème est dans ce silence » — Yolande points out that results go to management with no stated purpose, and that this silence is the whole problem. Valentine sees nothing to worry about, and Wenceslas fears the effects of the mechanism itself."
+     },
+     {
+      "why": "« la tête de celui qui le dispense » — Wenceslas says that for the same course a woman or a colleague with a foreign accent is rated lower: ratings partly measure who the teacher is. Valentine trusts students’ judgement, and Yolande does not address bias."
+     },
+     {
+      "why": "« elle nous prête bien peu de discernement » — Valentine answers Wenceslas that students can tell an easy course from a good one. Wenceslas is the one who fears pandering, and Yolande grants both sides without defending students’ discernment."
+     },
+     {
+      "why": "« elles se prêtent mal aux palmarès et disent enfin quelque chose » — Yolande wants numerical averages dropped because figures invite ranking, whereas written remarks resist league tables. Neither Valentine nor Wenceslas discusses the form in which results are returned."
      }
     ]
    }

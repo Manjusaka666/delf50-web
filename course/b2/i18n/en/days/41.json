@@ -10,61 +10,78 @@
    "L41-3": {
     "questions": [
      {
-      "why": "« Les écoles, en revanche, devront suspendre les séances de natation jusqu’à la réouverture » — clubs go to the neighbouring town and passes are extended."
+      "why": "« le chiffre de la fréquentation ne dit pas ce que la fermeture leur coûtera » — The councillor notes that winter swimmers are mostly elderly people exercising on medical advice, so low numbers say nothing of what the service means to them. She does not blame opening hours, and low numbers failing to offset heating costs is in fact the mayor’s argument."
      },
      {
-      "why": "« doivent réduire de moitié la consommation d’énergie de l’équipement » — the pool is covered at night, not opened; prices are not mentioned."
+      "why": "« sans en préciser ni les horaires ni la durée » — The reporter stresses that neither timetable nor duration was given, so the pledge remains vague. Nothing says it won over the opposition or was tried the previous winter."
      },
      {
-      "why": "« pour une durée d’au moins six mois » — at least six months, possibly longer."
+      "why": "« elle dépendra, a-t-elle dit, de ce que l’on aura constaté d’ici là » — Reopening in spring will depend on what is observed, and several councillors heard in this not a promise but a hint that the pool may stay shut. Nothing points to an earlier reopening, and nobody says the shuttle makes the pool redundant."
      },
      {
-      "why": "« Ce qui a changé, c’est le prix de l’énergie, qui a triplé, et l’âge des bassins » — tickets have always covered only a quarter of costs; that is not new."
+      "why": "« arrivent ensemble en fin de vie au moment où l’énergie renchérit » — Pools were never profitable, which is nothing new; what is new is pools of the same generation wearing out together just as energy gets dearer. He mentions neither fewer bathers nor lagging ticket prices."
      },
      {
-      "why": "« celle qui paie n’est pas celle qui nage » — one small town bears a facility used by thirty neighbouring ones."
+      "why": "« tant qu’on ne leur ferme pas la porte » — Children from neighbouring villages can swim there anyway; with access at no cost, those communes have no reason to offer money. He does not say they plan their own pool or dispute the quality of the facility."
      },
      {
-      "why": "« Un enfant sur trois entre au collège sans savoir nager. C’est cela, l’urgence » — he opposes costly leisure pools with slides."
+      "why": "« quand on manque de simples couloirs pour apprendre à nager » — He thinks money spent on crowd-pleasing leisure centres is taken from swimming lessons, which he sees as close to public safety. He mentions neither accident risks on slides nor prices beyond poorer families."
      },
      {
-      "why": "« le plus pénible n’était pas la peur de l’eau. C’était de la cacher » — she spent her life inventing excuses; her gain is « ne plus avoir à mentir »."
+      "why": "« le soin qu’il fallait pour que nul ne devine » — She could live with the fear of water; what wore her out was the constant care needed so that no one would guess. Nothing mentions mockery from relatives, who did not know, or regret over spoiled holidays."
      },
      {
-      "why": "« un adulte sur six ne sait pas nager. La plupart se détendent aussitôt » — they believed they were the only ones."
+      "why": "« chacun persuadé d’être une exception » — Learning she was no exception ended her shame that very evening, more than the later day she let go of the edge. The figure is about how many people are concerned, not how easy learning is, and her reaction was relief, not alarm."
      }
     ]
    },
    "L41-1": {
     "questions": [
      {
-      "why": "« Il y a trois… non, deux ans, elle a fait passer ses soixante salariés à la semaine de quatre jours. » — a concrete review of a change. Recruitment was only the trigger; hours were not cut."
+      "why": "« Une pionnière a une vision ; moi, j’avais un problème. » — She adopted the scheme because she could neither recruit nor match pay; conviction came only after seeing the results. Competitors merely paid better, they had not tried the scheme first, and staff did not force her hand."
      },
      {
-      "why": "« au départ, ce n’était pas du tout une démarche militante. On avait un vrai problème de recrutement » — a practical need, not a conviction. No union demand or industry rule."
+      "why": "« des journées de près de neuf heures, debout, dans le bruit » — She had thought only of the extra day off, not of the fatigue of near nine-hour days or the school-run problem. She never promised shorter hours, still thirty-five, and consultation of staff representatives is not mentioned."
      },
-     null,
-     null,
-     null,
      {
-      "why": "« Et puis la coordination avec nos clients, qui, eux, travaillent cinq jours. Il a fallu assurer des permanences » — on-call cover for clients. No departures or pay rises."
+      "why": "« ce que j’ai perdu en simplicité, je l’ai regagné autrement » — With teams drawing up their own rotas the picture is less clear to her, but people defend a schedule they built. A management-imposed rota is exactly what she gave up, and customers were covered by duty shifts, not left dissatisfied."
      },
-     null,
      {
-      "why": "« Si on le fait uniquement pour l’image, sans associer les salariés, ça risque d’échouer. Mais si on prend le temps de construire le projet avec eux, oui, ça vaut la peine d’essayer. » — involve staff, not use it as a showcase. No waiting for a law, no rushing for image."
+      "why": "« Une ligne d’emballage ne va pas plus vite parce que l’opérateur est content. » — Those figures mostly come from office work, where meetings can be cut, whereas a production line runs at a fixed speed. She questions neither who funds the surveys nor working hours abroad."
+     },
+     {
+      "why": "« je ne peux pas vous dire ce qui tient à la formule » — She admits she cannot separate the effect of the four-day week from that of two years spent at last discussing how work is organised. She mentions neither a fading novelty effect nor a favourable market."
+     },
+     {
+      "why": "« Le temps qu’on rend aux gens n’a pas à être utile pour être légitime. » — She is proud of the operator but will not use her as a showcase: most staff spend the day shopping or resting, which is just as legitimate. She fears no wave of training requests and does not call the case implausible."
+     },
+     {
+      "why": "« À ceux qui sont prêts à ce qu’elle leur échappe en partie » — She recommends it only to managers willing to let the scheme partly slip from their control; those after image who want to keep full command will get the drawbacks without the buy-in. Cash reserves and a pilot workshop are not mentioned."
      }
     ]
    },
    "L41-2": {
     "questions": [
      {
-      "why": "« En partie, mais il faut nuancer. » … « il faut se garder d’accuser les écrans de tout. » — teenagers' lack of sleep has several causes: body clock, screens, homework, commuting, stress. Later school hours are only some researchers' proposal; social media is not the focus."
+      "why": "« on a trouvé un coupable un peu trop vite » — He says his interest is less the fact of sleep loss than the blame drawn from it: screens were named the culprit too hastily. He confirms the fact, so parents are not exaggerating, and he calls it well documented, not ignored by doctors."
      },
      {
-      "why": "« à l’adolescence, l’horloge interne se décale. Les jeunes ont naturellement sommeil plus tard le soir. » — the body clock shifts later. Homework and commuting are other factors mentioned later."
+      "why": "« Or nous demandons à ces organismes décalés d’être en classe à huit heures. » — The teenage body clock shifts by nearly two hours, yet adults set an eight o’clock start: the shortage is built into the system, then blamed on the young. He does not say parents are lax, nor mention homework load here."
      },
      {
-      "why": "« Le problème, ce n’est pas tant l’écran que l’absence de limite. » — not knowing when to stop. Not cost or weekend gaming."
+      "why": "« ce n’est pas un oubli de leurs concepteurs » — The real problem is content with no natural end, and deliberately so. He explicitly calls the effect of screen light real but modest, and says nothing about excitement from chatting with classmates."
+     },
+     {
+      "why": "« c’est lui prêter une force que la plupart des adultes n’ont pas » — Few adults leave their own phone outside the bedroom, so expecting a sixteen-year-old to resist alone is inconsistent. He is not calling for research on parents’ sleep, still less exempting adults."
+     },
+     {
+      "why": "« le cerveau consolide pendant la nuit ce qu’il a appris le jour » — Night is when memory is consolidated, so late revision is like filling a bath with the plug out: what goes in is not retained. His point is neither slower learning nor the futility of last-minute cramming."
+     },
+     {
+      "why": "« c’est celui qui inquiète le moins les familles » — He notes that this is the one irreversible consequence yet the one families worry about least: attention is out of proportion to the gravity. He mentions no recent rise and does not blame parents for allowing two-wheelers too early."
+     },
+     {
+      "why": "« ils ne dérangent que les adolescents » — The remark is ironic: a later school start would upset transport, teachers’ timetables and parents’ habits, so advice is preferred. He does not think such advice very effective (“sans faire de miracle”), nor that teenagers accept it more readily."
      }
     ]
    }
@@ -73,32 +90,84 @@
    "R41-1": {
     "questions": [
      {
-      "why": "« la forêt française ne recule pas, elle avance. » … « Ce chiffre rassurant masque pourtant une réalité préoccupante. Depuis une dizaine d’années, la forêt dépérit. » — it grows while weakening. It is not shrinking, and mass planting is only a plan."
+      "why": "« On aurait tort, pourtant, d’y lire le succès d’une politique » — The forest has grown mainly because trees reclaimed land that farming gave up, not thanks to any policy. The XIXe century is only a point of comparison, not the start of replanting campaigns, and the author does not question how areas are measured."
      },
      {
-      "why": "« L’abandon de terres agricoles peu rentables, en montagne notamment, a laissé les arbres reconquérir d’anciens pâturages. » — trees reclaimed abandoned farmland. No state planting over two centuries, no industrial sites."
+      "why": "« pour que le mot cesse de convenir » — The quotation marks distance the author from the word: once the so-called accidents recur from one forest to the next, the label no longer fits. It is not a technical term, and the episodes are precisely not isolated."
      },
-     null,
-     null,
      {
-      "why": "« Cette capacité a été divisée par deux en dix ans : les arbres malades poussent moins, et ceux qui meurent relâchent leur carbone. » — absorption halved in ten years. 15 % was the past figure, and transport is not compared."
+      "why": "« il meurt de ne plus pouvoir se défendre » — The author draws a distinction: the tree does not die of thirst but of being unable to fend off insects and other attackers. Lasting soil drought and the spread of fires are not mentioned."
      },
-     null,
      {
-      "why": "« les trois quarts de la forêt française appartiennent à des propriétaires privés, plus de trois millions, dont la plupart possèdent moins de quatre hectares. » — ownership is fragmented. Not foreign groups, not the State."
+      "why": "« Nous récoltons, en somme, les fruits d’une sylviculture pensée comme une agriculture. » — Post-war single-species plantations in tight rows made forests especially vulnerable to drought: the fault lies with past forestry choices. “Agriculture” is a comparison, not a charge against farmers, and today’s foresters are not blamed for slow felling."
+     },
+     {
+      "why": "« repose sur des arbres qui, pour certains, sont déjà morts » — Official scenarios still assume a stable or growing forest sink although absorption has halved in a decade: they bank on a resource already in decline. Far from neglecting forests they rely on them, and nothing is said about overstated emissions."
+     },
+     {
+      "why": "« On refait exactement ce qui a échoué, avec d’autres espèces » — His target is not which tree is chosen but the repetition of the same uniform approach; for him the only safeguard is mixture. He does not say foreign species are ill-suited to the soil, nor that the plan is too slow, since he favours the even slower natural regeneration."
+     },
+     {
+      "why": "« méthode moins coûteuse, plus lente » — Natural regeneration is cheaper but slow and offers nothing to inaugurate; the implication is that it is politically unrewarding, hence the preference for mass planting. It is said to cost less, so high cost fails, and its effectiveness is not called uncertain."
+     },
+     {
+      "why": "« Cette époque est derrière nous » — The forest can no longer store carbon, supply timber, shelter wildlife and host walkers all at once: a choice is needed, yet nobody dares say what to give up. He regards doing everything as an illusion, so more funding would not reconcile the uses, and he does not single out timber as the function to sacrifice."
      }
     ]
    },
    "R41-2": {
     "questions": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
      {
-      "why": "« Le conflit n’oppose pas les amis de la nature à ses ennemis ; il oppose deux manières de l’habiter. » — rival views of how we inhabit nature. Not academic disciplines or land prices."
+      "why": "« y compris du mien » — He finds the experiment necessary while distrusting the enthusiasm it arouses, his own included: a supporter examining his own support. He is neither neutral nor an unconvinced sceptic."
+     },
+     {
+      "why": "« qu’un milieu livré à lui-même périclite » — The dead-wood example refutes this assumption: what was removed for tidiness turns out to shelter many species. The author is not accusing past foresters of ignorance, nor claiming that non-intervention brings back vanished species."
+     },
+     {
+      "why": "« elle l’est moins que la conviction inverse, sur laquelle nous vivons » — The author grants that thinking the world was not arranged for us may sound naive, but the opposite belief, which we live by, is more naive still. He does not call the first idea groundless, nor mention any luxury of prosperous societies."
+     },
+     {
+      "why": "« L’abstention est encore une décision » — The land is hemmed in by roads, subject to a climate we altered and lacks large predators, so not acting means letting these human-made imbalances shape its future. Nothing says the association intervenes quietly, and smallness of the area is not the reason given."
+     },
+     {
+      "why": "« n’existent que parce qu’on y a fauché et fait paître » — Flower meadows, terraces and hedgerows are the product of generations of farm work, which the phrase “untouched nature” erases. The author does not say grazing degraded these landscapes, quite the opposite, nor that they improve once farming stops."
+     },
+     {
+      "why": "« ils défendent une autre idée de ce qu’est habiter un milieu » — For the author the herders defend another idea of inhabiting a place, not a right to wreck it; calling them enemies adds insult to their resentment. He mentions no grazing damage and no borrowing of opponents’ vocabulary."
+     },
+     {
+      "why": "« qu’une poignée de sanctuaires nous dispense de regarder ce que nous faisons partout ailleurs » — The danger is that a few sanctuaries become an excuse for not examining what we do everywhere else. The author actually wants more such areas and does not fear a shortage of farmland; the spread of disease is not mentioned."
+     },
+     {
+      "why": "« il en faudrait bien davantage que la portion infime qui leur est aujourd’hui concédée » — The author wants far more non-intervention areas, yet stresses that wildness is a fiction, that herders have a point, and that vaster areas need better intervention. He argues neither for the status quo nor for a general human withdrawal, which the ending explicitly rejects."
+     }
+    ]
+   },
+   "R41-3": {
+    "questions": [
+     {
+      "why": "« je ne prétends pas risquer ma vie » — Zéphyrin says outright that the issue is not the accident rate but not feeling at home in a shared forest. Albéric answers with falling accident figures, and Bérénice thinks what was missing was information."
+     },
+     {
+      "why": "« Les retraités aisés chasseront le mardi » — Albéric points out that Sunday is the only day workers, craftsmen and herders can hunt, so a ban would exclude them while well-off pensioners carry on. Zéphyrin thinks one day in seven is no dispossession, and Bérénice does not discuss social differences."
+     },
+     {
+      "why": "« c’est régler en Sologne un problème qui se pose en forêt périurbaine » — Bérénice holds that a uniform ban solves in one region a problem that arises in another. Zéphyrin supports a general ban, and Albéric opposes it on grounds of fairness and improved safety, not regional diversity."
+     },
+     {
+      "why": "« On nous juge sur une image qui date. » — Albéric says accidents have fallen sharply in twenty years thanks to rules hunters set for themselves, while public perception lags behind. Zéphyrin refuses to argue about accident figures, and Bérénice does not comment on the hunters’ image."
+     },
+     {
+      "why": "« il est singulier que ce soit aux autres de s’adapter » — Zéphyrin finds it odd that everyone else must adapt to hunters, a tiny fraction of forest users. Albéric defends that minority, and Bérénice declines any general ruling between the two."
+     },
+     {
+      "why": "« Je ne dis pas que la recette vaut partout » — Bérénice reports that publishing hunt days and closing two woods on Sunday afternoons all but ended complaints in her commune, while refusing to claim it works everywhere. Neither Zéphyrin nor Albéric mentions any locally negotiated arrangement."
+     },
+     {
+      "why": "« sont aujourd’hui indemnisés par nos cotisations » — Albéric recalls that boar damage is compensated out of hunters’ fees and asks who would pay professionals. Zéphyrin is the one who wants the task handed to professionals, and Bérénice does not touch on costs."
+     },
+     {
+      "why": "« qu’on la confie à des professionnels, en semaine » — Zéphyrin argues that if game control is truly a public service it should be done by professionals on weekdays. Albéric objects to that idea by asking who would pay, and Bérénice does not discuss who should do the culling."
      }
     ]
    }

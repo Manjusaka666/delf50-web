@@ -10,36 +10,81 @@
    "R13-1": {
     "questions": [
      {
-      "why": "« Face à cette pénurie, que les campagnes en faveur du don ne suffisent pas à combler, des équipes de recherche explorent une voie qui aurait relevé de la science-fiction » — since donation campaigns fall short, a radically different route is explored. No blame on donors and no new campaign is announced."
+      "why": "« on ne prélève pas un rein comme on collecte du sang » — The author grants that donation campaigns are necessary but points out that removing an organ is not like giving blood, so goodwill alone cannot close the gap. Nothing suggests blood collection should be a model for transplants, nor that the campaigns were badly designed."
      },
      {
-      "why": "« Ces cellules sont déposées couche après couche par une machine, selon un modèle numérique, au sein d’un gel qui leur sert de support. Elles s’organisent ensuite d’elles-mêmes pour former un tissu. » — the machine places cells; they form tissue by themselves. Multiplication happens in culture, and whole organs cannot yet be made."
+      "why": "« elle ne construit pourtant pas le tissu » — The word suggests a liver could be printed like a plastic part; in fact the machine does not build the tissue, it merely arranges cells so that they build it themselves. The text does not say biologists find the word demeaning, nor that trials have disproved the hope of avoiding rejection."
      },
      {
-      "why": "« Puisqu’elles proviennent du malade, le risque de rejet, principal obstacle des greffes classiques, est en théorie écarté. » — “in theory” means it is reasoned, not yet proven. No trials are said to guarantee it, nor is it limited to skin."
+      "why": "« car on manque encore de recul » — The author uses the conditional for the claim that the cells should not trigger rejection and explains that there is not yet enough hindsight: a plausible expectation, not yet confirmed. The text says neither that it has been contradicted nor that researchers think it groundless."
      },
      {
-      "why": "« Ailleurs, une oreille, un fragment de cornée, un morceau de cartilage ont été reconstruits et greffés avec succès. » — successes concern thin or small tissues. Animal testing was reduced, not ended, and vital organs remain far off."
+      "why": "« c’est pourtant là que la technique tient ses promesses » — Skin, cartilage and cornea look nothing like an organ and are not what people talk about most, yet that is where the technique keeps its promises: its real successes lie away from what made it famous. The author does not say these uses are not worth the money, nor that organ research should be dropped."
      },
      {
-      "why": "« Une peau est un tissu mince, que les cellules peuvent nourrir par simple contact » … « Un organe épais doit être parcouru par des milliers de vaisseaux sanguins, jusqu’aux plus fins. » — thickness requires a vascular network that skin does without. Cell culture and gel strength are not the issue."
+      "why": "« nous ne savons pas leur fournir un réseau de vaisseaux » — Saying it is not a difference of degree means it is a difference in kind: thin tissue is fed by contact, whereas a thick organ needs a network of vessels, which is precisely what nobody yet knows how to provide. It is not merely a matter of time and money, and nothing is said about entirely different machines."
      },
-     null,
      {
-      "why": "« elles sont accusées de susciter de faux espoirs » (French in the passage: accusées, jugées)"
+      "why": "« avait la taille d’une cerise et ne battait pas » — The author grants that obtaining the shape of a heart is no small thing, then adds at once that it is not a heart: it was the size of a cherry and did not beat. This is measured reserve, neither mockery of the researchers as frauds nor an excuse for the press."
+     },
+     {
+      "why": "« pas avant plusieurs décennies, si l’on y parvient » — The honest answer is not for several decades, if ever, yet such a sentence does not win funding: candour about timescales is a handicap when seeking money. She does not say funders impose a deadline, nor accuse other teams of deliberately inflating results."
+     },
+     {
+      "why": "« nul ne sait encore s’il vaut pour ce qui se produit » — The principle was conceived for what is given; nobody yet knows whether it holds for what is produced. The author says neither that it will be enough to prevent a market nor that it must be abandoned."
      }
     ]
    },
    "R13-2": {
     "questions": [
-     null,
-     null,
-     null,
      {
-      "why": "« À chaque étape, les précautions sont retranchées et l’enthousiasme est ajouté. » — distortion through successive small steps."
+      "why": "« sans que nul ne vienne nous en informer » — The birth announcements are the headlines proclaiming discoveries; the death notices are the news that most leads die out along the way, which nobody comes to tell us: readers see beginnings, never abandonments, and get a distorted picture. The text does not say readers are weary or that they asked for this."
      },
      {
-      "why": "« L’argument se défend » — fussent-elles prématurées = même si elles sont prématurées (imperfect subjunctive, a literary concession)."
+      "why": "« Je voudrais examiner ce que coûte cette délicatesse » — The word is ironic: it refers to sparing readers the bad news, and the author sets out to examine what that silence costs. It neither praises newspapers for tact towards patients nor mocks researchers for excessive modesty."
+     },
+     {
+      "why": "« parce que l’exagération commence bien en amont » — Being a journalist himself, the author forestalls the suspicion of sparing his own kind: he declines to blame journalists because exaggeration begins well upstream. He is not distancing himself from the profession, nor saying colleagues may not criticise the press in public."
+     },
+     {
+      "why": "« Nulle part la réserve n’est payée de retour » — Researcher, journal and institution each merely did what was expected of them; nobody lied, yet the reader is misled: the fault lies in the incentives, since caution is nowhere rewarded. The author does not thereby excuse the outcome, nor say superiors force researchers into it."
+     },
+     {
+      "why": "« il suppose que l’intérêt ainsi éveillé soit gratuit » — The author first concedes that the argument holds, then points to its hidden premise, namely that the interest so aroused comes free, which it does not: patients pay. He does not suggest confining such news to specialist journals, nor dismiss the argument as a pretext invented by newsrooms."
+     },
+     {
+      "why": "« pourquoi me le refuse-t-on » — The patient suspects the doctor of withholding the remedy, so the doctor is held to account for a promise he never made. The text does not say the doctor feeds illusions, nor that he ought to follow trials more closely."
+     },
+     {
+      "why": "« la science l’a fabriquée elle-même » — Blaming distrust on ignorance or social networks is to give oneself the fine part: some of that distrust was manufactured by science itself, or by those who sold it in its name. The author does not say the networks’ influence is underestimated, nor question any surveys."
+     },
+     {
+      "why": "« Si elles suffisent à rendre le titre intenable » — If three lines of detail are enough to make the headline untenable, it is because the headline already was: the rule merely exposes the excess. The author does not say the news would lose its interest, nor that it should wait until the treatment is on the market."
+     }
+    ]
+   },
+   "R13-3": {
+    "questions": [
+     {
+      "why": "« pour s’étonner de ce qu’on n’attendait pas » — Domitille adds that a robot brings back only what it was programmed to look for; someone must be on the spot to be surprised by the unexpected. Calixte holds precisely that machines suffice, and Fulbert says he cares little whether people or machines are sent."
+     },
+     {
+      "why": "« sert surtout à être filmé » — Calixte thinks the astronaut mainly serves to be filmed and wants flag-planting charged to the communication budget, not the research budget. Domitille defends the value of crewed flight, and Fulbert stays out of the budget quarrel."
+     },
+     {
+      "why": "« comme si l’État tenait encore le manche » — Fulbert reproaches the other two for fighting over a public budget as though the State were still at the controls, whereas private companies now do the launching. Calixte and Domitille are precisely the two sides arguing within the public-spending frame."
+     },
+     {
+      "why": "« ce sont des satellites d’observation qu’il nous faut » — Calixte says that if, as we keep being told, it is the Earth that worries us, what we need is observation satellites, not footprints in the dust. Domitille speaks of the impact of the photograph of the Earth, and Fulbert is concerned with rules."
+     },
+     {
+      "why": "« pour ne pas avoir à discuter du reste » — Fulbert holds that the dream Domitille speaks of is exactly what we are being sold so that the rest need not be discussed. Domitille sees that dream as a genuine benefit, and Calixte sees it only as image-making."
+     },
+     {
+      "why": "« perd d’avance face à un tableau de coûts » — Domitille cannot say how many engineers or doctors owe their vocation to a launch watched as a child, and that is the difficulty: what cannot be put in figures loses in advance against a table of costs. Calixte is the one arguing from costs, and Fulbert does not address the point."
+     },
+     {
+      "why": "« n’avait pas songé aux milliardaires » — Fulbert notes that the treaty governing space dates from 1967: it forbids States to appropriate the Moon and never thought of billionaires, hence his demand that the law be written first. Neither Calixte nor Domitille mentions the legal framework."
      }
     ]
    }
@@ -48,59 +93,72 @@
    "L13-1": {
     "questions": [
      {
-      "why": "« Le logiciel ne remplace pas le médecin : il attire son attention. » … « C’est pour ça qu’il faut absolument garder un regard humain. » — useful but requiring constant vigilance. She does not fear for her job, and rare cases are precisely where it may fail."
+      "why": "« Sur le papier, le médecin garde donc le dernier mot » — On paper the doctor has the last word, but the software has already read the images and flagged suspect areas: the doctor’s judgement may be steered by that prior opinion. She does not say the doctor can no longer disagree in practice, nor mention the software publisher’s liability."
      },
      {
-      "why": "« Ensuite, chaque image est examinée par un radiologue, qui garde le dernier mot. Le logiciel ne remplace pas le médecin : il attire son attention. » — the doctor has the final say. The software may miss rare cases, and most patients do not even know it is used."
-     },
-     null,
-     {
-      "why": "« Il lui arrive de signaler une anomalie qui n’existe pas. » … « mais si un cas est très rare, il peut tout simplement ne pas le reconnaître » — false alarms and missed rare cases. Fatigue affects doctors, not the software, and lost files are not mentioned."
+      "why": "« il voit autrement, et surtout il ne se lasse pas » — She explicitly refuses to conclude that the software sees better than doctors: it sees differently and, above all, never tires. The second option contradicts her, and she does not say the gain is too small for the time spent checking."
      },
      {
-      "why": "« Bon, la plupart ne le savent pas, ou ne se posent pas la question. Ceux qui sont informés posent souvent la même » — only informed patients ask. Most do not know, and the hospital did not restrict the software."
+      "why": "« son silence ressemble à s’y méprendre à un feu vert » — Faced with cases it has almost never met, the software fails to recognise them but does not say it does not know; it stays silent, and that silence looks just like a green light. Needless tests and patient worry are the consequence of the first kind of error, and she does not say doctors themselves know these conditions poorly."
+     },
+     {
+      "why": "« celle de savoir qui répond de l’erreur » — On data she can answer, whereas the question of who answers for an error would embarrass her more: the implication is that she has no clear answer. She does not say the hospital has settled the matter quietly; the third option merely restates a fact and is not what she implies."
+     },
+     {
+      "why": "« personne n’y échappe » — By including herself she shows that the tendency is common to everyone and that she is not blaming the young for incompetence. She does not admit to a serious error of her own, nor claim that senior doctors succumb more easily than interns."
+     },
+     {
+      "why": "« à condition de l’avoir exercé avant d’en avoir besoin » — Interns first read the images alone and note their diagnosis, and only then see the software’s opinion: a critical eye must have been trained independently beforehand to be available when needed. The aim is neither to test the software’s reliability nor to prepare for a breakdown."
+     },
+     {
+      "why": "« c’est sur les cas simples qu’on apprend à reconnaître les cas difficiles » — The usual line is that machines will take the simple cases and leave doctors the hard ones; she points out that it is on simple cases that one learns to recognise hard ones, so what may vanish is the way into the profession. She does not say hard cases will go to software too, nor doubt the usefulness of the time saved."
      }
     ]
    },
    "L13-3": {
     "questions": [
      {
-      "why": "« Ses performances seront évaluées pendant deux hivers avant qu’une éventuelle extension ne soit décidée » — no extension is decided; bridges and slopes are only priorities « si l’expérience est concluante »."
+      "why": "« assuré que le fonctionnement ne coûterait presque rien » — The mayor stresses that running costs will be next to nothing but says little about installation, which the press file puts at about ten times the price of an ordinary path: he highlights the favourable side and plays down the initial outlay. Nothing says he does not know the amount or disputes the figure."
      },
      {
-      "why": "« Le coût d’installation, environ deux cents euros par mètre, reste toutefois élevé : une piste classique coûte dix fois moins cher » — the town says running costs are « très faible »; usage is not mentioned."
+      "why": "« à l’endroit où il est le moins nécessaire » — The test section is perfectly flat, whereas the town hall intends to equip slopes and bridges first, where people fall most: the system will be assessed where it is least needed. The journalist does not criticise the two winters as too short, nor say there are too few cyclists."
      },
      {
-      "why": "« D’autres villes européennes ont déjà testé des solutions comparables, avec des résultats variables » — mixed results, so success is not guaranteed; nothing says it is profitable or widespread."
+      "why": "« ne vont pas dans le même sens que celles des autres » — Each person’s mistakes point in different directions, so over very large numbers they cancel out: hence many mediocre observations teach more than a handful of perfect ones. She does not say the team corrects records one by one, nor that amateurs improve with practice."
      },
      {
-      "why": "« sur un très grand nombre, les erreurs se compensent » — she admits single records are unreliable but does not say each is checked or that only experienced amateurs count."
+      "why": "« ce n’est plus tout à fait le même jardin que nous mesurons » — Participants start planting hedges and giving up pesticides, so the garden they observe changes: what is being measured is no longer the same thing, which muddies comparison over time. She does not say they embellish their records or stop counting."
      },
      {
-      "why": "« Ceux qui comptent les oiseaux pendant trois ans se mettent à planter des haies, à renoncer aux pesticides » — they become « les meilleurs défenseurs de ce qu’ils observent »; no boredom or scientific career is mentioned."
+      "why": "« on ne coupe pas de ruban devant une réparation » — An installation can be inaugurated with ribbon and speeches; a repair cannot: visible spending brings a gain in image that maintenance does not. The columnist mentions neither maintenance costs exceeding forecasts nor subsidies."
      },
      {
-      "why": "« Ce n’est pas la technique que je mets en cause ; il faut bien essayer pour savoir. C’est notre goût de la nouveauté, qui fait financer l’inauguration et jamais l’entretien » — he explicitly does not blame the technology and supports trying."
-     },
-     {
-      "why": "« Trois inventions ingénieuses, trois inaugurations avec ruban et discours » — the repetition and the closing « Il n’y a eu ni ruban ni discours » mock the ceremony with weary irony, not anger or enthusiasm."
-     },
-     {
-      "why": "« l’innovation la plus utile de ma commune a été de repeindre les passages piétons et d’allonger de dix secondes le feu devant l’école » — the simplest change was the most useful; budgets and absent officials are not mentioned."
+      "why": "« Personne n’a songé à appeler cela une innovation » — Repainting the crossings and lengthening the light outside the school by ten seconds was never called an innovation, and that may be why it still works: modest measures escape the logic of the announcement effect. The author is not asking for ceremonies, still less criticising a lack of ambition."
      }
     ]
    },
    "L13-2": {
     "questions": [
      {
-      "why": "« Les chercheurs eux-mêmes ne sont pas toujours innocents. » … « À chaque étape, on perd une précaution » — every link in the chain shares responsibility. Journalists are short of time rather than dishonest, and study quality is not blamed."
+      "why": "« n’est tout à fait un mensonge » — The mice vanish, the substance becomes a chocolate bar, memory becomes intelligence: none of these steps is quite a lie, each stays close enough to the original finding, which is why they are hard to catch. Nothing is said about untraceable intermediaries or about speed."
      },
      {
-      "why": "« Entre-temps, les souris avaient disparu, et la substance était devenue une tablette de chocolat. » — mice became humans and a compound became chocolate bars. The effect was not reversed, nor credited to another team."
+      "why": "« on ne retire pas une information, on retire une précaution » — At each stage what is removed is not a piece of information but a safeguard: the mention of mice drops out, the cautious verb becomes an assertion. The facts look untouched, but the scope of the claim has changed. So the message is not still faithful, and nothing is said about figures being reconstructed."
      },
-     null,
      {
-      "why": "« Deux : regarder combien de personnes ont été étudiées. Vingt, ce n’est pas dix mille. » — beware of small samples. Ten thousand is not a literal requirement, and replication is her third, separate tip."
+      "why": "« avant qu’un journaliste ait ouvert le dossier » — When the press release overstated, newspapers almost certainly did too; when it was measured, so were they: the exaggeration is often decided before a journalist has opened the file. The second option reverses this, and nothing is said about universities checking articles before publication."
+     },
+     {
+      "why": "« à cause de ce qu’on ne vous a pas montré » — Of ten teams only one finds an effect and only that one is talked about, while the other nine put their results in a drawer: the study the reader sees is true, yet the idea drawn from it is false because the contrary results remain unseen. The text does not compare rigour, nor say the study is later challenged."
+     },
+     {
+      "why": "« si sérieuse soit-elle » — The third question is whether anyone else has found the same thing: a single study, however serious, only poses a good question and becomes an answer once confirmed elsewhere. The author does not say it is usually poorly done, nor that other teams neglected the question."
+     },
+     {
+      "why": "« ceux, précisément, qui lui viennent en premier » — For each study she writes down three words she forbids herself in the headline, precisely the ones that come to her first: she guards against her own easy reflexes. Nothing suggests she is listing colleagues’ wording or following a list imposed by her management."
+     },
+     {
+      "why": "« le mot qui fait cliquer et le mot qui déforme » — The word that makes people click and the word that distorts are nearly always the same: to be accurate she must give up the very word that would draw readers, hence the discomfort. She mentions neither lack of time nor vocabulary the public cannot understand."
      }
     ]
    }
