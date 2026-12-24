@@ -13,7 +13,7 @@
       "why": "« on ne prélève pas un rein comme on collecte du sang » — The author grants that donation campaigns are necessary but points out that removing an organ is not like giving blood, so goodwill alone cannot close the gap. Nothing suggests blood collection should be a model for transplants, nor that the campaigns were badly designed."
      },
      {
-      "why": "« elle ne construit pourtant pas le tissu » — The word suggests a liver could be printed like a plastic part; in fact the machine does not build the tissue, it merely arranges cells so that they build it themselves. The text does not say biologists find the word demeaning, nor that trials have disproved the hope of avoiding rejection."
+      "why": "« la suite n’est plus de son ressort » — “Printing” suggests a machine that turns out a finished object; the description shows it merely lays the cells in place, after which they attach, divide the work and secrete the matrix themselves. The contradiction is left for the reader to draw. Nothing says biologists find the word demeaning, and the absence of rejection is still a hypothesis, not one that trials have refuted."
      },
      {
       "why": "« les brochures des fabricants s’en dispensent » — The author uses the conditional for the absence of rejection, which remains to be proved; the makers’ brochures drop it and so present a hope as a fact. The irony is left unspoken. Researchers have not given up the idea, it is still the expected advantage, and no concealed surgical risk is mentioned."
@@ -31,14 +31,14 @@
       "why": "« pas avant plusieurs décennies, si l’on y parvient » — The honest answer is not for several decades, if ever, yet such a sentence does not win funding: candour about timescales is a handicap when seeking money. She does not say funders impose a deadline, nor accuse other teams of deliberately inflating results."
      },
      {
-      "why": "« nul ne sait encore s’il vaut pour ce qui se produit » — The principle was conceived for what is given; nobody yet knows whether it holds for what is produced. The author says neither that it will be enough to prevent a market nor that it must be abandoned."
+      "why": "« aucun n’avait eu à lire un devis » — Those who wrote the rule had donors before them and never had to read a quotation: it was conceived for gifts, and an organ that is manufactured and priced may fall outside it. Coming after a string of open questions, the remark neither claims that the rule will prevent a market nor calls for it to be dropped."
      }
     ]
    },
    "R13-2": {
     "questions": [
      {
-      "why": "« sans que nul ne vienne nous en informer » — The birth announcements are the headlines proclaiming discoveries; the death notices are the news that most leads die out along the way, which nobody comes to tell us: readers see beginnings, never abandonments, and get a distorted picture. The text does not say readers are weary or that they asked for this."
+      "why": "« on nous épargne les avis de décès » — The births are the headlines proclaiming a discovery; the deaths, the leads that quietly come to nothing and that no one reports. One must link the image to the earlier question (who ever read that the treatment had reached the pharmacy?) to see that readers get a distorted picture. Nothing says the public demands good news or has grown tired of it."
      },
      {
       "why": "« Je voudrais examiner ce que coûte cette délicatesse » — The word is ironic: it refers to sparing readers the bad news, and the author sets out to examine what that silence costs. It neither praises newspapers for tact towards patients nor mocks researchers for excessive modesty."
@@ -69,16 +69,16 @@
       "why": "« il faut quelqu’un sur place pour trébucher sur le reste » — Domitille says a robot brings back only what it was programmed to seek, and that someone must be there to stumble on the rest: it follows that the machines’ fine record hides what they never noticed. Calixte is the one who relies on that record; Fulbert does not care whether people or machines are sent."
      },
      {
-      "why": "« sert surtout à être filmé » — Calixte thinks the astronaut mainly serves to be filmed and wants flag-planting charged to the communication budget, not the research budget. Domitille defends the value of crewed flight, and Fulbert stays out of the budget quarrel."
+      "why": "« je m’étonne seulement qu’on les achète avec l’argent des laboratoires » — Calixte credits machines with nearly all our knowledge, notes that the astronaut looks good on television and wonders why flags are bought with laboratory money: crewed flight is a show and should be paid for as such. Domitille defends its value; Fulbert does not care whether people or machines are sent and stays out of the budget quarrel."
      },
      {
       "why": "« comme si l’État tenait encore le manche » — Fulbert reproaches the other two for fighting over a public budget as though the State were still at the controls, whereas private companies now do the launching. Calixte and Domitille are precisely the two sides arguing within the public-spending frame."
      },
      {
-      "why": "« ce sont des satellites d’observation qu’il nous faut » — Calixte says that if, as we keep being told, it is the Earth that worries us, what we need is observation satellites, not footprints in the dust. Domitille speaks of the impact of the photograph of the Earth, and Fulbert is concerned with rules."
+      "why": "« je n’y ai rien trouvé qui regarde de ce côté-là » — The programme is said to help save the Earth, yet Calixte finds nothing in its equipment that looks towards it: taken seriously, the concern would call for other craft. Domitille’s photograph of the Earth is an argument for crewed flight, and Fulbert’s earthrise is what companies show to dodge questions."
      },
      {
-      "why": "« pour ne pas avoir à discuter du reste » — Fulbert holds that the dream Domitille speaks of is exactly what we are being sold so that the rest need not be discussed. Domitille sees that dream as a genuine benefit, and Calixte sees it only as image-making."
+      "why": "« ils vous montrent un lever de Terre » — Ask the company bosses about mining, says Fulbert, and they show you an earthrise: beauty is used to avoid awkward questions, which the scene implies without saying. For Domitille wonder is a genuine benefit; Calixte objects to how the money is spent, not to a diversion."
      },
      {
       "why": "« Calixte aura beau jeu de me le faire remarquer » — Domitille admits she cannot say how many vocations were born this way and expects Calixte to seize on it, yet she does not yield and asks in which column of his table the photograph belongs. Calixte is the one with the figures; Fulbert thinks the budget quarrel itself is beside the point."
@@ -99,7 +99,7 @@
       "why": "« En fin de garde, après des heures d’écran, l’œil se relâche » — The gain appears mainly at four in the morning, when doctors are most tired; joined to her remark that the eye slackens, it shows that the software makes up for fatigue rather than seeing better. A radiologist still examines and signs everything, so nights are not unstaffed; and if rested doctors missed these fractures too, the gain would not cluster at that hour."
      },
      {
-      "why": "« son silence ressemble à s’y méprendre à un feu vert » — Faced with cases it has almost never met, the software fails to recognise them but does not say it does not know; it stays silent, and that silence looks just like a green light. Needless tests and patient worry are the consequence of the first kind of error, and she does not say doctors themselves know these conditions poorly."
+      "why": "« Exactement comme devant une radio parfaitement normale » — Faced with a lesion it has hardly ever met, the software signals nothing, just as it does with a normal X-ray: the doctor cannot tell “nothing wrong” from “not recognised”, hence the insidiousness. Needless tests and worry follow from the first kind of error, the false alarm, and she never says doctors know these conditions badly."
      },
      {
       "why": "« C’est la question qu’ils ne posent pas qui m’embarrasserait davantage » — On data she says “there I can answer”, whereas who answers for an error would embarrass her more: she implies she has no clear answer. She does not say the hospital has settled the matter quietly, nor that the software maker alone should be liable."
@@ -108,10 +108,10 @@
       "why": "« personne n’y échappe » — By including herself she shows that the tendency is common to everyone and that she is not blaming the young for incompetence. She does not admit to a serious error of her own, nor claim that senior doctors succumb more easily than interns."
      },
      {
-      "why": "« à condition de l’avoir exercé avant d’en avoir besoin » — Interns first read the images alone and note their diagnosis, and only then see the software’s opinion: a critical eye must have been trained independently beforehand to be available when needed. The aim is neither to test the software’s reliability nor to prepare for a breakdown."
+      "why": "« un élève à qui l’on souffle toutes les réponses n’a jamais tort » — A pupil who is always given the answers is never wrong, but has never judged for himself. Taken with the automation bias she has just described (one follows the screen even after noticing something else), this explains why trainees read alone first: to be able to stand up to the tool. She mentions no breakdown, and the exercise is not meant to test the software."
      },
      {
-      "why": "« c’est sur les cas simples qu’on apprend à reconnaître les cas difficiles » — The usual line is that machines will take the simple cases and leave doctors the hard ones; she points out that it is on simple cases that one learns to recognise hard ones, so what may vanish is the way into the profession. She does not say hard cases will go to software too, nor doubt the usefulness of the time saved."
+      "why": "« Je me demande seulement d’où il sortira » — The usual line is that machines take the simple cases and doctors keep the hard ones. She recalls starting out on hundreds of broken wrists, against which she still compares puzzling images, and wonders where tomorrow’s radiologist will come from: without easy cases, beginners have nowhere to learn. She says there will be work, so hard cases are not lost to software, and she does not doubt the time saved is useful."
      }
     ]
    },
@@ -127,7 +127,7 @@
       "why": "« celui qui voit des moineaux partout » — Someone who sees sparrows everywhere has a neighbour who never sees any: one overcounts, the other undercounts, and in large numbers the errors cancel out, which is why many mediocre observations are useful. She does not discard conflicting records, nor say that neighbours check on each other."
      },
      {
-      "why": "« ce n’est plus tout à fait le même jardin que nous mesurons » — Participants start planting hedges and giving up pesticides, so the garden they observe changes: what is being measured is no longer the same thing, which muddies comparison over time. She does not say they embellish their records or stop counting."
+      "why": "« se mettent à planter des haies, à renoncer aux pesticides » — Participants plant hedges and give up pesticides, so their gardens attract more birds: the curve rises without proving that birds are doing better everywhere, because the observers have changed what they observe. She leaves this link unstated. She does not suspect flattering figures, and she is speaking of the same people who have counted for three years, not of growing numbers."
      },
      {
       "why": "« on ne coupe pas de ruban devant une réparation » — An installation can be inaugurated with ribbon and speeches; a repair cannot: visible spending brings a gain in image that maintenance does not. The columnist mentions neither maintenance costs exceeding forecasts nor subsidies."
@@ -140,25 +140,25 @@
    "L13-2": {
     "questions": [
      {
-      "why": "« n’est tout à fait un mensonge » — The mice vanish, the substance becomes a chocolate bar, memory becomes intelligence: none of these steps is quite a lie, each stays close enough to the original finding, which is why they are hard to catch. Nothing is said about untraceable intermediaries or about speed."
+      "why": "« il faut partir en vacances et ne jamais faire la vaisselle » — The children conclude, “quite logically”, that one should go on holiday and leave the washing-up: the absurd lesson exposes the flaw of the story, which keeps the accident and drops the years of searching the next passage restores. He does not claim it puts children off science, nor does he complain about simplified chemistry."
      },
      {
-      "why": "« on ne retire pas une information, on retire une précaution » — At each stage what is removed is not a piece of information but a safeguard: the mention of mice drops out, the cautious verb becomes an assertion. The facts look untouched, but the scope of the claim has changed. So the message is not still faithful, and nothing is said about figures being reconstructed."
+      "why": "« la même chance sous les yeux » — Other laboratories threw mouldy cultures away every week: colleagues had the same luck before their eyes and tidied it into the bin. The “better hygiene” is ironic, not praise for safer methods, and they did not hide a discovery: they never noticed one."
      },
      {
-      "why": "« quand il restait mesuré, ils le restaient aussi » — When the press release overstates, the papers do too; when it stays measured, so do they. This “fidelity” is ironic: newsrooms merely copy, and the overstatement starts at the universities. It is no sincere praise of accuracy, and no correction by the universities is mentioned."
+      "why": "« une équipe d’Oxford, qui n’avait rien trouvé en rentrant de vacances » — Asked about the Oxford team that turned the mould into a medicine, people answer “Fleming”: the moment of the find is remembered, the labour with bathtubs and milk churns more than ten years later is not. National credit is not at issue, and Fleming did not lead the Oxford team; that is the very confusion being pointed out."
      },
      {
-      "why": "« à cause de ce qu’on ne vous a pas montré » — Of ten teams only one finds an effect and only that one is talked about, while the other nine put their results in a drawer: the study the reader sees is true, yet the idea drawn from it is false because the contrary results remain unseen. The text does not compare rigour, nor say the study is later challenged."
+      "why": "« à table, on se tournait vers son voisin » — By the second of his fourteen months of trials, fellow diners had turned to their neighbours: the true story bored them, so he supplied an accident. Nothing suggests a secret process to protect, and success did not come quickly at all."
      },
      {
-      "why": "« si sérieuse soit-elle » — The third question is whether anyone else has found the same thing: a single study, however serious, only poses a good question and becomes an answer once confirmed elsewhere. The author does not say it is usually poorly done, nor that other teams neglected the question."
+      "why": "« Elle n’en sait pas davantage pour l’instant » — The instrument has been checked and works; she does not yet know what the point means, but it stays: she leaves the unexpected its chance, as Fleming did when he picked the dish up again. Since she knows nothing more, it is not a discovery being denied, and since the instrument is sound, it is not an error kept as a warning."
      },
      {
-      "why": "« ceux, précisément, qui lui viennent en premier » — For each study she writes down three words she forbids herself in the headline, precisely the ones that come to her first: she guards against her own easy reflexes. Nothing suggests she is listing colleagues’ wording or following a list imposed by her management."
+      "why": "« une case à cocher quand les deux coïncident » — The report has a column for expected results, one for results obtained, and a box to tick when they match; her unexpected point has to go in the margin: the form simply does not provide for surprise. Her youth is not the issue, and no one complains about the time reports take."
      },
      {
-      "why": "« le mot qui fait cliquer et le mot qui déforme » — The word that makes people click and the word that distorts are nearly always the same: to be accurate she must give up the very word that would draw readers, hence the discomfort. She mentions neither lack of time nor vocabulary the public cannot understand."
+      "why": "« ce qu’il faisait là quand elle est passée » — The ending grants that the scientist may indeed have been lucky, but asks what he was doing there when luck went by: chance exists and serves those already searching. He has said that ruling chance out would be hasty, so he does not deny it, and the stories of Fleming, Oxford and the chemist all reveal long labour, so he does not put chance first."
      }
     ]
    }
