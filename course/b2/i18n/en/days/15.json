@@ -10,33 +10,81 @@
    "R15-1": {
     "questions": [
      {
-      "why": "« Les conséquences dépassent le sort d’une profession. » … « L’absence de journal ne crée pas le silence. Elle laisse le champ libre aux groupes de discussion en ligne, où la rumeur circule sans vérification. » — local democracy suffers, not just journalists. Online groups spread rumours rather than compensate, and ageing readers are one cause among several."
+      "why": "« C’est pourtant cette prose sans éclat qui manquera » — The author first concedes that the paper was no monument, printing only council minutes and death notices; then \"pourtant\" stresses that it is precisely this unglamorous prose that will be missed, since nobody else will produce it. He is therefore not saying the loss is slight, nor justifying the national press's silence."
      },
      {
-      "why": "« La fermeture, le mois dernier, de l’hebdomadaire « Le Courrier du Haut-Pays » n’a fait l’objet d’aucun titre dans la presse nationale. » … « Elle s’inscrit dans un mouvement de fond » — the decline goes largely unnoticed. National papers are not hiding anything, and the author stresses the closure matters."
+      "why": "« le lecteur n’a jamais acquitté le prix réel de son journal » — Readers never paid the real price of their paper: advertisers made up the difference. The problem is thus the loss of advertising revenue, not a public that has \"unlearnt to pay\", which is the common view the author is refuting. Nothing is said about advertising restricting editorial freedom."
      },
      {
-      "why": "« Les petites annonces immobilières et les offres d’emploi, qui faisaient vivre ces journaux, ont migré vers des plateformes en ligne. » — ads moved online. Ageing readers and paper costs are separate problems."
+      "why": "« Le journal existe encore ; c’est le journalisme qui est parti. » — The paper survives in name, but reporters no longer go out into the field: what remains is a shell. Titles bought by large groups are thus also disappearing silently. He is not praising the takeover for saving jobs, still less claiming that the communes can be covered properly from a desk."
      },
-     null,
-     null,
-     null,
-     null,
      {
-      "why": "« Quelques initiatives tentent d’enrayer le déclin. » … « L’État verse des aides, jugées toutefois insuffisantes et mal réparties » — the responses remain limited. The State still pays aid, and cooperatives only try to stem the decline."
+      "why": "« leurs résultats, sans être irréfutables, lui résistent plutôt bien » — The author takes the objection seriously and notes that the researchers anticipated it by comparing similar counties; their results, \"though not irrefutable, withstand it rather well\". This is a qualified endorsement: he neither accepts the objection and dismisses the study, nor brushes the objection aside as bad faith."
+     },
+     {
+      "why": "« comme si les prêteurs se méfiaient de comptes que personne ne lit plus » — Authorities without a newspaper borrow at higher rates, \"as if\" lenders distrusted accounts nobody reads any more: the implication is that a newspaper's scrutiny helped keep local finances in order. Nothing says banks demand publication of budgets; and claiming that officials hide debts goes far beyond the tentative \"comme si\"."
+     },
+     {
+      "why": "« Le journal local agaçait les élus ; ils découvrent qu’il les protégeait aussi. » — The paper used to irritate officials but also protected them: with verified information there were fewer rumours and the mayor did not spend his time issuing denials. She states that the absence of a paper does not create \"silence\", and online groups where everything is said and nothing checked are clearly no better substitute."
+     },
+     {
+      "why": "« prospèrent donc là où la presse se portait le moins mal » — These schemes all depend on a readership large and well-off enough to pay, so they thrive precisely where the press was least badly off, not where the need is greatest. Nothing is said about the cost to local authorities or about recruiting journalists."
+     },
+     {
+      "why": "« que l’on sache sauver ce dont on a pris l’habitude de se passer » — The last sentence says it is \"not certain\" that we can save what we have grown used to doing without: a sceptical note suggesting that habituation makes recovery unlikely. It expresses neither hope that readers will demand their paper back nor reproach of the authorities."
      }
     ]
    },
    "R15-2": {
     "questions": [
-     null,
-     null,
-     null,
      {
-      "why": "« Quand il interroge un responsable politique, il le reçoit comme un invité » … « aucune question n’a fâché » — the guest is not held accountable."
+      "why": "« Leur indignation est compréhensible ; je la crois pourtant mal placée. » — \"Understandable, yet misplaced\": understandable because the two trades really differ; misplaced because the press itself blurred the lines long ago and is ill-placed to protest. The author neither calls the indignation excessive nor endorses it entirely, and nowhere claims that journalists alone know how to question a candidate."
      },
      {
-      "why": "« la presse n’a pas attendu les influenceurs pour brouiller les frontières »"
+      "why": "« Ces règles, du moins, existent sur le papier. » — \"At least they exist on paper\" is a reservation: the rules are written down, but whether they are actually observed is another matter, which prepares the criticism of the press in the next paragraph. It is not a statement that newsrooms publish charters, nor a reproach to video-makers."
+     },
+     {
+      "why": "« On ne défend bien une frontière qu’à la condition de ne pas l’avoir soi-même franchie. » — The three rhetorical questions list the press's own confusions of news, advertising and opinion, leading to the conclusion that one cannot credibly defend a border one has crossed oneself. The point is the press's own failings, not competition from the internet, and no proposal to give up partnership revenue is made here."
+     },
+     {
+      "why": "« La réponse n’est pas flatteuse pour nous. » — \"Nous\", like \"nos colonnes\" just after, shows that the author is himself a member of the press: his criticism is self-criticism. He is not speaking as a member of the public, nor setting himself apart from his colleagues."
+     },
+     {
+      "why": "« ne change rien au diagnostic » — He concedes that this patience \"sometimes\" serves to pass off anything, but this \"changes nothing in the diagnosis\": the press neglected patient explanation. The concession is limited (\"parfois\", not most of the time), and he maintains rather than abandons his criticism of the press."
+     },
+     {
+      "why": "« L’ambiguïté arrange à peu près tout le monde, sauf lui. » — \"Lui\" is the viewer; the previous sentence says nothing is indicated \"on either side\", so both journalists and influencers benefit from the vagueness and only the viewer loses. Saying the public prefers not to know is the opposite, and advertisers are not singled out here."
+     },
+     {
+      "why": "« se donnent des règles et les affichent » — The author pleads for \"clarification rather than war\": creators who claim to inform should adopt rules and display them, so that viewers know who pays and whether facts are checked. He does not ask them to leave politics to newsrooms, nor mention press cards."
+     },
+     {
+      "why": "« Je ne me fais guère d’illusions sur la vitesse à laquelle tout cela adviendra » — He has few illusions about how quickly all this will come about, yet immediately adds that a war between trades would teach nobody anything: he stands by clarification. This is neither confidence that school will quickly solve the problem nor a belief that the confusion is irreversible."
+     }
+    ]
+   },
+   "R15-3": {
+    "questions": [
+     {
+      "why": "« c’est justement sa garantie que je redoute » — Rodolphe states that he would put up with advertising even if the State guaranteed full replacement, because dependence on the State alone is exactly what he fears. Jacinthe, on the contrary, would change her mind given a binding legal guarantee; Théodore wants advertising abolished anyway."
+     },
+     {
+      "why": "« on finit donc par programmer ce qui la lui livre » — For Théodore advertising weighs not only on the screen but on the schedules: advertisers buy an audience, so programmes are chosen to deliver it. Jacinthe discusses only funding and quality; Rodolphe cares about the number of funding sources."
+     },
+     {
+      "why": "« Qu’on inscrive la compensation dans une loi qui lie plusieurs gouvernements, et je changerai d’avis. » — Jacinthe's opposition is conditional: write the compensation into a law binding several governments and she will change her mind. Rodolphe says precisely that even a guarantee would not do; Théodore does not oppose the proposal at all."
+     },
+     {
+      "why": "« Raison de plus : c’est se compromettre pour peu. » — Told that this revenue is marginal, Théodore retorts \"all the more reason\": it means compromising oneself for very little. Jacinthe worries that the lost money would hurt programmes; Rodolphe considers amounts beside the point."
+     },
+     {
+      "why": "« je choisis la première sans états d’âme » — Between a station cluttered with adverts but with foreign correspondents and a spotless one rerunning its archives, Jacinthe chooses the first without hesitation. Théodore puts the principle first; Rodolphe accepts advertising for the sake of independence, not richer content."
+     },
+     {
+      "why": "« plusieurs ressources médiocres valent mieux qu’une seule, fût-elle généreuse » — Rodolphe criticises the other two for reasoning in amounts; what matters to him is how many hands are on the tap: several mediocre resources are better than a single generous one. Jacinthe is concerned precisely with whether the amount suffices; Théodore with advertising's effect on programmes."
+     },
+     {
+      "why": "« l’annonceur, lui, est un maître de tous les instants » — Théodore concedes to Rodolphe that the State is a \"capricious master\" but holds that the advertiser is \"a master at every moment\", a more constant pressure. Rodolphe sees political dependence as the main danger; Jacinthe does not compare the two pressures."
      }
     ]
    }
@@ -45,65 +93,75 @@
    "L15-1": {
     "questions": [
      {
-      "why": "« En fait, je suis un peu le dernier filet de sécurité avant l’impression. » … « Si un lecteur se sent trompé une fois, il ne revient pas. » — behind-the-scenes work on accuracy and clarity that matters to readers. She does not set editorial policy."
-     },
-     null,
-     {
-      "why": "« Le lecteur pressé doit pouvoir s’arrêter là et avoir compris l’essentiel. » — enough for a hurried reader. It carries no personal opinion, and click-bait is what she rejects."
+      "why": "« C’est un travail dont la réussite ne laisse aucune trace. » — Success leaves no trace and the work is noticed only when something slips through: its quality lies in what the reader never sees. She does not complain that reporters are ungrateful, nor say that printed errors are frequent."
      },
      {
-      "why": "« On gagne de la place, et l’information saute aux yeux. » — hiding the agent is a side effect, not the aim."
+      "why": "« ce qui n’est pas la même chose que tout savoir » — She corrects the usual idea that the standfirst must summarise the article: it should let the reader stop there without being misled, which is not the same as knowing everything. So it need not include every item; she says nothing about how long it takes to write."
      },
-     null,
-     null,
-     null,
      {
-      "why": "« Ne vous arrêtez jamais au titre ! » … « Vous verrez que la réalité est presque toujours plus nuancée. » — even an honest title simplifies. Her paper requires faithful titles, so they are not meant to deceive or be wrong."
+      "why": "« je ne suis pas toujours sûre de savoir laquelle des deux me guide » — She admits that erasing the person responsible is sometimes a layout convenience, sometimes caution, and that she is not always sure which of the two is guiding her: a piece of self-scrutiny. Nobody forces her to withhold names, and she does not say she prefers longer titles."
+     },
+     {
+      "why": "« Je ne vous dirai pas que nous n’y dérogeons jamais. » — She will not claim the rule is never broken; her point is that when it is, someone points it out the next day at the editorial meeting, in front of everyone, and nobody likes that. She is asserting collective control, not an exceptionless rule or strict enforcement from above."
+     },
+     {
+      "why": "« Elle était juste. Elle n’était pas bonne. » — That front page \"was accurate; it was not good\": people think the danger of haste is error, whereas most often it is flatness. She is therefore not boasting that standards are maintained under pressure, nor saying unverified facts were published."
+     },
+     {
+      "why": "« il dit vrai sur un point et se tait sur dix autres » — An honest title is still a choice: it tells the truth on one point and is silent on ten others, hence her advice to ask what it left out. Who writes the title, or how eye-catching it is, is not her reason for caution."
+     },
+     {
+      "why": "« Parfois, effacer le responsable, c’est une commodité de mise en page ; parfois, c’est une prudence. » — She repeatedly volunteers the limits of her craft: nominal titles erase the agent, the rule is sometimes broken, the rushed front page was not good; yet her tone is calm, not disillusioned. She goes beyond describing techniques and never says rigour is declining at her paper."
      }
     ]
    },
    "L15-2": {
     "questions": [
      {
-      "why": "« Restons un instant sur ce premier sujet, car la comparaison des titres est instructive. » — he returns to the main story to compare coverage. Topics get unequal space, and he ends with a transport survey, not culture."
+      "why": "« Le journal ne tranche pas, et je me garderai de le faire à sa place. » — He says the reminder can be read either as context or as a plea of mitigating circumstances; the paper does not decide and he refrains from deciding for it. So he neither praises the information nor asserts that the paper is indulging the politicians."
      },
      {
-      "why": "« Le quotidien rappelle que cette hausse intervient après deux années de gel des prix. » … « formule neutre qui ne désigne aucun responsable » — background that softens the rise, consistent with its neutral headline. It blames no one and announces no new freeze."
+      "why": "« Il ne dit pas combien de foyers se trouvent dans ce cas » — The testimony moves the reader, \"that is its function\", but it does not say how many households are in that situation, and the paper does not venture to specify: a single case stands in for measurement. He does not doubt its authenticity or say the headline contradicts the article."
      },
-     null,
-     null,
-     null,
-     null,
      {
-      "why": "« on investit dans les métros des métropoles … pendant que l’on demande aux campagnes de financer elles-mêmes leurs cars » — the opinion piece is hers alone."
+      "why": "« Mais un tableau a des colonnes, et celui-ci s’arrête aux prix » — This sobriety \"passes for neutrality\", but which columns a table has is itself a choice: it stops at prices and ignores the incomes of those who pay. His criticism targets apparent objectivity, not unsourced figures or dry presentation."
+     },
+     {
+      "why": "« Chacun a simplement décidé de ce qu’il n’était pas indispensable de savoir. » — None of the three papers lies; each has simply decided what it was not essential to know: the slant comes from omission. He does not compare regional and national papers' caution, and the point is not about headlines alone."
+     },
+     {
+      "why": "« Elle le serait davantage si l’auteure citait un seul budget à l’appui. » — He calls the thesis \"attractive\" but adds that it would be more so if the author cited a single budget: a discreet criticism of the lack of evidence. He does not call it false or proven, and what he recommends is another piece, the magazine's investigation."
+     },
+     {
+      "why": "« en oubliant la moitié qui le dérange » — The survey cuts both ways: free regions carry no more pupils, but have renewed fewer vehicles. He predicts each camp will brandish the conclusion while forgetting the half that embarrasses it, i.e. selective use, neither agreement nor a joint challenge to the method."
+     },
+     {
+      "why": "« De ces deux articles, vous devinez lequel donne envie de prendre la route. » — \"Without saying by whom\" mocks a ready-made phrase; he contrasts this colleague with another who actually went and honestly reports a half-full room and three unforgettable films, the article that makes one want to go. His target is the writing, not the small audience or the festival's self-promotion."
      }
     ]
    },
    "L15-3": {
     "questions": [
      {
-      "why": "« Les journalistes dénoncent une décision prise sans concertation » — pay is not mentioned; falling evening ratings is management’s justification, not the strikers’ complaint."
+      "why": "« le juger sur ce critère revient à le condamner d’avance » — The strikers do not deny the falling evening audience; they object to judging by ratings a programme never designed to break records: the yardstick itself is inappropriate. They do not question the accuracy of the figures, and no cost-cutting motive is mentioned."
      },
      {
-      "why": "« était la seule de la station à donner la parole aux auditeurs en direct » — management says ratings fell; cost is not mentioned."
+      "why": "« ouverte au dialogue sur les modalités » — \"Open to dialogue on the practical arrangements\" avoids the principle: what the unions read in it is that the decision itself is not up for discussion. Talks resume tomorrow morning, so nothing is postponed indefinitely, and management does not blame the strikers for the interrupted programmes."
      },
      {
-      "why": "« Les négociations doivent reprendre demain matin » — management only promises new online formats; the mayors merely expressed support."
+      "why": "« on sait qu’elle est là, et on la rallume le jour où la rivière monte » — Counting listeners is \"the wrong instrument\": such a station is not necessarily listened to daily, but people know it is there and switch it back on the day the river rises. He admits the young seldom listen live and does not claim that real audiences are higher or that the future depends on the young."
      },
      {
-      "why": "« À dire ce que personne d’autre ne dira » — a closed bridge, a retiring village doctor, a promoted handball team; music and training journalists are not his reasons."
+      "why": "« ceux qui nous financent nous jugent sur tous les autres » — The station's worth shows only on flood days, whereas its funders judge it on all the others: the moment its value appears is not the moment it is assessed. Competition from phones is only the interviewer's opening question, and he mentions no difficulty in mobilising staff."
      },
      {
-      "why": "« Notre vraie fragilité, c’est l’argent » — he admits few young people listen live, but they reach the station online and through workshops, so that is not the main threat."
+      "why": "« où l’on peut avoir raison tout seul » — In an essay \"one can be right all alone\", whereas an article requires calling the town hall, comparing versions and citing sources, that is, testing one's ideas against other people and facts. She is not talking about style, nor comparing which exercise prepares better for exams."
      },
      {
-      "why": "« un article commence par une question, pas par une réponse » — pupils first want to give opinions on everything; she teaches the opposite: investigate, compare, cite sources."
+      "why": "« elle avait perdu son coupable » — Investigating showed her that everything hinged on a budget voted elsewhere; the article improved, but \"she had lost her culprit\": the truth deprived her of a simple target. Nothing says the teacher rewrote the text or that the school blocked publication."
      },
      {
-      "why": "« en enquêtant, elle a compris que le problème venait du budget voté par la région » — her article was « moins indigné, mais bien meilleur »; the point is not to judge the canteen."
-     },
-     {
-      "why": "« On ne l’enseigne pas avec des mises en garde. Celui qui a passé trois semaines à vérifier une seule information ne lit plus jamais un titre de la même façon » — doing the checking teaches more than warnings; a separate subject and social media are not mentioned."
+      "why": "« il flaire assez vite les textes pour lesquels personne ne s’est donné cette peine » — Media education, she says, does not come from warnings: someone who has spent three weeks checking one fact knows what it costs and soon scents texts for which nobody took that trouble; critical reading comes from practice. She does not mention studying newspapers' mistakes, and warnings are precisely what she rejects."
      }
     ]
    }

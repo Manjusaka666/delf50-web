@@ -10,31 +10,81 @@
    "R34-1": {
     "questions": [
      {
-      "why": "« Les scientifiques parlent de « pollution lumineuse », expression qui a longtemps fait sourire. Elle ne fait plus sourire personne. » — a long-underestimated nuisance with many effects. Not only astronomers, not merely aesthetic."
-     },
-     null,
-     {
-      "why": "« Les insectes, attirés par les lampadaires, tournent autour jusqu’à l’épuisement ; on estime qu’un seul réverbère en tue plusieurs centaines chaque nuit d’été. » — a deadly exhausting trap. No burning or daytime food shortage."
+      "why": "« comme une lubie d’astronomes amateurs » — the phrase used to raise a smile as a hobbyists’ fad; that nobody smiles now means a subject once thought marginal has come to be taken seriously. Nothing says scientists dropped the term or that amateur astronomers stopped complaining."
      },
      {
-      "why": "« l’obscurité déclenche la production de mélatonine, hormone qui prépare au sommeil. Une exposition nocturne à la lumière, en particulier à la lumière bleue des écrans et de certaines lampes, retarde ce signal. » — it delays the hormonal signal. Not body temperature or eye strain."
+      "why": "« la majorité des insectes, vivent la nuit » — night was taken for a mere lack of light, whereas it is a habitat on which many creatures depend: migrating birds, turtles, insects. Lighting thus destroys an environment. The author says precisely that animals have not adapted, and that these effects are the best established."
      },
      {
-      "why": "« La hausse brutale des prix de l’énergie a convaincu des élus jusque-là hésitants » — the sharp rise in electricity prices. No EU law, and astronomers were not decisive."
+      "why": "« les chercheurs se gardent d’en conclure davantage » — studies link prolonged night work to metabolic disorders, but researchers refrain from concluding more; yet none still regards night lighting as harmless. They are cautious without being dismissive. The author does not say they assert direct causation, nor that the effects were exaggerated."
+     },
+     {
+      "why": "« a convaincu en un hiver des élus que dix ans de rapports scientifiques avaient laissés de marbre » — what made communes switch off was the electricity bill, not scientific reports; bats played no part and merely benefit. With irony the author shows the ecological gain is a by-product of a budget decision. The remark does not mean bats are unaffected by lighting, nor that conservation groups won the argument."
+     },
+     {
+      "why": "« la lumière agit moins sur le danger que sur l’idée qu’on s’en fait » — the records show no rise in crime after switch-offs, so the fear is unfounded in fact; yet the author adds that the feeling matters, since a street people dare not use is a street lost. He neither says figures confirm the fear nor blames officials for poor communication."
+     },
+     {
+      "why": "« Nous avons cru faire des économies, et nous avons éclairé plus » — diodes use little power and are cheap to run, so more were installed, and their white light disturbs species more: the saving was cancelled out by more lighting. Manufacturing energy and lifespan are not mentioned."
+     },
+     {
+      "why": "« ce qu’elle éclaire, pour qui, et à quelle heure » — for him the real question is not how to light better but what each lamp lights, for whom and when: a shift from efficiency to the usefulness of each light. He does not propose moving from cost to species protection, nor national regulation."
+     },
+     {
+      "why": "« se demander, lampe par lampe » — the question of what each lamp is for had mostly never been asked: lighting spread by habit rather than by considered decision. He does not say communes lack technicians, nor that residents were not consulted."
      }
     ]
    },
    "R34-2": {
     "questions": [
-     null,
-     null,
-     null,
-     null,
      {
-      "why": "« une personne âgée qui ne trouve pas où s’asseoir sur son trajet renonce à sortir. Ce que l’on présente comme une mesure de sécurité fabrique de l’isolement. » — isolation disguised as security. They do not walk more or move to cafés."
+      "why": "« nous fabriquons des villes où il est interdit de s’arrêter » — he sets aside the technical term and states the consequence outright: cities where stopping is forbidden. He thinks “dissuasive furniture” veils what is really happening. He is not calling the term too learned, nor denying planners’ responsibility."
      },
      {
-      "why": "« Quant à ceux que l’on voulait écarter, ils ne disparaissent pas. Ils se déplacent, vers un quartier moins surveillé ou un abri plus dangereux. On n’a rien résolu ; on a seulement cessé de voir. » — the problem becomes invisible, not solved. No housing solution; people move to other districts, not out of town."
+      "why": "« aucun élu n’a eu à signer » — no by-law expels anyone and no official has signed anything; the bench does the job, and everyone can still feel welcoming: exclusion is carried out by objects, so nobody has to answer for it. The author is not talking about flimsy furniture or officials’ cowardice before shopkeepers."
+     },
+     {
+      "why": "« Encore faut-il regarder qui acquitte le prix de cette tranquillité » — he first says “I hear it”, granting the objection, then shifts the question to who pays for that tranquillity: the pregnant woman, the delivery man, the old man who cannot walk far. He neither dismisses it as a pretext nor accepts it."
+     },
+     {
+      "why": "« beaucoup de personnes âgées renoncent à sortir faute de pouvoir s’asseoir en chemin » — removing benches was meant to bring security, but it keeps old people who cannot walk far from going out: the measure confines those it never targeted. The author does not say the elderly fear bench occupants, nor that such districts became more dangerous."
+     },
+     {
+      "why": "« on a seulement cessé de voir » — nothing was solved; the problem simply went out of sight, and the author adds that one would be wrong to think this was not the aim: invisibility was the intended result, not an accident. He does not say those responsible were surprised, still less that the measures were meant to help the homeless."
+     },
+     {
+      "why": "« c’est dans ces moments sans objet qu’une ville devient une société » — a street one merely passes through is a corridor; meeting and watching others live require places where one can linger with no purpose. Hence sociability needs somewhere to sit. The author does not say people talk only in cafés, nor call for organised events."
+     },
+     {
+      "why": "« Elles n’ont pas constaté plus de désordres » — cities that reinstalled benches saw no more disorder and walkers returned; a street with people in it keeps itself in order by their mere presence. The author does not say police numbers were cut, nor ask walkers to report anyone."
+     },
+     {
+      "why": "« Un banc ne rapporte rien, ne vend rien, n’exige rien » — a bench merely tells the passer-by he has a right to be there; that we find this so hard to say should worry us more than those we refuse: the concern is a society no longer capable of a welcome with nothing in return. The focus is neither the plight of the homeless nor municipal budgets."
+     }
+    ]
+   },
+   "R34-3": {
+    "questions": [
+     {
+      "why": "« elle l’est parce que chacun prend sa voiture » — Clarence describes a circle: everyone drives because the street is dangerous, and it is dangerous because everyone drives; parents create the danger themselves. Donatien speaks of time constraints; Edwige of neighbourhood life."
+     },
+     {
+      "why": "« elle suppose que tous les parents ont la même matinée » — Donatien argues the measure assumes all parents have the same morning, whereas he must be twelve kilometres away within twenty-five minutes. Clarence thinks a hundred metres on foot is no sacrifice; Edwige does not discuss schedules."
+     },
+     {
+      "why": "« ce que j’en attends n’a rien à voir avec la circulation » — what Edwige expects is not a traffic or safety benefit but parents chatting at the gate and children playing, the street turning into a square. Clarence defends the measure precisely on safety grounds; Donatien raises its drawbacks."
+     },
+     {
+      "why": "« Une règle qui ne prévoit pas ceux qu’elle gêne, on finit par la contourner » — Donatien holds that a rule ignoring those it inconveniences ends up being circumvented, hence his demand for a drop-off bay first. Clarence does not consider such cases; Edwige grants both have a point but says nothing about compliance."
+     },
+     {
+      "why": "« ne me paraît pas un sacrifice » — for Clarence, walking a hundred metres twice a day to break the circle is no sacrifice: little effort for much gain. Donatien on the contrary finds those hundred metres costly; Edwige stresses a benefit without weighing the effort."
+     },
+     {
+      "why": "« on aurait tort de présenter la mesure comme une simple contrainte » — Edwige thinks it wrong to present the measure merely as a constraint, since it could bring something else to a neighbourhood of strangers. Clarence describes it as a necessary effort and Donatien as an inconvenience; both speak only in terms of constraint."
+     },
+     {
+      "why": "« Avant de fermer, qu’on aménage une dépose-minute au bout de la rue » — Donatien grants the intention is good and asks that a drop-off point be created at the end of the street before closing it: he does not reject the plan but makes it conditional on a prior arrangement. Clarence supports it without conditions; Edwige values another benefit for the neighbourhood."
      }
     ]
    }
@@ -43,55 +93,72 @@
    "L34-3": {
     "questions": [
      {
-      "why": "« Les deux camps ont de bons arguments, et c’est ce qui rend le sujet difficile » — he grants both the need for sleep and the value of nightlife."
+      "why": "« il a une licence à perdre » — while the terrace is open the owner answers for his customers, having a licence to lose; close it and the same customers are on the pavement with nobody answerable. Forced closure removes the one person with an interest in keeping them in check. He does not say owners refuse to comply or that residents complain needlessly."
      },
      {
-      "why": "« les clients ne rentrent pas chez eux : ils continuent dans la rue, sans personne pour les surveiller » — « Ils le déplacent », and noise sometimes rises."
+      "why": "« une règle qu’on a discutée, on la fait respecter soi-même » — a rule that has been discussed is upheld by those who discussed it, as when owners pay for mediators. He says outright that this is slower than a by-law, and does not say terraces may stay open later."
      },
      {
-      "why": "« Les plaintes ont diminué de moitié, sans une seule fermeture » — bar owners fund mediators themselves; no early closing."
+      "why": "« trouver suspect ce qui était seulement inconnu » — the effect on burglaries is slight and fades in two years; what stays is the way people look: a white van, a canvasser, a young man “not from here” are reported though none did anything. The lasting result is suspicion of strangers. He does not claim a marked fall in burglaries, nor discuss relations with the police."
      },
      {
-      "why": "« Les études hésitent ; l’effet, quand il existe, est modeste et s’estompe en deux ans » — uncertain and short-lived."
+      "why": "« celui où l’on se connaît assez » — the neighbourhood where people feel safest is not one where they watch each other but one where they know each other well enough to recognise the plumber’s van: acquaintance reassures better than surveillance. He says he does not deny the fear of burglary is real, and does not ask tradesmen to announce themselves."
      },
      {
-      "why": "« on a appris à regarder la rue comme une menace » — a delivery man and a teenager were reported, though « Rien d’illégal, rien de méchant »."
+      "why": "« Cela ne se compte pas à l’heure » — the shop sets the price and she must take it; at the market she decides, and customers tell her directly whether the tomatoes were good: things that cannot be counted by the hour. She does not say shops refuse her produce, nor that she hopes for higher-paying customers."
      },
      {
-      "why": "« les quartiers les plus sûrs ne sont pas ceux où l’on se surveille ; ce sont ceux où l’on se connaît » — knowing the neighbour is away protects better than a sign."
-     },
-     {
-      "why": "« le magasin fixe son prix, et que je n’ai rien à dire. Au marché, je décide » — she earns less per hour (« moins ») at the market, and travel is a cost."
-     },
-     {
-      "why": "« En juillet, tout le monde veut des fraises et des photos. L’hiver, il reste des poireaux et dix fidèles » — she wants customers in winter too; price and supermarkets are not her complaint."
+      "why": "« ce n’est pas l’applaudir en été ; c’est manger des choux en février » — in July everyone wants strawberries and photos, in winter ten regulars remain while her costs fall due every month: she hints that some customers mistake summer enthusiasm for support. She does not complain of haggling or mention imported vegetables."
      }
     ]
    },
    "L34-1": {
     "questions": [
      {
-      "why": "« À Montfleury, la mairie veut rendre piétonne la rue principale du centre-ville d’ici trois… non, deux ans. » — pedestrianising the main street. Buses and the out-of-town mall are only context."
+      "why": "« on oublie ceux qui existent » — he thinks the project counts on customers who do not yet exist while forgetting the current ones, half of whom come by car from surrounding villages. His fear is losing real customers for hypothetical ones. He mentions neither new residents nor favoured tourists."
+     },
+     {
+      "why": "« la voiture garée devant la vitrine, on la voit » — the car parked outside the window is visible, whereas nobody wonders how the customer on foot arrived: shopkeepers’ impression comes from what can be seen. It is a perception bias. She does not cite their attachment to their own cars or faulty figures from trade bodies."
+     },
+     {
+      "why": "« Il me convaincrait si l’on avait compté chez nous » — he does not deny results elsewhere; he says a big city with trams and tourists is not a town of eight thousand, and he would be convinced by counts made locally. He does not claim pedestrianisation failed elsewhere or that other counts were rigged."
+     },
+     {
+      "why": "« qu’on fasse les choses dans cet ordre-là » — he does not ask for the project to be dropped but for a sequence: car park and shuttle first, closure afterwards, compensation before constraint. The car park he wants is at the entrance to the centre, not outside his shop, and since he says he is not asking for abandonment he is not trying to sink the project."
+     },
+     {
+      "why": "« On ne consulte pas les gens sur ce qui est déjà dessiné » — the town hall presented the project with computer images and an opening date, as a settled matter; a consultation that starts after the decision, she says with irony, is merely information. Her criticism is not about lack of publicity or complex documents."
+     },
+     {
+      "why": "« une garantie qu’il faut réclamer rassure toujours moins qu’une garantie offerte » — the answers existed (reserved spaces, access for deliveries and care), but her group gave them only once asked; she admits they should have been volunteered beforehand. She calls the worry well founded, not exaggerated, and regards the solution as adequate."
+     },
+     {
+      "why": "« c’est la première fois qu’on me propose de vérifier avant de décider » — he will wait and see what the counts say, withholding judgement on the project itself; but he notes that for the first time he is offered checking before deciding, and is willing to go along with that method. He is neither won over nor still refusing."
      }
     ]
    },
    "L34-2": {
     "questions": [
      {
-      "why": "« D’abord, la précision. » … « Proposez une rencontre. Solliciter un rendez-vous, c’est montrer qu’on cherche une solution, pas un coupable. » — precise complaints that open dialogue. Not preparing a lawsuit or avoiding contact."
-     },
-     null,
-     null,
-     null,
-     null,
-     {
-      "why": "« Sans date, votre courrier restera en bas de la pile. » — it gets left at the bottom of the pile. No loss of legal value or compensation is mentioned."
+      "why": "« Une réclamation n’est pas un récit » — these letters narrate, protest and argue, yet end without telling the recipient what is expected; with no precise request, the other can express regret and do nothing. She does not say the facts are vague or the demands excessive."
      },
      {
-      "why": "« pas de messages envoyés sous le coup de la colère, à minuit. Une règle simple : écrire son courriel, puis attendre le lendemain pour l’envoyer. » — let anger subside. Dating is a built-in feature, and she warns against copying everyone."
+      "why": "« c’est de savoir à quoi sert la lettre » — she grants the right to be angry but says the issue is not whether anger is legitimate; it is what the letter is for: to vent, write it and put it in a drawer; to obtain something, leave the recipient willing to reply. She does not advise venting face to face, nor call the anger unfounded."
      },
      {
-      "why": "« Solliciter un rendez-vous, c’est montrer qu’on cherche une solution, pas un coupable. » — a wish to settle, not to blame. Not demanding apologies or showing weariness."
+      "why": "« il vous répondra comme à un adversaire » — registered post tells the other you are already building a case against him, and he will answer as an opponent: the relationship starts as a confrontation. She mentions neither slower delivery nor lack of evidential value."
+     },
+     {
+      "why": "« d’être ce qu’il est » — four pages going back ten years tell the recipient he is blamed not for a fact but for being who he is, which no one can remedy. She does not say he will infer a lawsuit is being prepared, nor that no reply is expected."
+     },
+     {
+      "why": "« On lui a fermé la sortie honorable » — someone threatened with an article of law cannot give way without seeming afraid; the honourable exit is closed and only resistance remains. Her point is not that he may not understand the text, nor that the writer may cite the wrong article."
+     },
+     {
+      "why": "« il ne menace plus, il constate » — once the stated deadline has passed without reply, a registered reminder makes sense: it no longer threatens, it records a fact. She does not tie it to a rude reply, nor equate it with going to court."
+     },
+     {
+      "why": "« face à face, on parle à son voisin » — in writing, each really addresses the judge imagined behind the other’s shoulder; face to face, one speaks to one’s neighbour. Meeting restores the real interlocutor. She does not say writing preserves reproaches, nor that it takes too long."
      }
     ]
    }

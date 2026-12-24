@@ -10,25 +10,81 @@
    "R36-1": {
     "questions": [
      {
-      "why": "« Les employés conservaient l’intégralité de leur salaire en travaillant 80 % du temps, à condition de maintenir le même niveau de production. » — output had to stay the same. No pay cut, no on-call day off. (figures: 80)"
+      "why": "« Ce chiffre a fait le tour du monde » — the figure went round the world, and the author warns that what it leaves unsaid matters too: the sentence announces the reservations that follow about how far the trial applies. He neither suspects researchers of embellishing nor says the press misreported the number of firms."
      },
-     null,
      {
-      "why": "« Les réunions ont été raccourcies ou supprimées, les courriels inutiles traqués, des plages de travail sans interruption instaurées. » — cutting useless tasks and meetings. Hiring concerns hospitals; longer days are the French variant."
+      "why": "« aucune augmentation ne les ferait revenir à cinq jours » — many said no pay rise would bring them back to five days; the aside notes, with a touch of irony, how highly they price a Friday. The author does not doubt their sincerity or compare British and French wages."
+     },
+     {
+      "why": "« c’est cette journée-là, que nous avons récupérée » — her firm found it was wasting a day a week on useless tasks; the free Friday is that recovered day, not a gift from the employer. She does not say Fridays are still spent working, nor that turnover suffered."
+     },
+     {
+      "why": "« Elle suppose toutefois qu’il y avait, partout, une journée à récupérer » — the author finds the phrase attractive but notes it assumes there was a day to recover everywhere, whereas factories, hospitals and shops have no useless meetings to cut. He does not say her staff are more tired or that she overstates time lost in meetings."
+     },
+     {
+      "why": "« Les entreprises s’étaient portées volontaires » — participants volunteered, and volunteers are by definition firms that expected to manage, mostly small service companies: such a sample is skewed towards success and cannot be generalised. No subsidy is mentioned, nor staff being forced."
+     },
+     {
+      "why": "« les mêmes heures sont réparties sur quatre journées plus longues » — in many French firms hours are not reduced, merely packed into four longer days: the week’s shape has changed, not its weight. The author does not say hours increased or pay was cut."
+     },
+     {
+      "why": "« le quart d’heure passé à dépanner un collègue » — breaks, corridor chat, helping a colleague look unproductive yet serve the group by sustaining ties, as the sociologist says. The author is not accusing anyone of slacking, nor comparing how much bosses and staff value breaks."
+     },
+     {
+      "why": "« négocié, testé, évalué, plutôt que décrété » — the sociologist wants every switch negotiated, tested and evaluated; the author adds that this is the very method the British trial owed to being voluntary: its success stems from that approach, which a decree would not reproduce. He neither advocates compulsion nor says the trial failed anywhere."
      }
     ]
    },
    "R36-2": {
     "questions": [
-     null,
      {
-      "why": "« Je l’ai quitté il y a deux ans, non parce que je n’aimais plus soigner, mais parce qu’on m’empêchait de le faire. » — she could no longer care as she thought right. Not weariness or software."
+      "why": "« mais parce qu’on m’en empêchait » — she left not because she stopped loving nursing but because she was prevented from doing it: the cause lies in working conditions, not weariness. She does not say she plans to work elsewhere, nor express regret."
      },
-     null,
-     null,
-     null,
      {
-      "why": "« Nous documentions de plus en plus précisément des soins que nous avions de moins en moins le loisir de donner. » — care is recorded ever more precisely while less is given. Data entry did not shrink, and computers give no care."
+      "why": "« par des chiffres, qui n’en ont pas » — she thought a tax-funded hospital should be accountable, and figures, unlike a supervisor’s eye, have no moods: she saw a legitimate demand and a guarantee of impartiality. She did not expect a lighter workload, nor was she persuaded by her supervisor."
+     },
+     {
+      "why": "« cesse de décrire la réalité et se met à la tordre » — patients sent home early returned three days later yet counted as two short stays, hence two successes: the figure improved while the patients’ situation worsened. She is not describing miscalculation or falsified records; the figures were accurate."
+     },
+     {
+      "why": "« ce qui ne se compte pas » — sitting down for five minutes, explaining a treatment, holding a dying woman’s hand: what is not counted quietly stopped being called work, so it goes unrecognised and eventually undone. The adverb “discrètement” shows there was no formal ban, and nurses did not choose to drop these tasks."
+     },
+     {
+      "why": "« des soins que nous avions de moins en moins le loisir de donner » — time at the screen was taken from patients: care was documented ever more precisely while less and less of it could be given. She is not complaining of slow software or of data nobody reads."
+     },
+     {
+      "why": "« Il peut être une lampe, que l’on dirige vers un problème pour le comprendre » — the same figure can be a lamp one holds oneself to understand a problem, or a whip held by someone else: what differs is who uses it and for what. She does not want figures reserved for managers, quite the reverse, nor does she say carers cannot assess their own work."
+     },
+     {
+      "why": "« on les a notés là-dessus » — those who stay learn to hit the numbers, and she thinks it wrong to blame them: they were marked on exactly that, so they simply comply with what the institution chose to assess. She does not cite lack of training or better results."
+     },
+     {
+      "why": "« non pour inspecter, mais pour voir ce que leurs tableaux ne montrent pas » — she specifies the day is not for inspecting but for seeing what dashboards do not show: decision-makers should learn what escapes their instruments. It is neither closer monitoring nor covering for short-staffed teams."
+     }
+    ]
+   },
+   "R36-3": {
+    "questions": [
+     {
+      "why": "« votre contrat s’achève dans deux mois, vous êtes volontaire » — for Joséphine, someone whose contract ends in two months and is asked about Sunday can only “volunteer”: consent given in dependence is free in name only. Ignace relies precisely on volunteering; Lazare does not discuss employees’ choice."
+     },
+     {
+      "why": "« la seule question est de savoir qui encaisse » — Ignace holds that Sunday trade happens anyway: if his door is shut, customers buy online from their sofa, so the ban merely hands the business to others. Joséphine is concerned with employees; Lazare thinks the law may draw distinctions."
+     },
+     {
+      "why": "« on ne voit pas pourquoi il resterait payé comme une exception » — Joséphine notes that double pay exists because Sunday is an exception; once it becomes an ordinary day there is no reason to keep paying it as one. Ignace treats double pay as a settled benefit; Lazare does not mention pay."
+     },
+     {
+      "why": "« Un jour de repos que chacun prend séparément n’a pas la même valeur qu’un jour partagé » — for Lazare a day off is valuable because people are free together, for a family meal, a match, an association; separate days off are not the same. Ignace and Joséphine discuss customers and employees, not shared time."
+     },
+     {
+      "why": "« dans la grande distribution, ce sont surtout des mères seules, à temps partiel » — Joséphine points out that Ignace speaks of his students, whereas in large retail those affected are mostly single mothers working part time: his example is not representative. Lazare does not challenge the example; he shifts the debate."
+     },
+     {
+      "why": "« il y a une différence que la loi a le droit de faire » — Lazare accepts that hospitals, trains and bakeries have always run on Sundays, yet holds that caring for the sick and selling a television at four are different, and the law may distinguish. Ignace draws no such line; Joséphine speaks only of employees."
+     },
+     {
+      "why": "« On peut trouver le commerce du dimanche déplaisant » — Ignace says one may find Sunday trading distasteful, yet it takes place anyway: he separates the moral judgement on a practice from the fact that it exists. Joséphine objects from the employees’ standpoint; Lazare holds that the law may draw distinctions and does not treat the situation as a given."
      }
     ]
    }
@@ -37,52 +93,72 @@
    "L36-3": {
     "questions": [
      {
-      "why": "« aucun projet n’a pris de retard, et les absences pour maladie ont nettement reculé » — the unions are « prudent », and turnover is not mentioned."
+      "why": "« Quand on cesse de pointer les gens, on leur dit qu’on les croit » — he credits the result less to the hours themselves than to what they signify: dropping the time clock tells staff they are trusted. The key is the signal of trust, not flexibility, which he sets aside; the two weekly meetings are merely a condition."
      },
      {
-      "why": "« c’est surtout la confiance accordée aux équipes qui a changé l’ambiance, bien plus que les horaires eux-mêmes » — the disconnection right is only being added now."
+      "why": "« il est difficile de regarder quelqu’un qui n’est pas là » — a job is largely learned by watching others; with colleagues absent, newcomers miss this, so they gained less from the freedom, hence two shared days with their mentors. The report does not say senior staff work longer or that clients complained."
      },
      {
-      "why": "« certains reconnaissent avoir du mal à s’arrêter le soir » — projects were not late and sick leave fell."
+      "why": "« cela remet en cause une décision » — when she recommends a chair or a screen employers always listen, since it can simply be bought; when she says a team is exhausted because two posts were cut, they listen far less, since it questions their own decision. She does not say they doubt her competence or treat fatigue as a private matter."
      },
      {
-      "why": "« Je soigne des postes, pas des personnes » — she calls the check-up « la moins utile » part."
+      "why": "« c’est l’entreprise qui me paie, ils me croient donc à son service » — employees distrust her because the firm pays her; unaware that what they tell her is confidential, they stay silent, and she finds out only once they are on sick leave. She does not blame the interval between visits or mention their own doctors."
      },
      {
-      "why": "« Quand je dis qu’une équipe est épuisée parce qu’on a supprimé deux postes, beaucoup moins » — advice on seats and screens is « toujours » followed."
+      "why": "« plus personne n’a craint de paraître moins sérieux en l’imitant » — once the director gave back his company car and turned up in a raincoat, nobody feared looking less serious by cycling: his example made the practice respectable. The report does not say the bonus doubled or that managers were made to give up their cars."
      },
      {
-      "why": "« Tout ce qu’ils me confient est couvert par le secret. Tant qu’ils l’ignoreront, ils se tairont » — they think she works for the boss."
-     },
-     {
-      "why": "« Du jour où il est arrivé en imperméable, plus personne n’a craint de paraître moins sérieux » — the bonus did not change everything (« ce n’est pas elle »), and early-morning paths are unlit."
-     },
-     {
-      "why": "« La prime récompense donc surtout ceux qui pouvaient déjà pédaler : des cadres logés près du centre » — early-shift workers and those living far away cannot benefit."
+      "why": "« La prime va donc surtout à ceux qui pouvaient déjà pédaler » — the early shift starts at five on unlit paths, and those living far out, where rents are affordable, have no choice either. So the bonus mostly goes to those who could already cycle, managers housed near the centre: it favours people already advantaged by housing and hours. The report does not compare costs or say the bonus pushes anyone onto dangerous paths at night."
      }
     ]
    },
    "L36-1": {
     "questions": [
      {
-      "why": "« On entend souvent dire que les jeunes n’auraient plus le goût de l’effort » … « Alors, non, pas vraiment. Ce que montrent nos enquêtes, c’est que les jeunes ne sont pas moins attachés au travail que leurs aînés. » — qualifying a cliché. Not job hunting or interns' conditions."
+      "why": "« chaque génération l’a resservi à la suivante » — she says ironically that the cliché’s only merit is its age: since every generation has said it of the next, it tells us little about today’s young people. She is not arguing that longevity implies truth, nor praising ancient authors’ foresight."
+     },
+     {
+      "why": "« j’appellerais cela de la réciprocité plutôt que de l’inconstance » — she asks who started it: young people entered work through internships and short contracts, learning year after year that firms would not commit to them; not committing in return is reciprocity, not fickleness. She does not mention salary ambitions and rejects instability due to age."
+     },
+     {
+      "why": "« Ils en ont conclu qu’il ne fallait pas tout miser au même endroit » — she draws the line herself: having seen parents give everything and then be laid off, the young concluded not that one should not work but that one should not stake everything in one place. So the lesson is not that effort goes unrewarded, and company size is not mentioned."
+     },
+     {
+      "why": "« il suffit souvent de lui confier une vraie responsabilité pour que le problème disparaisse » — give a young employee real responsibility and the problem often vanishes, which shows its source lies not in the employee but in unchanged management methods. She does not say the young merely want promotion, nor blame managers’ lack of time."
+     },
+     {
+      "why": "« des gens qui n’ont en commun que leur date de naissance » — the gap between an apprentice baker and a business-school graduate of the same age exceeds that between the graduate and his father: differences within an age group outweigh those between ages. She says the opposite of young people being alike, and does not mention firms’ age structure."
+     },
+     {
+      "why": "« Cela retient les salariés à tout âge » — explaining what a task is for retains employees of any age; older ones had simply stopped asking, that is, resigned themselves. The need is shared. She does not say experienced staff already know the purpose, nor that they have lost interest."
+     },
+     {
+      "why": "« Je veux bien me fatiguer, pas faire semblant » — young people will work evenings for a project they believe in; what they refuse is hours spent merely being present. The engineer’s phrase separates real effort from pretence, hence the best definition of willingness to work. It does not mean they prefer shorter hours, nor compare engineers with others."
      }
     ]
    },
    "L36-2": {
     "questions": [
      {
-      "why": "« Je veux parler du présentéisme, c’est-à-dire le fait de rester au bureau plus longtemps que nécessaire, simplement pour être vu. » — staying longer than needed. Sick leave is a consequence, not the practice."
+      "why": "« serait lue comme la mesure de son sérieux » — the colleague does not necessarily have more work; he has understood, or thinks he has, that his leaving time will be read as the measure of his seriousness. The columnist explicitly rules out a heavier workload and does not mention a liking for quiet."
      },
      {
-      "why": "« Ce n’est pas forcément qu’il a plus de travail que les autres. C’est souvent qu’il a peur d’être mal jugé s’il part plus tôt. » — fear of being judged. Not necessarily more work, and overtime pay is not mentioned."
+      "why": "« une variante héroïque » — he calls coming to work ill a “heroic variant”, ironically: one infects the office, drags out for ten days what would have lasted three, and feels proud. He mocks a dedication that harms everyone; he neither admires it nor mentions fear of sanctions."
      },
-     null,
-     null,
-     null,
-     null,
      {
-      "why": "« Dans plusieurs pays du nord de l’Europe, celui qui s’attarde le soir passe pour quelqu’un qui s’organise mal, et non pour un salarié dévoué. » — poor organisation. Not devotion or ambition."
+      "why": "« il suffit de lever les yeux » — to know someone is there you just look up; to know whether they worked well you must understand what they do. Where managers can no longer judge the work itself, presence becomes the substitute. He does not blame reluctance to go home or contractual hours."
+     },
+     {
+      "why": "« montrer plutôt que faire » — people no longer linger at the office, they stay connected: jiggling the mouse to keep the status green, sending non-urgent emails at ten at night. The setting has changed, the urge to look busy has not. He is not saying working days are longer or that managers monitor more."
+     },
+     {
+      "why": "« on a retiré le regard qui en exigeait » — the firm did not ask people to be brave enough to leave; it stopped displaying leaving times, so nobody knows when a neighbour goes: it changes the situation instead of relying on individual virtue. Projects were merely not delivered later, not faster, and no fixed leaving time was imposed."
+     },
+     {
+      "why": "« celui qui s’attarde passe pour quelqu’un qui s’organise mal » — in northern Europe staying late signals poor organisation; in Paris leaving at half past five earned a “have a good afternoon”, implying he left early. The same leaving time is judged by the local norm. The anecdote is not about comparing hours or about polite formulas."
+     },
+     {
+      "why": "« on change l’heure des réunions » — he first advised each person to leave once the work is done, then admits it is not enough: a collective habit is not changed by urging individuals to break free alone; shared rules such as meeting times must change. He does not say staff cannot tell when work is finished, nor that employers punish early leavers."
      }
     ]
    }

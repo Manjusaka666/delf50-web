@@ -10,31 +10,81 @@
    "R20-1": {
     "questions": [
      {
-      "why": "« La réponse des études les plus complètes est oui, mais avec des nuances importantes. » — yes, with significant limits. The manufacturing debt is repaid over time, and the studies are thorough."
-     },
-     null,
-     null,
-     {
-      "why": "« Ce bilan dépend toutefois d’un facteur que les constructeurs mettent peu en avant : le poids. » … « Or les modèles les plus vendus sont des véhicules de loisirs volumineux » — weight undermines the green image of their best-sellers. Nothing about measurement problems or buyers' indifference."
-     },
-     null,
-     {
-      "why": "« Les propriétaires d’une maison avec garage branchent leur véhicule la nuit sans difficulté ; pour ceux qui vivent en appartement, la situation est d’autant plus compliquée » — house owners versus flat dwellers. No urban/rural or new/used comparison is made."
+      "why": "« une question que la publicité règle un peu vite d’un « zéro émission » » — \"Settles a little too quickly\" is critical: a \"zero emission\" slogan stands in for the scrutiny the question deserves, which the rest of the article supplies. The author plainly does not think the slogan answers correctly, nor that it breaches European rules."
      },
      {
-      "why": "« Le marché de l’occasion, enfin, demeure étroit, alors que c’est là que s’équipent les ménages modestes. » — it limits access for low-income households. No link to recycling or new-car prices."
+      "why": "« là où domine le charbon, comme en Pologne, il en faut bien davantage » — Where coal dominates, repaying the debt takes much longer, yet the final balance is not reversed: the source of electricity changes how soon the benefit comes, not whether it exists. So the benefit is not \"uncertain\", and the effect on the delay is precisely large."
+     },
+     {
+      "why": "« Le véhicule sort donc de l’usine lesté d’une « dette carbone » » — \"Zero emission\" describes the exhaust pipe, not the car: in use it burns no fuel, but manufacturing (above all the battery) emits more, so the vehicle leaves the factory with a \"carbon debt\". Here the author is not contrasting small and large models, nor claiming electric driving pollutes as much as petrol."
+     },
+     {
+      "why": "« Or les modèles les mieux vendus, et les plus rentables, sont de grands véhicules de plus de deux tonnes. » — The best-selling and most profitable models are precisely large vehicles over two tonnes, and the heavier the car, the heavier the battery and the worse the balance: makers have little wish to dwell on a factor that works against their most lucrative products. Nothing says weight is hard to measure or that customers do not care."
+     },
+     {
+      "why": "« au cas où l’on voudrait un jour emmener la classe entière » — Fitting a car that does thirty kilometres nine days out of ten with a battery fit to cross France is like buying a coach to take one child to school \"in case one day you want to take the whole class\": equipment sized for the exception, not for everyday use. The image is not about public transport being cleaner, nor a defence of large families' needs."
+     },
+     {
+      "why": "« L’argument est juste ; il est aussi prématuré. » — The author grants that battery metal can be recovered: the argument is \"right\" but \"premature\", since few batteries are yet available for recycling and those made today will be so only in fifteen years; meanwhile mining must continue. He does not mention cost or call the argument baseless."
+     },
+     {
+      "why": "« Elle ne règle ni les embouteillages, ni la place que la voiture occupe en ville » — The electric car settles the exhaust question but not congestion, the space cars take up in town, or particles from tyres and brakes: changing the engine addresses only one of the car's nuisances. Reliability and the source of electricity are not the point here."
+     },
+     {
+      "why": "« Le propos est moins vendeur qu’un slogan. » — The engineer's message \"sells less well than a slogan\" but has the merit of promising only what physics can deliver: the author credits its honesty while admitting its sobriety is unappealing. He neither faults it as pessimistic nor prefers advertising."
      }
     ]
    },
    "R20-2": {
     "questions": [
-     null,
-     null,
-     null,
-     null,
-     null,
      {
-      "why": "« les cyclistes, d’autant plus nombreux que la différence de vitesse avec les voitures se réduit, cessent de frôler la mort à chaque dépassement. » — a smaller speed gap makes cycling safer. No new lanes are mentioned, and the author says little time is lost."
+      "why": "« Puis j’ai chronométré mes trajets » — He grumbled first and timed his journeys only afterwards, then had to admit his anger \"had run ahead of his calculations\": the initial indignation rested on no verification. The timing did not confirm it, and the speedometer that \"seemed stuck\" is an impression, not a fault."
+     },
+     {
+      "why": "« Nulle conviction politique n’entre là-dedans » — Impact energy grows with the square of speed; no political conviction is involved, \"it is mechanics\": he removes the safety argument from disputes of opinion and makes it an indisputable starting point. He is not comparing engineers with elected officials or apologising for technicalities."
+     },
+     {
+      "why": "« c’est la sensation d’en gagner, à laquelle nous tenions davantage que nous ne le pensions » — On a twenty-minute journey the new limit costs him a minute and a half, though it felt like ten: what the measure takes away is not time but \"the feeling of gaining it\". Working time, employers and economical driving are not discussed."
+     },
+     {
+      "why": "« cela s’est produit parce qu’un obstacle avait été levé » — Terraces, talk across the street, bolder cyclists: none of this was decreed; it happened \"because an obstacle had been lifted\": street life was only waiting for what hindered it (speed) to go. He does not say residents failed to see the cause, and the change did stem from a municipal decision."
+     },
+     {
+      "why": "« la mesure ne leur rend pas la vie plus facile » — He takes the objection seriously: lecturing those with no choice would be unfair, and the measure does not make their lives easier; he merely notes they gain first if those who could do otherwise leave their cars, an indirect benefit. He asks for no exemption and does not accuse them of exaggerating."
+     },
+     {
+      "why": "« ce dont les municipalités se soucient parfois après coup » — His argument holds only if \"the others\" really have an alternative, something town halls \"sometimes think about afterwards\": speed limits can come before the means of doing without a car. Consultation of residents and low-accident streets are not mentioned."
+     },
+     {
+      "why": "« l’enfant qu’on n’ose pas laisser aller seul à l’école » — The child one dares not let walk to school alone, the window kept shut, the old man who gives up crossing: such costs were \"no longer seen, by force of habit\"; the constraints on residents passed for the normal order of things. They had not diminished, and it was everyone, not just passing drivers, who no longer saw them."
+     },
+     {
+      "why": "« Elle en redistribue une » — The limit does not abolish a freedom but redistributes one, which some exercised at others' expense without it ever being deliberated: the previous state was itself an unequal share-out nobody had chosen. The author denies that it gave everyone equal freedom or reflected a majority's will."
+     }
+    ]
+   },
+   "R20-3": {
+    "questions": [
+     {
+      "why": "« qu’on vérifie celles de chacun, à tout âge » — Ferdinand does not reject all checks: if aptitude is to be verified, let it be everyone's, at any age, and he will comply \"without a word\". Gwenaëlle supports the proposal as it stands; Isidore does not oppose the examination but is concerned with what follows from it."
+     },
+     {
+      "why": "« de la règle plutôt que de sa fille » — For Gwenaëlle a compulsory examination at fixed dates would have had one merit: the decision would have come from a third party and from the rule rather than from his daughter, whom her father never forgave. Ferdinand sees the check as an insult; Isidore speaks of rural isolation."
+     },
+     {
+      "why": "« demandons-nous ce qu’on met à la place » — Isidore opens by shifting the question: before discussing who withdraws the licence, ask what is put in its place. Ferdinand and Gwenaëlle argue precisely over whether the check itself is fair or useful."
+     },
+     {
+      "why": "« On ne fait que choisir le pire moment. » — Gwenaëlle says people think they are sparing someone by waiting, when they are merely choosing the worst moment: delay backfires. Ferdinand does not discuss timing; Isidore argues for an intermediate formula, not about when to decide."
+     },
+     {
+      "why": "« je suis contre le tout ou rien » — Isidore is not against the examination but against \"all or nothing\": a licence limited to daytime trips within twenty kilometres would remove most of the danger without shutting anyone in (loneliness kills too). Neither Ferdinand nor Gwenaëlle proposes a middle way."
+     },
+     {
+      "why": "« c’est juger une catégorie, non un conducteur » — For Ferdinand, taking a date of birth as the threshold means judging a category, not a driver: group membership replaces the examination of the individual. Gwenaëlle on the contrary values the rule's impersonality; Isidore does not discuss the fairness of the criterion."
+     },
+     {
+      "why": "« Son médecin se dérobait » — Gwenaëlle recalls that her father's doctor \"ducked the issue\", so the task fell to her: the professionals who ought to raise the alarm sometimes prefer silence. Neither Ferdinand nor Isidore mentions doctors' attitudes (Isidore only says his village has no doctor)."
      }
     ]
    }
@@ -43,52 +93,75 @@
    "L20-3": {
     "questions": [
      {
-      "why": "« L’argument est solide. Mais dans le wagon, on nous en oppose un autre. » — it grants the financial logic, then raises other concerns. It neither rejects the figures nor backs closure."
+      "why": "« il s’appuie sur une fréquentation que la région a elle-même façonnée » — The report grants the argument is \"sound\" but notes it rests on ridership the region itself shaped: once the evening train was withdrawn, late finishers went back to the car, mornings included; every timetable cut erodes the others and the resulting fall justifies the next cut. Counting days and coach maintenance are not at issue."
      },
      {
-      "why": "« la moitié des habitués avaient alors acheté une voiture, et n’étaient jamais revenus » — after six months’ closure half the regulars never came back; punctuality is not mentioned."
+      "why": "« ils demandent, avec un sourire, si les élus le prendront » — Officials assure that passengers will switch to the coach; the passengers do not say no but ask with a smile whether the officials will take it: ironic doubt about assurances from people unaffected by the measure. It is neither resigned agreement nor a cordial invitation."
      },
      {
-      "why": "« On les juge peu fréquentées, on réduit donc le nombre de trains ; les horaires deviennent impraticables, et la fréquentation baisse encore » — a vicious circle; train cost is a fact, not the paradox, and the schoolgirl does not want the coach."
+      "why": "« On a moins résolu le problème qu’on ne l’a repoussé » — The centre does gain (less noise, fewer parked cars), but surrounding communes see more traffic: the problem has been pushed out of sight of those who decide rather than solved, i.e. success is judged from the place that benefits. He does not say centre residents object, nor mention the state."
      },
      {
-      "why": "« une partie de leurs utilisateurs prenaient auparavant le bus depuis leur village : ils ont repris le volant jusqu’au parking, parce que c’est plus commode. » — former bus users drive again. The centre got quieter and surrounding towns see more traffic."
+      "why": "« Un parking qui plaît est presque toujours un parking trop proche » — Car parks should be sited much farther out (twenty kilometres rather than five), but that is unpopular because drivers want to drive as long as possible: a car park people like is almost always too close; what makes it attractive is what makes it of little use. Profitability, price and safety are not discussed."
      },
      {
-      "why": "« Mais les communes alentour voient passer davantage de voitures qu’avant » — the centre gains while surrounding towns take more traffic."
+      "why": "« un service qui passe pour un luxe se supprime sans remords le jour où l’argent manque » — The label \"revellers' buses\" is not innocent: a service that passes for a luxury is scrapped without remorse when money is short; the name files it under the superfluous and paves the way for its removal. She does not say noisy passengers bother night workers or that the town hall coined the name to attract students."
      },
      {
-      "why": "« l’automobiliste veut conduire le plus longtemps possible » — car parks twenty kilometres out mean leaving the car earlier; cost and central parking spaces are not mentioned."
+      "why": "« donneront au taxi le salaire de leur dernière heure de travail » — These people are coming home from work, not from fun: if the line closes they will not stay at home but walk an hour or hand a taxi their last hour's wages; their travel is not optional, so closure would merely shift the cost onto them. Employers' duties are not raised, and their journeys are not occasional."
      },
      {
-      "why": "« On présente toujours les bus de nuit comme un service pour les fêtards, et c’est ainsi qu’on les supprime sans remords quand le budget se resserre. » — this image makes cuts easy. She stresses night workers, not students or popularity."
-     },
-     {
-      "why": "« C’est demander à une aide-soignante de marcher une heure après douze heures de garde » — a concrete image of what cutting the line costs; pay and taxis are not her demands."
+      "why": "« La ville qui dort ignore ce qu’elle doit à ceux qui la traversent à cette heure-là. » — \"The sleeping city does not know what it owes those who cross it at that hour\": a reminder to the majority of its debt to workers it never sees (those who nursed, fed, guarded). It has nothing to do with night-time safety pledges or students disturbing residents."
      }
     ]
    },
    "L20-1": {
     "questions": [
      {
-      "why": "« Sylvie Marin, vous êtes adjointe au maire de Vauclair, une ville qui a instauré la gratuité » … « Olivier Dumas, vous êtes plus sceptique ? » — a deputy mayor defending an existing policy versus a sceptical economist. Not two officials, and she has no regrets."
+      "why": "« Pour eux, le ticket n’était pas seulement une dépense. » — For pensioners and jobless young people the ticket \"was not only an expense\" but a question to ask before every outing, whether it was worth it: the fare acted as a mental brake beyond the sum involved. Complicated machines and fare-dodging are not mentioned."
      },
-     null,
-     null,
-     null,
-     null,
      {
-      "why": "« Les tickets ne rapportaient d’ailleurs que quinze pour cent du coût du réseau : le reste était déjà payé par la collectivité. » — giving up ticket revenue cost relatively little. She does not say fares were too low, nor that companies pay most."
+      "why": "« On remplit donc les bus, c’est entendu, mais on ne vide pas les routes. » — Many new passengers used to walk or cycle, while motorists hardly budge: buses fill up but roads do not empty, so the rise in ridership was not won from the car. He does not dispute the figures or mention wealthy districts."
+     },
+     {
+      "why": "« s’il était social, qu’on le dise, et jugeons la mesure là-dessus » — If the aim was ecological it has failed; if social, let it be said and the measure judged on that: he asks for the objective to be stated so that the measure is assessed by the right yardstick. He does not accuse the town of deceiving voters or ask for means-testing."
+     },
+     {
+      "why": "« je me méfie de ceux qui prétendent le savoir » — She admits she cannot say how much of the slight fall in car traffic is due to free fares and how much to the new lines, and distrusts those who claim to know: a frank admission that the cause cannot be isolated, with wariness towards categorical claims. She neither credits free fares nor dismisses the fall."
+     },
+     {
+      "why": "« c’est dans l’offre qu’il fallait mettre l’argent » — He says her honesty \"pleads for him\": if it was the service offered that pushed the car back, that is where the money should have gone; he turns her admission into an argument for investing in lines and frequency. He does not challenge the data or call for fares to return (he does not condemn the choice)."
+     },
+     {
+      "why": "« Supprimer la recette, c’était aussi supprimer ce qu’elle coûtait à percevoir. » — Tickets covered only a small share of costs, and collecting them meant paying inspectors, machines and a ticketing system: abolishing the revenue also abolished the cost of collecting it, so the real loss is smaller than the fares given up. She does not speak of job cuts as compensation or of unclear accounts."
+     },
+     {
+      "why": "« c’est qu’on la cite en exemple là où elle n’en est pas un » — He grants the reasoning for a medium-sized town, \"which is why I do not condemn this choice\"; his fear is that it be held up as an example in large conurbations where fares fund far more of the network: the criticism targets generalisation, not this town's experiment. He does not fault its management or the burden on firms."
      }
     ]
    },
    "L20-2": {
     "questions": [
      {
-      "why": "« Donc, plus vous roulez, plus l’électrique devient avantageuse. » … « Sinon, le calcul change du tout au tout. » — worthwhile for some drivers only. Not cheaper in every case, nor too expensive for most."
+      "why": "« celui que l’on paie le premier jour, et celui que l’on paie tous les autres » — He distinguishes the price paid on the first day from the one paid every day after: the question shifts from purchase price to spending over time, which the whole column then develops. He does not accuse makers of misleading prices or say no comparison is possible (he goes on to make one)."
      },
      {
-      "why": "« Si vous la rechargez chez vous, cent kilomètres vous reviennent environ deux… non, trois fois moins cher qu’avec de l’essence. » … « Donc, plus vous roulez, plus l’électrique devient avantageuse. » — the more you drive, the faster it pays off. Low-mileage drivers take years, and motorway fast charging costs almost as much as petrol."
+      "why": "« Celui qui en fait cinq mille n’y parviendra pas avant de revendre. » — A saving per kilometre is worth only as many kilometres as one drives: at twenty thousand a year the extra cost is recouped in four or five years, at five thousand not before resale; for low-mileage drivers the advantage in use stays theoretical. Vehicle ageing and driving style are not discussed."
+     },
+     {
+      "why": "« que les vendeurs orientent le plus volontiers vers l’électrique » — It is precisely the low-mileage city driver whom salespeople most readily steer towards electric, though he has just shown such drivers do not recoup the cost: the sales pitch targets those for whom the sums work out worst. Sellers do not neglect them, and \"suits short distances\" is the very claim he is countering."
+     },
+     {
+      "why": "« vous profitez d’une peur qui n’a plus grand fondement » — Batteries in fact lose little capacity, but the used market \"has not yet taken note\": buyers are wary and values fall faster. Those buying new must count that depreciation; those buying used profit from a fear that no longer has much basis. He is not describing real wear or a glut from rental firms."
+     },
+     {
+      "why": "« Sur une borne rapide, le plein d’électricité coûte presque le prix d’un plein d’essence. » — Charging is cheap at home; at a fast charger a full charge costs almost as much as a tank of petrol: the advantage belongs not to the car but to \"the socket\", i.e. to where and how one charges. He is not talking about household wiring capacity, and the third option says the opposite."
+     },
+     {
+      "why": "« ils supposent figé ce qui ne l’est pas » — Electricity and petrol prices will have changed in five years, purchase subsidies sometimes change yearly; simulators promising a saving to the nearest euro \"assume fixed what is not\": their precision rests on parameters wrongly treated as stable. He does not allege calculation errors or that they serve energy suppliers."
+     },
+     {
+      "why": "« Et gardez une marge » — He advises keeping a margin: a calculation that tips by only a few hundred euros \"does not really tip\"; given the uncertainties just described, so small a gap is not decisive. It neither justifies choosing electric nor shows that brochure figures were used."
      }
     ]
    }

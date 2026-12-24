@@ -10,23 +10,81 @@
    "R18-1": {
     "questions": [
      {
-      "why": "« D’où un déséquilibre soigneusement entretenu : s’abonner se fait en deux clics, résilier relève du parcours d’obstacles. » … « Les techniques sont bien rodées. » — deliberate company strategies. Consumer forgetfulness is what they exploit, not the main cause, and legal complexity is not discussed."
-     },
-     null,
-     {
-      "why": "« pour une entreprise, un revenu régulier et prévisible vaut mieux qu’une vente unique. Encore faut-il que le client reste. » — the model only pays if customers stay, which leads to the obstacles described next. It is not about service quality or gyms."
+      "why": "« le prélèvement automatique n’a pas d’autre raison d’être » — What one pays without thinking, one stops counting; direct debit \"has no other reason for existing\": forgetting is its very purpose, not an unforeseen drawback nor a matter of household carelessness."
      },
      {
-      "why": "« On m’a demandé de confirmer cinq fois … J’ai fini par y renoncer, à la résiliation. » — ironically, she gave up cancelling, not her well-being."
+      "why": "« Il existe pour cela deux moyens, le satisfaire ou le décourager de partir. » — There are two ways to keep a customer: satisfy him or discourage him from leaving, and the second \"costs least\": companies have a financial incentive to obstruct departure rather than earn loyalty. Nothing says they overspend on quality or charge too little."
      },
      {
-      "why": "« Ils exploitent des mécanismes psychologiques connus, la lassitude, la peur de perdre un avantage, la tendance à remettre au lendemain. » — ordinary psychological reactions. No technical flaws, and the law actually bans such interfaces."
+      "why": "« Au bout d’un an, j’ai cessé d’y penser. » — \"They won by forfeit\": she missed the deadline twice and after a year stopped thinking about it; she stays out of exhaustion, not satisfaction. She accepted no better offer, and she knew the registered-letter clause perfectly well; it was simply hard to comply with."
      },
      {
-      "why": "« s’abonner se fait en deux clics, résilier relève du parcours d’obstacles. » … « tout contrat souscrit en ligne doit désormais pouvoir être résilié en ligne, en trois clics au plus, grâce à un bouton visible. » — the law targets the easy-in, hard-out imbalance, not prices or the number of subscriptions."
+      "why": "« C’est leur addition, toujours dans le même sens, qui trahit le dessein. » — The author grants that none of these devices is scandalous in isolation (a menu may be badly designed, a helpline overloaded); what betrays the intention is their accumulation, always in the same direction. He does not call them plainly illegal, nor mention technical complexity."
      },
      {
-      "why": "« Les associations de consommateurs saluent ces avancées, tout en constatant que leur application laisse à désirer : un an après l’entrée en vigueur de la loi, un tiers des sites contrôlés ne s’y conformaient pas » — welcome in principle, doubtful in practice. They are not hostile, and a third of sites did not comply."
+      "why": "« inférieure à ce que rapporte un mois de clients retenus malgré eux » — The associations welcome a \"necessary\" text but point out that an obligation is worth what its enforcement is worth, and that for now the fine is lower than a month's income from customers retained against their will: breaking the rule still pays better than complying. They voice no concern about sign-up becoming harder or about offline contracts."
+     },
+     {
+      "why": "« bien des départs seraient regrettés » — The conditional \"seraient\" and \"les entreprises se défendent\" mark this as the companies' claim, merely reported by the author and immediately rebutted by the lawyer. It is neither a fact established by surveys nor an observation by the associations."
+     },
+     {
+      "why": "« que ne la propose-t-on avant que le client ne veuille partir ? » — If the offer were truly in the customer's interest, why not make it before he wants to leave? Its timing reveals its real function: retention, not benefit. He does not comment on the size of the offer or call for better information."
+     },
+     {
+      "why": "« Il a pourtant quelque chose de désolant » — The author calls the advice sensible but \"rather dispiriting\": it asks the customer to monitor what others have arranged so that he will not monitor it, an undue transfer of the burden. He neither endorses it without reserve nor finds it useless (two forgotten subscriptions turn up on average)."
+     }
+    ]
+   },
+   "R18-2": {
+    "questions": [
+     {
+      "why": "« Il n’y avait pas eu d’échange ; le questionnaire, lui, ne prévoyait pas cette case. » — The questionnaire asks whether he was satisfied with the \"exchange\", but there was none, and it has no box for that: the measuring tool cannot record the most serious failure, being unreachable. Its length or a mistaken recipient is not the issue."
+     },
+     {
+      "why": "« on mesure d’autant plus volontiers la satisfaction que l’on a renoncé à la produire » — Satisfaction is measured all the more readily as one has given up producing it: evaluation stands in for the service itself. The author does not compare costs, still less suggest that measuring leads to improvement, quite the contrary."
+     },
+     {
+      "why": "« j’y vois surtout des salaires que l’on n’a plus à verser » — \"They call it customer autonomy; I see mainly wages that no longer have to be paid\": he exposes the saving hidden behind a flattering word. He does not concede that customers prefer to manage alone, nor discuss what became of the employees."
+     },
+     {
+      "why": "« Ceux qui ne remplissent pas ces conditions ne figurent dans aucune enquête » — Those who do not meet these conditions appear in no survey: they are not dissatisfied customers, they are no longer customers at all, i.e. the excluded vanish from the statistics. The author does not say they chose other companies or that they are few."
+     },
+     {
+      "why": "« un service se juge au moment où quelque chose déraille » — He concedes that automation is fine as long as all goes well; but a service is judged when something goes wrong, the very moment the machine did not foresee. The concession covers ordinary situations, not \"most customers\", and lower prices are merely the objection he reports."
+     },
+     {
+      "why": "« reconnaître que votre cas n’entre dans aucune rubrique, et décider tout de même » — An employee can do what no form ever will: recognise that your case fits no category and decide all the same, i.e. settle what procedures did not foresee. Product knowledge and patience are not mentioned."
+     },
+     {
+      "why": "« relève moins de l’économie que de l’aplomb » — For a company making billions in profit to say it \"cannot afford\" to let customers speak to someone \"has less to do with economics than with nerve\": the author treats the argument as effrontery. He clearly does not think it deserves serious consideration, and small firms are not discussed."
+     },
+     {
+      "why": "« Ils ont, eux, un numéro direct. » — Executives \"have a direct line\" and never need to call their own customer service: those who design these systems do not endure them, which means precisely that they have not tried them. The author is not asking them to publish their contact details."
+     }
+    ]
+   },
+   "R18-3": {
+    "questions": [
+     {
+      "why": "« cette perception est déjà un renseignement dont l’administration n’a jamais voulu » — Balthazar does not claim a score tells the truth about a service, but holds that users' perception is itself information the administration never wanted. Eulalie thinks that perception misses what matters; Octavien is concerned with what is done with the score."
+     },
+     {
+      "why": "« je redoute de l’être à la place d’un autre » — Eulalie does not fear being judged but being judged in someone else's place: one star for a five-hour wait, yet she did not close the beds. Balthazar admits unfairness to individual staff but considers it minor; Octavien discusses the consequences for the whole institution and its patients."
+     },
+     {
+      "why": "« pourvu qu’un mauvais score déclenche des moyens supplémentaires et non une punition » — Octavien would publish the scores on one condition: a bad score should trigger extra resources, not punishment. Balthazar supports publication unconditionally; Eulalie would rather publish a different kind of figure (staff per patient)."
+     },
+     {
+      "why": "« Le silence, lui, était injuste envers tout le monde. » — Balthazar admits a score may be unfair to a given employee, but silence was unfair to everybody: the tool's flaws weigh little against the harm of no information. Octavien also criticises opacity but stresses the damage scores may do; for Eulalie the unfairness is the central problem."
+     },
+     {
+      "why": "« le diagnostic juste posé en dix minutes par un interne épuisé, personne ne le remarque » — Eulalie notes that people rate what they see, the smile, the coffee, the paint, while the correct diagnosis made in ten minutes by an exhausted junior doctor goes unnoticed. Balthazar values users' perception; Octavien does not discuss what the scores measure."
+     },
+     {
+      "why": "« Qu’on publie plutôt le nombre de soignants par patient » — Eulalie suggests publishing the number of care staff per patient, a figure that would point to those really responsible. Balthazar wants precisely users' ratings; Octavien accepts publishing ratings, subject to a condition on their consequences."
+     },
+     {
+      "why": "« il reste ceux qui ne peuvent aller nulle part ailleurs » — Octavien contrasts a shop with a hospital: customers can leave a badly rated shop, but when a hospital in a poor district is badly rated the best-informed patients leave and those who can go nowhere else remain; ranking helps only if everyone can choose. Balthazar treats comparison as a right without asking who can exercise it; Eulalie does not address choice."
      }
     ]
    }
@@ -35,67 +93,75 @@
    "L18-1": {
     "questions": [
      {
-      "why": "« des bénévoles vous aident à le réparer. Gratuitement. » … « ils l’auraient jeté. » — free mutual help that saves objects from the bin. It is neither paid nor a club for experts."
+      "why": "« On ne répare pas à votre place, on répare avec vous. » — Those who drop off their toaster as at the dry-cleaner's leave disappointed because here things are repaired with you, not for you: the place refuses a provider-customer relationship. It is not a matter of failed repairs, and the service is free."
      },
      {
-      "why": "« on ne le répare pas à votre place : on le fait avec vous. L’idée, c’est que vous repartiez avec votre objet, mais aussi avec un peu de savoir-faire. » — to pass on practical skills. Not to lighten volunteers' work; dangerous appliances are dealt with separately."
+      "why": "« c’est pour ça qu’ils y tiennent » — People assume visitors come to save money or the planet; he stresses how many come because \"it was their mother's mixer\": the object is worthless, which is why no professional would touch it and why they cherish it. Passing on DIY skills or boycotting big brands is not mentioned."
      },
-     null,
      {
-      "why": "« Parce que, très souvent, ça coûte presque aussi cher que d’en acheter un nouveau. Le déplacement, le diagnostic, la main-d’œuvre… » — the bill nearly equals a new device. No mention of delays or refusals."
+      "why": "« Il ne porte que sur les objets qu’on nous apporte » — The figure covers only the objects brought in, that is, those their owners already thought repairable; the rest went to the skip without passing through the café: a selection bias inflates the rate. He does not say it was computed to attract subsidies or that it includes items that broke down again."
      },
-     null,
-     null,
-     null,
      {
-      "why": "« On cherche des bricoleurs, bien sûr, mais aussi des gens pour accueillir le public et servir le café. Il y en a pour tous les talents. » — non-handy people can help too. Not only experts, and money is not mentioned."
+      "why": "« C’est tout de même une sécurité qui se relâche curieusement le jour où la garantie expire. » — After \"I am willing to believe it\", he notes that this \"safety\" curiously relaxes the day the warranty expires: irony hinting that safety is not the real motive. He shows no open anger or claim of illegality, and clearly does not believe the manufacturer's explanation."
+     },
+     {
+      "why": "« Aujourd’hui, il nous laisse ses cartes de visite. » — The repairer who came \"rather worked up\" the first year now leaves his business cards: the café refers dangerous or complex jobs to him and sends him people who would otherwise simply have bought new; the feared competition proved to be complementarity. The association did not restrict its activities, and the rivalry has not persisted."
+     },
+     {
+      "why": "« notre vrai produit, ce n’est pas l’objet réparé, c’est l’acheteur méfiant » — He admits three hundred repaired objects a year is \"a drop in the ocean\"; what changes is the person: someone who has opened a lamp once reads a label differently and looks for the screws. The effect lies in a more wary attitude to buying, not in tonnes of waste avoided or money saved."
+     },
+     {
+      "why": "« On manque moins de tournevis que de gens pour dire bonjour. » — They have enough handymen; what is lacking is someone to welcome people, keep the register and explain the wait: the place depends on reception tasks that tend to be underrated. He does not say technicians are leaving or that electronics training is required."
      }
     ]
    },
    "L18-3": {
     "questions": [
      {
-      "why": "« Le retour est gratuit, alors pourquoi s’en priver ? » — the rhetorical question shows she sees nothing wrong since returns are free. She neither complains nor admits a problem; the environmental concern is the third speaker's."
+      "why": "« Je ne vois pas pourquoi je serais plus sage que lui. » — She says the site itself taught her, \"order, try, return\" being written large on the home page, and sees no reason to be wiser than it: she presents her habit as doing what the seller encourages. Unreliable sizes or the condition of returned items are not mentioned."
      },
      {
-      "why": "« les colis renvoyés, souvent, on ne les revend pas : on les détruit » — so she checks reviews and sizes; return costs and choice are not mentioned."
+      "why": "« avant de le savoir, j’étais exactement comme tout le monde » — Having read that many returned items are never resold, she now tries things on in shops; but she \"lectures nobody\", since before knowing she was just like everyone else: a piece of information is what changed her. She neither criticises nor envies others."
      },
      {
-      "why": "« si les retours devenaient payants » … « les gens feraient plus attention » — he says only « certains sites commencent à le faire », so it is not widespread."
+      "why": "« Cela gênerait surtout ceux qui n’ont pas les moyens de se tromper de taille. » — He doubts that paid returns would curb those who order without thinking; they would mainly hamper \"those who cannot afford to pick the wrong size\": tight budgets are penalised while careless buyers go on. He does not say sites would describe items better, and greater care among buyers is exactly what he doubts."
      },
      {
-      "why": "« La pièce coûtait quarante euros, la main-d’œuvre cinquante, et l’appareil neuf quatre-vingt-dix-neuf » — he rejects the idea of lazy consumers; the number of repairers is not mentioned."
+      "why": "« j’ai eu le sentiment d’avoir été vertueux à mes frais » — Repair cost only nine euros less than a new machine, with a three-week wait and no warranty; he had it repaired \"on principle\", it broke again in spring, and he felt he had been \"virtuous at his own expense\": as things stand, repairing goes against one's own interest. He does not blame the repairer's competence or praise the quality of new appliances."
      },
      {
-      "why": "« tant qu’un appareil sera conçu pour ne pas être ouvert » … « C’est par là qu’il fallait commencer » — subsidies « réduisent un peu l’écart » but do not fix the root cause."
+      "why": "« il serait temps qu’elles parlent à notre portefeuille » — Campaigns speak to our conscience; it is time they spoke to our wallet: as long as throwing away remains \"the reasonable choice\", only the convinced will repair, so what is needed is incentives that make repair worthwhile, not moral appeals. More guilt-inducing messages are the opposite, and price controls on workshops are not mentioned."
      },
      {
-      "why": "« On ne rendra pas la réparation vertueuse ; il faut la rendre rentable » — moralising will not work, repair must pay; he does not give up on encouraging it."
+      "why": "« puisque je pourrai revendre, j’achète sans hésiter » — Second-hand platforms \"provide an excuse in advance\": since I can resell, I buy without hesitating; the prospect of resale removes the brake. She does not explain it by lower prices or by peer pressure."
      },
      {
-      "why": "« beaucoup de gens revendent pour racheter. Le vêtement porté trois fois finance le suivant » — sellers’ earnings and quality doubts are not mentioned."
-     },
-     {
-      "why": "« est-ce que cet achat en remplace un autre, ou est-ce qu’il s’y ajoute ? » — she mentions long-distance parcels, but the test is replacement, not addition; brands are not mentioned."
+      "why": "« Elle ne dit rien de l’acte. » — The \"second-hand\" label describes the object and says nothing about the act: what matters is whether the purchase really replaces a new item (as with furniture, bikes, children's clothes), not whether the thing is used. The item's condition, the seller or the platform are not her criteria."
      }
     ]
    },
    "L18-2": {
     "questions": [
      {
-      "why": "« ma connexion internet a été coupée pendant huit… non, neuf jours le mois dernier » … « Je pense avoir droit à un dédommagement. » — compensation for a nine-day outage. He does not cancel or dispute a bill."
+      "why": "« neuf euros indemnisent l’abonnement, pas l’abonné » — Nine euros merely refund the days of service not provided (the \"subscription\") without making good the harm he personally suffered (the \"subscriber\"). At this point he has not yet mentioned the mobile plan, and the speed of payment is not at issue."
      },
      {
-      "why": "« Neuf euros ? Franchement, c’est symbolique. » — the sum is out of proportion to his loss. He is not surprised by the clause, and he finally accepts both refund and free month."
+      "why": "« Si l’on m’avait dit neuf jours dès le premier, je me serais organisé autrement. » — He says explicitly \"it is not primarily a question of money\": what he cannot accept is that the website announced a fix \"within the day\" every morning while he learnt from a neighbour that it would last all week; the wrong information prevented him from making arrangements. Costs are secondary, and eleven years without a reason to leave rules out repeated outages."
      },
-     null,
      {
-      "why": "« J’ai dû souscrire un forfait de données mobiles, à vingt-cinq euros, pour assurer mes visioconférences. J’ai conservé la facture. » — he can prove a backup mobile plan. He worked in a café, not a rented office, and missed a meeting rather than losing a client."
+      "why": "« c’était précisément annoncer un délai que vous n’étiez pas certains de tenir » — She says the company prefers not to announce a deadline it is unsure of keeping; he replies that announcing \"today\" every morning was precisely announcing such a deadline, nine times running: he turns her own principle against the practice. He does not accuse her of shifting blame, nor cite any law."
      },
-     null,
-     null,
      {
-      "why": "« Bon, dans ce cas, j’accepte. Vous pouvez me le confirmer par courriel ? » — a written record of the promise. Nothing about e-billing or escalating a complaint."
+      "why": "« je n’avais jamais eu de raison d’y songer » — \"I am not threatening to leave; I am simply pointing out that until now I had never had a reason to think of it\": while disclaiming a threat, he makes it felt that he might now consider leaving. He is neither claiming a contractual discount nor thanking the company."
+     },
+     {
+      "why": "« vous appelez geste ce que j’aurais appelé réparation » — He accepts, but notes that what she calls a \"gesture\" he would have called \"reparation\", i.e. something owed rather than a favour, then declines to quarrel over words. He neither declares himself fully satisfied nor announces a written challenge."
+     },
+     {
+      "why": "« la personne qui prendra mon prochain appel ne sera pas vous » — He says he does not doubt her, but the person taking his next call will not be her, and he would rather not explain everything again: the written confirmation guards against the discontinuity of a service where one never speaks to the same person. He mentions no legal action and does not question her authority."
+     },
+     {
+      "why": "« Je ne peux rien vous promettre, mais je joindrai un avis favorable à votre demande. » — She admits the help page was not kept up to date and that he is right, while stating that the refund cannot exceed the general terms and that she \"can promise nothing\" about the mobile plan beyond a favourable opinion: she acknowledges fault and marks the limits of her powers. She neither sticks to scripted formulas nor gives in to everything."
      }
     ]
    }

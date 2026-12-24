@@ -10,29 +10,81 @@
    "R29-1": {
     "questions": [
      {
-      "why": "« Pourtant, derrière cette stabilité apparente, les habitudes se transforment en profondeur. » — overall figures hide deep changes. Audiences are not said to be inflated, and no collapse is predicted."
-     },
-     null,
-     {
-      "why": "« Ils n’ont pas cessé d’écouter ; ils écoutent autrement. » — a different way of listening, not disinterest. They do not reject audio, and cost is not the issue."
+      "why": "« Il serait pourtant imprudent de conclure de cette constance que rien ne change » — a stable overall figure does not mean nothing is shifting inside it: listening is being redistributed among groups. The author neither questions the reliability of audience measurement nor predicts a collapse; the opening rather mocks such prophecies."
      },
      {
-      "why": "« Certains sont de simples rediffusions d’émissions de radio ; d’autres, dits « natifs », sont créés spécialement pour ce format. » — designed for on-demand listening from the start. Not about mother tongue or prior broadcast."
+      "why": "« On en a conclu un peu vite qu’ils s’en désintéressaient » — the author reports and rejects one interpretation: that the young have lost interest in audio content. His own account is that they refuse fixed schedules, and he notes the radio set has been replaced by other devices; these are readings he accepts, not ones he dismisses."
+     },
+     {
+      "why": "« personne non plus ne lui dit quand un épisode est trop long » — nobody interrupts her for advertising, but nobody tells her when an episode drags either, and she sometimes regrets it: the freedom she praises also means losing an outside editorial eye. She does not say she wants to return to radio, nor that listeners complain."
+     },
+     {
+      "why": "« Le récit est commode ; il est faux pour l’essentiel » — the story is convenient but largely untrue, since radio stations are themselves leading podcast producers and have regained young listeners that way. The author does not think it accurate, nor does he call podcasting marginal, having just described its rise."
+     },
+     {
+      "why": "« une radio sans grille ressemble fort à un catalogue » — if everyone listens at a time of their choosing, the schedule becomes pointless and a radio station looks like a mere catalogue, losing what set it apart. Nothing is said about older listeners leaving or advertising revenue being lost."
+     },
+     {
+      "why": "« L’argument est juste ; il est aussi un peu court » — the author grants that live broadcasting is irreplaceable at critical moments, but notes these are fortunately rare and a medium’s economy cannot be built on disaster days. He therefore neither adopts the argument wholesale nor rejects it."
+     },
+     {
+      "why": "« un partage dont les termes restent à négocier » — the author expects neither side to win but a division of roles whose terms are still to be settled, and he says so with a hedge. He predicts neither a merger of the two formats nor an eventual victory of on-demand listening."
+     },
+     {
+      "why": "« Reste à savoir si ce sentiment suffira à justifier, demain, qu’on entretienne des antennes » — the article ends on an open question: the feeling of listening together is unique to radio, but the author is unsure it will be enough to justify keeping transmitters running. He neither announces the end of broadcasting nor guarantees that this feeling secures the stations’ future."
      }
     ]
    },
    "R29-2": {
     "questions": [
-     null,
      {
-      "why": "« J’ai longtemps cru que ces protestations étaient le signe que je faisais bien mon travail. L’émission a été supprimée l’an dernier, faute d’audience. » — he is now less sure. He does not side with the complainers or regret his guests."
+      "why": "« J’en suis moins sûr » — he once took the protest letters as proof of good work; now he suspects they merely showed listeners had already stopped listening to one of the two sides. He blames neither his choice of guests nor a taste for provocation; the issue lies in how the audience listened."
      },
-     null,
-     null,
-     null,
-     null,
      {
-      "why": "« Mais entre ce que l’on ne saurait admettre et ce avec quoi l’on est simplement en désaccord, il y a un territoire immense, et c’est celui-là que nous désertons. » — views we disagree with but can accept. Hate speech is outside it, and technical topics are irrelevant."
+      "why": "« on butait, sans l’avoir cherché, sur des points de vue étrangers » — people used to meet other views not by choice but by chance, because supply was scarce: that openness came from circumstances, not from an attitude of mind. Nothing says the media then sought balance, or that the public was keener on contradiction."
+     },
+     {
+      "why": "« se chargent de lui resservir ce qu’il a déjà aimé » — the flattering words are ironic: the supposed deliverance is the loss of chance encounters with other views, and the obliging service merely serves up what we already like. He is not sincerely grateful, and says nothing about algorithms escaping their designers."
+     },
+     {
+      "why": "« Elle n’a rien inventé ; elle a levé un obstacle » — preferring what confirms our beliefs is an old tendency; technology merely removed the constraint that used to expose us to dissent. That it created a new distrust contradicts the text, and the spread of minority opinions is not what is discussed."
+     },
+     {
+      "why": "« on hait le portrait qu’en ont dessiné ses ennemis » — we know only the most extreme figures of the other camp, and they are singled out for us by our own side; our image of the opponent thus comes from those who fight him, not from him. The text says precisely that these figures are unrepresentative, and does not claim camps deliberately harden their positions."
+     },
+     {
+      "why": "« en nous abritant derrière les quelques cas qui justifient, eux, un refus » — he first concedes that not every opinion deserves debate, to forestall the charge of anything-goes tolerance, then argues that we use the few truly unacceptable cases as a pretext for avoiding the many merely displeasing ones. He does not regret refusing guests, nor say most opposing views should be excluded."
+     },
+     {
+      "why": "« que l’on consente à perdre contre des gens que l’on comprend » — democracy presupposes not agreement but willingness to lose to people one understands: disagreement remains, provided the other side’s reasons are grasped. The author explicitly says agreement is not required, and he stresses continuing to share a country with opponents, not ignoring them."
+     },
+     {
+      "why": "« Non pour changer d’avis » — the exercise is not meant to change one’s mind but to test whether one really holds a view: without meeting the best objection, we do not know why we think as we do. He explicitly says the aim is not to give up one’s opinion, and he does not recommend comparing many sources."
+     }
+    ]
+   },
+   "R29-3": {
+    "questions": [
+     {
+      "why": "« on ne supprime pas le code de la route parce que certains brûlent les feux » — Norbert admits the rule is sometimes circumvented, but his highway-code analogy says violations do not invalidate the rule. Oriane, on the contrary, cites the circumvention as a reason to change what the rule requires; Patrice thinks it is applied in the wrong place and does not discuss circumvention."
+     },
+     {
+      "why": "« on a protégé la langue et appauvri l’écoute » — for Oriane the percentage is met, but stations replay the same ten songs, so what listeners hear is poorer: the visible goal is reached while the real one is missed. Norbert holds that the rule did lead audiences to new artists; Patrice questions where the rule applies."
+     },
+     {
+      "why": "« Mais la contrainte s’exerce au mauvais endroit » — Patrice agrees with Norbert that without constraint the most profitable wins, but thinks the constraint should bear on streaming platforms, not radio. Norbert defends the existing rule for radio; Oriane wants to change the criterion, not the target."
+     },
+     {
+      "why": "« Le critère linguistique les exclut, alors qu’ils sont la création d’ici » — Oriane cites a Breton band singing in English and a Malian singer in Bambara: defining by language leaves out part of local creation. Neither Norbert nor Patrice questions the language criterion; both speak of French-language song."
+     },
+     {
+      "why": "« La règle a forcé les programmateurs à chercher » — Norbert judges the rule by the discoveries it produced: without it, stations would have played only the safest tracks. Oriane thinks the outcome was less variety; Patrice agrees with Norbert only on the principle and does not assess the rule’s past results."
+     },
+     {
+      "why": "« c’est repeindre une maison que ses habitants ont quittée » — Patrice’s image means that amending the radio rule is pointless since the audience has left radio. Oriane is precisely the one who wants to amend it; Norbert wants to keep it as it is."
+     },
+     {
+      "why": "« Je garderais une obligation, mais portant sur la nouveauté et la variété des titres » — Oriane would keep an obligation, but one bearing on the novelty and variety of titles, not their language. Norbert defends the existing language quota; Patrice thinks amending the radio rule is wasted effort and wants the constraint moved to streaming services."
      }
     ]
    }
@@ -41,69 +93,72 @@
    "L29-3": {
     "questions": [
      {
-      "why": "« elle a seulement indiqué qu’une réunion du conseil d’administration se tiendrait lundi prochain » — the subsidy and the closure are in the conditional (« aurait décidé », « pourrait cesser »), unconfirmed."
+      "why": "« ne confirme ni ne dément » — the item is given in a mood marking unverified information; the funder declines to comment and the president neither confirms nor denies: no responsible party has validated it. So the funder has not publicly justified a decision, and the president has announced nothing of the kind."
      },
      {
-      "why": "« plusieurs communes seraient prêtes à augmenter leur participation, sans pouvoir remplacer entièrement la subvention perdue » — willing to help, but not enough to fill the gap."
+      "why": "« sans préciser toutefois si cet attachement se traduira par un engagement chiffré » — the mayor says the communes will not abandon the station, but the journalist pointedly notes he gave no figure: the support may be merely verbal. Monday’s meeting is the association’s board, not the communes, and nothing suggests the mayor opposes the president."
      },
      {
-      "why": "« elle est la seule station à couvrir l’actualité des villages de la haute vallée » — it has only four employees, and nothing says it is the oldest station."
+      "why": "« ce qui n’est pas la même chose » — by replacing a golden age of speech with a golden age of supply and stressing the difference, she implies that many programmes do not guarantee the worth of what is said, as her later point about the lack of checking shows. She does not say podcast numbers have stopped growing, nor compare radio and amateur output."
      },
      {
-      "why": "« Il existe des émissions remarquables qu’aucune radio n’aurait acceptées : trop longues, trop pointues » — podcasts precisely lack an editor; listeners’ age is not mentioned."
+      "why": "« on finit par la croire comme on croit un ami, c’est-à-dire sans vérifier » — a voice heard weekly in one’s earphones becomes familiar, and we believe it as we would a friend, without checking: the medium’s charm and its danger have the same source. She does not say hosts knowingly abuse trust, nor that listeners tire of the voice."
      },
      {
-      "why": "« Personne ne relit » … « Seul devant son micro, on affirme ce qu’on veut » — length is a strength, and dangerous advice comes in a « voix chaleureuse »."
+      "why": "« ils en concluent que rien n’est sûr » — told constantly that anything may be faked, pupils conclude nothing is certain, which is exactly the frame of mind rumour-makers want: generalised suspicion serves those the lessons were meant to counter. Nothing says trained pupils spread more rumours, or that rumour-makers borrow classroom methods."
      },
      {
-      "why": "« on finit par lui faire confiance comme à un ami » — a familiar voice lowers one’s guard; listeners do not tire of it."
-     },
-     {
-      "why": "« Mais ils se mettent aussi à douter des vraies » — they do spot fake news better (« repèrent mieux »)."
-     },
-     {
-      "why": "« Plutôt que de montrer comment on fabrique un mensonge, montrer comment on établit un fait » — doubt is not abandoned: « Apprendre le doute, oui, mais après »."
+      "why": "« érigé en conclusion, il ne vaut guère mieux que la crédulité » — doubt is an excellent method, but taken as a conclusion it is hardly better than credulity: it should lead to verification, not be an end point. He does not advocate trust instead of doubt, nor restrict doubt to information from social networks."
      }
     ]
    },
    "L29-1": {
     "questions": [
      {
-      "why": "« Surtout pas ! Et je le dis clairement aux auditeurs. » … « Bon, je ne suis pas un soignant, je le répète toujours. Mais la nuit, la radio est parfois la seule voix qui répond. » — real human value, without claiming to be a therapist. It is not mere entertainment, and callers are screened."
+      "why": "« le sujet était un prétexte, et je crois qu’ils le savent aussi » — callers announce a topic but really want someone to talk to, and they know it themselves. He does not say they are ill-informed about current affairs, nor that he steers the talk towards confidences; the topic was a pretext from the start."
      },
      {
-      "why": "« Et puis beaucoup de personnes seules, qui ne trouvent pas le sommeil. » … « Un auditeur m’a dit un jour que j’étais la seule personne à qui il avait parlé de toute la semaine. » — the loneliness of some callers. Not loyalty or a busy switchboard."
+      "why": "« je me méfie de ceux qui, dans mon métier, se laissent flatter par cette idée » — he firmly rejects the comparison and distrusts colleagues who let it flatter them: an appealing idea to be resisted. He expresses no regret, only draws a line; and since he refers serious cases to professionals, he respects rather than belittles them."
      },
      {
-      "why": "« hors antenne, l’équipe lui donne les coordonnées de services d’écoute spécialisés. » — referral off air to specialist helplines. Not asking them to call back or extending the show."
-     },
-     null,
-     {
-      "why": "« À la radio, on entend une voix, une hésitation, une émotion. Il semblerait que ça désamorce beaucoup de tensions. » — the voice humanises and calms. Radio is not faster, and disagreement still happens."
+      "why": "« c’est le tri qui rend la parole possible pour les autres » — he openly admits to screening and presents it as what makes speech possible for the others: without it the loudest few would take over the air. He neither denies screening nor sees it as betraying the programme’s spirit."
      },
      {
-      "why": "« Les auditeurs ont envoyé des centaines de messages, et la station a finalement décidé de la maintenir. » — listener pressure saved it. No cost or ratings argument."
+      "why": "« Je ne dis pas qu’ils s’étaient convaincus » — he limits his claim: listeners were not won over, they simply stopped treating each other as abstractions; breathing and hesitation in a voice make the other person real again. So he does not say they came to agree, and he says nothing about choosing arguments."
      },
      {
-      "why": "« Je crois que ça montre que la radio, la nuit, ça sert surtout à une chose : tenir compagnie. » — keeping people company. Not news, and listeners opposed replacing it with music."
+      "why": "« c’est à peu près tout ce que j’aurais dit spontanément » — the training mainly taught him what not to say, which was nearly everything he would have said unprompted: his instinctive responses were unsuitable. That is the opposite of knowing by instinct what to say, and he does not criticise the training as too theoretical."
+     },
+     {
+      "why": "« ces messages ne disaient pas que l’émission était bonne » — he was moved but does not delude himself: listeners defended not the programme’s quality but the presence of someone at night. So it is not recognition of his talent, and he speaks only of the night, not of every hour of the day."
+     },
+     {
+      "why": "« Ma compétence s’arrête exactement là où commence la leur » — throughout he affirms the programme’s usefulness while marking its limits: he is no psychologist, screening is necessary, and the listeners’ support was not praise of his talent. He refuses to call his work care, and his account of crisis calls shows it is more than entertainment."
      }
     ]
    },
    "L29-2": {
     "questions": [
      {
-      "why": "« leur succès ne se dément pas. » … « C’est là que le tableau s’assombrit. » — popular, yet precarious for creators. Radio is not obsolete, and younger people listen more."
+      "why": "« l’horloge avait une vertu qu’on oublie » — she grants that podcasts are indeed freed from the schedule but points to a forgotten benefit of the clock: it forced a programme to end. So she neither approves without reservation nor denies that podcasts escape timetables."
      },
      {
-      "why": "« Le podcast, c’est la radio libérée de l’horloge : on l’écoute quand on veut, en différé, dans le métro ou en courant. » — no fixed schedule for the listener. It is not about episode length or editing."
+      "why": "« elles restent inconnues de ceux qui n’ont pas les bons amis » — word of mouth sounds charming, but it also means only people with well-informed friends hear of these programmes: it favours those already in the right circles. She does not say it guarantees quality, nor that platform recommendations have replaced it."
      },
-     null,
-     null,
-     null,
-     null,
-     null,
      {
-      "why": "« Quand il se passe quelque chose d’important, c’est encore vers la radio qu’on se tourne. Bref, plutôt que d’opposer les deux, il vaudrait mieux voir le podcast comme une manière, un peu à contre-courant de l’info en continu, de prendre son temps. » — complementary uses. No merger or identical audience is claimed."
+      "why": "« J’y vois plutôt trois fragilités qui se tiennent par la main » — with irony she says the so-called business model is merely three precarious sources of income propping each other up. She is not praising creators’ ingenuity, and she does not say sponsoring companies dictate content."
+     },
+     {
+      "why": "« une somme fixe, confortable, contre la promesse de n’être diffusé que sur une seule plateforme » — the threat comes not as pressure but as generous exclusivity contracts, hence its politeness. Respect for freedom of tone does not remove the dependence, and some creators did sign rather than decline."
+     },
+     {
+      "why": "« mais aussi sans le public, qui était resté chez l’ancien propriétaire » — when the platform changed strategy, the shows lost not only their distributor but their audience, which stayed with the platform: by granting exclusivity the creators had also handed over the relationship with their listeners. No repayment is mentioned, and freedom of tone was not restricted; the problem is economic dependence."
+     },
+     {
+      "why": "« Vous n’êtes pas tenu de finir » — she advises treating podcasts like restaurant plates you need not finish; the feeling that a started episode must be completed is a dutiful pupil’s scruple she invites us to drop. She is not criticising listeners for lack of perseverance, nor suggesting choosing by duration."
+     },
+     {
+      "why": "« combien de temps un format peut vivre de l’enthousiasme de gens qu’il ne paie pas » — podcasting has kept its promise to listeners, much less to its makers; in question form she worries how long a format can live on the enthusiasm of people it does not pay. She does not say listeners will tire, nor that big radio stations will replace creators."
      }
     ]
    }

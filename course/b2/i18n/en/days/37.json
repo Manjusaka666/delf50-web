@@ -10,33 +10,81 @@
    "R37-1": {
     "questions": [
      {
-      "why": "« L’État prévoit d’en construire une cinquantaine d’ici 2050 » … « Sur les côtes, l’accueil est contrasté. » — it advances despite varied opposition. No consensus, and it has created shipyard jobs."
+      "why": "« Elle découvre, ce faisant, que la mer n’était pas vide » — the sentence announces what follows: fishermen, wildlife and a cherished horizon were already there, so uses and attachments predated the projects. Nothing is said about mineral resources or neighbours taking the best sites."
      },
      {
-      "why": "« Longtemps en retard sur ses voisins britannique, allemand et danois, la France entend désormais rattraper le temps perdu. » — France lagged behind its neighbours. No interruption, and it is not ahead."
+      "why": "« Sur le papier, tout le monde y gagne » — having called the supporting arguments solid, the author uses this sentence to move from benefits on paper to actual resistance: fishermen, environmental groups, landscape. He does not say the benefits are miscalculated, nor is he discussing the technical difficulty of offshore work."
      },
      {
-      "why": "« En mer, le vent souffle plus fort et plus régulièrement que sur terre : une éolienne marine produit en moyenne deux fois plus qu’une éolienne terrestre. » — stronger, steadier winds. Turbines are far offshore, and the cost fell by three over ten years, not relative to onshore."
+      "why": "« ce que je veux laisser à mon fils » — what he wants to hand on to his son is a trade, not a sum of money: what he stands to lose cannot be replaced by compensation. He does not say the amount is too low, nor that his son refuses to take over the boat."
      },
      {
-      "why": "« Les zones retenues, peu profondes et proches des côtes, correspondent souvent à leurs meilleurs lieux de pêche. » — they occupy the best fishing grounds. Tourism fears belong to resort towns; no bathing pollution is mentioned."
+      "why": "« simplement rassemblé là où il est défendu de le prendre » — early observations show fish drawn to the foundations but cannot yet tell whether there are more fish or merely fish gathered where catching them is not allowed: concentration is not growth. The author questions neither the observers’ impartiality nor the species’ value."
+     },
+     {
+      "why": "« deux manières de protéger » — the dispute does not pit ecology against its opponents but two forms of protection, everyone’s climate versus local species; both are ecology’s own causes, hence the discomfort. Funding is not mentioned, and scientists are not refusing to speak."
+     },
+     {
+      "why": "« plusieurs scientifiques les jugent trop brèves » — the impact studies are too short to settle the matter between the two sides: current knowledge vindicates neither. The author does not say scientists lean towards the wildlife defenders, nor that the studies were cut short at developers’ request."
+     },
+     {
+      "why": "« non qu’il a tort de regretter ce qu’il voyait de sa fenêtre » — surveys can show holidaymakers will return, not that someone is wrong to miss the view from his window: visitor numbers do not answer an attachment. The author does not call foreign coasts incomparable, nor say tourists hide their opinions."
+     },
+     {
+      "why": "« décider depuis Paris de ce que deviendra l’horizon des autres » — she says one cannot want to leave fossil fuels while refusing every substitute, nor decide from Paris what becomes of other people’s horizon: the goal is necessary, yet that does not excuse leaving out those who bear its effects. She does not propose handing the transition to local authorities or predict opponents will come round."
      }
     ]
    },
    "R37-2": {
     "questions": [
-     null,
      {
-      "why": "« Élu local depuis trois mandats, j’ai longtemps partagé ce jugement. J’en suis revenu. » — he abandoned his harsh judgement. Nothing about leaving office or moving home."
-     },
-     null,
-     null,
-     null,
-     {
-      "why": "« Les incinérateurs, les entrepôts, les lignes à haute tension se concentrent dans les communes pauvres, là où les habitants ont le moins de moyens de protester. » — harmful facilities pile up in poorer places. Not local taxes or national representation."
+      "why": "« J’ai longtemps partagé ce mépris » — the author spent fifteen years as a planner defending projects before hostile rooms and shared the contempt before changing his mind: recalling this gives weight to a reversal born of experience. He does not claim planners judge better than elected officials, nor is he apologising."
      },
      {
-      "why": "« Partager les bénéfices : là où les habitants deviennent copropriétaires d’un parc éolien, l’opposition s’effondre. » — opposition collapses. No lower bills or fewer facilities are mentioned."
+      "why": "« ils servent trop commodément à disqualifier tous les autres » — the author grants that some selfish refusals deserve no indulgence, but notes they are too conveniently used to discredit all the others: indefensible cases become a pretext for dismissing well-founded objections. He does not mention the media or ask sincere opponents to dissociate themselves."
+     },
+     {
+      "why": "« J’ai vu plus d’un projet sortir meilleur d’une réunion houleuse » — more than one project came out better from a stormy meeting, none from an empty one: residents’ indifference does a project more harm than hostility, since opponents spot what the consultants missed. He is not complaining about turnout, still less saying undebated projects are best."
+     },
+     {
+      "why": "« il ne leur reste, pour peser, que le refus » — the so-called consultation presents what is already settled, leaving residents the colour of the fences, that is, mere details; to carry weight they can only refuse. The author is not saying residents care mainly about looks, nor that developers readily amend plans."
+     },
+     {
+      "why": "« les habitants découvrent le projet quand il est bouclé » — residents learn of a project once everything is fixed and can only express themselves by refusing; the planners’ own procedure thus produces the opposition they complain of. “We” is the author’s profession. He mentions neither technical training nor officials secretly stirring protest."
+     },
+     {
+      "why": "« se concentrent dans les communes pauvres » — unwanted facilities cluster in poor communes while well-off districts defend themselves; so the charge of selfishness falls mostly on people already overloaded who refuse to take more. The author does not say poor communes seek them for tax revenue, nor that affluent districts accept more readily."
+     },
+     {
+      "why": "« l’opposition s’effondre » — once residents co-own the plant, opposition collapses, which shows they were objecting not to the plant itself but to being left out. The author does not say they mistook what the facility was, nor compare solar plants with other facilities."
+     },
+     {
+      "why": "« seulement plus résignée » — the author says refusals will diminish but not vanish, and so much the better: a population accepting everything imposed on it would be no more virtuous, only more resigned. Residual protest thus shows people are not merely submitting. He explicitly says refusals will not disappear, and does not compare citizens’ virtue with their leaders’."
+     }
+    ]
+   },
+   "R37-3": {
+    "questions": [
+     {
+      "why": "« un gouvernement qui veut paraître agir à peu de frais ne s’y prendrait pas autrement » — Nadia notes that while private jets are debated, insulation and road transport go undiscussed; a government wanting to look active on the cheap would do just this. Maximilien backs the measure; Octave values its political effect without suspecting it of being a diversion."
+     },
+     {
+      "why": "« on ne mesure pas un passe-droit à son tonnage » — Maximilien concedes these flights weigh little in the total but holds that a privilege is not measured in tonnes: the issue is that some exempt themselves from the common effort. Nadia argues precisely from the small tonnage; Octave sets the two measures side by side instead of dismissing one."
+     },
+     {
+      "why": "« parce que vous ne parlez pas de la même chose » — Octave says both are right because they are not talking about the same thing: negligible in carbon, considerable in trust. Maximilien and Nadia each hold to their own yardstick."
+     },
+     {
+      "why": "« bien des vols ne survivraient pas à l’obligation de les signer » — Octave counts more on publishing every trip with the owner’s name than on his other two points: many flights would not survive having to be signed. Maximilien wants the ban; Nadia prefers heavy taxation."
+     },
+     {
+      "why": "« On demande à chacun de baisser le chauffage » — Maximilien contrasts what ordinary people are asked to give up with a few flying a route the train covers in two hours; his stance rests on that contrast. Nadia makes no such comparison; Octave speaks of fairness without setting households’ sacrifices against it."
+     },
+     {
+      "why": "« Taxons-les lourdement si l’on veut » — Nadia can accept heavy taxation of these flights but regards a blanket ban as a gesture for show. Maximilien supports the ban; Octave proposes a partial ban plus disclosure and does not mention tax."
+     },
+     {
+      "why": "« Je propose donc une voie moyenne » — Octave thinks both are right and therefore proposes a middle way: keep public-interest flights, ban those duplicating a rail link under three hours, and publish every trip. Maximilien supports the ban; Nadia opposes a blanket ban and accepts only taxation."
      }
     ]
    }
@@ -45,51 +93,72 @@
    "L37-3": {
     "questions": [
      {
-      "why": "« j’ai deux semaines de congé par an. Si je passe deux jours dans les transports, il ne me reste presque rien » — he says he is aware of the problem (« je sois conscient du problème »)."
+      "why": "« J’habite à une heure de la première grande gare et à vingt minutes d’un aéroport » — he knows what flying costs the planet and is willing, but lives an hour from a main station and twenty minutes from an airport: his choice is dictated by local infrastructure, not conviction. He does not compare pollution or call individual effort useless."
      },
      {
-      "why": "« ça dépend de la destination » — for Paris or Amsterdam the plane « n’a aucun sens »; only far destinations justify it."
+      "why": "« Tant que le choix vertueux restera le plus compliqué » — she herself nearly always takes the train but notes that booking Brussels–Vienna for a family means three sites and three tickets against two clicks for a flight; while the virtuous option is the hardest, people cannot be blamed. Her point is complexity, not fares, and she does not ask families to give up distant trips."
      },
      {
-      "why": "« ce n’est pas aux familles de tout changer : il faudrait d’abord que les billets de train coûtent moins cher » — she still flies every two or three years."
+      "why": "« on l’oublie volontiers » — night trains cannot break even without public money, but motorways and airports also live off taxes, a fact readily forgotten: the cost objection applies equally to rival modes and cannot single out night trains. He does not call for user-funded motorways or compare actual costs."
      },
      {
-      "why": "« Les autoroutes et les aéroports sont eux aussi financés par l’impôt » — he says « Aucun n’est rentable sans argent public »."
+      "why": "« on le jugera un jour sur ce critère, et il perdra » — night trains take few passengers from planes; sold as climate policy, they will one day be judged by that standard and lose: an inaccurate argument ends up harming what it defends. He predicts neither subsidy cuts nor public fatigue."
      },
      {
-      "why": "« ses voyageurs auraient, pour la plupart, pris un train de jour ou ne seraient pas partis » — so night trains replace few flights."
+      "why": "« elle change une question collective en examen de conscience » — she finds the embarrassment useful, since it made her give up two distant weekends, but faults it for turning a collective question into a private examination of conscience. She grants its effect while rejecting what it hides. She does not want to be rid of it, nor accuse others of hypocrisy."
      },
      {
-      "why": "« Je suis pour, à condition de ne pas mentir sur les raisons » … « Ce n’est pas une politique climatique » — he backs them for serving mid-sized towns and making people like trains."
-     },
-     {
-      "why": "« je la crois utile ; elle m’a fait renoncer à deux week-ends lointains cette année. Mais elle a un travers » — useful, but it turns a collective issue into private guilt."
-     },
-     {
-      "why": "« On me demande d’être vertueuse dans un monde organisé pour que je ne le sois pas » — the train line closed ten years ago while a new terminal opens."
+      "why": "« il est plus commode de me confier la première que de prendre la seconde » — shame is a private feeling, a railway line a public decision; she notes it is more convenient to hand her the former than to take the latter: making individuals feel guilty spares the authorities from acting. She does not say travellers prefer guilt, nor mention airlines."
      }
     ]
    },
    "L37-1": {
     "questions": [
      {
-      "why": "« faut-il taxer beaucoup plus lourdement les billets d’avion ? » — whether to raise air-ticket taxes sharply. Night trains are to be developed, and no ban is discussed."
+      "why": "« On subventionne ainsi, sans le dire, le mode de transport le plus polluant » — kerosene is almost untaxed and fares ignore the climate cost; so when a return to Barcelona costs less than the taxi to the airport, it is the price that is unreasonable, not the buyer. She does not blame travellers, and the taxi is only a point of comparison."
      },
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
      {
-      "why": "« Une taxe qui ne propose aucune alternative serait effectivement une punition. » — it would be merely punitive. Not too little revenue or rejection abroad."
+      "why": "« Ceux qui ont les moyens continueraient de voler exactement comme avant » — the well-off would fly as before while modest families gave up their only trip abroad: a heavy tax would make travel a privilege of the rich again, under a virtuous label. He attacks neither ecologists’ background nor airlines’ margins."
+     },
+     {
+      "why": "« c’est elle que nous visons » — a small minority takes most flights and the progressive tax targets them; the modest-families argument, she adds, currently serves to shield that same minority. She does not say modest families fly often, nor that frequent flyers are willing to pay more."
+     },
+     {
+      "why": "« les voyageurs iront décoller de l’autre côté de la frontière » — if one country alone applies the tax, travellers will take off across the border: the country loses passengers while not one plane leaves the sky. His fear is displaced, not reduced, traffic; he does not predict cancelled routes or closed airports."
+     },
+     {
+      "why": "« non qu’il faut ne rien décider » — she grants it is a real argument but says what it proves is the need for a European decision, not for no decision: she accepts the premise and draws the opposite conclusion. She neither denies travellers would cross the border nor calls it a pretext."
+     },
+     {
+      "why": "« Si le train était plus rapide et moins cher, mes clients seraient les premiers à le prendre » — he agrees rail is the way out but notes the tax is levied now while the train is promised for a decade hence: the cost is immediate, the benefit distant. He does not dispute official timetables or say trains can never compete."
+     },
+     {
+      "why": "« jamais le fait qu’on ne la finance pas » — she concedes a tax without alternatives merely makes people pay, so tax and rail must advance together; yet she observes that the lack of alternatives is always raised, never the failure to fund them. She does not claim alternatives already exist, nor call for ending rail subsidies."
      }
     ]
    },
    "L37-2": {
     "questions": [
      {
-      "why": "« ce n’est pas une décision prise de gaieté de cœur. Mais les chiffres sont là » — painful but forced by facts. Not requested by instructors, nor temporary."
+      "why": "« c’est ce que j’ai eu le plus de mal à faire entendre » — she corrects the presenter: with barely six weeks of snow and yearly losses, closing was not one option among several but forced by the facts. She does not say the region decided, nor that the council voted against her."
+     },
+     {
+      "why": "« celle qui laisse la facture à ses successeurs » — carrying on meant twenty years of debt for five more winters: the reprieve would be out of all proportion to the debt, with the bill left to her successors. She does not say banks refused to lend; the third option reverses the meaning."
+     },
+     {
+      "why": "« j’aurais seulement voulu qu’on m’explique comment la faire vivre sans neige » — she says residents had cause for anger and understands the accusation, but wishes someone had explained how to keep the resort alive without snow: she grants the anger while noting her critics offered no way out. She mentions neither experts nor poor attendance."
+     },
+     {
+      "why": "« Le compte n’y est pas encore tout à fait » — she admits fewer winter visitors, twice as many in summer, and accounts not yet balanced; but income no longer hangs on the temperature, that is, on the weather. She says outright the gap is not fully closed, so not “largely offset”, and it is not about ceasing to measure snowfall."
+     },
+     {
+      "why": "« ce que nous n’étions plus » — criticised for spending to destroy, she replies that rusting pylons above the village would have reminded visitors daily of what it no longer was; she wanted them to see what it had become. She mentions neither safety nor a condition set by the region."
+     },
+     {
+      "why": "« Mais je ne veux pas enjoliver » — most instructors found a way forward, but a fifty-eight-year-old would not start again and left for another valley; for her a good overall figure does not erase the failure of a man she knew. She is precisely refusing to embellish, and does not blame him."
+     },
+     {
+      "why": "« les habitants ont appris le même soir la maladie et le remède » — the commune had quietly covered the deficit for years, so residents learned of the problem and the cure on the same evening and could hardly be blamed for hating the cure at first: not knowing the problem, they could not accept the solution straight away. She mentions neither a referendum nor overly technical accounts."
      }
     ]
    }

@@ -10,30 +10,81 @@
    "R32-1": {
     "questions": [
      {
-      "why": "« Les pouvoirs publics ont fait de ce vœu une priorité. » … « Reste à savoir si le pays s’en donne les moyens. » — it questions the real means of a consensual policy. It does not dispute the wish or advocate care homes."
+      "why": "« Rarement le souhait des gens et l’intérêt des finances publiques se seront si bien accordés » — when people’s wishes and budgetary interest coincide so neatly, the convenience may discourage anyone from asking whether the policy can actually be delivered, which is what the article goes on to examine. The author does not say the wish was shaped by campaigns, nor that institutions are in fact cheaper."
      },
      {
-      "why": "« coûte en effet moins cher à la collectivité qu’une place en établissement, et les scandales qui ont récemment éclaboussé certaines maisons de retraite privées ont achevé de convaincre l’opinion. » — cost, plus distrust of care homes. No EU directive, and the jobs are poorly paid."
+      "why": "« sont comptés au plus juste, quand ils le sont » — travel time is counted as tightly as possible when it is counted, the added clause implying that sometimes it is not counted, and so not paid, at all. Late reimbursement is not the issue, and using their own cars is a working condition, not a preference."
      },
-     null,
-     null,
      {
-      "why": "« Faute de personnel, des associations refusent désormais de nouvelles demandes, et des familles se retrouvent sans solution. » — some families get no help at all. No night price rise; serviced residences remain marginal."
+      "why": "« Si elle a envie de parler, je regarde ma montre » — with everything to be done in twenty-five minutes, she can only check her watch when the old lady wants to talk: the human contact she chose the job for has become impossible. She does not regret entering the profession, which she has practised for eleven years, and nothing says she plans to leave."
      },
-     null,
      {
-      "why": "« Des aides financières existent pour adapter les habitations, mais les démarches sont longues et les artisans manquent. » — slow procedures and too few workers. Aid amounts are not criticised, and no refusal is mentioned."
+      "why": "« le plus souvent, une fille ou une belle-fille » — those who step in are mostly daughters or daughters-in-law, so the masculine form hides the fact that the burden falls mainly on women. The author does not say families misunderstand the term, nor raise the question of medical training."
+     },
+     {
+      "why": "« devient un lieu que l’on ne peut plus quitter » — people wanted to stay at home, but a few steps or a missing lift turn home into a place they cannot leave: staying by choice becomes confinement. The author neither compares adaptation costs with institutional costs nor says older people refuse alterations."
+     },
+     {
+      "why": "« On en parle beaucoup dans les colloques » — these schemes are much discussed at conferences yet concern only a tiny fraction of people: with mild irony the author points to the gap between talk and reality. He does not say users were disappointed, nor that the schemes are about to replace care homes."
+     },
+     {
+      "why": "« On omet de préciser que cela suppose des professionnelles correctement payées » — he does not attack ageing at home as such but a promise made without stating the condition it depends on: enough properly paid professionals. He does not call home care harmful, nor blame older people for their illusions; the official discourse creates them."
+     },
+     {
+      "why": "« le maintien à domicile n’est pas une politique » — as long as professionals are lacking, so-called home care is not a policy: it rests on daughters’ unpaid work, which goes unacknowledged. His target is the system, not ungrateful parents or the division of tasks among siblings."
      }
     ]
    },
    "R32-2": {
     "questions": [
-     null,
-     null,
-     null,
-     null,
      {
-      "why": "« Si nous sommes si pressés, c’est aussi que le temps nous manque réellement. » … « L’impatience est alors moins un défaut de caractère que le symptôme d’une vie trop remplie. » — a real lack of time in overloaded lives. Not a character flaw, nor staff cuts."
+      "why": "« Il faut croire que le ridicule est mieux partagé que je ne le pensais » — having mocked the man, the author admits he behaved the same way: the fault shifts from one person to a shared trait that includes himself. He does not set himself apart from the traveller, nor call the fault harmless, since the rest of the text shows its consequences."
+     },
+     {
+      "why": "« à lire en quinze minutes » — fifteen-minute book summaries are short enough; the author pushes one step further to readers with no time even for the summary of the summary, carrying the logic of shortcuts to absurdity. He is neither recommending the practice nor criticising the quality of the summaries."
+     },
+     {
+      "why": "« chaque délai supprimé rend le suivant moins tolérable » — what grandparents took as ordinary waiting is now treated as a breakdown: waiting is no longer seen as normal but as a malfunction. The author does not say faults have become more frequent, nor that companies lie about delays."
+     },
+     {
+      "why": "« les tâches qu’accomplissaient naguère le guichetier, l’agent de voyages et la caissière » — work once done by the ticket clerk, the travel agent and the cashier now falls to customers; the ironic adverb implies it was handed over as if it were a favour. The author does not say customers gladly accepted it, and training is not mentioned."
+     },
+     {
+      "why": "« seules survivent les mesures dont l’effet est immédiat » — a reform is asked after six months for results it could only yield in ten years and is judged a failure; so only measures with instant, often superficial, effects survive. The author does not say governments break promises, nor that citizens turn away from politics."
+     },
+     {
+      "why": "« des gens assez à l’aise pour s’offrir le luxe de ralentir » — he distrusts such praise because its authors can usually afford to slow down, unlike a single mother with two jobs; his reservation concerns the speakers’ position, not slowness itself, since he goes on to recommend restoring some resistance. He does not call the methods ineffective or the ideal outdated."
+     },
+     {
+      "why": "« Non par vertu, mais pour vérifier qu’on en est encore capable » — finishing a hard book, not replying at once, cooking a slow dish are not displays of virtue but small tests of whether one can still do what takes time. He explicitly denies a moral purpose, and these practices do not save time; they take it."
+     },
+     {
+      "why": "« le désir survit à l’attente, et souvent s’y fortifie » — adults still teach children to wait, and children thereby learn that desire outlasts waiting; the fear is that adults themselves have lost this basic knowledge and must relearn it from them. The worry is not that children are growing impatient, nor that parents have stopped making them wait."
+     }
+    ]
+   },
+   "R32-3": {
+    "questions": [
+     {
+      "why": "« ceux qui recueillent les chats perdus sont aussi ceux qui montent les courses des personnes âgées » — Xavière rejects the idea of affection as a cake to be divided: in her street the people who take in stray cats also carry shopping for the elderly. Wilfried on the contrary suspects love of animals grows as care for humans wanes; Yannis does not address the point."
+     },
+     {
+      "why": "« l’envers de notre fatigue des hommes » — Wilfried finds it easier to love a creature that never contradicts you and wonders whether tenderness for animals is the flip side of weariness with people. Xavière says her dog actually gets her talking to others; Yannis is concerned with whether animals are loved properly."
+     },
+     {
+      "why": "« victimes, si j’ose dire, de la dévotion de leurs maîtres » — the obese, anxious animals never let loose that Yannis treats are harmed by their owners’ very devotion. Wilfried criticises what this devotion says about our relation to people, not the harm to animals; Xavière defends the attachment."
+     },
+     {
+      "why": "« Qu’il me cite un seul sans-abri qu’un chien moins choyé aurait secouru » — Xavière challenges Wilfried to name one homeless person a less pampered dog would have helped: setting the two side by side proves no causal link. Wilfried is the one who draws the parallel; Yannis moves the debate elsewhere."
+     },
+     {
+      "why": "« la même personne qui pleure son chat achète sans ciller du porc élevé en cage » — Yannis notes that this tenderness has borders: the person who weeps for a cat buys caged pork without blinking, an inconsistency between species. Wilfried and Xavière speak only of pets and never mention other animals."
+     },
+     {
+      "why": "« pendant ce temps, des vieillards meurent seuls et l’on enjambe des sans-abri » — Wilfried sets birthday cakes and insurance for pets beside old people dying alone and the homeless, implying such spending is unseemly next to others’ destitution. Xavière denies the comparison means anything; Yannis objects that such treatment is bad for the animals themselves."
+     },
+     {
+      "why": "« sans lui, je n’adresserais plus la parole à personne » — Xavière says that since her husband’s death her dog gets her outdoors three times a day, and without it she would no longer speak to anyone: the animal keeps its owner in touch with others instead of isolating her. Wilfried suspects the opposite; Yannis speaks of owners loving their pets the wrong way."
      }
     ]
    }
@@ -42,53 +93,72 @@
    "L32-3": {
     "questions": [
      {
-      "why": "« je n’ai pas vraiment le choix » … « C’est provisoire, le temps de trouver un logement » — rent or divorce forced them back; flat-sharing is the second man’s situation."
+      "why": "« quand le loyer avale les deux tiers de la paie » — she has a job and could rent, but with rent swallowing two thirds of her pay, independence was a mere label and life was no better. She is not speaking of loneliness, nor saying she could find nothing to rent; renting simply left her with too little."
      },
      {
-      "why": "« Franchement, oui, et ça me convient » … « si je trouvais un studio pas trop cher près de mon travail, je partirais demain » — he saves to buy, yet would leave at once for a cheap studio."
+      "why": "« Je ne m’en vante pas, mes parents payaient la caution » — he left at eighteen but does not boast of it, since his parents paid the deposit and not everyone gets that help: his independence owes something to family support. He does not say it cost more than expected, nor that sharing a flat makes him want to return."
      },
      {
-      "why": "« on exige un contrat stable, un salaire égal à trois fois le loyer, un garant » — he says « Vous pouvez payer le loyer »; the problem is proving it in advance."
+      "why": "« Mon enquête dit autre chose » — he first reports the common view that young people are too comfortable at home, then rejects it on the basis of his survey: most want to leave and many work. He does not discuss job scarcity, and he blames not rent levels but the requirements of the rental application."
      },
      {
-      "why": "« acceptent des logements éloignés, donc des emplois plus proches et moins intéressants » — housing constrains career choices."
+      "why": "« Ceux dont les parents se portent garants » — those who manage to rent are those whose parents can stand surety, that is, the already better off; the rest stay or live far away and give up the jobs they wanted: the guarantee system reproduces inequality of origin. He is not talking about well-off parents keeping children at home, nor blaming the young for late paperwork."
      },
      {
-      "why": "« les impayés n’y sont pas plus nombreux qu’ailleurs » — the risk is low (« le risque est très faible »)."
+      "why": "« Ce qui compte pour eux aujourd’hui ne figurait pas au contrat » — what matters to them now was not in the contract: she hears him recite his lessons, he taught her to video-call her grandchildren. These exchanges arose outside the planned arrangement. The report does not present compliance with written commitments or savings as the main value."
      },
      {
-      "why": "« elle lui fait réciter ses cours, il lui a appris à appeler ses petits-enfants en vidéo » — their fears (her children’s view, becoming a carer) did not materialise."
-     },
-     {
-      "why": "« Ce n’est pas une solution au manque de logements ni à la solitude des personnes âgées » — three pairs out of ten split before Christmas, not most."
+      "why": "« une rencontre, cela ne se décrète pas » — with three pairs in ten splitting before Christmas, the director refuses to let a fragile scheme be treated as the answer to the housing crisis or old-age loneliness: an encounter cannot be decreed. She does not advise against it, and far from wanting it generalised by law she says the opposite."
      }
     ]
    },
    "L32-1": {
     "questions": [
      {
-      "why": "« faut-il verser une aide financière à tous les jeunes de 18 à 25 ans qui n’ont pas de revenus ? » — whether to give universal support to young adults aged 18 to 25 without income. Not guidance reform or rent caps."
+      "why": "« j’aimerais qu’on m’explique cette logique-là » — at eighteen one may vote and sign a lease yet is deemed too young for the minimum income: the contrast exposes an inconsistency in how young adults are treated. He is not asking for the age of majority to be raised, nor reminding the young of their duties."
+     },
+     {
+      "why": "« Ma réserve porte sur le mot « tous » » — she fully accepts the diagnosis; her reservation concerns universality only: the cost, and the share going to young people already supported by their parents. She does not think poverty is exaggerated, nor reject cash aid as such, since she favours targeted aid."
+     },
+     {
+      "why": "« À force de vouloir n’aider que ceux qui en ont besoin, on finit par les manquer » — when ten documents are required, those who complete the process are not the neediest but the best organised: by trying to help only those in need, one ends up missing them. He does not claim targeted aid costs more, since he concedes the universal scheme is expensive; aid reaching the already supported is the criticism made of universal aid."
+     },
+     {
+      "why": "« On aurait payé, donc on serait quitte » — her fear is that those who vote the aid would feel that having paid they have done their duty, and would stop dealing with housing and support. She does not say elected officials would drop the measure, nor that young people would stop looking for work."
+     },
+     {
+      "why": "« ces jeunes ont besoin de logements abordables et de quelqu’un qui les suive » — she considers the idea good but fears it will be taken for the whole answer, when housing and follow-up are things money cannot supply. She explicitly denies it is a bad idea, so she is not rejecting it, nor does she adopt her opponent’s position without reservation."
+     },
+     {
+      "why": "« En partie seulement, et je préfère le dire moi-même » — he volunteers that the experiment supports him only in part: recipients felt healthier and calmer but did not find work much faster, and he notes that supporters and opponents each keep one half. He neither presents it as decisive proof nor dismisses it."
+     },
+     {
+      "why": "« il me semble que nous arrivons à un accord sur « seul » » — starting from a disagreement over universality, the two end by agreeing that aid alone is not enough, yet is where everything else begins for a young person who cannot make ends meet. They do not agree to restrict aid to active job seekers, which Marc Delorme opposes, nor that cost makes it unaffordable."
      }
     ]
    },
    "L32-2": {
     "questions": [
      {
-      "why": "« une quinzaine d’habitants ont décidé de racheter les murs pour y ouvrir un café associatif. » … « Même si on devait fermer demain, on aurait prouvé qu’un village n’est pas condamné au silence. » — a volunteer-run place at the heart of village life. Not run by the town hall or meant for tourists."
-     },
-     null,
-     {
-      "why": "« chacun met ce qu’il veut dans une boîte, et, à en croire le trésorier, les gens donnent plutôt plus que dans un bistrot ordinaire. » — pay what you like, often generously. No fixed price; paying more is voluntary."
-     },
-     null,
-     {
-      "why": "« elle ne connaissait personne, et l’on n’entre pas facilement, disons-le, dans la vie d’un village. C’est ici qu’elle a rencontré ceux qui sont devenus ses amis. » — integration is hard and the café helped. She stayed and volunteers; villagers do not distrust the café."
+      "why": "« Personne n’avait prévu cela » — the Monday bread drop was planned by no one; it arose simply because the place existed: an open venue generates uses nobody thought to organise. The founders had not prepared it, and the bakery is merely closed on Mondays, not shut down."
      },
      {
-      "why": "« Le maire reconnaît en souriant que les réunions durent plus longtemps qu’avant, mais que les décisions sont mieux comprises. » — positive despite longer meetings. Residents ask questions at the end, and debates end amicably."
+      "why": "« on paie moins volontiers un tarif qu’on ne soutient un endroit auquel on tient » — the treasurer’s explanation is that people are not paying for a drink but supporting a place they care about, hence they give more. He mentions neither other customers’ gaze nor better drinks."
      },
      {
-      "why": "« Les bénévoles s’épuisent un peu, et les recettes suffisent tout juste à payer le chauffage. » — tired volunteers, barely enough income. No generational conflict; the town rents the place for one symbolic euro."
+      "why": "« Il faut dire que trois familles ont cité le café parmi leurs raisons de s’installer » — the remark introduced by this phrase hints at why the town hall changed its mind: the café attracted families and saved a class, a tangible benefit for the commune. The town hall was sceptical at first, so not enthusiastic from the outset, and no pressure from volunteers is mentioned."
+     },
+     {
+      "why": "« elle a failli repartir » — everyone greeted her but nobody invited her: surface politeness stood in for a real welcome, and she nearly left. The villagers were not hostile, since they were all civil, and she does not say they were too busy."
+     },
+     {
+      "why": "« plus personne ne l’arrête dans la rue pour lui reprocher une décision » — meetings last half an hour longer and he sometimes misses the empty chairs, but he adds that nobody now stops him in the street to complain about a decision they had not heard of: the cost buys understanding. He does not ask to go back to his old room, and sessions are longer, not faster."
+     },
+     {
+      "why": "« Ce sont toujours les mêmes qui tiennent le comptoir » — the same people always staff the counter and the chairwoman’s search for volunteers among newcomers has had little success: the project rests on a small core that is not renewing itself. Nothing says attendance is falling or that the town hall threatens to take back the premises."
+     },
+     {
+      "why": "« on aurait prouvé qu’un village n’est pas condamné au silence » — even if it closed tomorrow, the café would have proved a village is not doomed to silence: she locates its success in what it has shown, whatever its lifespan. She speaks hypothetically, not treating closure as certain, and does not blame newcomers."
      }
     ]
    }

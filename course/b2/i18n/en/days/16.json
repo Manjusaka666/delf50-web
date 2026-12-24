@@ -9,40 +9,82 @@
   "reading": {
    "R16-2": {
     "questions": [
-     null,
-     null,
      {
-      "why": "« l’obésité touche quatre fois plus les enfants d’ouvriers que les enfants de cadres. Ce n’est pas que les premiers soient moins bien informés » — têtu = stubborn: facts that will not go away."
+      "why": "« Les campagnes de santé publique ne disent pas autre chose, avec plus de tact. » — Public campaigns \"say nothing different\", only more tactfully: they share the assumption that wanting is enough. The author is criticising, not praising their tact as effective; and \"five a day\" is precisely a clear instruction."
      },
      {
-      "why": "« toutes les mères que je reçois savent qu’une pomme vaut mieux qu’un paquet de chips. » … « Quand il reste quatre euros par jour et par personne pour se nourrir, on achète ce qui remplit l’estomac » — the families already know; money decides. She does not criticise the campaigns' design or say mothers reject advice."
+      "why": "« Ce n’est pas l’information qui manque » — Every mother she sees knows an apple is better than a biscuit: information is not what is lacking. This contradicts the premise of the campaigns, that people eat badly out of ignorance. Their concern for their children's health is not at issue, and the cost of fruit is the author's own argument, not a prejudice she refutes."
      },
-     null,
-     null,
-     null,
      {
-      "why": "« des paroles, face à un système qui rend le mauvais choix facile et le bon choix coûteux »"
+      "why": "« À budget serré, acheter ce qui rassasie n’est pas une faute de goût » — On a tight budget, buying what fills you up is not a lapse of taste but \"good management\": a rational decision under constraint. She does not call it a regrettable habit handed down, nor mention later health costs here."
+     },
+     {
+      "why": "« oublient de compter les courses, la vaisselle et l’enfant qui repousse son assiette » — With some irony she notes that \"twenty-minute\" recipes forget the shopping, the washing-up and the child who pushes the plate away: the real effort is far greater. Distant markets are a separate point in the next sentence, not a criticism of the recipes, and nothing is said about the dishes being insufficiently nourishing."
+     },
+     {
+      "why": "« J’y ai longtemps vu de la négligence. » — \"For a long time I saw negligence in it\", before understanding it was tenderness with limited means: she admits her earlier judgement was wrong. So she no longer sees laxity, and she is not defending sweets on nutritional grounds."
+     },
+     {
+      "why": "« Mais une politique de santé ne se juge pas à ses héros. » — She grants that the objection is \"exact\" and does not deny individual responsibility, but holds that public policy cannot be judged by its few \"heroes\". She does not deny such families exist, still less call individual effort illusory."
+     },
+     {
+      "why": "« on a réglementé les usines » — City air was not cleaned by advising everyone to breathe less but by regulating factories: the analogy shows that such problems are solved at the source, by collective rules. It is not a comparison of the harm done by pollution and by diet, nor a claim that food manufacturers pollute."
+     },
+     {
+      "why": "« Mais je ne confondrai plus un conseil avec une solution. » — She will go on giving advice, since it helps those who can follow it, but will no longer mistake advice for a solution: she keeps her practice without overrating it. She does not announce she is giving up her job, nor blame her patients."
      }
     ]
    },
    "R16-1": {
     "questions": [
-     null,
      {
-      "why": "« Étant peu chers à produire, faciles à conserver et conçus pour plaire au goût, ils répondent aux contraintes de ménages disposant de peu de temps et de peu d’argent. » — consumption reflects material constraints as well as taste. The article neither blames ignorance of risks nor claims better information would quickly change things."
+      "why": "« Le terme a conquis le débat public plus vite que la science n’a pu le stabiliser. » — The term spread through public debate faster than science could stabilise it: it is widely used while its scientific definition remains unsettled. Nothing says the media coined it, and calling it well established contradicts \"has not been able to stabilise it\"."
+     },
+     {
+      "why": "« on choisit rarement ce qui est seul à sa portée » — One seldom \"chooses\" the only thing within reach: calling this consumption a choice hides the constraints of price and time and is already a stance. The author is not asking journalists to refrain from judgement, nor saying consumers defend these products out of love of freedom."
+     },
+     {
+      "why": "« autant qu’on peut corriger ce que l’on a pensé à mesurer » — Statistical correction can only deal with factors someone \"thought of measuring\"; unrecorded ones may still distort the results. This points to an inherent limit of the method, not to miscalculations by statisticians or to volunteers lying."
+     },
+     {
+      "why": "« Tant qu’on ignore ce qui agit, on ignore ce qu’il faudrait interdire. » — She lists several possible mechanisms and concludes that as long as we do not know what is acting, we do not know what should be banned: identifying the mechanism is a precondition for useful regulation. She does not single out additives, nor deny the link (\"à supposer le lien établi\")."
+     },
+     {
+      "why": "« il prouve que le phénomène existe, non qu’il suffit à expliquer » — The result is clear but concerns twenty people over one month: it proves the phenomenon exists, not that it suffices to explain what large surveys observe over ten years. So it is neither definitive confirmation nor worthless."
+     },
+     {
+      "why": "« elle émane de ceux qui ont le moins intérêt à ce que la catégorie gagne en précision » — She admits the criticism \"is not unfounded\" but notes that it comes from those with the least interest in the category becoming more precise: the argument is valid, the motive suspect. She neither calls it baseless nor suggests dropping the category."
+     },
+     {
+      "why": "« c’est faire d’un problème de santé publique un examen de conscience » — Telling people to cook fresh vegetables every evening regardless of their hours and budget turns a public-health problem into an \"examination of conscience\", i.e. an individual fault. She does not question the benefits of vegetables or mention those who already cook."
+     },
+     {
+      "why": "« On peut ne pas tout savoir et en savoir assez pour agir » — The article stresses the limits of knowledge throughout, but ends by saying one can know enough to act without knowing everything, on prices for instance. Uncertainty is thus no excuse for inaction; the text neither calls for suspending all measures nor accuses researchers of excessive caution."
      }
     ]
    },
    "R16-3": {
     "questions": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
      {
-      "why": "« Je regrette qu’on en fasse une affaire d’idéologie. » — Cyprien regrets that the issue has become ideological. Anatole and Blandine discuss practical conditions, not the debate itself."
+      "why": "« Si elle part ailleurs dans le budget, la ville aura fait des économies, rien de plus. » — Anatole approves on condition that the money saved buys good local meat; if it goes elsewhere, the reform is merely a saving. Blandine is concerned with cooking and staff; Cyprien with what children actually eat."
+     },
+     {
+      "why": "« c’est cuisine ou pas cuisine » — For Blandine the issue is not meat or no meat but real cooking versus factory products: her daughter was served a soy patty full of additives. Anatole cares about where the meat comes from; Cyprien says both talk about what is served, whereas he worries about what is eaten."
+     },
+     {
+      "why": "« ce n’est pas une liberté, c’est un abandon » — Cyprien has seen six-year-olds take the vegetarian menu to avoid fish and then leave the vegetables, eating bread and dessert: a choice with no adult alongside is not freedom but abandonment. Neither Anatole nor Blandine discusses how children choose."
+     },
+     {
+      "why": "« On se trompe d’adversaire. » — Anatole says people have picked the wrong opponent: what ruins his fellow farmers is not a plate of lentils but the cheap imported chicken on three-quarters of the trays. Neither of the others speaks from the farming profession's standpoint."
+     },
+     {
+      "why": "« je soupçonne qu’on l’a retenu parce qu’il suffit de le réchauffer » — Blandine suspects the soy patty was chosen simply because it only needs reheating: the supposed progress is really convenience. Anatole's suspicion concerns money being diverted, not convenience; Cyprien does not question the motives behind the menu."
+     },
+     {
+      "why": "« ailleurs, elle n’en est qu’un parmi d’autres » — Cyprien distinguishes two kinds of families: for some children the canteen provides the only complete meal of the day, for others just one among several, so the same measure has unequal consequences. Neither Anatole nor Blandine differentiates between children's home situations."
+     },
+     {
+      "why": "« sans eux, mieux valait ne rien changer » — Blandine still supports the vegetarian menu but holds that without trained cooks and working hours it would have been better to change nothing. Anatole's condition concerns where the money goes; Cyprien wants adult supervision, not the abandonment of the reform."
      }
     ]
    }
@@ -51,66 +93,75 @@
    "L16-1": {
     "questions": [
      {
-      "why": "« Grave, non, mais ce n’est pas anodin. » — not serious, but not harmless. He calls for no ban and says companies have a key role."
+      "why": "« On mange plus ensuite, vers seize heures » — He specifies that one does not necessarily eat more at the time but later, around four o'clock, because the body has not really registered lunch: the effect is delayed. Eating larger portions at noon is the opposite of what he says, and \"ce que l’on sait\" shows he does not consider the effect uncertain."
      },
      {
-      "why": "« Il enregistre mal ce que l’on avale. Résultat : on termine son assiette sans s’en rendre compte et, une heure plus tard, on a de nouveau faim. » — the brain barely registers the meal and hunger returns. Slower digestion and fattier food choices are not mentioned."
+      "why": "« on redoute moins de perdre du temps que d’être vu en train d’en prendre » — He believes the employees, but notes that the time exists (forty minutes are found for a meeting with no agenda); what is missing is \"the right to take it\": people fear being seen taking a break. The obstacle is an unspoken norm, not the workload itself, and wanting shorter days is not mentioned."
      },
      {
-      "why": "« certains ont même l’impression qu’en quittant leur bureau à midi, ils seraient mal vus »"
-     },
-     null,
-     null,
-     {
-      "why": "« Au début, les salariés étaient sceptiques. » … « la plupart disaient se sentir moins fatigués en fin de journée. » — initial scepticism, later appreciated. Employees had not demanded it, the effect was not immediate, and no extension is mentioned."
+      "why": "« je les donne sans trop y croire quand ils sont seuls » — He says he gives this advice without much faith when it stands alone: asking someone to savour a dish in front of an open inbox is like asking them to read without looking at the page. Without a change of setting the advice hardly works; he neither calls it sufficient nor scientifically outdated."
      },
      {
-      "why": "« il ne s’agit pas de culpabiliser ceux qui mangent un sandwich devant leur écran de temps en temps. Ce qui compte, c’est l’habitude, pas l’exception. » — he avoids moralising about occasional lapses. He neither excuses companies nor admits his advice is hard to follow."
+      "why": "« c’est rarement le repos qui gagne du terrain » — At home nothing separates the table from the workstation, and when a boundary disappears it is seldom rest that gains ground: work encroaches on the meal. He says nothing about less varied dishes or snacking all day."
+     },
+     {
+      "why": "« On leur avait retiré une décision qu’ils n’osaient pas prendre eux-mêmes. » — The Lyon company suspended its internal messaging for an hour each midday; three months later nobody wanted to go back, and the managers who had protested most spoke of it most warmly: a collective rule made a decision they dared not make themselves. This echoes his earlier point that what is lacking is the right to take a break. Funding and management's knowledge of rhythms are not mentioned."
+     },
+     {
+      "why": "« les cadres qui avaient protesté le plus fort étaient ceux qui en parlaient le mieux » — Those who protested most later spoke best of the measure: their apparent hostility concealed a need for the break which they dared not grant themselves. This does not mean managers end up agreeing with their superiors, nor can it be generalised into \"unpopular measures are the healthiest\"."
+     },
+     {
+      "why": "« pourquoi s’asseoir vingt minutes est devenu un geste qu’il faut justifier » — He does not want listeners to retain one more instruction but to ask \"collectively\" why sitting down for twenty minutes has become something to justify: the question shifts from self-discipline to how work is organised. He is not restating simple habits, nor calling official recommendations ineffective, only saying people are already swamped by them."
      }
     ]
    },
    "L16-2": {
     "questions": [
      {
-      "why": "« tout est fait pour rassurer. » … « Pas toujours. » … « On paie surtout l’image. » — critical: the image promises more than the content. She is neither enthusiastic nor merely quoting dietitians; she did her own comparison."
+      "why": "« On achète l’idée qu’on se fait de soi au moment de le poser dans le panier. » — What people buy is the idea they have of themselves when putting it in the basket: these products sell first of all a flattering self-image. She is not saying here that they are too poor in nutrients to count as food, and gifts are not mentioned."
      },
      {
-      "why": "« J’ai comparé une quinzaine de produits en lisant les étiquettes au dos du paquet » — she read the back labels. No lab tests, no questions to manufacturers."
+      "why": "« la betterave y figurait à hauteur de l’alibi » — \"Present to the extent of an alibi\" is ironic: there is just enough beetroot to justify the name \"vegetable crisps\". She does not say colourings replace it, nor that beetroot is the main ingredient."
      },
-     null,
      {
-      "why": "« Simplement, la betterave, c’est plus vendeur. » — same nutrition, better marketing."
+      "why": "« pense se faire du bien, et s’en accorde volontiers une seconde » — The buyer of a chocolate bar knows what to expect; the buyer of an \"energy\" bar thinks it is good for him and readily allows himself a second: the illusion removes self-restraint. The sugar content is the same, not markedly higher, and she says the price is not what bothers her most."
      },
-     null,
-     null,
-     null,
      {
-      "why": "« une pomme et une poignée d’amandes, sans emballage brillant, font souvent un excellent goûter. » — a healthy snack needs no marketing. She says nothing about fibre/protein ratios or about fresh food always being cheaper."
+      "why": "« « sans sucres ajoutés » est rigoureusement exact pour un jus qui en contient naturellement autant qu’un soda » — The claim is regulated and manufacturers comply to the letter; yet it is \"strictly accurate\" for a juice containing as much natural sugar as a soda, and still misleads. So it is not unregulated (that applies to \"naturel\" and \"authentique\"), nor does an accurate claim effectively protect the buyer."
+     },
+     {
+      "why": "« L’affichage reste facultatif » — Display is optional and it is mostly well-rated products that carry the logo: the implication is that poorly rated ones simply leave it off and escape comparison. She does not say manufacturers improved their recipes, nor mention costs for small brands."
+     },
+     {
+      "why": "« Une pizza bien classée reste une pizza. » — The score compares products within the same family: a well-rated pizza is still a pizza, and the logo is \"a reference point, not a licence for a second helping\". She does not say the score depends on portion size or is awarded by the brands themselves."
+     },
+     {
+      "why": "« un travail de vérification qu’un étiquetage loyal devrait lui épargner » — She admits the advice is irritating: it places on the customer, standing between two shelves, a checking job that honest labelling should spare him; yet \"for the time being I have no better one\". She maintains it for want of anything better, without claiming it makes regulation superfluous or withdrawing it."
      }
     ]
    },
    "L16-3": {
     "questions": [
      {
-      "why": "« Objectif affiché : améliorer l’alimentation des patients tout en soutenant l’agriculture locale. » — one expense serves health and local farming. It provides baskets, not just information, and targets low-income diabetic or overweight patients, not large families."
+      "why": "« une subvention aux producteurs locaux déguisée en mesure de santé » — The opposition sees \"a subsidy to local producers disguised as a health measure\": health is the wrapping, support for market gardeners the real aim. Nothing is said about criticism of income thresholds or excessive cost."
      },
      {
-      "why": "« si les résultats sont encourageants, l’opération pourrait être étendue aux communes voisines » — baskets are « payés au prix du marché », and the priority group is already defined."
+      "why": "« Il ne portera pas sur le nombre de paniers distribués » — The assessment will look not at the number of baskets handed out but at changes in beneficiaries' blood sugar: what counts is the real effect on patients, not the scheme's level of activity. No fear of low take-up is expressed, and the neighbouring town is simply waiting for the results."
      },
      {
-      "why": "« l’on nous explique que c’est notre faute » … « Il y a du vrai. Mais je voudrais défendre un instant le consommateur » — partly granted, but trade rules weigh more; canteens and trends are not mentioned."
+      "why": "« Qui écarte les carottes tordues avant même qu’elles n’arrivent en rayon ? » — The three questions (three-for-two offers, premature dates, rejected crooked carrots) all point to sellers: part of the waste is organised before purchase. But she first concedes \"il y a du vrai\", so she does not clear consumers entirely, and she makes no specific demand for date reform."
      },
      {
-      "why": "« Une bonne partie du gaspillage est décidée bien avant notre cuisine » — the rhetorical questions point at retailers and producers; she does not demand that dates be abolished."
+      "why": "« Elles ont tout intérêt à ce que nous regardions notre réfrigérateur plutôt que leurs entrepôts. » — She \"simply notes\" that the workshops are funded by supermarket chains, which have every interest in our looking at our fridge rather than their warehouses: the workshops divert attention. She says she has nothing against the recipes themselves, and the audience is not discussed."
      },
      {
-      "why": "« ils laissent croire que le problème se règle avec des recettes. Il se réglerait plus vite en changeant deux ou trois règles du commerce » — she finds them « sympathiques » and even learned a stale-bread cake there."
+      "why": "« pour payer moins, les fabricants ont réduit d’un cinquième le sucre de leurs boissons » — Sales hardly fell, but manufacturers cut sugar by a fifth in order to pay less: the tax worked on producers, not, as expected, on buyers' behaviour. Neither tax revenue nor a shift to fruit juice is mentioned."
      },
      {
-      "why": "« Le sucre a souvent été remplacé par des édulcorants, dont on connaît mal les effets à long terme » — sales fell only slightly, and manufacturers did cut sugar by a fifth."
+      "why": "« on a changé la recette, pas l’habitude » — Sugar was often replaced by sweeteners and the drinks taste just as sweet: the recipe changed, not the habit, so the taste for sweetness that was the real target remains. He does not say sugar was reintroduced, nor mention price rises."
      },
      {
-      "why": "« que l’argent récolté serve à rendre les fruits et les légumes moins chers » — otherwise the tax mainly hits modest families; banning sweeteners or consulting manufacturers is not his condition."
+      "why": "« c’est une amende infligée à ceux qu’on prétend protéger » — These items are bought mainly by low-income households; if the proceeds do not lower the price of fruit and vegetables, the tax is a fine imposed on those it claims to protect. His reasoning is about fairness, not about manufacturers getting round the tax, and fruit growers are irrelevant."
      }
     ]
    }

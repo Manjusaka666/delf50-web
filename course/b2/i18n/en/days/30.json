@@ -10,25 +10,81 @@
    "R30-1": {
     "questions": [
      {
-      "why": "« Les villes sont en première ligne. » … « Depuis quelques années, une autre approche s’impose : transformer l’espace urbain pour qu’il chauffe moins. » — how cities adapt to more frequent heat. Emergency plans are only a part, and global causes are not analysed."
+      "why": "« Ce qui relevait de l’accident entre dans le calendrier » — heat once seen every ten years will return every other summer: the exception becomes the norm, and the word loses its meaning as an exception. The author neither blames the media for overusing the term nor says climatologists plan to drop it."
      },
      {
-      "why": "« Ce qui relevait autrefois de l’exception devient la règle : selon les climatologues, des épisodes comparables se produiront un été sur deux d’ici le milieu du siècle. » — the exceptional becomes ordinary. Not a new record every summer, nor countryside as hot as cities."
+      "why": "« un organisme qui ne peut redescendre en température aborde le lendemain déjà entamé » — the danger lies less in afternoon peaks than in nights that no longer cool, leaving the body unable to recover. The text does not say nights are hotter than days, nor that victims die in their sleep."
+     },
+     {
+      "why": "« évacuer les passagers sans réparer le navire » — the author first grants that these measures save lives every summer, then uses the image to say they deal with consequences without changing what makes the city overheat. He does not say they come too late, nor compare costs."
+     },
+     {
+      "why": "« rejettent dans la rue la chaleur qu’ils retirent des appartements » — the aside notes that air conditioners cool flats by expelling heat into the street: an individual remedy worsens the collective problem. It says nothing about the cost of air conditioning or about comparing trees’ water needs with appliances’ energy use."
+     },
+     {
+      "why": "« Les chiffres font de bons communiqués » — the ironic remark, followed by the statement that they make less good policies, shows the author thinks the figures serve publicity rather than results. He is not praising ambitious targets, nor doubting the accuracy of the count."
+     },
+     {
+      "why": "« seulement des arbitrages » — there is no ready-made recipe, only trade-offs: each solution has a cost or drawback (slow-growing, thirsty trees; dazzling pale surfaces) to be weighed. He does not say the solutions do not work, nor that simply combining them settles the matter."
+     },
+     {
+      "why": "« c’est-à-dire rarement là où ils manquent le plus » — trees go first where there is space and residents to demand them, which is seldom the hottest, poorest districts: improvements tend to benefit the areas least in need. Nothing says poor residents oppose planting, nor that elected officials deliberately exclude dense districts."
+     },
+     {
+      "why": "« c’est la ville qui la fait à sa place » — heat itself does not discriminate; the way the city is built does, through density, greenery and housing quality. Inequality thus stems from planning choices, not fate. The text says precisely that districts are not equally affected, and relief is never mentioned."
      }
     ]
    },
    "R30-2": {
     "questions": [
-     null,
-     null,
-     null,
-     null,
      {
-      "why": "« Face à des drames lointains et innombrables, sur lesquels nous n’avons aucune prise, la réaction la plus naturelle n’est pas la révolte, mais l’accablement. Le monde paraît trop vaste et trop abîmé pour qu’un individu y change quoi que ce soit. » — resigned powerlessness. Not revolt, nor new curiosity."
+      "why": "« un silence s’installe » — asked what they did for the causes that outrage them, these people fall silent; the author answers for them with irony, implying that keeping informed has become the excuse for doing nothing. He is not genuinely excusing them, and the opening praise is itself ironic."
      },
-     null,
      {
-      "why": "« À un signe simple : lorsque ce que l’on apprend ne modifie plus rien de ce que l’on fait. » — when information no longer affects our actual choices. Not reading time or memory."
+      "why": "« j’ai longtemps vécu de la même illusion » — he admits he too long mistook knowing for the beginning of action, placing himself among those he criticises and so avoiding a lecturing stance. He does not withdraw the criticism, which he goes on to develop, and far from never following the news he shared the same habit."
+     },
+     {
+      "why": "« tient lieu de l’engagement qu’elle aurait dû déclencher, et nous en dispense » — the emotion that should lead to commitment replaces it: having been moved and having shared the article, one feels the duty is done and does nothing more. The point is neither that emotion grows dull nor that it prompts rash action; it prompts none."
+     },
+     {
+      "why": "« Ce n’est pas seulement notre attention qui s’y disperse » — the author says the harm goes beyond scattered attention: by putting a famine and an actress’s wedding on the same level, moving in ten minutes from horror to trivia, the feed quietly teaches that none of it calls on us. He discusses neither memory nor factual accuracy."
+     },
+     {
+      "why": "« une résignation polie » — the question is not the author’s own: he mimics the tone of polite resignation to mock the convenient excuse of helplessness. He does not share that discouragement, since he goes on to propose things to do, and he is not asking the reader for answers at this point."
+     },
+     {
+      "why": "« il existe un seuil au-delà duquel l’information cesse d’éclairer » — the paragraph forestalls a misreading: he is not praising ignorance, since democracy needs informed citizens; his target is consumption beyond a threshold. He does not defend those who stop reading the press (he criticises them), nor concede that his thesis endangers democratic debate."
+     },
+     {
+      "why": "« Cette information-là n’est pas une connaissance » — following a ministerial crisis hour by hour changes nothing we do; it is entertainment that passes for civic duty, so its consumer feels virtuous. The author denies it is knowledge, so it is not more instructive; and he says it passes for a duty, not that it is one."
+     },
+     {
+      "why": "« pèse plus lourd pour ces douze familles que tous les éditoriaux que j’ai lus sur la crise du logement » — he concedes that his own editorials matter less to those twelve families than the neighbourhood association’s practical help: he applies his criticism to himself. He neither complains of too few readers nor announces he will stop writing."
+     }
+    ]
+   },
+   "R30-3": {
+    "questions": [
+     {
+      "why": "« une liberté qui ne couvre que les plaisanteries réussies n’en est pas une » — Quitterie defends the joke precisely because she did not find it funny: a freedom is real only if it also covers what displeases. Raoul holds that this freedom never extended to keeping a job; Séverine does not discuss whether the principle holds, only how the decision was made."
+     },
+     {
+      "why": "« comme elle l’avait choisi le jour où elle l’a engagé » — for Raoul, a station parting with a columnist is not censoring: it chooses who speaks in its name, the same choice it exercised when hiring him. Séverine grants the employer’s right but draws no such parallel and stresses the haste of the decision; Quitterie opposes the sanction."
+     },
+     {
+      "why": "« ce n’est pas exercer un droit, c’est céder à une foule » — Séverine concedes the employer is within its rights, then objects that deciding in twenty-four hours, under pressure from social networks and without hearing the person, is flawed in its manner. Raoul affirms the right without questioning the procedure; Quitterie rejects the sanction altogether."
+     },
+     {
+      "why": "« se moquer de ceux qui n’ont pas de micro pour répondre » — Raoul distinguishes mocking power from mocking those who cannot answer back: courage in one case, an easy target in the other; what matters is the balance of power. Séverine also thinks a phrase’s meaning varies, but according to setting and audience, not strength; Quitterie makes no such distinction."
+     },
+     {
+      "why": "« Qu’on réplique à l’humoriste, qu’on le siffle, qu’on change de station » — the responses Quitterie lists all belong to the audience: answering back, booing, switching station; what she rejects is punishment by the institution. Raoul thinks the station is fully entitled to decide; Séverine too grants the employer’s right."
+     },
+     {
+      "why": "« sur une antenne du matin qu’on subit en famille » — Séverine contrasts a paying theatre audience with a morning broadcast a family merely happens to hear: whether listeners chose to be there changes what the same sentence means. Raoul mentions the audience too, but stresses its size and the weakness of the targets; Quitterie does not consider the setting."
+     },
+     {
+      "why": "« une société qui punit ses bouffons finit par ne plus entendre que ses notables » — Quitterie holds that a society punishing its jesters ends up hearing only its notables: silencing those who disturb leaves the floor to the established. Raoul thinks the station may choose who speaks in its name; Séverine worries about the haste of the decision, not about who is left to speak."
      }
     ]
    }
@@ -37,57 +93,72 @@
    "L30-3": {
     "questions": [
      {
-      "why": "« Je ne suis pas sûr que ce soit la priorité, alors que certains quartiers n’ont même pas de bus après 20 heures » — he also complains that taxpayers will pay; tourists and fares are not mentioned."
+      "why": "« En semaine, quand je vais travailler, je continuerai de payer » — she supports the measure but notes it applies at weekends when buses run empty, while she will still pay on working days: free travel was placed where it costs least, not where it would help most. She does not say motorists will benefit, nor ask that it be limited to people without cars."
      },
      {
-      "why": "« ça ne suffira pas à convaincre les gens de laisser leur voiture au garage » — crowding is the last woman’s worry, taxes the second speaker’s."
+      "why": "« On nous fait un cadeau avant de nous fournir l’essentiel » — he recalls that someone always pays for what is free, but his criticism is about order of priorities: his district has no bus at all after eight in the evening, yet a gift comes first. He does not reject tax-funded transport, and he wants evening buses to exist, not to be free."
      },
      {
-      "why": "« ils ne savent pas toujours comment rentrer. Avec des bus gratuits, je serai plus tranquille » — visiting a daughter is what the first speaker said."
+      "why": "« ils en ont envie et qu’ils n’en ont plus l’occasion » — he reports the common claim that people no longer listen, then gives his own view: they want to but lack the opportunity, since on a screen one answers a sentence, not a person. The problem lies in the conditions of exchange, not in a lost taste for discussion or an inborn aggressiveness."
      },
      {
-      "why": "« Sur un écran, on répond à une phrase, pas à une personne » — he thinks people want to talk but lack the opportunity."
+      "why": "« Cela fait mieux que les calmer » — restating the other’s words does more than calm things down: sometimes the disagreement turns out to be about a word, and where it remains it becomes clearer. He says explicitly he does not seek agreement, so compromise is not the aim, and the rule is not meant to shorten exchanges."
      },
      {
-      "why": "« Il est difficile d’insulter quelqu’un qui vous regarde » — he says « Je ne cherche pas à mettre les gens d’accord »."
+      "why": "« Regardons pourtant d’où viennent ces nouveaux voyageurs » — the mayors read doubled ridership as proof that car use is falling, a view he merely reports; he points out that most new passengers used to walk, cycle or stay home, so the rise alone says nothing about a shift from cars. He does not question the figures, nor aim to prove people have stopped walking."
      },
      {
-      "why": "« Je cherche à ce qu’ils sachent exactement sur quoi ils ne le sont pas » — half the disagreements are about a word; agreement is not the aim."
-     },
-     {
-      "why": "« la plupart marchaient ou roulaient à vélo, ou ne se déplaçaient pas du tout. Très peu ont renoncé à leur voiture » — so the goal of emptying roads is not met."
-     },
-     {
-      "why": "« La gratuité n’est ni une bonne ni une mauvaise idée. C’est une réponse, dont il faudrait d’abord préciser la question » — in a small town it is « indolore », so it is not always too expensive."
+      "why": "« Une mesure sociale honorable a été vendue comme une mesure écologique » — he thinks free buses achieve something real by letting older people and penniless teenagers travel more; the trouble is that the measure was sold as environmental and will be judged on ground where it must disappoint. He explicitly refuses to call it a failure, and says its effect is social, not ecological."
      }
     ]
    },
    "L30-1": {
     "questions": [
      {
-      "why": "« Oh, moi, c’est la radio » … « Moi, honnêtement, tout passe par les réseaux sociaux. » … « je ne m’informe presque plus. » — a variety of habits. Not general distrust, and the retired couple still read the paper daily."
+      "why": "« Ce n’est peut-être pas tout à fait la même chose » — she says she trusts the radio, then corrects herself: she trusts it because she has no time to check, which is not quite trust. She neither claims radio is the most reliable medium nor says it has misled her."
      },
      {
-      "why": "« on ne peut pas trafiquer une voix aussi facilement qu’une photo… enfin, je crois. » — she immediately hedges. She listens every morning and cites no errors."
+      "why": "« On nous dit crédules, nous, les jeunes » — with the example of his grandfather forwarding messages he would not have believed at twelve, he turns the charge of gullibility back on the older generation. He is not saying his family uses the same channels, nor that social networks are mostly accurate; he himself says anyone can publish anything."
      },
      {
-      "why": "« Je ne crois pas qu’on soit plus naïfs que nos parents, contrairement à ce qu’on dit. » — he rejects the idea that young people are more gullible. Frequency is not discussed, and he follows journalists."
+      "why": "« c’est moins pour apprendre des nouvelles que pour savoir ce qui se passe chez nous » — the husband qualifies his wife’s answer: they mainly read the local pages, which offer what nothing else does, the rest having been heard already. They do not use the paper to go deeper into international news, and it still gives them something unavailable elsewhere."
+     },
+     {
+      "why": "« Il faut espérer qu’ils ne fassent pas comme moi » — she relies on others to tell her about serious events, so she admits her withdrawal only works if not everyone does the same. She does not advise others to imitate her, quite the opposite, nor does she say the media exaggerate; only that too much bad news cost her sleep."
+     },
+     {
+      "why": "« ce n’est même pas ce qu’il y a dedans » — she says explicitly that what appeals to her is not the content but the fact that it ends, whereas an hour of scrolling leaves her unable to say what she learned. So it is neither the quality of the explanations nor a wish to avoid thinking."
+     },
+     {
+      "why": "« Je râle, mais je lis » — he resents the media all covering the same thing and dropping it three days later, yet he asks where those who claim to do without journalists get their information: he criticises their habits, not their necessity. He has not stopped believing the papers, and makes no comparison with journalists of the past."
+     },
+     {
+      "why": "« Je me repose sur les autres, en somme » — several speakers see the limits of their own practice: the nurse realises her trust is just lack of time to check, the lady admits she relies on others, the young woman admits scrolling teaches her nothing. None shows radical distrust of the media, and few are satisfied without reservation."
      }
     ]
    },
    "L30-2": {
     "questions": [
      {
-      "why": "« Aujourd’hui, je voudrais défendre un droit menacé : celui de ne pas avoir d’avis. » — legitimising suspended judgement. She does not attack indifference or promote family debates."
+      "why": "« d’ignorance dans le meilleur des cas, de complicité dans le pire » — saying one does not know is taken as an admission: of ignorance at best, of complicity at worst, that is, of secretly siding with someone. The answer is thus neither respected nor tolerated; it arouses suspicion."
      },
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
      {
-      "why": "« Ce n’est pas de la lâcheté. C’est, à mon sens, la forme la plus honnête de l’esprit critique. » — lucid caution, not evasion. Not a clever dodge or excessive modesty."
+      "why": "« on finit par ne plus sentir la différence » — reacting and reflecting are two different acts, but reaction resembles reflection so closely that people believe they have thought. She does not say a first reaction helps reflection, still less that quick reaction shows one is well informed."
+     },
+     {
+      "why": "« Trois lignes bien senties, reprises des centaines de fois » — the hasty comment was shared hundreds of times, the correction read by eleven people including her mother: with self-mockery she shows a correction reaches a tiny fraction of those the error reached. Nothing is said about who blamed her, and the original message circulated widely."
+     },
+     {
+      "why": "« aurait dit la seule chose exacte de la soirée ; on ne le réinviterait pas » — the guests are specialists in none of the three topics yet never hesitate; whoever admitted ignorance would say the only accurate thing of the evening and not be invited back. The system rewards confidence and punishes honesty. Guests are not chosen for expertise, and viewers’ demands are not mentioned."
+     },
+     {
+      "why": "« Ce que je conteste, ce n’est pas la parole, c’est son obligation » — she affirms that everyone may, even must, speak about what they know at first hand; what she rejects is the requirement to take a stand on everything. She does not reserve speech for experts, since the nurse and the farmer are ordinary people, nor ask everyone to keep quiet while a controversy lasts."
+     },
+     {
+      "why": "« comme on tient un parapluie dans l’entrée » — likening a position to an umbrella kept by the door mocks the idea of ready-made opinions on everything. She is not saying an opinion shields one from criticism, nor recommending preparation; ready-made positions are exactly what she objects to."
+     },
+     {
+      "why": "« Vous verrez un léger froid s’installer » — she admits the answer will cause a slight chill but considers the price small and worth paying. She does not say others will be relieved; she explicitly denies it is evasion, and does not suggest giving it up."
      }
     ]
    }
