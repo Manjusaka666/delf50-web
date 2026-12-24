@@ -13,16 +13,16 @@
       "why": "« avant qu’elle ait commencé » — Where people wait weeks for imaging and whole areas lack specialists, the time-saving argument weighs so much that it tends to close the discussion before it starts: urgent need may stifle scrutiny of the reservations. The author does not say the benefits dispose of the objections, nor that authorities refused a debate."
      },
      {
-      "why": "« moins sûr devant ceux d’un hôpital rural » — Software trained on a big university hospital’s patients may be less reliable with a rural hospital’s older patients examined on other machines: reliability is not guaranteed outside the training population. Ageing equipment and a restriction to common diseases are not mentioned."
+      "why": "« moins sûr devant ceux d’un hôpital rural » — software depends on the images it learnt from: with older patients and other machines it may do less well, so impressive study results cannot simply be carried over elsewhere. The author does not suggest images were picked to flatter it, and what matters is how representative they are, not how many there are."
      },
      {
-      "why": "« Rien, dans ses résultats, ne permettait de le soupçonner. » — The algorithm scored remarkably well while relying partly on the brand of the portable machine used for the sickest patients: it guessed where the image came from, and nothing in its results betrayed this. The example is not about too few images with obvious errors, nor about a manufacturer skewing results."
+      "why": "« sur la marque de l’appareil portatif utilisé au lit des malades les plus graves » — the portable machine is used for the sickest patients, so the program recognised the equipment rather than the lungs, yet its accuracy raised no suspicion: right answers for the wrong reason. It did not overlook the gravest cases, which supplied its clue, and nobody is said to have tuned it in favour of a brand."
      },
      {
       "why": "« dans une proportion qui les a eux-mêmes surpris » — Seasoned radiologists followed deliberately wrong suggestions to a degree that surprised them: the lapse in vigilance works unnoticed, even in those who think themselves immune. The text shows experience is no protection and does not question the experiments."
      },
      {
-      "why": "« il affiche » — She can ask a colleague why he sees a lesion where she sees none; the software does not discuss, it merely displays. She is not comparing error rates, nor raising legal liability at this point."
+      "why": "« il arrive que l’un de nous deux change d’avis » — that one of them sometimes changes his or her mind shows that each must give reasons; the software merely displays, without explaining or being persuaded, so it is no real second reader. She does not present these disputes as rivalry or wasted time: they are exactly what the machine lacks."
      },
      {
       "why": "« que je n’ai plus tout à fait rédigés » — The danger, she says, is not being replaced but continuing to sign reports she no longer quite writes: a signature turned formality over a judgement no longer exercised. She explicitly sets aside replacement and does not mention needless examinations."
@@ -41,10 +41,10 @@
       "why": "« j’observe cet enthousiasme avec le sentiment de quelqu’un » — After thirty years as a geriatrician he looks at the brochure like someone who has actually been to the country: his knowledge of great age is less flattering than the promises. He does not say he once shared the enthusiasm, nor accuse promoters of knowingly overstating results."
      },
      {
-      "why": "« c’est que l’on fasse de la durée le but » — He clears up a misunderstanding: if dementia or arthritis can be delayed he will be the first to prescribe; what he rejects is making length of life the goal. He raises neither private versus public research nor doubtful treatments."
+      "why": "« Si l’on parvient à retarder la démence ou l’arthrose, je serai le premier à prescrire. » — by saying he would be the first to prescribe a drug delaying dementia, he keeps readers from dismissing him as an enemy of progress and clears the way for his real target, length of life as a goal. He expressly denies finding nobility in illness, and after thirty years in the field he claims every right to judge."
      },
      {
-      "why": "« sans dire lesquels » — Life expectancy rose by some thirty years in a century while disability-free life expectancy rose far more slowly, so a growing share of the gain is spent in dependency; promising twenty more years without saying which ones says nothing of their quality. The image is not about cost or regional inequality."
+      "why": "« L’espérance de vie sans incapacité, elle, a progressé bien plus lentement. » — a top-floor flat sold without a word about the lift hides what makes it hard to live in. Since years free of disability have grown far more slowly, what is concealed is the condition in which the extra years will be spent. Price is not the point, and unequal access is a separate objection raised in the next paragraph."
      },
      {
       "why": "« par des moyens connus et peu coûteux » — The thirteen-year gap comes from housing, work, diet and access to a doctor, not genes; so we already know how to lengthen millions of lives by known, cheap means and do not. He is not assessing genetic research or accusing researchers of indifference."
@@ -53,10 +53,10 @@
       "why": "« Supposons donc le succès complet » — He answers “perhaps”, then assumes complete success and asks what a society living to a hundred and twenty would be like: the criticism shifts to the consequences of success itself. He cites no innovations that failed to spread, nor claims lower prices would widen inequality."
      },
      {
-      "why": "« il faut que les maîtres s’en aillent » — Only when the masters go are the ideas they fought finally examined, and the author extends this to society: one where nobody makes way is not livelier but older. The formula is not about ageing scholars failing to keep up or theories recognised after their author’s death."
+      "why": "« Une société où l’on ne cède plus la place n’est pas plus vivante ; elle est plus vieille. » — the author uses this grim joke to show why people must make way: as long as established figures stay, new ideas are held back, and a society of the very old would stagnate likewise. It neither praises scholars' late work nor claims that discoveries cost pioneers their lives."
      },
      {
-      "why": "« c’est ce qui la précède » — Patients fear not the end but what comes before it: staying at home, not suffering, recognising grandchildren, not being a burden. We largely know how to meet these requests, yet fund them worst. The author neither sees resignation in them nor says they exceed what the system can offer."
+      "why": "« Presque aucun ne me demande de vivre plus longtemps. » — patients want to stay at home, not to suffer, to recognise their grandchildren; hardly any asks for more years. Set against the billionaires of the opening, this shows that the laboratories answer a wish the old do not express. He blames no families, and he regards these requests as reasonable and achievable, not as ignorant resignation."
      },
      {
       "why": "« où va l’argent, et l’admiration » — He does not ask for laboratories to close, only that we look where money and admiration go: to the dream of not ageing rather than an old lady’s unhurried morning wash. He is not criticising carers’ training or old people’s loneliness."
@@ -72,7 +72,7 @@
       "why": "« ce qui m’inquiète davantage, rassurées » — Zacharie worries more about those the reports reassure: a negative result mostly means nobody looked, and he saw a woman give up her mammograms. Ysaline’s result was positive, and Albane does not address this."
      },
      {
-      "why": "« deux auraient préféré ne jamais le savoir » — Albane’s aunt learnt she carried the gene of an incurable disease, so her three children learnt they had a one-in-two chance of inheriting it, and two would rather never have known. Ysaline speaks only of her own right, and Zacharie of how the tested person reads results."
+      "why": "« deux auraient préféré ne jamais le savoir » — through her aunt’s test, three children were forced to learn they might inherit an incurable disease, and two would rather not have known: one person’s right to know infringes on others' right not to. Ysaline defends only her own right; Zacharie accepts that right and questions the quality of the results."
      },
      {
       "why": "« je ne suis pas sûre que ce soit lui le client » — Albane hints that although her cousin paid sixty euros, the real value lies in the genetic file the company keeps, so the true customer may be someone else. Neither Ysaline nor Zacharie discusses the data’s commercial value."
@@ -81,13 +81,13 @@
       "why": "« Ysaline a eu de la chance » — For Zacharie, Ysaline’s result was both accurate and actionable, whereas most are neither, so her case cannot stand for the rest. Ysaline argues precisely from her own experience, and Albane turns to other people."
      },
      {
-      "why": "« je suis suivie pour trente ans » — To the objection about anxiety, Ysaline replies that she was anxious for three weeks and is monitored for thirty years. Zacharie stresses the danger of misreading, and Albane the consequences for relatives."
+      "why": "« j’ai été angoissée trois semaines, et je suis suivie pour trente ans » — Ysaline grants that she went through the anxiety people warn about, but sets it against decades of monitoring: the objection is true and yet proves nothing. Zacharie speaks of the people he receives, Albane of her relatives; neither is defending a choice of their own."
      },
      {
-      "why": "« un chiffre livré sans personne pour le traduire » — Zacharie does not dispute the right to know; he disputes calling a figure delivered with nobody to interpret it knowledge. Ysaline holds that reading one’s own cells needs no permission, and Albane is concerned with relatives and the file’s fate."
+      "why": "« Je ne conteste pas le droit de savoir. » — Zacharie accepts the right to know but thinks what is sold, a figure nobody explains, does not deserve the name of knowledge: he backs the principle and rejects the product. Ysaline defends the freedom and is happy with the product; Albane criticises its effects on relatives and the fate of the data without affirming that right."
      },
      {
-      "why": "« peut être rachetée demain » — Albane notes that the file remains and the company holding it may be bought tomorrow by anyone, under terms nobody has read. Neither Ysaline nor Zacharie raises data retention."
+      "why": "« L’entreprise qui le détient peut être rachetée demain, par qui voudra » — Albane notes that the company may change hands, so nobody can guarantee what a new owner will do with the data, and present assurances are worth little. Zacharie complains of figures left unexplained, Ysaline claims the right to read her own genes; neither mentions the future of the file."
      }
     ]
    }
@@ -96,53 +96,53 @@
    "L48-3": {
     "questions": [
      {
-      "why": "« exposés par un cousin négligent » — The hackers did not breach the servers; they used passwords stolen elsewhere and then the feature listing genetic relatives, so careful customers were exposed by a careless cousin. The report says the servers were not entered and does not claim most passwords were weak."
+      "why": "« sous une belle étiquette calligraphiée qui parlait de crocodile » — the fossil came not from a dig but from the museum’s own drawer, under a handsome and mistaken label: because it was thought to be identified, nobody looked again. The report says no expedition was needed, and nothing suggests that scholars fear novelty."
      },
      {
-      "why": "« on ne change pas de génome » — The association points out that a password can be changed but a genome cannot: the advice repairs nothing of what was exposed. It does not say hackers changed passwords, and the point here is not who bears the cost."
+      "why": "« il mentionne aussi, à la dernière ligne, une stagiaire » — the intern made the find, yet the statement praises the excellence of the scientific teams and mentions “une stagiaire” in the last line without a name: the juxtaposition quietly mocks an institution taking the credit. Nothing suggests she is being shielded, and the museum announces the species officially, so it has no doubts."
      },
      {
-      "why": "« de préparer sa communication » — According to the association the company waited five weeks to tell customers so as to prepare its public message: image before customers’ interest. It attributes the delay neither to a complex inquiry nor to a request from the authorities."
+      "why": "« dites-moi plutôt qui les ouvrira » — with four hundred thousand items, two curators and a third requested for years, he turns a question about hidden wonders into one about who will open the drawers: a complaint about staffing. He does not say known items matter more, nor that visitors will decide anything."
      },
      {
-      "why": "« vous ressemblez aux clients actuels de l’entreprise qui se disent italiens » — “Thirty per cent Italian” only means you resemble the company’s current customers who call themselves Italian; another company has another reference base, hence other ancestors. She does not accuse firms of falsifying, nor say origins are too mixed to measure."
+      "why": "« ils vous donneront la classe, le nom du professeur et la phrase exacte » — remembering the class, the teacher and the very words points to a wounding remark that convinced them they were hopeless, which is why she blames nobody. The details are not there to praise their memory, and the joking is only the surface: let them talk a little and something else appears."
      },
      {
-      "why": "« on la leur livre comme un colis » — She does not say the truth should have been hidden, since some had always sought it; the problem is that it is delivered like a parcel with nobody to talk to afterwards. So she neither defends secrecy nor doubts the accuracy of kinship results."
+      "why": "« ah non, mais ça, ce n’est pas des maths » — she works out a discount in her head at once and immediately says it is not maths: whatever she can do cannot, in her eyes, count, and so her poor opinion of herself survives. She does not question the teacher’s sincerity, and no harder calculation is ever put to her."
      },
      {
-      "why": "« sans que personne en ait débattu » — Rules on access to origins, adoption and gamete donation were debated for years, and these tests have made them obsolete without any debate. She neither calls for a parliamentary debate nor mentions families giving up adoption."
+      "why": "« les élèves me soupçonnaient d’être née avec la réponse » — three boxes of false trails show that even a mathematician gets there through many errors; the pupils' silence reveals they thought the answer was inborn. This undermines the myth of a gift instead of supporting it, and she says she has nothing against games or screens."
      },
      {
       "why": "« chacun est reparti en le pensant toujours » — Everyone left thinking what they thought on arrival, experts answered questions nobody asked, and applause went to the loudest; saying the report will call this a consultation is ironic. He is neither indulgent nor accusing organisers of screening speakers."
      },
      {
-      "why": "« et celles-là n’ont rien appris » — He concedes that twenty-five people represent nobody, but notes that three hundred people free on a Tuesday evening represent nobody either, and they learnt nothing. So he neither denies the objection nor makes the experts’ competence the key point."
+      "why": "« vingt-cinq personnes ne représentent personne. C’est vrai. » — he grants that twenty-five people are not representative, then points out who could not come on a Tuesday evening: the three hundred were a selection too, so the reproach applies equally to the public meeting, while the small group at least thinks. The experts were on the platform, and he does not propose restricting the draw to working people."
      }
     ]
    },
    "L48-1": {
     "questions": [
      {
-      "why": "« par courriel, entre deux publicités » — The patient had already seen a notary and considered resigning, yet the result arrived on a Sunday evening by e-mail between two adverts: the gravity of the news clashes with the casual delivery. Her point is not the hour chosen, nor that the patient overreacted to something trivial."
+      "why": "« Les jours où je suis pressée, ils marchent moins bien. » — the drugs are identical; only the time she spends explaining differs, so part of the effect comes from the way care is given, and the placebo effect is at work in real medicines too. Since the boxes are the same, neither a wrong prescription nor uneven quality can be the cause."
      },
      {
-      "why": "« était une statistique » — The variant makes the disease more likely, not certain: many carriers die very old without it. The patient read a statistic as a diagnosis. The variant was real and did concern that disease, so she mixed up neither reports nor illnesses."
+      "why": "« Son chef lui a dit qu’il l’attendait le lundi à sept heures. » — hearing that sugar brought relief, the boss concludes the pain was not real and orders him back, though twenty years on building sites did damage his back. The story shows the harm done by calling such pain imaginary. She does not claim the pill made him fit for work, and the boss’s quarrel is with the pain, not with his taking part in a trial."
      },
      {
-      "why": "« que ferez-vous de la réponse » — In hospital the main work precedes the blood sample: what do you want to know, and what will you do with the answer? For a disease that can be neither prevented nor cured, many people, on reflection, prefer not to know. She mentions neither family history nor legal conditions."
+      "why": "« ces huit mois, nous les avons cherchés longtemps » — the granules did calm her, so she came eight months later, and that lost time could not be made up: relief masked an illness that was advancing. The granules themselves did not worsen it, the delay did, and the delay was hers, not a waiting list."
      },
      {
-      "why": "« c’est pouvoir s’en servir » — She has no nostalgia for doctors who decided for patients and takes this right seriously: access to information is not receiving it but being able to use it. So she neither rejects the right nor calls it a sales pitch."
+      "why": "« me voilà obligée de chercher un autre argument » — refusing on moral grounds spared her further thought; since honest trials also work, that reason is gone, but she looks for another one, so she still does not prescribe, as her refusal to the builder at the end confirms. The trials show precisely that lying is not necessary."
      },
      {
-      "why": "« Tout cela dit : nous savons. » — Percentages to one decimal place, coloured gauges, red and green all say “we know”, whereas for most common diseases genetics knows very little: the layout conveys a certainty the science does not support. She is not saying reports are too technical or discussing company spending."
+      "why": "« il n’existe aucune case où je puisse l’inscrire » — what works is the half hour spent around the box, yet the hospital’s records have no place for it: such care is neither counted nor recognised. The pretty packaging refers to a future seller, not to the hospital, and her complaint is not that there are too many forms but that they leave out what matters."
      },
      {
-      "why": "« rien n’est prévu pour ceux qui les ont faits » — The parcel arrives and she knows of no prosecution; a ban nobody enforces hardly protects anyone, and since these tests are supposed not to exist, nothing is provided for those who took them. She neither calls for stricter enforcement nor credits the ban with deterrence."
+      "why": "« cette liste, je la lui dois » — reading out side effects can bring them on, yet she owes patients the information; turning one in ten into nine out of ten keeps the figure honest without creating fear. She hides nothing, as her remark that the sum is right makes clear, and she still uses numbers, merely from the other side."
      },
      {
-      "why": "« je sais ce qu’il ne dit pas » — The variant was confirmed and the result is the same as three months earlier, but she now understands what it does not say, so she did not resign. The second analysis did not overturn the first, and she does not say she has stopped thinking about the disease."
+      "why": "« Au bout d’une demi-heure, il s’est levé » — she refuses the sugar pills but listens for half an hour, and the back feels better: this is the half hour around the box she spoke of. She has already explained that such pain is real, so it was not feigned, and he leaves relieved rather than giving up on treatment."
      }
     ]
    },
@@ -152,22 +152,22 @@
       "why": "« en faisant comme si elle ne servait à rien » — He grants the method’s successes at once because it cannot be honestly discussed as if it were useless: the debate is a real trade-off. He does not think criticism is overdone, since he goes on to criticise, and he mentions no demand from victims’ families."
      },
      {
-      "why": "« ils n’imaginaient pas désigner les leurs à la police » — Those who uploaded profiles wanted to find cousins, not to point the police towards their own kin: a private step turned them into helpers of investigations aimed at relatives. Resale to drug companies and unreliable cousin matches are not mentioned."
+      "why": "« Ils en ont trouvé ; la police aussi. » — people uploaded their profile to find relatives; the police used the same data to trace suspects through kinship, so a private hobby pointed to family members without their knowing, which is the problem of consent he raises. No one was mixed up, and their aim was genealogy, not reopening cases."
      },
      {
-      "why": "« Si un petit-cousin que vous n’avez jamais rencontré l’a fait, vous y êtes. » — Once a small share of a population is in these databases, nearly everyone else becomes identifiable through kinship; a lifetime of refusal is useless if a distant cousin has taken part. His reason is neither unread terms nor foreign databases ignoring consent."
+      "why": "« qu’elle n’a jamais rencontré et qui se passionne pour la généalogie » — proud of never having sent her saliva, she falls silent on remembering a distant relative keen on genealogy: since people are identified through kin, he may have made her traceable, and her own refusal is useless. She never gave her data to anyone, and nothing suggests she suspects him of a crime."
      },
      {
-      "why": "« ces limites sont sincères » — He stresses he is not being ironic: the limits are sincere, yet experience with police files shows they rarely hold, since a tool created for murders ends up seeming useful for burglaries. So he doubts neither their good faith nor thinks them too strict."
+      "why": "« On peut y entrer aujourd’hui pour un vol. » — the French file began with sexual crimes alone and now takes in theft; he implies that the limits European countries set today will widen in the same way. He stresses that those drafting them are sincere, so he suspects no hidden plan, and he does not find the limits too narrow."
      },
      {
-      "why": "« on l’a traitée comme une preuve » — The genetic comparison itself rarely errs; what is fragile comes after: a tree rebuilt from incomplete registers, births outside marriage and undeclared adoptions, and a lead treated as proof because it came from a laboratory. He says the lab work is reliable and does not mention police training."
+      "why": "« on lui avait répondu : de l’ADN. Ce n’était pas le sien » — all the police had was a relative’s profile, yet they presented it as evidence against him: the mere word DNA turned a lead into proof. He says that genetic comparison itself seldom errs, and the investigators did not keep silent; they gave a misleading answer."
      },
      {
       "why": "« mais que d’autres polices consultent » — French law allows comparison only with the national file and private genealogy databases are out of reach; yet many French people sent saliva abroad and so sit in databases French justice cannot consult but other police forces do. He does not say French investigators act illegally or that courts refuse to apply the law."
      },
      {
-      "why": "« avons-nous décidé de le constituer » — He finds the three safeguards reasonable but notes they all concern the file’s use, none the question nobody asked: did we decide to build it? He mentions neither cost nor lateness."
+      "why": "« aucun parlement ne l’a voté » — the safeguards are like traffic rules for a road nobody decided to build: they govern use, while a genetic file of the whole population is forming with no vote on whether it should exist. He calls the demands reasonable, not burdensome, and does not say they are borrowed from abroad."
      }
     ]
    }
