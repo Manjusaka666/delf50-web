@@ -47,7 +47,7 @@
       "why": "« il a une certitude, simplement inverse » — Someone who says \"I don't believe it\" without stating what could convince him is not doubting: he holds a certainty, merely the opposite one, mistaking for scepticism a conviction closed to evidence. The author does not blame a lack of technical knowledge, nor say he parrots a lobby (that is the third kind of doubt)."
      },
      {
-      "why": "« Un doute qui ne cherche pas la réponse mais l’ajournement. » — The tobacco firms did not need to prove tobacco harmless, only to repeat that experts disagreed: a \"manufactured\" doubt seeking postponement, not an answer. It is neither a legitimate doubt science was slow to lift nor one shared by doctors and industry."
+      "why": "« il suffisait de répéter que les experts n’étaient pas d’accord » — The tobacco companies did not have to prove their product harmless, only to repeat that experts disagreed; “meanwhile, they were selling” reveals the aim: the longer the dispute lasted, the longer business went on. The reader must infer it. Smokers’ attitudes are not discussed, and the dispute was about the danger itself, not the composition."
      },
      {
       "why": "« laissant au public le soin de faire le tri » — Out of scruple, researchers presented \"in one breath\" what is established and what is not, leaving the public to sort it out: their very honesty blurred the line between the certain and the debatable. He does not accuse them of loving controversy or of hiding results."
@@ -72,7 +72,7 @@
       "why": "« Une issue de secours qu’on aperçoit, même lointaine, et l’on cesse de courir. » — Mélisande's image of the emergency exit: once a way out is glimpsed, even far off, people stop running, i.e. stop cutting emissions. Hippolyte on the contrary wants the fallback studied; Sixtine's concern is who decides."
      },
      {
-      "why": "« Je demande à qui il reviendrait de la vouloir. » — Sixtine notes that the other two debate whether the thing is desirable, whereas she asks whose place it would be to want it: she shifts the debate from desirability to legitimacy. Hippolyte and Mélisande argue precisely over whether to study and use it."
+      "why": "« Je demande à qui il reviendrait de la vouloir » — Sixtine leaves aside whether the scheme is desirable and asks who would be entitled to decide; as no such body exists, even a proven benefit would give nobody the right to use it. Hippolyte expects a country to act alone and wants to know the effects; Mélisande objects to the method itself."
      },
      {
       "why": "« On ne soigne pas, on s’abonne. » — Mélisande says the veil removes not a gram of carbon and would have to be maintained without respite, since stopping it would unleash decades of deferred warming within years: \"not a cure, a subscription\", an endless dependence. Hippolyte only argues for study; Sixtine speaks of governance."
@@ -81,7 +81,7 @@
       "why": "« mieux vaudra savoir ce qui nous attend » — Hippolyte imagines a country hit by successive heatwaves acting alone, in which case it is better to know what awaits us: hence the need to study beforehand. Sixtine also notes that a state or a wealthy individual would have the means, but concludes the opposite, that research is premature; Mélisande does not consider this scenario."
      },
      {
-      "why": "« qui prouvera qu’elle n’y est pour rien ? » — Sixtine asks who would prove, if a drought later struck elsewhere, that the intervention had nothing to do with it: responsibility could not be established. Mélisande speaks of the rebound after interruption; Hippolyte only wants the consequences known, without raising attribution."
+      "why": "« qui prouvera qu’elle n’y est pour rien » — Sixtine imagines a later drought elsewhere that nobody could prove unrelated: it follows that whoever intervened might be blamed for harm they did not cause. Mélisande suspects the motives of the funders and fears the rebound if it stops; Hippolyte does not raise the question of blame."
      },
      {
       "why": "« les pétroliers, qui ne passent pas pour des philanthropes » — Mélisande notes with irony that the funders are oil companies, \"not known as philanthropists\": who pays casts doubt on the claim that studying is not deploying. Hippolyte is the one making that claim; Sixtine does not mention funding."
@@ -93,22 +93,22 @@
    "L19-3": {
     "questions": [
      {
-      "why": "« un organisme qui ne récupère pas la nuit aborde le lendemain déjà fatigué » — Doctors watch the second, less spectacular figure (nights hardly below twenty-two): a body that does not recover overnight starts the next day already tired; the danger lies less in the afternoon peak than in the lack of respite. Pollution and forecasting errors are not mentioned."
+      "why": "« Quatre de suite, sans avoir fermé l’œil, c’est autre chose » — What makes the doctor wince is the night-time figure of twenty-two degrees: one hot afternoon is bearable, several in a row without sleep are not, since the body never recovers. He mentions neither sleeping pills nor future summers."
      },
      {
       "why": "« des voisins que l’on croyait entourés » — Half of last year's calls concerned neighbours thought to be well surrounded: a person's isolation often escapes those living alongside, hence the reminder of the number. No town-country comparison is made and town halls are not blamed."
      },
      {
-      "why": "« une recommandation pèse peu face à un délai de chantier » — The unions note that outdoor work is merely \"advised against\", not prohibited: a recommendation weighs little against a site deadline; lacking binding force, the instruction may remain a dead letter. They do not complain of a lack of consultation or of vagueness."
+      "why": "« à la ligne des pénalités de retard » — The unions ask whether the word “advised against” will also appear in contracts under penalties for delay: ironically, they mean that as long as lateness is fined, a mere recommendation will not stop work. They do not say it is unclear, nor that companies will go to court."
      },
      {
-      "why": "« parce que c’est le plus facile à demander » — She grants the instructions are legitimate and remind everyone that water is short, but they distort proportions: in summer household use weighs little beside irrigation of a few thirsty crops; an effort is asked of those who consume least because that is the easiest to ask. She does not say people ignore them or contrast town and country."
+      "why": "« je me sens un peu seule avec mon verre à dents » — She turns off the tap while brushing her teeth, then walks past acres being watered in full sun: domestic use counts for little, yet that is where the effort is demanded. She does it “like everyone else”, so people do comply, and she goes on to say that farmers, bound by markets and debts, are not to blame."
      },
      {
       "why": "« La sécheresse est un problème d’hiver que nous nous obstinons à traiter l’été. » — Changing crops takes ten years of preparation with guaranteed income; yet water is discussed only in August, when nothing but restrictions can still be decided, and forgotten at the first rain: useful decisions need anticipation that the timing of the debate rules out. She is not talking about winter storage or winter rainfall."
      },
      {
-      "why": "« elle pousse à regarder ailleurs » — He says it is not hypocrisy: fear, when one cannot see what to do with it, does not prompt action; it makes people look away. Fear without a practical outlet leads to avoidance. He does not say it is no longer taken seriously, and he explicitly rules out disguised indifference."
+      "why": "« en montant le son de la radio pour ne plus entendre le moteur » — Told that everything needs redoing, he thanks the mechanic and turns up the radio so as not to hear the engine: faced with bad news one cannot act on, one avoids it. He thanks the mechanic, so he does not distrust him, and his wish not to hear the engine shows the worry has not gone."
      },
      {
       "why": "« Voilà qui est vexant pour quelqu’un dont le métier est d’expliquer. » — What moves people is rarely an argument but the neighbour: \"rather galling for someone whose job is to explain\"; with self-mockery he admits the limited power of explanation. He is not bitter and will keep giving figures, and the psychologists' findings shook rather than bolstered his confidence."
@@ -118,7 +118,7 @@
    "L19-1": {
     "questions": [
      {
-      "why": "« Nous nous sommes habitués à des mesures qui nous auraient paru aberrantes. » — What strikes him is less the figure than the team's reaction: nobody was surprised; the researchers themselves have grown used to values that would once have seemed aberrant. So the loss was not unforeseen, and no discrepancy with other laboratories is mentioned."
+      "why": "« un mètre était une mauvaise année, de celles dont on parlait au laboratoire » — One metre used to be the talk of the laboratory; now nearly four metres bring a brief silence and a question about dinner: the contrast shows that researchers have grown used to it. Nothing suggests they expected worse, and he does not complain that their readings are ignored."
      },
      {
       "why": "« une année pareille aurait laissé une cicatrice, pas une amputation » — The snow-poor winter and Saharan dust did aggravate the melt, but he distrusts the word \"bad luck\": on a healthy glacier such a year would have left a scar, not an amputation; the circumstances weighed so heavily only because the glacier was already weakened. He does not attribute them to warming or say the press exaggerated."
@@ -130,13 +130,13 @@
       "why": "« On entend « condamnés », et l’on n’écoute plus la suite. » — For the largest, highest glaciers \"the game is still open\": depending on emissions, a third will remain or almost none; yet this is what the public retains least: on hearing \"doomed\" they stop listening. The settled fate of small glaciers eclipses what still depends on our choices. He does not say listeners doubt him or stay away."
      },
      {
-      "why": "« Une courbe, on la discute » — C curve can be disputed; an extra half-hour's walk on stones where there used to be ice cannot: bodily experience convinces where data alone do not. He invokes neither the tourist economy nor the collection of testimonies."
+      "why": "« Une courbe, on la discute » — A curve can be disputed; an extra half-hour's walk on stones where there used to be ice cannot: bodily experience convinces where data alone do not. He invokes neither the tourist economy nor the collection of testimonies."
      },
      {
       "why": "« on pourrait croire que tout va bien » — For now the glaciers melt fast and flows are generous, so one might think all is well; but this is \"eating into capital\": when little is left to melt, August flows will collapse. Present abundance is deceptive and heralds scarcity. Electricity producers and new dams are not mentioned."
      },
      {
-      "why": "« Je le dis en glaciologue, pas en militant » — Every tenth of a degree avoided shows up, measurably, in metres of ice; he stresses he says so as a glaciologist, not an activist: a measured finding, not a pep talk. The remark implies efforts still matter, and he is not distancing himself from environmental groups as such."
+      "why": "« Je le dis en glaciologue, pas en militant » — “Every tenth of a degree avoided shows up in metres of ice” could sound like a call to cut emissions, so he stresses that it is a measured result, lest he be thought to campaign in the name of science. The remark is rather hopeful, so it does not blacken the picture, and it shows that efforts do pay off."
      }
     ]
    },
@@ -146,22 +146,22 @@
       "why": "« c’est mal raisonné, et l’erreur est instructive » — \"Better than false: badly reasoned, and the error is instructive\": rather than merely ruling true or false, she turns to the reasoning, which she finds more revealing. She does not grant the phrase a share of truth, nor mock its popularity."
      },
      {
-      "why": "« Ceux qui brandissent chaque record de chaleur comme une preuve commettent la même faute » — B stifling afternoon says no more about climate: those who brandish each heat record as proof commit the same fault in the opposite direction, so her criticism also applies to people defending the reality of warming with isolated cases. She does not ask the media to stop reporting records or question recent ones."
+      "why": "« Ceux qui brandissent chaque record de chaleur comme une preuve commettent la même faute » — A stifling afternoon says no more about climate: those who brandish each heat record as proof commit the same fault in the opposite direction, so her criticism also applies to people defending the reality of warming with isolated cases. She does not ask the media to stop reporting records or question recent ones."
      },
      {
-      "why": "« Ce qui a changé, c’est ce que le gel rencontre. » — April frost in Lyon occurs nearly every other year; what has changed is what the frost meets: milder winters bring earlier budding, so the buds are out when the cold returns, and the damage stems indirectly from warming. She does not call it the strongest proof (a single event proves little), and the damage is clearly greater than forty years ago."
+      "why": "« tombait sur des branches nues » — April frost is common in Lyon; what differs is that mild winters bring the buds out early, so the same frost now does damage: the scorched bud is an indirect effect of warming. She leaves the conclusion unsaid. For her a single event proves nothing about climate, so it is no strongest proof, and she says such frost is not unusual."
      },
      {
-      "why": "« C’est moins une thèse qu’un mouvement d’humeur. » — She does not think those sharing the phrase really deny warming: many express weariness at having been promised catastrophe so often that a frosty morning feels like revenge; a fit of temper rather than a thesis. She blames neither schooling nor an organised campaign."
+      "why": "« Avouez que la tentation est forte » — For twenty years people have been told that disaster is due tomorrow, then one morning they find frost on the windscreen: she invites us to admit the temptation, namely the pleasure of answering back. She says she does not believe they really deny warming, and she does not blame schooling."
      },
      {
       "why": "« Cet homme-là se méfie des journalistes, il nous trouve alarmistes. » — The winegrower needs no curves; he has his grandfather's notebooks: harvest has moved from late September to late August. He distrusts journalists as alarmist, yet knows more than they do: one can observe the phenomenon oneself while rejecting those who talk about it. Nothing says he profits from it, and he does not deny it."
      },
      {
-      "why": "« le ton, parfois, fait douter de l’exactitude » — Her conclusion: one can be accurate without raising one's voice, and tone sometimes makes people doubt accuracy; emphasis can damage the credibility of information that is nonetheless correct. She does not call emphasis necessary or distinguish reports from columns."
+      "why": "« C’est peut-être le volume sonore que nous devrions revoir » — The winegrower distrusts journalists as alarmist, though nothing they said was inaccurate: the trouble lies not in the content but in the “volume”, the overly insistent tone. She does not say that insistence is needed to hold attention, and “nothing inaccurate” rules out factual errors."
      },
      {
-      "why": "« c’est la série qui fait la preuve » — C family notebook is one place, one plot, one memory; alone it proves no more than a frosty morning. It becomes probative because a thousand notebooks in a thousand villages tell the same story: the anecdote opens the door, the series makes the proof. She does not say memories distort or that such observations are out of the public's reach."
+      "why": "« après ce que j’ai dit du givre lyonnais » — She has criticised those who refute warming with one frosty morning; proving it with one family notebook would be the same mistake, a single case in place of a long series. What impresses her is a thousand notebooks agreeing. It has nothing to do with trusting the winegrower, nor does it contradict the local readings."
      }
     ]
    }

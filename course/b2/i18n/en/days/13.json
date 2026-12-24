@@ -16,7 +16,7 @@
       "why": "« elle ne construit pourtant pas le tissu » — The word suggests a liver could be printed like a plastic part; in fact the machine does not build the tissue, it merely arranges cells so that they build it themselves. The text does not say biologists find the word demeaning, nor that trials have disproved the hope of avoiding rejection."
      },
      {
-      "why": "« car on manque encore de recul » — The author uses the conditional for the claim that the cells should not trigger rejection and explains that there is not yet enough hindsight: a plausible expectation, not yet confirmed. The text says neither that it has been contradicted nor that researchers think it groundless."
+      "why": "« les brochures des fabricants s’en dispensent » — The author uses the conditional for the absence of rejection, which remains to be proved; the makers’ brochures drop it and so present a hope as a fact. The irony is left unspoken. Researchers have not given up the idea, it is still the expected advantage, and no concealed surgical risk is mentioned."
      },
      {
       "why": "« c’est pourtant là que la technique tient ses promesses » — Skin, cartilage and cornea look nothing like an organ and are not what people talk about most, yet that is where the technique keeps its promises: its real successes lie away from what made it famous. The author does not say these uses are not worth the money, nor that organ research should be dropped."
@@ -53,7 +53,7 @@
       "why": "« il suppose que l’intérêt ainsi éveillé soit gratuit » — The author first concedes that the argument holds, then points to its hidden premise, namely that the interest so aroused comes free, which it does not: patients pay. He does not suggest confining such news to specialist journals, nor dismiss the argument as a pretext invented by newsrooms."
      },
      {
-      "why": "« pourquoi me le refuse-t-on » — The patient suspects the doctor of withholding the remedy, so the doctor is held to account for a promise he never made. The text does not say the doctor feeds illusions, nor that he ought to follow trials more closely."
+      "why": "« si ce remède existe, pourquoi me le refuse-t-on » — The doctor has explained that the trial is barely starting, yet the patient still takes the remedy’s existence for granted and suspects the doctor of withholding it: the truthful speaker is doubted, not the inflated story. The patient has not lost faith in the story, and the doctor neither spread it nor was unaware of it."
      },
      {
       "why": "« la science l’a fabriquée elle-même » — Blaming distrust on ignorance or social networks is to give oneself the fine part: some of that distrust was manufactured by science itself, or by those who sold it in its name. The author does not say the networks’ influence is underestimated, nor question any surveys."
@@ -66,7 +66,7 @@
    "R13-3": {
     "questions": [
      {
-      "why": "« pour s’étonner de ce qu’on n’attendait pas » — Domitille adds that a robot brings back only what it was programmed to look for; someone must be on the spot to be surprised by the unexpected. Calixte holds precisely that machines suffice, and Fulbert says he cares little whether people or machines are sent."
+      "why": "« il faut quelqu’un sur place pour trébucher sur le reste » — Domitille says a robot brings back only what it was programmed to seek, and that someone must be there to stumble on the rest: it follows that the machines’ fine record hides what they never noticed. Calixte is the one who relies on that record; Fulbert does not care whether people or machines are sent."
      },
      {
       "why": "« sert surtout à être filmé » — Calixte thinks the astronaut mainly serves to be filmed and wants flag-planting charged to the communication budget, not the research budget. Domitille defends the value of crewed flight, and Fulbert stays out of the budget quarrel."
@@ -81,10 +81,10 @@
       "why": "« pour ne pas avoir à discuter du reste » — Fulbert holds that the dream Domitille speaks of is exactly what we are being sold so that the rest need not be discussed. Domitille sees that dream as a genuine benefit, and Calixte sees it only as image-making."
      },
      {
-      "why": "« perd d’avance face à un tableau de coûts » — Domitille cannot say how many engineers or doctors owe their vocation to a launch watched as a child, and that is the difficulty: what cannot be put in figures loses in advance against a table of costs. Calixte is the one arguing from costs, and Fulbert does not address the point."
+      "why": "« Calixte aura beau jeu de me le faire remarquer » — Domitille admits she cannot say how many vocations were born this way and expects Calixte to seize on it, yet she does not yield and asks in which column of his table the photograph belongs. Calixte is the one with the figures; Fulbert thinks the budget quarrel itself is beside the point."
      },
      {
-      "why": "« n’avait pas songé aux milliardaires » — Fulbert notes that the treaty governing space dates from 1967: it forbids States to appropriate the Moon and never thought of billionaires, hence his demand that the law be written first. Neither Calixte nor Domitille mentions the legal framework."
+      "why": "« on rêvera ensuite, et sans doute mieux » — Fulbert wants the law written first and the dreaming afterwards, “and probably better”: postponing is not giving up. Calixte does not ask to delay crewed flights but to stop funding them as research; Domitille defends them without setting any precondition."
      }
     ]
    }
@@ -96,13 +96,13 @@
       "why": "« Sur le papier, le médecin garde donc le dernier mot » — On paper the doctor has the last word, but the software has already read the images and flagged suspect areas: the doctor’s judgement may be steered by that prior opinion. She does not say the doctor can no longer disagree in practice, nor mention the software publisher’s liability."
      },
      {
-      "why": "« il voit autrement, et surtout il ne se lasse pas » — She explicitly refuses to conclude that the software sees better than doctors: it sees differently and, above all, never tires. The second option contradicts her, and she does not say the gain is too small for the time spent checking."
+      "why": "« En fin de garde, après des heures d’écran, l’œil se relâche » — The gain appears mainly at four in the morning, when doctors are most tired; joined to her remark that the eye slackens, it shows that the software makes up for fatigue rather than seeing better. A radiologist still examines and signs everything, so nights are not unstaffed; and if rested doctors missed these fractures too, the gain would not cluster at that hour."
      },
      {
       "why": "« son silence ressemble à s’y méprendre à un feu vert » — Faced with cases it has almost never met, the software fails to recognise them but does not say it does not know; it stays silent, and that silence looks just like a green light. Needless tests and patient worry are the consequence of the first kind of error, and she does not say doctors themselves know these conditions poorly."
      },
      {
-      "why": "« celle de savoir qui répond de l’erreur » — On data she can answer, whereas the question of who answers for an error would embarrass her more: the implication is that she has no clear answer. She does not say the hospital has settled the matter quietly; the third option merely restates a fact and is not what she implies."
+      "why": "« C’est la question qu’ils ne posent pas qui m’embarrasserait davantage » — On data she says “there I can answer”, whereas who answers for an error would embarrass her more: she implies she has no clear answer. She does not say the hospital has settled the matter quietly, nor that the software maker alone should be liable."
      },
      {
       "why": "« personne n’y échappe » — By including herself she shows that the tendency is common to everyone and that she is not blaming the young for incompetence. She does not admit to a serious error of her own, nor claim that senior doctors succumb more easily than interns."
@@ -121,10 +121,10 @@
       "why": "« assuré que le fonctionnement ne coûterait presque rien » — The mayor stresses that running costs will be next to nothing but says little about installation, which the press file puts at about ten times the price of an ordinary path: he highlights the favourable side and plays down the initial outlay. Nothing says he does not know the amount or disputes the figure."
      },
      {
-      "why": "« à l’endroit où il est le moins nécessaire » — The test section is perfectly flat, whereas the town hall intends to equip slopes and bridges first, where people fall most: the system will be assessed where it is least needed. The journalist does not criticise the two winters as too short, nor say there are too few cyclists."
+      "why": "« elle équipera d’abord les pentes et les ponts » — The test stretch is perfectly flat, whereas slopes and bridges are to be equipped first: joining the two shows that the trial will say little about the places where the system is needed. The journalist does not call two winters too short, nor mention a lack of cyclists."
      },
      {
-      "why": "« ne vont pas dans le même sens que celles des autres » — Each person’s mistakes point in different directions, so over very large numbers they cancel out: hence many mediocre observations teach more than a handful of perfect ones. She does not say the team corrects records one by one, nor that amateurs improve with practice."
+      "why": "« celui qui voit des moineaux partout » — Someone who sees sparrows everywhere has a neighbour who never sees any: one overcounts, the other undercounts, and in large numbers the errors cancel out, which is why many mediocre observations are useful. She does not discard conflicting records, nor say that neighbours check on each other."
      },
      {
       "why": "« ce n’est plus tout à fait le même jardin que nous mesurons » — Participants start planting hedges and giving up pesticides, so the garden they observe changes: what is being measured is no longer the same thing, which muddies comparison over time. She does not say they embellish their records or stop counting."
@@ -146,7 +146,7 @@
       "why": "« on ne retire pas une information, on retire une précaution » — At each stage what is removed is not a piece of information but a safeguard: the mention of mice drops out, the cautious verb becomes an assertion. The facts look untouched, but the scope of the claim has changed. So the message is not still faithful, and nothing is said about figures being reconstructed."
      },
      {
-      "why": "« avant qu’un journaliste ait ouvert le dossier » — When the press release overstated, newspapers almost certainly did too; when it was measured, so were they: the exaggeration is often decided before a journalist has opened the file. The second option reverses this, and nothing is said about universities checking articles before publication."
+      "why": "« quand il restait mesuré, ils le restaient aussi » — When the press release overstates, the papers do too; when it stays measured, so do they. This “fidelity” is ironic: newsrooms merely copy, and the overstatement starts at the universities. It is no sincere praise of accuracy, and no correction by the universities is mentioned."
      },
      {
       "why": "« à cause de ce qu’on ne vous a pas montré » — Of ten teams only one finds an effect and only that one is talked about, while the other nine put their results in a drawer: the study the reader sees is true, yet the idea drawn from it is false because the contrary results remain unseen. The text does not compare rigour, nor say the study is later challenged."
