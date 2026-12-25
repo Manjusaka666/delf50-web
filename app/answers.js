@@ -8,7 +8,9 @@
  *            passages that prove it as well.
  *   open   — {open: true, accept, need?, model}: a short answer written out; stored as the text.
  *            accept lists the elements the answer must contain (each one a list of accepted
- *            wordings); need is how many of them it must contain (all by default).
+ *            wordings); need is how many of them it must contain (all by default). No list foresees every
+ *            right wording: an answer refused can be claimed by the learner, who has compared it with the
+ *            model (as an examiner would accept any equivalent answer); it is then stored as {t: text, ok: true}.
  *
  * The workshop kinds (views/exercise.js), named by q.kind, one stored answer each:
  *
@@ -61,6 +63,10 @@ export function elementsFound(text, accept) {
 }
 
 export const needed = (q) => (Number.isInteger(q.need) ? q.need : q.accept.length);
+
+/** The text of an open answer, and whether the learner claimed it as equivalent to the model. */
+export const written = (v) => (typeof v === 'string' ? v : v && typeof v.t === 'string' ? v.t : '');
+export const claimed = (v) => Boolean(v && typeof v === 'object' && v.ok === true && written(v).trim());
 
 export const answered = (v) => v !== undefined && v !== null;
 
@@ -115,7 +121,7 @@ export function parts(q, v) {
 export function isCorrect(q, v) {
   if (!answered(v)) return false;
   switch (kindOf(q)) {
-    case 'open': return typeof v === 'string' && elementsFound(v, q.accept) >= needed(q);
+    case 'open': return claimed(v) || elementsFound(written(v), q.accept) >= needed(q);
     case 'cite': return typeof v === 'object' && v.c === q.answer && [q.cite, ...(q.cites || [])].some((c) => quotes(v.j, c));
     case 'multi': case 'find': return same(v, q.key);
     case 'order': case 'match': { const p = parts(q, v); return p.right === p.total; }
@@ -154,6 +160,7 @@ export function inWords(q, v) {
     case 'order': return v.map((i) => i + 1).join(' → ');
     case 'match': return q.left.map((l, i) => `${l} → ${q.right[v[i]] || '…'}`).join(' ; ');
     case 'cloze': return v.join(' ; ');
+    case 'open': return written(v);
     default: return String(v);
   }
 }

@@ -107,6 +107,9 @@ const tells = { n: 0, longest: 0 };
 const EXAM = /^[RLWSA]\d\d-\d$/;
 const OWN = /^[DFTMO]\d\d-\d$/;
 const unitVocab = {};
+const quoted = [], sourceText = new Map(); // chunk examples, and the authentic text of each item
+const wording = (o, k = '') => (typeof o === 'string' ? (k === 'text' || k === 'script' ? o : '') : Array.isArray(o) ? o.map((x) => wording(x, k)).join(' ')
+  : o && typeof o === 'object' ? Object.entries(o).map(([n, x]) => (n === 'questions' ? '' : wording(x, n))).join(' ') : '');
 const subject = (id) => Number(id.slice(1, 3));
 
 // The lengths of the official DALF C1 paper (France Éducation international): a text of about 1,000 words, dossiers of
@@ -203,8 +206,8 @@ for (let day = 1; day <= course.days; day++) {
   let d;
   try { d = read(`days/${String(day).padStart(2, '0')}.json`); } catch (e) { check(false, at, e.code || e.message); continue; }
   const stage = course.weeks[Math.floor((day - 1) / 3)], m = course.map[day - 1];
-  check(d.day === day && d.week === stage.n && d.title && d.mot && d.phase && d.level && d.topic && d.function, at, 'curriculum entry incomplete');
-  check(m.day === day && m.title === d.title && m.phase === d.phase && m.kinds && m.minutes > 0, at, 'map entry');
+  check(d.day === day && d.week === stage.n && d.title && d.mot && d.phase && d.level === 'C1' && d.topic && d.function, at, 'curriculum entry incomplete');
+  check(m.day === day && m.title === d.title && m.phase === d.phase && m.level === d.level && m.kinds && m.minutes > 0, at, 'map entry');
   check(d.sources.every((s) => course.sources.some((x) => x.id === s)), at, 'unknown source');
   once(seen.title, norm(d.title), at, 'same title'); once(seen.title, norm(d.mot), at, 'same opening note');
 
@@ -221,6 +224,7 @@ for (let day = 1; day <= course.days; day++) {
   for (const x of all) {
     const where = `${at} ${x.id}`;
     once(seen.item, x.id, where, 'same item');
+    sourceText.set(x.id, wording(x));
     if (EXAM.test(x.id)) exam[`${x.id[0]}${x.id.slice(3)}`](where, x);
     else { own[x.id[0]](where, x); once(seen.title, norm(`${x.id[0]} ${x.title}`), where, 'same title'); }
   }
@@ -237,6 +241,7 @@ for (let day = 1; day <= course.days; day++) {
   d.vocab.forEach((c, i) => {
     check(/^V\d{2}-\d{2}$/.test(c.id) && c.fr && c.zh && /^[^[]*(\[\[[^\]]+\]\][^[]*){1,2}$/.test(c.ex) && (EXAM.test(c.src) || OWN.test(c.src)), `${at} chunk ${i + 1}`, 'incomplete');
     once(seen.chunk, norm(c.fr), at, `"${c.fr}"`);
+    quoted.push([`${at} chunk ${c.id}`, c]);
   });
   for (const q of all.filter((x) => EXAM.test(x.id) && x.questions).flatMap((x) => x.questions)) {
     if (!q.options || q.options.length !== 3) continue;
@@ -244,6 +249,8 @@ for (let day = 1; day <= course.days; day++) {
     if (len[q.answer] === Math.max(...len) && len.filter((x) => x === len[q.answer]).length === 1) tells.longest++;
   }
 }
+// every example is a sentence of the text it names, word for word (cuts marked … or […])
+for (const [where, c] of quoted) check(inText(sourceText.get(c.src) || '', c.ex.replace(/\[\[|\]\]/g, '')), where, `example not in ${c.src}: ${c.ex}`);
 for (const [u, n] of Object.entries(unitVocab)) check(n >= 2.5 * course.quotas.standard.vocab, `Unit ${u}`, `${n} chunks`);
 for (let s = 1; s <= 50; s++) {
   const id = String(s).padStart(2, '0');

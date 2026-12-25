@@ -89,7 +89,9 @@ export default {
   'text.quotePrompt': '先摘抄原文中能证明答案的句子，再选择正确或错误。', 'text.answerPrompt': '写出答案（和考试一样，写几个词即可）。',
   'text.quoteFirst': '请先摘抄能证明答案的原文：没有理由，这道题不得分。', 'text.answerFirst': '请先写出答案。',
   'text.submitAnswer': '提交答案', 'text.yourQuote': '你的摘抄', 'text.yourAnswer': '你的答案',
-  'text.expectedQuote': '应摘抄的原文', 'text.expectedAnswer': '参考答案', 'text.quoteMissing': '判断正确，但摘抄的不是能证明答案的原文：考试中这一题不得分。',
+  'text.expectedQuote': '应摘抄的原文', 'text.expectedAnswer': '参考答案',
+  'text.claimHint': '自动判分只认关键词。如果你的答案与参考答案意思一致，考官会给分。', 'text.claim': '意思一致，算对', 'text.claimed': '你已对照参考答案，自行判为正确。', 'text.unclaim': '撤回',
+  'text.quoteMissing': '判断正确，但摘抄的不是能证明答案的原文：考试中这一题不得分。',
   'text.questions': '问题', 'text.comprehension': '理解题', 'text.hint': '每题作答后立即显示解析，答案不可更改。',
 
   // the listening player

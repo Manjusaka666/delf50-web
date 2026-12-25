@@ -81,7 +81,9 @@ export default {
   'text.quotePrompt': 'Justify: copy the passage that proves your answer, then choose true or false.', 'text.answerPrompt': 'Write your answer (a few words are enough, as in the exam).',
   'text.quoteFirst': 'Copy the passage of the text that justifies your answer first: without a justification, the answer earns no point.', 'text.answerFirst': 'Write your answer first.',
   'text.submitAnswer': 'Submit answer', 'text.yourQuote': 'Your justification', 'text.yourAnswer': 'Your answer',
-  'text.expectedQuote': 'Expected passage', 'text.expectedAnswer': 'Expected answer', 'text.quoteMissing': 'Right choice, but your quotation is not the passage that proves it: in the exam this earns no point.',
+  'text.expectedQuote': 'Expected passage', 'text.expectedAnswer': 'Expected answer',
+  'text.claimHint': 'Automatic marking looks for key words only. If your answer means the same as the expected one, an examiner would accept it.', 'text.claim': 'Same meaning: count it', 'text.claimed': 'You compared it with the expected answer and counted it as right.', 'text.unclaim': 'Undo',
+  'text.quoteMissing': 'Right choice, but your quotation is not the passage that proves it: in the exam this earns no point.',
   'text.questions': 'Questions', 'text.comprehension': 'Comprehension', 'text.hint': 'Each answer shows its explanation straight away. Answers are final.',
 
   'player.unsupported': 'This browser can’t read French aloud. Use a recent Chrome, Edge or Safari, or read the transcript.',

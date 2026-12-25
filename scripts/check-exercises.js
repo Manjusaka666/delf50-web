@@ -114,6 +114,12 @@ const serve = () => new Promise((done) => {
             const cls = await li.getAttribute('class'), want = miss ? 'is-bad' : X.graded(q) ? 'is-ok' : 'is-done';
             if (!cls.includes(want)) failures.push(`${page.at}: ${cls}, expected ${want}`);
             if (q.why && !(await li.locator('.why').count())) failures.push(`${page.at}: no explanation shown`);
+            if (miss && kind === 'open') {
+              await li.locator('[data-act="ex-claim"]').click();
+              await page.waitForSelector(`[data-key="q${i}"].is-ok`);
+              await li.locator('[data-act="ex-claim"]').click();
+              await page.waitForSelector(`[data-key="q${i}"].is-bad`);
+            }
             tally.questions++; tally.kinds.add(kind);
           } catch (e) { failures.push(`${page.at}: ${e.message.split('\n')[0]}`); }
         }

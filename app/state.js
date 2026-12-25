@@ -22,6 +22,7 @@
  */
 
 import { canonical } from './content.js';
+import { written, claimed } from './answers.js';
 
 /** A stored day is bounded by the longest course there may be; the course opened has its own length (course.days). */
 export const MAX_DAYS = 400;
@@ -70,12 +71,20 @@ export const countWords = (text) => (String(text || '').match(/[\p{L}\p{N}]+(?:[
 const now = () => new Date().toISOString();
 function started(S) { if (!S.startedAt) S.startedAt = now(); }
 
-/** Reading or listening: an answer is final once given. */
+/** Reading or listening: an answer is final once given (an open one can still be claimed, below). */
 export function answerChoice(S, module, day, itemId, q, option) {
   const k = answerKey(day, itemId, q);
   if (S[module][k] !== undefined) return false;
   S[module][k] = option;
   started(S);
+  return true;
+}
+
+/** An open answer the marker refused: the learner, having compared it with the model, counts it as right, or takes that back. */
+export function claimAnswer(S, module, day, itemId, q, ok) {
+  const k = answerKey(day, itemId, q), v = S[module][k], text = written(v);
+  if (!text || claimed(v) === ok) return false;
+  S[module][k] = ok ? { t: text, ok: true } : text;
   return true;
 }
 

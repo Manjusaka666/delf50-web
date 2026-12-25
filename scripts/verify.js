@@ -81,7 +81,11 @@ async function main() {
   const r = p16.reading[0];
   { const q = { open: true, accept: [['exclusif'], ['répéter', 'sans cesse']] };
     check(answers.isCorrect(q, 'Ces liens exclusifs se répètent.') && answers.isCorrect(q, 'Exclusives, SANS CESSE !') && !answers.isCorrect(q, 'Ces liens se répètent.'),
-      'an open answer is right whatever the endings of its words, and wrong without every element'); }
+      'an open answer is right whatever the endings of its words, and wrong without every element');
+    const T = state.blank(), at = state.answerKey(1, 'x', 0), claim = (ok) => state.claimAnswer(T, 'reading', 1, 'x', 0, ok);
+    check(!claim(true) && state.answerChoice(T, 'reading', 1, 'x', 0, 'Rien d’autre ne compte.') && !answers.isCorrect(q, T.reading[at])
+      && claim(true) && answers.isCorrect(q, T.reading[at]) && answers.inWords(q, T.reading[at]) === 'Rien d’autre ne compte.' && !claim(true)
+      && claim(false) && T.reading[at] === 'Rien d’autre ne compte.' && !answers.isCorrect(q, T.reading[at]), 'an open answer refused by the marker can be claimed, and the claim taken back'); }
   check(state.answerChoice(S, 'reading', 16, state.recordId(r), 0, answers.expected(r.questions[0])) && !state.answerChoice(S, 'reading', 16, state.recordId(r), 0, 0)
     && answers.isCorrect(r.questions[0], S.reading[state.answerKey(16, state.recordId(r), 0)]), 'a reading answer is final once given');
   check(!progress.itemState(S, 'reading', 16, r).done && progress.dayProgress(S, d16, p16).modules.reading.done === 0, 'a partly answered text is not done');

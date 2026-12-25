@@ -6,8 +6,8 @@
  */
 import { store, commit, refresh } from '../store.js';
 import { questionState } from '../progress.js';
-import { answerChoice, recordId, countWords } from '../state.js';
-import { kindOf, chosen, gaps, gapRight, shuffled, dictation, parts, graded } from '../answers.js';
+import { answerChoice, claimAnswer, recordId, countWords } from '../state.js';
+import { kindOf, chosen, gaps, gapRight, shuffled, dictation, parts, graded, written, claimed } from '../answers.js';
 import { html, icon, frText, LETTERS } from '../ui.js';
 import { currentLevel } from '../course.js';
 import { t } from '../i18n.js';
@@ -52,7 +52,8 @@ export function exercises(d, module, item) {
         ${given(t('text.expectedQuote'), frText([q.cite, ...(q.cites || [])].map((c) => `« ${c} »`).join(' / ')), 'expect')}`
       : html`${box(i, 2, t('text.quotePrompt'))}${need(i, t('text.quoteFirst'))}${options(q, i, s)}`),
 
-    open: (q, i, s) => (s ? html`${given(t('text.yourAnswer'), frText(s.selected))}${given(t('text.expectedAnswer'), frText(q.model), 'expect')}`
+    open: (q, i, s) => (s ? html`${given(t('text.yourAnswer'), frText(written(s.selected)))}${given(t('text.expectedAnswer'), frText(q.model), 'expect')}
+        ${!s.correct || claimed(s.selected) ? html`<p class="claim"><span class="hint">${t(s.correct ? 'text.claimed' : 'text.claimHint')}</span><button type="button" class="btn ghost small" data-act="ex-claim" data-q="${i}">${t(s.correct ? 'text.unclaim' : 'text.claim')}</button></p>` : ''}`
       : html`${box(i, 3, t('text.answerPrompt'))}${need(i, t('text.answerFirst'))}${submit(i, t('text.submitAnswer'))}`),
 
     // A sentence written differently: never marked, compared with ways to do it.
@@ -197,6 +198,7 @@ export function exercises(d, module, item) {
         return countWords(text) >= 3 ? give(i, { c: k, j: text }) : ask(i);
       },
       'ex-submit': (el) => check(Number(el.dataset.q)),
+      'ex-claim': (el) => { const i = Number(el.dataset.q); commit((S) => claimAnswer(S, module === 'atelier' ? 'reading' : module, d, recordId(item), i, !state(i).correct)); },
       'ex-tick': (el) => {
         const w = draft(Number(el.dataset.q), () => []), k = Number(el.dataset.i), at = w.indexOf(k);
         if (at < 0) w.push(k); else w.splice(at, 1);
